@@ -1,0 +1,313 @@
+{
+  "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC",
+  "name": "阿拔斯发育",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Ederboss",
+  "source": "https://aoe4guides.com/builds/KrUzcG5j4NUdTLfhDjvC",
+  "description": "阿拔斯发育建序",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/mill.webp}}，采 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s2-n1",
+          "text": "接下来 3 个 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s3-n1",
+          "text": "第 4 个 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/landmark_abbasid/house-of-wisdom.webp}}，然后去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s4-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} 集结点设到 {{resources/berries.webp}}，直到 8 个。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s5-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} 集结点设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 3,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s6-n1",
+          "text": "有 50 {{resources/wood.webp}} 时，把 4 个采 {{resources/berries.webp}} 的转去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s7-n1",
+          "text": "有 150 {{resources/gold.webp}} 时，把采 {{resources/gold.webp}} 的转去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s8-n1",
+          "text": "升 {{ages/age_2.webp}} 选 {{images/landmark_abbasid/economic-wing.webp}}，升到 {{ages/age_2.webp}} 后研究 {{images/technology_abbasid/fertile-crescent-2.webp}} 和 {{images/technology_abbasid/fresh-foodstuffs.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 5
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s9-n1",
+          "text": "5 个采 {{resources/wood.webp}} 的建第 2 个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 5
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s10-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} 集结点设到 {{resources/stone.webp}}，直到 8 个。建 {{images/building_economy/town-center.webp}} 的人接着建第 3 个 {{images/building_economy/town-center.webp}}，然后去 {{resources/sheep.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s11",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s11-n1",
+          "text": "有 225 {{resources/stone.webp}} 时转去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s12",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 2,
+        "gold": 8,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s12-n1",
+          "text": "10 个采 {{resources/wood.webp}} 的建第 4 个 {{images/building_economy/town-center.webp}}。前 3 个 {{images/building_economy/town-center.webp}} 去羊，第 4 个 {{images/building_economy/town-center.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s13",
+      "age": 2,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 12,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s13-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s14",
+      "age": 2,
+      "villagerCount": 56,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 25,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 565,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s14-n1",
+          "text": "升 {{ages/age_3.webp}} 选 {{images/landmark_abbasid/culture-wing.webp}}。把 {{images/unit_worker/villager-abbasid.webp}} 在前 3 个 {{images/building_economy/town-center.webp}} 的集结点改到 {{resources/wood.webp}}，第 4 个 {{images/building_economy/town-center.webp}} 改到 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s15",
+      "age": 3,
+      "villagerCount": 66,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 30,
+        "gold": 18,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 665,
+      "notes": [
+        {
+          "id": "preset-abbasid-KrUzcG5j4NUdTLfhDjvC-s15-n1",
+          "text": "建 6-7 个 {{images/building_military/stable.webp}} 出 {{images/unit_abbasid/camel-rider-3.webp}}，或升 {{ages/age_4.webp}} 研究 {{images/technology_abbasid/preservation-of-knowledge.webp}}"
+        }
+      ]
+    }
+  ]
+}

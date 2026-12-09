@@ -1,0 +1,241 @@
+{
+  "id": "preset-hre-GddxAxozbYxmLhNwtw9z",
+  "name": "BeastyQT Castle Rush with HRE in Season 6 AOE4",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Lasco senpai",
+  "source": "https://aoe4guides.com/builds/GddxAxozbYxmLhNwtw9z",
+  "description": "A guide to help with HRE castle rushing in Season 6 by BeastyQT",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s1-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} on food and 3 on gold ASAP. {{images/unit_hre/prelate.webp}} moved to inspire ALL gold {{images/unit_worker/villager.webp}} and then immediately back to inspire food. First new {{images/unit_worker/villager.webp}} will {{general/build.webp}} {{images/building_economy/house.webp}} then {{general/rally.webp}} {{resources/sheep.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s2-n1",
+          "text": "should be able to {{ages/age_2.webp}} here. Once you have 8 {{images/unit_worker/villager.webp}} on {{resources/food.webp}} , {{general/rally.webp}} {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s3-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_hre/aachen-chapel.webp}} with 4 {{resources/food.webp}} {{images/unit_worker/villager.webp}} and rally them back to {{resources/food.webp}} after. IMMORTANT to prioritize safety of this landmark first. Try to avoid front facing {{images/landmark_hre/aachen-chapel.webp}} as we will be putting our farms here later.\nIdeal {{images/landmark_hre/aachen-chapel.webp}} would be influencing {{resources/food.webp}} {{resources/wood.webp}} & {{resources/gold.webp}} , but depending on spawn this will not always be the case. More often, we will only be able to get 2/3 of these resources, so prioritize {{resources/food.webp}} first (Food is the most inportant for fast castle with HRE) and influence either {{resources/wood.webp}} or {{resources/gold.webp}} depensing on your spawn."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s4-n1",
+          "text": "After we have found a good spot to palce {{images/landmark_hre/aachen-chapel.webp}} , rally to {{resources/wood.webp}} and move 1 {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} . We will be getting the straggler {{resources/wood.webp}} around our {{images/building_economy/town-center.webp}} first."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s5-n1",
+          "text": "Once we get 6 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} , we should have enough {{resources/wood.webp}} for our first {{images/building_defensive/outpost.webp}} and this will usually be placed close to our {{resources/gold.webp}} {{images/unit_worker/villager.webp}} . Have 1 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} an {{images/building_defensive/outpost.webp}} . Try to place {{images/building_defensive/outpost.webp}} that it covers as much resources as possible.\nHave 1 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} put down another {{images/building_economy/house.webp}} . Then back on {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s6-n1",
+          "text": "{{images/unit_hre/prelate.webp}} goes inside {{images/landmark_hre/aachen-chapel.webp}} as age up is finished.\nTake the time to adjust some {{images/unit_worker/villager.webp}} numbers as we will be redistributing our {{resources/wood.webp}} {{images/unit_worker/villager.webp}} at this time.\nWe will have 5 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} once the {{images/building_defensive/outpost.webp}} is completed. {{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/food.webp}} .\n4 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} will go straight to {{resources/stone.webp}} . DO NOT {{general/build.webp}} A MINING CAMP. They will complete ONE mining cycle and then {{general/rally.webp}} {{resources/food.webp}} .\n2 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} will {{general/build.webp}} a {{images/building_military/stable.webp}} / {{images/building_military/barracks.webp}} OR {{general/build.webp}} a 2nd {{images/building_defensive/outpost.webp}} to cover your resources. Don't do both at this time."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s7-n1",
+          "text": "By this time our {{resources/stone.webp}} {{images/unit_worker/villager.webp}} will have finished one cycle of mining and will go on {{resources/food.webp}} . Our 2 {{images/unit_worker/villager.webp}} that were building {{images/building_military/barracks.webp}} / {{images/building_military/stable.webp}} OR 2nd {{images/building_defensive/outpost.webp}} will go back on {{resources/wood.webp}} (if they were on {{images/building_defensive/outpost.webp}} then it may take them longer to get back).\nIf we decided to go militery buildings, make around 3-5 units as needed but dont go overboard. Remember our goal is to leave {{ages/age_2.webp}} asap and the longer we are fighing we worse our odds of winning.\nGet {{images/technology_defensive/arrow-slits.webp}} for your towers."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s8-n1",
+          "text": "These are the numbers we are trying to end {{ages/age_2.webp}} with."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s9-n1",
+          "text": "{{ages/age_3.webp}} {{images/landmark_hre/regnitz-cathedral.webp}} with 8 {{resources/food.webp}} {{images/unit_worker/villager.webp}} . Then {{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/wood.webp}} .\nIt is now that we will start getting our economy upgrades. start with {{images/technology_economy/double-broadaxe.webp}} & {{images/technology_economy/specialized-pick.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s10",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s10-n1",
+          "text": "START GETTING RELICS {{resources/relics.webp}} ! This is very important and will unfortunately make or brake how your game will go. If you can get the age up even earlier and be safe at the same time even better. We are trying to get a minimum on Two (2) Relics. The more the merrier and the faster you will snowball. If you can secure {{resources/sacred_sites.webp}} as well please do.\nKeep {{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/wood.webp}} .Start looking to get {{images/technology_economy/forestry.webp}} and {{images/technology_economy/wheelbarrow.webp}} . If you can not leave your base to secure more food start looking to transition into {{images/building_economy/farm.webp}} . Otherwise, think about getting more {{resources/deer.webp}} or even {{resources/boar.webp}} on the map. Make a {{images/building_economy/market.webp}} the first chance you get."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s11",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s11-n1",
+          "text": "It is at this point you have to play and adapt with that is going on in the game. If you have not built a militery building now is the time to do so. The best army to go as HRE as you hit {{ages/age_3.webp}} are {{images/unit_cavalry/knight-2.webp}} as there is a good chance no one else has age 3 knights at this time in the game. Use your discretion however, as we are almost always going to be using {{images/unit_infantry/man-at-arms-1.webp}} as our late game comp as that is our best unit once fully upgraded.\nThe remainder of this guide is going to assume the game is reletively stable for you after 8:00~"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s12",
+      "age": 3,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s12-n1",
+          "text": "If you have been succesfull in obtaining {{resources/relics.webp}} and/ or {{resources/sacred_sites.webp}} . HRE has a nice little advantage of not needing any {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to reach {{ages/age_4.webp}} . Assuming you have at least 3 {{resources/relics.webp}} and militery units, these numbers are possible to age up with. But its still a good idea to have some {{resources/gold.webp}} {{images/unit_worker/villager.webp}} .\nGet any unit upgrade as needed and your remaining economy upgrades.\nTry to get to {{ages/age_4.webp}} before 16:00 minutes if possible and good luck!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C",
+  "name": "Beasty 奥斯曼速城堡",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "TyrusLunarspear",
+  "source": "https://aoe4guides.com/builds/4Z4DOnRJ0MYGaUbodb7C",
+  "description": "对手不开 2 城镇中心时就用（现在谁他妈还开 2 城镇中心）",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s1-n1",
+          "text": "派 5 个{{images/unit_worker/villager-ottomans.webp}}去{{resources/stone.webp}}，1 个去{{resources/sheep.webp}}\n{{general/rally.webp}} 放到{{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 35,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s2-n1",
+          "text": "5 个采{{resources/stone.webp}}的{{images/unit_worker/villager-ottomans.webp}}采完后，先让他们去采一次{{resources/tree.webp}}，然后去羊\n城镇中心出来的下一个{{images/unit_worker/villager-ottomans.webp}}去造{{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}，然后去{{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s3-n1",
+          "text": "1 个{{images/unit_worker/villager-ottomans.webp}}造{{images/building_economy/house.webp}}\n2 个{{images/unit_worker/villager-ottomans.webp}}去{{resources/gold.webp}}，并造{{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s4-n1",
+          "text": "用 4 个采{{resources/food.webp}}的{{images/unit_worker/villager-ottomans.webp}}在{{images/landmark_ottomans/twin-minaret-medrese-1.webp}}上升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s5-n1",
+          "text": "{{general/rally.webp}} 重新分配，放到{{resources/wood.webp}}直到 12 个（需要去{{resources/tree.webp}}砍一会儿）\n有空就造{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s6-n1",
+          "text": "5 个{{images/unit_worker/villager-ottomans.webp}}去{{images/landmark_ottomans/twin-minaret-medrese-1.webp}}采{{resources/food.webp}}，3 个留在{{resources/sheep.webp}}\n造{{general/build.webp}} {{images/building_military/barracks.webp}}，放在{{images/building_ottomans/military-school-1.webp}}旁边合适的位置（之后要加{{images/building_technology/blacksmith.webp}}）\n排 1 个{{images/unit_ottomans/mehter-2.webp}}在{{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s7",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s7-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} 排在{{images/landmark_ottomans/twin-minaret-medrese-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s8-n1",
+          "text": "加一个{{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    }
+  ]
+}

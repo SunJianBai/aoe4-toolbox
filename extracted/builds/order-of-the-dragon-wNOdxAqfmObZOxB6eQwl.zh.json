@@ -1,0 +1,89 @@
+{
+  "id": "preset-order-of-the-dragon-wNOdxAqfmObZOxB6eQwl",
+  "name": "Vortix 的快速伯爵府 - AoE4 悬浮窗",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "schwazza",
+  "source": "https://aoe4guides.com/builds/wNOdxAqfmObZOxB6eQwl",
+  "description": "悬浮窗工具：\nhttps://github.com/CraftySalamander/RTS_Overlay",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-wNOdxAqfmObZOxB6eQwl-s1",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-wNOdxAqfmObZOxB6eQwl-s1-n1",
+          "text": "5 {{images/unit_dragon/gilded-villager.webp}} 采 {{resources/sheep.webp}}\n5 {{images/unit_dragon/gilded-villager.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} 在 {{resources/deer.webp}} 处（找到后）\n1 {{images/unit_dragon/gilded-villager.webp}} 采 {{resources/gold.webp}}，{{general/build.webp}} {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}}\n{{general/rally.webp}} 2 {{images/unit_dragon/gilded-villager.webp}} 到 {{resources/gold.webp}}\n{{images/technology_economy/survival-techniques.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-wNOdxAqfmObZOxB6eQwl-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-wNOdxAqfmObZOxB6eQwl-s2-n1",
+          "text": "3 {{images/unit_dragon/gilded-villager.webp}} 采 {{resources/food.webp}}，{{general/build.webp}} {{ages/age_2.webp}} {{images/landmark_hre/aachen-chapel.webp}} 亚琛教堂 -> 1 {{resources/food.webp}} 2 {{resources/gold.webp}}，配 {{images/building_defensive/outpost.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} 至 3 个\n{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-wNOdxAqfmObZOxB6eQwl-s3",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-wNOdxAqfmObZOxB6eQwl-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}\n{{general/build.webp}} 第 2 个 {{images/building_economy/house.webp}}\n8 {{images/unit_dragon/gilded-villager.webp}} 采 {{resources/food.webp}}，{{general/build.webp}} {{ages/age_3.webp}} {{images/landmark_hre/burgrave-palace.webp}} 伯爵府 -> 5 {{resources/food.webp}} 3 {{resources/gold.webp}}\n{{general/build.webp}} 第 3 个 {{images/building_economy/house.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} 至 3 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-wNOdxAqfmObZOxB6eQwl-s4",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-wNOdxAqfmObZOxB6eQwl-s4-n1",
+          "text": "2 {{images/unit_dragon/gilded-villager.webp}} 采 {{resources/food.webp}}，{{general/build.webp}} {{images/building_religious/monastery.webp}} -> 2 {{images/unit_hre/prelate.webp}} 教士\n2 {{images/unit_dragon/gilded-spearman-1.webp}} -> {{images/unit_dragon/gilded-spearman-1.webp}} 升级\n研究 {{images/technology_economy/wheelbarrow.webp}}，{{general/build.webp}} {{images/building_military/archery-range.webp}}\n{{resources/relics.webp}} 放入 {{images/building_defensive/outpost.webp}}\n训练 {{images/unit_dragon/gilded-crossbowman-3.webp}}、{{images/unit_dragon/gilded-spearman-1.webp}}\n研究 {{images/technology_hre/inspired-warriors.webp}} 并训练 {{images/unit_hre/prelate.webp}}\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}}，研究 {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/steeled-arrow.webp}}，然后 {{images/technology_dragon/golden-cuirass-2.webp}}"
+        }
+      ]
+    }
+  ]
+}

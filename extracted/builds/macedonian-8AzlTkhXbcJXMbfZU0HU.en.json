@@ -1,0 +1,333 @@
+{
+  "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU",
+  "name": "Fast Imp - Swaggy - Copy for me to understand series",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/8AzlTkhXbcJXMbfZU0HU",
+  "description": "A copy for me to understand the Swaggie's \"This Is The Most BROKEN in AoE4\"\nIn the video, there is some TC idle time, so calculated villagers are different in this guide based on non stop production. (Note: Real age up time should be faster with non stop vil production)",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s1-n1",
+          "text": "All 6 to {{resources/sheep.webp}} but send them {{resources/deer.webp}} ASAP when find them, Research {{images/technology_economy/survival-techniques.webp}}\n{{general/rally.webp}} 4 to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s2-n1",
+          "text": "First villager {{images/building_economy/house.webp}} and {{images/building_economy/mining-camp.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s3-n1",
+          "text": "Now {{general/rally.webp}} {{resources/food.webp}} until age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s4-n1",
+          "text": "Start {{ages/age_2.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}} with 4 from {{resources/food.webp}} back to 2 {{resources/food.webp}} + 2 {{resources/gold.webp}}\nNow {{general/rally.webp}} 3 to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s5-n1",
+          "text": "Now {{general/rally.webp}} {{resources/food.webp}}\n{{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s6-n1",
+          "text": "{{ages/age_2.webp}} finishes at 04:15, age uppers go to 2 {{resources/food.webp}} + 2 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s7-n1",
+          "text": "Research {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}} near {{resources/gold.webp}} OR {{images/building_defensive/outpost.webp}} / {{images/building_defensive/palisade-wall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s9-n1",
+          "text": "Start {{ages/age_3.webp}} {{images/landmark_byzantines/golden-horn-tower-2.webp}} near {{resources/gold.webp}} / {{resources/stone.webp}} with 8 from {{resources/food.webp}} back to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s10",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 490,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s10-n1",
+          "text": "{{ages/age_3.webp}} finishes at 8:10. Age uppers go to {{resources/gold.webp}} .\n{{general/build.webp}} {{images/building_economy/market.webp}} to buy with excess {{resources/gold.webp}} for aging up\nSet {{images/building_macedonian/varangian_warcamp.webp}} to {{images/unit_macedonian/riddari-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s11",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s11-n1",
+          "text": "Research {{images/technology_macedonian/scale-barding-2.webp}} lvl I"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s12",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 615,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s12-n1",
+          "text": "Research {{images/technology_economy/shaft-mining.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s13",
+      "age": 3,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 675,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s13-n1",
+          "text": "Start {{ages/age_4.webp}} {{images/landmark_byzantines/palatine-school-3.webp}} with 14 or more {{resources/food.webp}} back to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s14",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 715,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s14-n1",
+          "text": "Research {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s15",
+      "age": 4,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 14,
+        "stone": 14,
+        "builder": 0
+      },
+      "timeSeconds": 730,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s15-n1",
+          "text": "{{ages/age_4.webp}} finishes at 12:10. Leave 6-7 on {{resources/food.webp}} , 3 on {{resources/wood.webp}} to maximize {{resources/silver.webp}} .\nYou should have enough silver to make 2 batches (2x3) {{images/unit_macedonian/palatine_cataphracts.webp}} immediately\n{{general/rally.webp}} {{resources/gold.webp}} / {{resources/stone.webp}}\nMake keeps on more {{resources/gold.webp}} / {{resources/stone.webp}} to get even more {{resources/silver.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s16",
+      "age": 4,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 21,
+        "stone": 14,
+        "builder": 0
+      },
+      "timeSeconds": 825,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s16-n1",
+          "text": "Research {{images/technology_economy/cupellation.webp}}"
+        }
+      ]
+    }
+  ]
+}

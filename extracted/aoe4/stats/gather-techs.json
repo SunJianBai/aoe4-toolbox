@@ -1,0 +1,1851 @@
+{
+ "generatedAt": "2026-11-30T10:47:06.572Z",
+ "source": "Attrib.sga /attrib/upgrade/** (ui_info + help_text_formatter)",
+ "count": 113,
+ "rows": [
+  {
+   "id": "inspired_gathering",
+   "path": "/attrib/upgrade/dev/rogue/boons/inspired_gathering.rgd",
+   "civ": "common",
+   "nameZh": "激昂收集",
+   "nameEn": "Inspired Gathering",
+   "icon": null,
+   "category": "被动增益",
+   "level": null,
+   "levels": null,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": null
+  },
+  {
+   "id": "inspired_gathering_ascended",
+   "path": "/attrib/upgrade/dev/rogue/boons/inspired_gathering_ascended.rgd",
+   "civ": "common",
+   "nameZh": "激昂收集",
+   "nameEn": "Inspired Gathering",
+   "icon": null,
+   "category": "被动增益",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_admin_city_planning_abb",
+   "path": "/attrib/upgrade/races/abbasid/research/upgrade_admin_city_planning_abb.rgd",
+   "civ": "abbasid",
+   "nameZh": "城市规划",
+   "nameEn": "City Planning",
+   "icon": "/aoe4/images/game_technology_abbasid/city_planning.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 8,
+   "args": [
+    8,
+    8
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_cul_algebra_abb",
+   "path": "/attrib/upgrade/races/abbasid/research/upgrade_cul_algebra_abb.rgd",
+   "civ": "abbasid",
+   "nameZh": "代数",
+   "nameEn": "Algebra",
+   "icon": "/aoe4/images/game_technology_abbasid/algebra.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 3,
+   "args": [
+    3,
+    3,
+    2
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_agriculture_abb",
+   "path": "/attrib/upgrade/races/abbasid/research/upgrade_econ_agriculture_abb.rgd",
+   "civ": "abbasid",
+   "nameZh": "农业",
+   "nameEn": "Agriculture",
+   "icon": "/aoe4/images/technology_abbasid/agriculture.webp",
+   "category": "农田科技",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_fertile_crescent_abb",
+   "path": "/attrib/upgrade/races/abbasid/research/upgrade_econ_fertile_crescent_abb.rgd",
+   "civ": "abbasid",
+   "nameZh": "新月沃土",
+   "nameEn": "Fertile Crescent",
+   "icon": null,
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 30,
+   "args": [
+    30
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_improved_processing_abb",
+   "path": "/attrib/upgrade/races/abbasid/research/upgrade_econ_improved_processing_abb.rgd",
+   "civ": "abbasid",
+   "nameZh": "强化加工",
+   "nameEn": "Improved Processing",
+   "icon": null,
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 8,
+   "args": [
+    8
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_agriculture_ayy",
+   "path": "/attrib/upgrade/races/ayyubid_cmp/research/upgrade_econ_agriculture_ayy.rgd",
+   "civ": "ayyubid_cmp",
+   "nameZh": "浆果培育",
+   "nameEn": "Berry Cultivation",
+   "icon": "/aoe4/images/technology_abbasid/agriculture.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 30,
+   "args": [
+    30
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_food_reserves_ayy",
+   "path": "/attrib/upgrade/races/ayyubid_cmp/research/upgrade_food_reserves_ayy.rgd",
+   "civ": "ayyubid_cmp",
+   "nameZh": "食物储备",
+   "nameEn": "Food Reserves",
+   "icon": "/aoe4/images/game_technology_common/fertilization.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 7,
+   "args": [
+    7,
+    5
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_2_byz",
+   "path": "/attrib/upgrade/races/byzantine/grand_winery/upgrade_econ_resource_food_harvest_rate_2_byz.rgd",
+   "civ": "byzantine",
+   "nameZh": "园艺学",
+   "nameEn": "Horticulture",
+   "icon": "/aoe4/images/game_technology_graduated/food_gather_1.webp",
+   "category": "食物采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_3_byz",
+   "path": "/attrib/upgrade/races/byzantine/grand_winery/upgrade_econ_resource_food_harvest_rate_3_byz.rgd",
+   "civ": "byzantine",
+   "nameZh": "施肥",
+   "nameEn": "Fertilization",
+   "icon": "/aoe4/images/game_technology_common/food2_fertilization.webp",
+   "category": "食物采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_4_byz",
+   "path": "/attrib/upgrade/races/byzantine/grand_winery/upgrade_econ_resource_food_harvest_rate_4_byz.rgd",
+   "civ": "byzantine",
+   "nameZh": "精准杂交育种",
+   "nameEn": "Precision Cross-Breeding",
+   "icon": null,
+   "category": "食物采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_villager_hunting_gear_1_byz",
+   "path": "/attrib/upgrade/races/byzantine/grand_winery/upgrade_econ_villager_hunting_gear_1_byz.rgd",
+   "civ": "byzantine",
+   "nameZh": "生存技术",
+   "nameEn": "Survival Techniques",
+   "icon": "/aoe4/images/game_technology_graduated/hunting_villager.webp",
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_scout_forester_byz",
+   "path": "/attrib/upgrade/races/byzantine/grand_winery/upgrade_scout_forester_byz.rgd",
+   "civ": "byzantine",
+   "nameZh": "专业侦察兵",
+   "nameEn": "Professional Scouts",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 100,
+   "args": [
+    100,
+    55
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_farm_improved_enclosures_nrm",
+   "path": "/attrib/upgrade/races/campaign/normans/research/upgrade_farm_improved_enclosures_nrm.rgd",
+   "civ": "campaign",
+   "nameZh": "圈地",
+   "nameEn": "Enclosures",
+   "icon": "/aoe4/images/game_technology_graduated/improved_enclosures.webp",
+   "category": "农田科技",
+   "level": null,
+   "levels": null,
+   "bonus": null,
+   "args": [],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_dynasty_econ_bonus_chi",
+   "path": "/attrib/upgrade/races/chinese/research/upgrade_dynasty_econ_bonus_chi.rgd",
+   "civ": "chinese",
+   "nameZh": "古代技术",
+   "nameEn": "Ancient Techniques",
+   "icon": null,
+   "category": "采集科技",
+   "level": null,
+   "levels": null,
+   "bonus": 5,
+   "args": [
+    5
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_official_limit",
+   "path": "/attrib/upgrade/races/chinese_ha_01/research/officials/upgrade_official_limit.rgd",
+   "civ": "chinese_ha_01",
+   "nameZh": "帝王红玺",
+   "nameEn": "Imperial Red Seals",
+   "icon": null,
+   "category": "经济升级",
+   "level": null,
+   "levels": null,
+   "bonus": 2,
+   "args": [
+    2
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_official_movement_speed",
+   "path": "/attrib/upgrade/races/chinese_ha_01/research/officials/upgrade_official_movement_speed.rgd",
+   "civ": "chinese_ha_01",
+   "nameZh": "一条鞭法",
+   "nameEn": "Single Whip Reform",
+   "icon": null,
+   "category": "经济升级",
+   "level": null,
+   "levels": null,
+   "bonus": 50,
+   "args": [
+    50
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_official_supervise",
+   "path": "/attrib/upgrade/races/chinese_ha_01/research/officials/upgrade_official_supervise.rgd",
+   "civ": "chinese_ha_01",
+   "nameZh": "地方巡查",
+   "nameEn": "Regional Inspection",
+   "icon": null,
+   "category": "经济升级",
+   "level": null,
+   "levels": null,
+   "bonus": 150,
+   "args": [
+    150,
+    300
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_dynasty_econ_bonus_chi_ha_01",
+   "path": "/attrib/upgrade/races/chinese_ha_01/research/upgrade_dynasty_econ_bonus_chi_ha_01.rgd",
+   "civ": "chinese_ha_01",
+   "nameZh": "古代技术",
+   "nameEn": "Ancient Techniques",
+   "icon": null,
+   "category": "采集科技",
+   "level": null,
+   "levels": null,
+   "bonus": 5,
+   "args": [
+    5
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_library_villager_gather",
+   "path": "/attrib/upgrade/races/chinese_ha_01/research/upgrade_library_villager_gather.rgd",
+   "civ": "chinese_ha_01",
+   "nameZh": "失落的科技",
+   "nameEn": "Forgotten Techniques",
+   "icon": "/aoe4/images/game_technology_chinese_historic/forgotten_techniques.webp",
+   "category": "采集科技",
+   "level": null,
+   "levels": null,
+   "bonus": 7.5,
+   "args": [
+    7.5
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_2",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_food_harvest_rate_2.rgd",
+   "civ": "common",
+   "nameZh": "园艺学",
+   "nameEn": "Horticulture",
+   "icon": "/aoe4/images/game_technology_graduated/food_gather_1.webp",
+   "category": "食物采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_3",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_food_harvest_rate_3.rgd",
+   "civ": "common",
+   "nameZh": "施肥",
+   "nameEn": "Fertilization",
+   "icon": "/aoe4/images/game_technology_common/food2_fertilization.webp",
+   "category": "食物采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_4",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_food_harvest_rate_4.rgd",
+   "civ": "common",
+   "nameZh": "精准杂交育种",
+   "nameEn": "Precision Cross-Breeding",
+   "icon": null,
+   "category": "食物采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_2",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_gold_harvest_rate_2.rgd",
+   "civ": "common",
+   "nameZh": "特制矿锄",
+   "nameEn": "Specialized Pick",
+   "icon": "/aoe4/images/game_technology_graduated/gold_gather_1.webp",
+   "category": "采矿科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_3",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_gold_harvest_rate_3.rgd",
+   "civ": "common",
+   "nameZh": "竖井开采",
+   "nameEn": "Shaft Mining",
+   "icon": null,
+   "category": "采矿科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_4",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_gold_harvest_rate_4.rgd",
+   "civ": "common",
+   "nameZh": "灰吹法",
+   "nameEn": "Cupellation",
+   "icon": "/aoe4/images/game_technology_common/mining3_cupellation.webp",
+   "category": "采矿科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_stone_harvest_rate_2",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_stone_harvest_rate_2.rgd",
+   "civ": "common",
+   "nameZh": "重锤",
+   "nameEn": "Heavy Sledge",
+   "icon": "/aoe4/images/game_technology_common/stone_gather_1.webp",
+   "category": "石料采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "stone"
+  },
+  {
+   "id": "upgrade_econ_resource_stone_harvest_rate_3",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_stone_harvest_rate_3.rgd",
+   "civ": "common",
+   "nameZh": "计划开采",
+   "nameEn": "Planned Extraction",
+   "icon": "/aoe4/images/game_technology_common/stone_gather_2.webp",
+   "category": "石料采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "stone"
+  },
+  {
+   "id": "upgrade_econ_resource_stone_harvest_rate_4",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_stone_harvest_rate_4.rgd",
+   "civ": "common",
+   "nameZh": "应用石匠",
+   "nameEn": "Applied Masonry",
+   "icon": "/aoe4/images/game_technology_common/stone_gather_3.webp",
+   "category": "石料采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "stone"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_2",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_wood_harvest_rate_2.rgd",
+   "civ": "common",
+   "nameZh": "双阔斧",
+   "nameEn": "Double Broadax",
+   "icon": "/aoe4/images/game_technology_graduated/wood_gather_1.webp",
+   "category": "木材采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_3",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_wood_harvest_rate_3.rgd",
+   "civ": "common",
+   "nameZh": "木材保存",
+   "nameEn": "Lumber Preservation",
+   "icon": null,
+   "category": "木材采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_4",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_resource_wood_harvest_rate_4.rgd",
+   "civ": "common",
+   "nameZh": "横切锯",
+   "nameEn": "Crosscut Saw",
+   "icon": null,
+   "category": "木材采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15,
+    5
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_villager_hunting_gear_1",
+   "path": "/attrib/upgrade/races/common/research/economy/upgrade_econ_villager_hunting_gear_1.rgd",
+   "civ": "common",
+   "nameZh": "生存技术",
+   "nameEn": "Survival Techniques",
+   "icon": "/aoe4/images/game_technology_graduated/hunting_villager.webp",
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_scout_forester",
+   "path": "/attrib/upgrade/races/common/research/upgrade_scout_forester.rgd",
+   "civ": "common",
+   "nameZh": "专业侦察兵",
+   "nameEn": "Professional Scouts",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 100,
+   "args": [
+    100,
+    55
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_farm_improved_enclosures_eng",
+   "path": "/attrib/upgrade/races/english/research/upgrade_farm_improved_enclosures_eng.rgd",
+   "civ": "english",
+   "nameZh": "圈地",
+   "nameEn": "Enclosures",
+   "icon": "/aoe4/images/technology_english/enclosures.webp",
+   "category": "农田科技",
+   "level": null,
+   "levels": null,
+   "bonus": 1,
+   "args": [
+    1,
+    6
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_2_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_gold_harvest_rate_2_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "特制矿锄",
+   "nameEn": "Specialized Pick",
+   "icon": "/aoe4/images/game_technology_graduated/gold_gather_1.webp",
+   "category": "采矿科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_2_kura_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_gold_harvest_rate_2_kura_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "特制矿锄",
+   "nameEn": "Specialized Pick",
+   "icon": "/aoe4/images/game_technology_graduated/gold_gather_1.webp",
+   "category": "采矿科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_3_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_gold_harvest_rate_3_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "竖井开采",
+   "nameEn": "Shaft Mining",
+   "icon": null,
+   "category": "采矿科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_3_kura_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_gold_harvest_rate_3_kura_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "竖井开采",
+   "nameEn": "Shaft Mining",
+   "icon": null,
+   "category": "采矿科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_4_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_gold_harvest_rate_4_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "灰吹法",
+   "nameEn": "Cupellation",
+   "icon": "/aoe4/images/game_technology_common/mining3_cupellation.webp",
+   "category": "采矿科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_4_kura_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_gold_harvest_rate_4_kura_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "灰吹法",
+   "nameEn": "Cupellation",
+   "icon": "/aoe4/images/game_technology_common/mining3_cupellation.webp",
+   "category": "采矿科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_2_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_wood_harvest_rate_2_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "双阔斧",
+   "nameEn": "Double Broadax",
+   "icon": "/aoe4/images/game_technology_graduated/wood_gather_1.webp",
+   "category": "木材采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_2_kura_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_wood_harvest_rate_2_kura_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "双阔斧",
+   "nameEn": "Double Broadax",
+   "icon": "/aoe4/images/game_technology_graduated/wood_gather_1.webp",
+   "category": "木材采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_3_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_wood_harvest_rate_3_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "木材保存",
+   "nameEn": "Lumber Preservation",
+   "icon": null,
+   "category": "木材采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_3_kura_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_wood_harvest_rate_3_kura_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "木材保存",
+   "nameEn": "Lumber Preservation",
+   "icon": null,
+   "category": "木材采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_4_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_wood_harvest_rate_4_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "横切锯",
+   "nameEn": "Crosscut Saw",
+   "icon": null,
+   "category": "木材采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15,
+    5
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_4_kura_jpn",
+   "path": "/attrib/upgrade/races/japanese/research/economy/upgrade_econ_resource_wood_harvest_rate_4_kura_jpn.rgd",
+   "civ": "japanese",
+   "nameZh": "横切锯",
+   "nameEn": "Crosscut Saw",
+   "icon": null,
+   "category": "木材采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15,
+    5
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_yatai_farm_gather_jpn_ha_sen",
+   "path": "/attrib/upgrade/races/japanese_ha_sen/research/upgrade_yatai_farm_gather_jpn_ha_sen.rgd",
+   "civ": "japanese_ha_sen",
+   "nameZh": "屋台农田采集",
+   "nameEn": "Yatai Farm Gather",
+   "icon": "/aoe4/images/technology_sengoku/yatai_farm_gathering.webp",
+   "category": "屋台科技",
+   "level": null,
+   "levels": null,
+   "bonus": 4,
+   "args": [
+    4,
+    80
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_collective_hunting_jin",
+   "path": "/attrib/upgrade/races/jin_dynasty/research/upgrade_collective_hunting_jin.rgd",
+   "civ": "jin_dynasty",
+   "nameZh": "集体狩猎",
+   "nameEn": "Collective Hunting",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 4,
+   "args": [
+    4
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_mohe_ancestry_1_jin",
+   "path": "/attrib/upgrade/races/jin_dynasty/research/upgrade_mohe_ancestry_1_jin.rgd",
+   "civ": "jin_dynasty",
+   "nameZh": "靺鞨世系",
+   "nameEn": "Mohe Ancestry",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 20,
+   "args": [
+    20
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_mohe_ancestry_2_jin",
+   "path": "/attrib/upgrade/races/jin_dynasty/research/upgrade_mohe_ancestry_2_jin.rgd",
+   "civ": "jin_dynasty",
+   "nameZh": "狩猎传统",
+   "nameEn": "Hunting Tradition",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 20,
+   "args": [
+    20
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_outpost_toll_mal",
+   "path": "/attrib/upgrade/races/malian/research/upgrade_outpost_toll_mal.rgd",
+   "civ": "malian",
+   "nameZh": "收费哨站",
+   "nameEn": "Toll Outpost",
+   "icon": "/aoe4/images/game_ability_malian/tax_aura.webp",
+   "category": "经济升级",
+   "level": null,
+   "levels": null,
+   "bonus": null,
+   "args": [],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_2_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_food_harvest_rate_2_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "园艺学 (已强化)",
+   "nameEn": "Horticulture (Improved)",
+   "icon": "/aoe4/images/technology_economy/horticulture.webp",
+   "category": "食物采集科技",
+   "level": null,
+   "levels": null,
+   "bonus": 30,
+   "args": [
+    30,
+    20
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_3_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_food_harvest_rate_3_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "施肥 (已强化)",
+   "nameEn": "Fertilization (Improved)",
+   "icon": "/aoe4/images/game_technology_common/food2_fertilization.webp",
+   "category": "食物采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 17.5,
+   "args": [
+    17.5,
+    7.5
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_4_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_food_harvest_rate_4_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "精准杂交育种 (已强化)",
+   "nameEn": "Precision Cross-Breeding (Improved)",
+   "icon": null,
+   "category": "食物采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 17.5,
+   "args": [
+    17.5,
+    7.5
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_4_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_food_harvest_rate_4_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "精准杂交育种",
+   "nameEn": "Precision Cross-Breeding",
+   "icon": null,
+   "category": "食物采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_2_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_gold_harvest_rate_2_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "特制矿锄 (已强化)",
+   "nameEn": "Specialized Pick (Improved)",
+   "icon": null,
+   "category": "采矿科技",
+   "level": null,
+   "levels": null,
+   "bonus": 35,
+   "args": [
+    35,
+    20
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_2_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_gold_harvest_rate_2_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "特制矿锄",
+   "nameEn": "Specialized Pick",
+   "icon": "/aoe4/images/game_technology_graduated/gold_gather_1.webp",
+   "category": "采矿科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_3_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_gold_harvest_rate_3_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "竖井开采 (已强化)",
+   "nameEn": "Shaft Mining (Improved)",
+   "icon": null,
+   "category": "采矿科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 22.5,
+   "args": [
+    22.5,
+    7.5
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_3_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_gold_harvest_rate_3_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "竖井开采",
+   "nameEn": "Shaft Mining",
+   "icon": null,
+   "category": "采矿科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_4_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_gold_harvest_rate_4_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "灰吹法 (已强化)",
+   "nameEn": "Cupellation (Improved)",
+   "icon": "/aoe4/images/game_technology_common/mining3_cupellation.webp",
+   "category": "采矿科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 22.5,
+   "args": [
+    22.5,
+    7.5
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_4_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_gold_harvest_rate_4_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "灰吹法",
+   "nameEn": "Cupellation",
+   "icon": "/aoe4/images/game_technology_common/mining3_cupellation.webp",
+   "category": "采矿科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_2_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_wood_harvest_rate_2_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "双阔斧 (已强化)",
+   "nameEn": "Double Broadax (Improved)",
+   "icon": null,
+   "category": "木材采集科技",
+   "level": null,
+   "levels": null,
+   "bonus": 35,
+   "args": [
+    35,
+    20
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_3_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_wood_harvest_rate_3_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "木材保存 (已强化)",
+   "nameEn": "Lumber Preservation (Improved)",
+   "icon": null,
+   "category": "木材采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 22.5,
+   "args": [
+    22.5,
+    7.5
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_4_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_wood_harvest_rate_4_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "横切锯 (已强化)",
+   "nameEn": "Crosscut Saw (Improved)",
+   "icon": null,
+   "category": "木材采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 22.5,
+   "args": [
+    22.5,
+    7.5,
+    5
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_4_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_resource_wood_harvest_rate_4_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "横切锯",
+   "nameEn": "Crosscut Saw",
+   "icon": null,
+   "category": "木材采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15,
+    5
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_villager_hunting_gear_1_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_villager_hunting_gear_1_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "生存技术 (已强化)",
+   "nameEn": "Survival Techniques (Improved)",
+   "icon": "/aoe4/images/game_technology_graduated/hunting_villager.webp",
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 25,
+   "args": [
+    25,
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_villager_hunting_gear_1_mon",
+   "path": "/attrib/upgrade/races/mongol/research/economy/upgrade_econ_villager_hunting_gear_1_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "生存技术",
+   "nameEn": "Survival Techniques",
+   "icon": "/aoe4/images/game_technology_graduated/hunting_villager.webp",
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_scout_forester_improved_mon",
+   "path": "/attrib/upgrade/races/mongol/research/upgrade_scout_forester_improved_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "专业侦察兵 (已强化)",
+   "nameEn": "Professional Scouts (Improved)",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 200,
+   "args": [
+    200,
+    100,
+    55
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_scout_forester_mon",
+   "path": "/attrib/upgrade/races/mongol/research/upgrade_scout_forester_mon.rgd",
+   "civ": "mongol",
+   "nameZh": "专业侦察兵",
+   "nameEn": "Professional Scouts",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 100,
+   "args": [
+    100,
+    55
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_ovoo_stone_rate_3_mon_ha_gol",
+   "path": "/attrib/upgrade/races/mongol_ha_gol/research/economy/upgrade_econ_ovoo_stone_rate_3_mon_ha_gol.rgd",
+   "civ": "mongol_ha_gol",
+   "nameZh": "敖包祭品",
+   "nameEn": "Ovoo Offering",
+   "icon": null,
+   "category": "石料采集科技 1/2",
+   "level": 1,
+   "levels": 2,
+   "bonus": 20,
+   "args": [
+    20
+   ],
+   "resource": "stone"
+  },
+  {
+   "id": "upgrade_econ_ovoo_stone_rate_4_mon_ha_gol",
+   "path": "/attrib/upgrade/races/mongol_ha_gol/research/economy/upgrade_econ_ovoo_stone_rate_4_mon_ha_gol.rgd",
+   "civ": "mongol_ha_gol",
+   "nameZh": "敖包仪式",
+   "nameEn": "Ovoo Ceremony",
+   "icon": null,
+   "category": "石料采集科技 2/2",
+   "level": 2,
+   "levels": 2,
+   "bonus": 20,
+   "args": [
+    20
+   ],
+   "resource": "stone"
+  },
+  {
+   "id": "upgrade_econ_pasture_harvest_rate_2_mon_ha_gol",
+   "path": "/attrib/upgrade/races/mongol_ha_gol/research/economy/upgrade_econ_pasture_harvest_rate_2_mon_ha_gol.rgd",
+   "civ": "mongol_ha_gol",
+   "nameZh": "轮牧",
+   "nameEn": "Rotation Grazing",
+   "icon": "/aoe4/images/technology_golden_horde/rotation_grazing.webp",
+   "category": "食物采集科技 1/2",
+   "level": 1,
+   "levels": 2,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_pasture_harvest_rate_3_mon_ha_gol",
+   "path": "/attrib/upgrade/races/mongol_ha_gol/research/economy/upgrade_econ_pasture_harvest_rate_3_mon_ha_gol.rgd",
+   "civ": "mongol_ha_gol",
+   "nameZh": "过度放牧",
+   "nameEn": "Over Grazing",
+   "icon": "/aoe4/images/technology_golden_horde/over_grazing.webp",
+   "category": "食物采集科技 2/2",
+   "level": 2,
+   "levels": 2,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_2_mon_ha_gol",
+   "path": "/attrib/upgrade/races/mongol_ha_gol/research/economy/upgrade_econ_resource_wood_harvest_rate_2_mon_ha_gol.rgd",
+   "civ": "mongol_ha_gol",
+   "nameZh": "双阔斧",
+   "nameEn": "Double Broadax",
+   "icon": "/aoe4/images/game_technology_graduated/wood_gather_1.webp",
+   "category": "木材采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_3_mon_ha_gol",
+   "path": "/attrib/upgrade/races/mongol_ha_gol/research/economy/upgrade_econ_resource_wood_harvest_rate_3_mon_ha_gol.rgd",
+   "civ": "mongol_ha_gol",
+   "nameZh": "木材保存",
+   "nameEn": "Lumber Preservation",
+   "icon": null,
+   "category": "木材采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_4_mon_ha_gol",
+   "path": "/attrib/upgrade/races/mongol_ha_gol/research/economy/upgrade_econ_resource_wood_harvest_rate_4_mon_ha_gol.rgd",
+   "civ": "mongol_ha_gol",
+   "nameZh": "横切锯",
+   "nameEn": "Crosscut Saw",
+   "icon": null,
+   "category": "木材采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15,
+    5
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_villager_hunting_gear_rus",
+   "path": "/attrib/upgrade/races/rus/research/upgrade_econ_villager_hunting_gear_rus.rgd",
+   "civ": "rus",
+   "nameZh": "生存技术",
+   "nameEn": "Survival Techniques",
+   "icon": "/aoe4/images/game_technology_graduated/hunting_villager.webp",
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_scout_forester_rus",
+   "path": "/attrib/upgrade/races/rus/research/upgrade_scout_forester_rus.rgd",
+   "civ": "rus",
+   "nameZh": "专业侦察兵",
+   "nameEn": "Professional Scouts",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 100,
+   "args": [
+    100,
+    55
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_2_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_food_harvest_rate_2_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "园艺学",
+   "nameEn": "Horticulture",
+   "icon": "/aoe4/images/game_technology_graduated/food_gather_1.webp",
+   "category": "食物采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_3_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_food_harvest_rate_3_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "施肥",
+   "nameEn": "Fertilization",
+   "icon": "/aoe4/images/game_technology_common/food2_fertilization.webp",
+   "category": "食物采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_food_harvest_rate_4_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_food_harvest_rate_4_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "精准杂交育种",
+   "nameEn": "Precision Cross-Breeding",
+   "icon": null,
+   "category": "食物采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_2_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_gold_harvest_rate_2_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "特制矿锄",
+   "nameEn": "Specialized Pick",
+   "icon": "/aoe4/images/game_technology_graduated/gold_gather_1.webp",
+   "category": "采矿科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_3_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_gold_harvest_rate_3_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "竖井开采",
+   "nameEn": "Shaft Mining",
+   "icon": null,
+   "category": "采矿科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_gold_harvest_rate_4_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_gold_harvest_rate_4_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "灰吹法",
+   "nameEn": "Cupellation",
+   "icon": "/aoe4/images/game_technology_common/mining3_cupellation.webp",
+   "category": "采矿科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "gold"
+  },
+  {
+   "id": "upgrade_econ_resource_stone_harvest_rate_2_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_stone_harvest_rate_2_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "重锤",
+   "nameEn": "Heavy Sledge",
+   "icon": "/aoe4/images/game_technology_common/stone_gather_1.webp",
+   "category": "石料采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "stone"
+  },
+  {
+   "id": "upgrade_econ_resource_stone_harvest_rate_3_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_stone_harvest_rate_3_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "计划开采",
+   "nameEn": "Planned Extraction",
+   "icon": "/aoe4/images/game_technology_common/stone_gather_2.webp",
+   "category": "石料采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "stone"
+  },
+  {
+   "id": "upgrade_econ_resource_stone_harvest_rate_4_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_stone_harvest_rate_4_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "应用石匠",
+   "nameEn": "Applied Masonry",
+   "icon": "/aoe4/images/game_technology_common/stone_gather_3.webp",
+   "category": "石料采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "stone"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_2_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_wood_harvest_rate_2_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "双阔斧",
+   "nameEn": "Double Broadax",
+   "icon": "/aoe4/images/game_technology_graduated/wood_gather_1.webp",
+   "category": "木材采集科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_3_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_wood_harvest_rate_3_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "木材保存",
+   "nameEn": "Lumber Preservation",
+   "icon": null,
+   "category": "木材采集科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_resource_wood_harvest_rate_4_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_resource_wood_harvest_rate_4_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "横切锯",
+   "nameEn": "Crosscut Saw",
+   "icon": null,
+   "category": "木材采集科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 15,
+   "args": [
+    15,
+    5
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_econ_villager_hunting_gear_1_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/economy/upgrade_econ_villager_hunting_gear_1_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "生存技术",
+   "nameEn": "Survival Techniques",
+   "icon": "/aoe4/images/game_technology_graduated/hunting_villager.webp",
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_keep_scout_forester_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/upgrade_keep_scout_forester_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "侦察兵狩猎",
+   "nameEn": "Scout Hunting",
+   "icon": null,
+   "category": "侦察兵经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": null,
+   "args": [],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_scout_forester_sul",
+   "path": "/attrib/upgrade/races/sultanate/research/upgrade_scout_forester_sul.rgd",
+   "civ": "sultanate",
+   "nameZh": "专业侦察兵",
+   "nameEn": "Professional Scouts",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 100,
+   "args": [
+    100,
+    55
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "dummy_palace_multan",
+   "path": "/attrib/upgrade/races/sultanate_ha_tug/codex_dummies/palace_of_sultan/dummy_palace_multan.rgd",
+   "civ": "sultanate_ha_tug",
+   "nameZh": "木尔坦总督",
+   "nameEn": "Governor of Multan",
+   "icon": null,
+   "category": "经济",
+   "level": null,
+   "levels": null,
+   "bonus": 75,
+   "args": [
+    75
+   ],
+   "resource": null
+  },
+  {
+   "id": "dummy_multan",
+   "path": "/attrib/upgrade/races/sultanate_ha_tug/codex_dummies/dummy_multan.rgd",
+   "civ": "sultanate_ha_tug",
+   "nameZh": "木尔坦总督",
+   "nameEn": "Governor of Multan",
+   "icon": null,
+   "category": "经济",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15,
+    30,
+    50
+   ],
+   "resource": null
+  },
+  {
+   "id": "palace_governor_of_multan_sul_ha_tug",
+   "path": "/attrib/upgrade/races/sultanate_ha_tug/governors/palace_of_sultan/palace_governor_of_multan_sul_ha_tug.rgd",
+   "civ": "sultanate_ha_tug",
+   "nameZh": "木尔坦总督",
+   "nameEn": "Governor of Multan",
+   "icon": null,
+   "category": "经济",
+   "level": null,
+   "levels": null,
+   "bonus": 75,
+   "args": [
+    75
+   ],
+   "resource": null
+  },
+  {
+   "id": "governor_of_multan_sul_ha_tug",
+   "path": "/attrib/upgrade/races/sultanate_ha_tug/governors/governor_of_multan_sul_ha_tug.rgd",
+   "civ": "sultanate_ha_tug",
+   "nameZh": "木尔坦总督",
+   "nameEn": "Governor of Multan",
+   "icon": null,
+   "category": "经济",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15,
+    30,
+    50
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_resource_harvest_dropoff_2_sul_ha_tug",
+   "path": "/attrib/upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_resource_harvest_dropoff_2_sul_ha_tug.rgd",
+   "civ": "sultanate_ha_tug",
+   "nameZh": "编织篮子",
+   "nameEn": "Woven Baskets",
+   "icon": "/aoe4/images/game_technology_tughluq/elephant_economics_1.webp",
+   "category": "村民、工作大象科技 1/3",
+   "level": 1,
+   "levels": 3,
+   "bonus": 5,
+   "args": [
+    5,
+    5
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_resource_harvest_dropoff_3_sul_ha_tug",
+   "path": "/attrib/upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_resource_harvest_dropoff_3_sul_ha_tug.rgd",
+   "civ": "sultanate_ha_tug",
+   "nameZh": "运载体格",
+   "nameEn": "Carrying Frame",
+   "icon": "/aoe4/images/game_technology_tughluq/elephant_economics_2.webp",
+   "category": "村民、工作大象科技 2/3",
+   "level": 2,
+   "levels": 3,
+   "bonus": 5,
+   "args": [
+    5,
+    5
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_resource_harvest_dropoff_4_sul_ha_tug",
+   "path": "/attrib/upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_resource_harvest_dropoff_4_sul_ha_tug.rgd",
+   "civ": "sultanate_ha_tug",
+   "nameZh": "大象挽具",
+   "nameEn": "Elephant Harness",
+   "icon": null,
+   "category": "村民、工作大象科技 3/3",
+   "level": 3,
+   "levels": 3,
+   "bonus": 5,
+   "args": [
+    5,
+    5
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_econ_villager_hunting_gear_1_sul_ha_tug",
+   "path": "/attrib/upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_villager_hunting_gear_1_sul_ha_tug.rgd",
+   "civ": "sultanate_ha_tug",
+   "nameZh": "生存技术",
+   "nameEn": "Survival Techniques",
+   "icon": "/aoe4/images/game_technology_graduated/hunting_villager.webp",
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 15,
+   "args": [
+    15
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_scout_forester_sul_ha_tug",
+   "path": "/attrib/upgrade/races/sultanate_ha_tug/research/upgrade_scout_forester_sul_ha_tug.rgd",
+   "civ": "sultanate_ha_tug",
+   "nameZh": "专业侦察兵",
+   "nameEn": "Professional Scouts",
+   "icon": null,
+   "category": "狩猎科技",
+   "level": null,
+   "levels": null,
+   "bonus": 100,
+   "args": [
+    100,
+    55
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_auto_backup_tem",
+   "path": "/attrib/upgrade/races/templar/unique_upgrades/upgrade_auto_backup_tem.rgd",
+   "civ": "templar",
+   "nameZh": "安全通道",
+   "nameEn": "Safe Passage",
+   "icon": "/aoe4/images/technology_templar/safepassage.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": null,
+   "args": [],
+   "resource": null
+  },
+  {
+   "id": "upgrade_lettre_de_change_tem",
+   "path": "/attrib/upgrade/races/templar/unique_upgrades/upgrade_lettre_de_change_tem.rgd",
+   "civ": "templar",
+   "nameZh": "本票",
+   "nameEn": "Lettre de Change",
+   "icon": "/aoe4/images/technology_templar/lettre_de_change.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": null,
+   "args": [],
+   "resource": null
+  },
+  {
+   "id": "upgrade_safe_passage_tem",
+   "path": "/attrib/upgrade/races/templar/unique_upgrades/upgrade_safe_passage_tem.rgd",
+   "civ": "templar",
+   "nameZh": "安全通道",
+   "nameEn": "Safe Passage",
+   "icon": "/aoe4/images/technology_templar/safepassage.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 60,
+   "args": [
+    60,
+    1,
+    1,
+    10
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_sanctuary_tem",
+   "path": "/attrib/upgrade/races/templar/unique_upgrades/upgrade_sanctuary_tem.rgd",
+   "civ": "templar",
+   "nameZh": "庇护所",
+   "nameEn": "Sanctuary",
+   "icon": "/aoe4/images/technology_templar/sanctuary.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 1,
+   "args": [
+    1
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_treasure_tower_tem",
+   "path": "/attrib/upgrade/races/templar/unique_upgrades/upgrade_treasure_tower_tem.rgd",
+   "civ": "templar",
+   "nameZh": "藏宝塔",
+   "nameEn": "Treasure Towers",
+   "icon": "/aoe4/images/technology_templar/treasure_tower.webp",
+   "category": "经济升级",
+   "level": null,
+   "levels": null,
+   "bonus": 20,
+   "args": [
+    20
+   ],
+   "resource": null
+  },
+  {
+   "id": "upgrade_longhouse_farmstead_vik",
+   "path": "/attrib/upgrade/races/vikings/buildings/upgrade_longhouse_farmstead_vik.rgd",
+   "civ": "vikings",
+   "nameZh": "农庄",
+   "nameEn": "Farmstead",
+   "icon": null,
+   "category": "长屋升级",
+   "level": null,
+   "levels": null,
+   "bonus": 50,
+   "args": [
+    50,
+    500,
+    6
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_bondi_wood_gather_vik",
+   "path": "/attrib/upgrade/races/vikings/research/upgrade_bondi_wood_gather_vik.rgd",
+   "civ": "vikings",
+   "nameZh": "邦地护林员",
+   "nameEn": "Bondi Forester",
+   "icon": null,
+   "category": "长矛兵科技",
+   "level": null,
+   "levels": null,
+   "bonus": 10,
+   "args": [
+    10,
+    250
+   ],
+   "resource": "wood"
+  },
+  {
+   "id": "upgrade_economy_farmathr_vik",
+   "path": "/attrib/upgrade/races/vikings/research/upgrade_economy_farmathr_vik.rgd",
+   "civ": "vikings",
+   "nameZh": "法马瑟尔",
+   "nameEn": "Farmathr",
+   "icon": "/aoe4/images/technology_vikings/farmathr.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 25,
+   "args": [
+    25,
+    10
+   ],
+   "resource": "food"
+  },
+  {
+   "id": "upgrade_economy_folkekirken_vik",
+   "path": "/attrib/upgrade/races/vikings/research/upgrade_economy_folkekirken_vik.rgd",
+   "civ": "vikings",
+   "nameZh": "民众教会",
+   "nameEn": "Folkekirken",
+   "icon": "/aoe4/images/technology_vikings/folkekirken.webp",
+   "category": "经济科技",
+   "level": null,
+   "levels": null,
+   "bonus": 10,
+   "args": [
+    10
+   ],
+   "resource": null
+  }
+ ]
+}

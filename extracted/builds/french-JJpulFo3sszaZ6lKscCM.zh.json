@@ -1,0 +1,226 @@
+{
+  "id": "preset-french-JJpulFo3sszaZ6lKscCM",
+  "name": "团队局骑士封建 All-In",
+  "civilization": "french",
+  "matchup": "",
+  "author": "SideboardP",
+  "source": "https://aoe4guides.com/builds/JJpulFo3sszaZ6lKscCM",
+  "description": "团队局 ，走前期骑士和封建 All-In",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}；{{general/rally.webp}} 1 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s2-n1",
+          "text": "{{general/rally.webp}} 3 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}；第 1 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} {{images/building_economy/mining-camp.webp}}；第 2 个 {{images/unit_worker/villager.webp}} 一起 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s3-n1",
+          "text": "{{general/rally.webp}} 4 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s4-n1",
+          "text": "{{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}，用 5 {{images/unit_worker/villager.webp}}（从 {{resources/sheep.webp}} 抽；shift 调 2 个去 {{resources/wood.webp}}、2 个去 {{resources/gold.webp}}、1 个回 {{resources/sheep.webp}} ）；继续 {{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/sheep.webp}}，直到升时代完成"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s5",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s5-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}，建在 {{resources/gold.webp}} 处"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s6-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/wood.webp}} 直到 5 个，并 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}；开始产 {{images/unit_french/royal-knight-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s7",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s7-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/sheep.webp}} 直到 14 个；1-2 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_defensive/outpost.webp}}，放 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s8-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}} 直到 8 个；1 {{images/unit_worker/villager.webp}} 用 {{resources/wood.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s9",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s9-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} 用 {{resources/wood.webp}} {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s10",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s10-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/food.webp}} 直到 20 个、{{resources/gold.webp}} 直到 10 个；1 {{images/unit_worker/villager.webp}} 用 {{resources/wood.webp}} {{general/build.webp}} {{general/build.webp}} {{images/building_technology/blacksmith.webp}}；转去 {{resources/deer.webp}} {{resources/boar.webp}} {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JJpulFo3sszaZ6lKscCM-s11",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-JJpulFo3sszaZ6lKscCM-s11-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}} 直到 15 个；研究 {{images/technology_economy/survival-techniques.webp}} {{images/technology_economy/specialized-pick.webp}} {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    }
+  ]
+}

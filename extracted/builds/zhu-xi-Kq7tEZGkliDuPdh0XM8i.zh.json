@@ -1,0 +1,323 @@
+{
+  "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i",
+  "name": "Corvinus1 ZXL 2 城镇中心 S10",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "DsT.Sol",
+  "source": "https://aoe4guides.com/builds/Kq7tEZGkliDuPdh0XM8i",
+  "description": "Corvinus1 2 城镇中心 建序",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-china.webp}} 去 {{resources/wood.webp}}，建完 {{images/building_economy/mill.webp}} 就地放下"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s2-n1",
+          "text": "第 1 个 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}}，再建 {{images/building_chinese/village.webp}}，然后去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s3-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/food.webp}} 直到升时代，并监督 {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s4-n1",
+          "text": "用 2 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-china.webp}} 建 {{images/landmark_zhuxi/meditation-gardens-1.webp}} 升时代，然后转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s5-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/gold.webp}}，直到 {{images/landmark_zhuxi/jiangnan-tower-2.webp}} 建好"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s6-n1",
+          "text": "2 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}}，然后去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s7-n1",
+          "text": "重新分配，把 {{resources/tree.webp}} 的 {{general/rally.webp}} 设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s9-n1",
+          "text": "出 2 个 {{images/unit_chinese/imperial-official.webp}} 监督 {{resources/wood.webp}} 和 {{resources/stone.webp}}\n* {{general/build.webp}} {{images/building_military/stable.webp}} 如果对手是 {{flags/knights-templar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s10",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s10-n1",
+          "text": "把 8 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-china.webp}} 调去 {{resources/stone.webp}}，{{general/rally.webp}} 设 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s11-n1",
+          "text": "{{resources/stone.webp}} 的 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/town-center.webp}}，把 {{resources/wood.webp}} 的 {{images/unit_worker/villager-china.webp}} 调去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s12-n1",
+          "text": "对手凶就采 {{resources/berries.webp}}、{{resources/sheep.webp}} 并转 {{images/building_chinese/granary.webp}}，否则采 {{resources/deer.webp}}、控图，再转 {{images/building_chinese/granary.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s13-n1",
+          "text": "开始造生产建筑施压。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s14",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 25,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s14-n1",
+          "text": "{{general/rally.webp}} 设 {{resources/gold.webp}}，把 5 个采 {{resources/food.webp}} 的调去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s15",
+      "age": 2,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 700,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s15-n1",
+          "text": "用 {{images/landmark_zhuxi/mount-lu-academy-1.webp}} 带 10 个 {{images/unit_worker/villager-china.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s16",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 730,
+      "notes": []
+    }
+  ]
+}

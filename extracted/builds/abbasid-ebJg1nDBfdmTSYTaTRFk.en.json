@@ -1,0 +1,283 @@
+{
+  "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk",
+  "name": "3TC Age4 Camel",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "CatAWab",
+  "source": "https://aoe4guides.com/builds/ebJg1nDBfdmTSYTaTRFk",
+  "description": "test",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s1",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s1-n1",
+          "text": "2 {{images/building_economy/mill.webp}} 1 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s2-n1",
+          "text": "Next {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_abbasid/house-of-wisdom.webp}} and all"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s3-n1",
+          "text": "{{ages/age_2.webp}} with {{images/landmark_abbasid/economic-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s4-n1",
+          "text": "{{general/rally.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 239,
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s5-n1",
+          "text": "{{images/technology_abbasid/fertile-crescent-2.webp}} and wait for {{images/technology_abbasid/fresh-foodstuffs.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s6",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s7-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/build.webp}} By 8 Worker Stone"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s8",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s8-n1",
+          "text": "and Next Worker to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s9-n1",
+          "text": "{{images/building_economy/town-center.webp}} 11 Worker"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s10",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s10-n1",
+          "text": "Focus {{resources/deer.webp}} or {{resources/berries.webp}} Next // and up {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s11",
+      "age": 1,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 6,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s11-n1",
+          "text": "{{general/build.webp}} army for Def"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s12",
+      "age": 1,
+      "villagerCount": 49,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 27,
+        "wood": 7,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s12-n1",
+          "text": "{{ages/age_3.webp}} with {{images/landmark_abbasid/culture-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s13",
+      "age": 1,
+      "villagerCount": 64,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 37,
+        "wood": 7,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 655,
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s13-n1",
+          "text": "{{images/technology_abbasid/preservation-of-knowledge.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s14",
+      "age": 1,
+      "villagerCount": 66,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 39,
+        "wood": 6,
+        "gold": 21,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 680,
+      "notes": [
+        {
+          "id": "preset-abbasid-ebJg1nDBfdmTSYTaTRFk-s14-n1",
+          "text": "{{ages/age_4.webp}} with {{images/landmark_abbasid/military-wing.webp}}"
+        }
+      ]
+    }
+  ]
+}

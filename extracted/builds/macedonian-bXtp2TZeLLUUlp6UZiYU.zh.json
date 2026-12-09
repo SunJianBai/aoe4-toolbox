@@ -1,0 +1,179 @@
+{
+  "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU",
+  "name": "Beasty 的大酒庄建序",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Vakr",
+  "source": "https://aoe4guides.com/builds/bXtp2TZeLLUUlp6UZiYU",
+  "description": "这计划是把它改成我自己的，所以目前还很粗糙，之后会按我的打法修改",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s1-n1",
+          "text": "2 个村民去农田\n3 个去伐木，凑够 60 木材然后回食物\n2 个去黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s2-n1",
+          "text": "集结点设食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s4-n1",
+          "text": "4 个采羊的村民 {{general/build.webp}} 大酒庄"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s5-n1",
+          "text": "3 个采食物的村民去伐木"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s6-n1",
+          "text": "集结点设木材直到 16"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s7",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 16,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s7-n1",
+          "text": "集结点设食物直到 16"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s8",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s8-n1",
+          "text": "把 4 个伐木村民拉去采黄金，集结点设黄金直到升时代，{{general/build.webp}} 铁匠铺那堆东西"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s9",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s9-n1",
+          "text": "升时代"
+        }
+      ]
+    }
+  ]
+}

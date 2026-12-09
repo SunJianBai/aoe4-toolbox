@@ -1,0 +1,192 @@
+{
+  "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0",
+  "name": "1TC Healer Ele Aggro (2026)",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/GKdD2xU1gY5TCchyPzK0",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s1-n1",
+          "text": "6 {{images/unit_worker/villager-delhi.webp}} go to {{resources/berries.webp}} with {{images/unit_tughluq/worker_elephant.webp}} . You also want to spawn a 2nd {{images/unit_tughluq/worker_elephant.webp}} to collect sheep around base and go to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s2-n1",
+          "text": "1 {{images/unit_worker/villager-delhi.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s3-n1",
+          "text": "{{general/rally.webp}} 3 new {{images/unit_worker/villager-delhi.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s4-n1",
+          "text": "{{general/rally.webp}} back to {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s5-n1",
+          "text": "Age up with 3 {{resources/sheep.webp}} {{images/unit_worker/villager-delhi.webp}} on {{images/landmark_delhi/dome-of-the-faith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} until 8 + 3rd {{images/unit_tughluq/worker_elephant.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s7-n1",
+          "text": "Queue {{images/unit_tughluq/healer_elephant.webp}} & macro villagers correctly and {{general/rally.webp}} {{resources/food.webp}} (see vill split on the left side of this {{general/build.webp}} order)"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s8-n1",
+          "text": "Make first production buildings now. You want to scout and go counter units. If no units to counter, default to {{images/unit_infantry/spearman-1.webp}} + {{images/unit_infantry/archer-2.webp}} + {{images/unit_tughluq/healer_elephant.webp}} spam"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s9-n1",
+          "text": "Start attacking opponent very aggressively when you get the first units out, and get blacksmith techs and push. You can find feudal dmg and try to win there, or go for a timing attack in early castle age."
+        }
+      ]
+    }
+  ]
+}

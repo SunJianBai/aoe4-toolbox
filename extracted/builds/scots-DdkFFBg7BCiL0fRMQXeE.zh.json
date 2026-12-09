@@ -1,0 +1,298 @@
+{
+  "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE",
+  "name": "BO 苏格兰 速升 3 本 & 让娜集结点",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "spikountry",
+  "source": "https://aoe4guides.com/builds/DdkFFBg7BCiL0fRMQXeE",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} > {{resources/food.webp}} {{images/unit_scots/highland-cattle.webp}} > {{resources/berries.webp}}\n集结点 > {{resources/gold.webp}} {{images/building_economy/mining-camp.webp}}（前 3 个出来的 {{images/unit_worker/villager.webp}}）去建"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s2-n1",
+          "text": "一找到 {{resources/deer.webp}}，5 个 {{images/unit_worker/villager.webp}} 上去，1 个留在 {{resources/sheep.webp}} 建造"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s3-n1",
+          "text": "一有 3 个 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}}，集结点 > {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s4-n1",
+          "text": "放 1 个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}} 建 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s5-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} > {{images/landmark_scots/stone-of-destiny.webp}}\n集结点 {{resources/wood.webp}} + 所有 {{images/unit_worker/villager.webp}} {{resources/sheep.webp}} >"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s6-n1",
+          "text": "出 2 个 {{images/unit_scots/kirkman.webp}} 去建 {{images/building_scots/fishpond.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s7-n1",
+          "text": "7 个 {{images/unit_worker/villager.webp}} 和 1 个 {{images/unit_scots/kirkman.webp}} 采鹿，并在鹿点建一个 {{images/building_scots/tower-house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s8-n1",
+          "text": "forum 的 3 处 {{resources/tree.webp}} 采完后，所有人采食物，4 个去建 {{images/building_scots/tower-house.webp}}（盖在 {{resources/gold.webp}} 上）并留在 {{resources/gold.webp}}，其余的 >"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s9-n1",
+          "text": "试着把 {{images/building_scots/fishpond.webp}} 建在 {{resources/gold.webp}} 和"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s10-n1",
+          "text": "7 {{images/unit_worker/villager.webp}} > {{images/landmark_scots/snowdoun-gate.webp}}\n5 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 去建 {{images/building_economy/lumber-camp.webp}}（放在 {{resources/wood.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s11-n1",
+          "text": "继续出 {{images/unit_scots/kirkman.webp}} 用于 {{images/building_scots/fishpond.webp}} 和 {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s12-n1",
+          "text": "如果被压制"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s13",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s13-n1",
+          "text": "{{images/unit_scots/kirkman.webp}} > {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s14",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s14-n1",
+          "text": "集结点 > {{images/ability_scots/ability-muster-border-reivers.webp}}，帮忙抢 {{resources/relics.webp}} 和控图"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s15-n1",
+          "text": "{{resources/deer.webp}} 采完后去 {{resources/wood.webp}}，并把 {{images/unit_scots/kirkman.webp}} 带回 {{images/building_scots/fishpond.webp}}"
+        }
+      ]
+    }
+  ]
+}

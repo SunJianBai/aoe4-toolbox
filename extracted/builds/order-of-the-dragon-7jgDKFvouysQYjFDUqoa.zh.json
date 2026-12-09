@@ -1,0 +1,129 @@
+{
+  "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa",
+  "name": "[Beastyqt] OOTD 单 TC 压制",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Gloom",
+  "source": "https://aoe4guides.com/builds/7jgDKFvouysQYjFDUqoa",
+  "description": "谁能告诉 AoE4_Overlay 的开发者修一下这个 bug，导入时需要把 ' \n ' 换成 ' \",\" '",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}\n{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}}\n第 1 个建 {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}\n直到能 {{ages/age_2.webp}} {{images/landmark_hre/meinwerk-palace.webp}}\n结束时\n9 {{resources/food.webp}} | 0 {{resources/wood.webp}} | 2 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s2-n1",
+          "text": "用 2 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 在 {{images/landmark_hre/meinwerk-palace.webp}} 升时代\n3 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 去近处的 {{resources/wood.webp}}\n{{general/rally.webp}} 1 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}\n1 个新 {{images/unit_worker/villager.webp}} 建 {{images/building_economy/mill.webp}}，放在 {{resources/berries.webp}}\n研究 {{images/technology_economy/wheelbarrow.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 采 {{resources/wood.webp}}，直到 6 个\n1 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 去 {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}，用 1 {{images/unit_worker/villager.webp}}\n结束时\n5 {{resources/food.webp}} | 6 {{resources/wood.webp}} | 2 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s3",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s3-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}，直到 12 个\n2 {{images/unit_worker/villager.webp}} 从 {{images/landmark_hre/meinwerk-palace.webp}} 出\n{{general/build.webp}} {{images/building_military/stable.webp}}，并持续产 {{images/unit_dragon/gilded-horseman-2.webp}}\n开始骚扰\n然后 1 个 {{general/build.webp}} {{images/building_economy/house.webp}}，之后去 {{resources/food.webp}}，再有 1 个去 {{resources/food.webp}}\n研究 {{images/technology_economy/double-broadaxe.webp}}\n1 个新 {{images/unit_worker/villager.webp}} 建 {{images/building_military/archery-range.webp}}\n持续产 {{images/unit_dragon/gilded-archer-2.webp}}\n研究 {{images/technology_military/iron-undermesh.webp}}\n结束时\n12 {{resources/food.webp}} | 6 {{resources/wood.webp}} | 2 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s4",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s4-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/wood.webp}} 直到 8 个\n研究 {{images/technology_military/bloomery.webp}}\n如果可以\n把 8 个 {{images/unit_worker/villager.webp}} 转到 {{resources/boar.webp}}\n建造 {{images/building_economy/mill.webp}} 并研究 {{images/technology_economy/survival-techniques.webp}}\n如果不行就研究 {{images/technology_economy/horticulture.webp}}\n1 个 {{images/unit_worker/villager.webp}} 建造第 2 个 {{images/building_military/archery-range.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/food.webp}} 直到 14 个\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/wood.webp}} 直到 15 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s5",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 15,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s5-n1",
+          "text": "如果想要冲车\n研究 {{images/technology_military/siege-engineering.webp}}\n慢慢 {{general/build.webp}} {{images/building_economy/farm.webp}}\n{{general/build.webp}} 第 2 个 {{images/building_military/stable.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/food.webp}}\n加 {{images/building_military/archery-range.webp}}（共 3 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-7jgDKFvouysQYjFDUqoa-s6-n1",
+          "text": "当敌人不出 {{images/unit_dragon/gilded-archer-2.webp}}\n而是出 {{images/unit_dragon/gilded-horseman-2.webp}} / {{images/unit_dragon/gilded-spearman-1.webp}} 时\n转型 {{images/unit_dragon/gilded-spearman-1.webp}} 并 {{general/build.webp}} 2 个 {{images/building_military/barracks.webp}}\n研究 {{images/technology_dragon/dragon-fire-2.webp}}\n如果敌人有大量 {{images/unit_dragon/gilded-archer-2.webp}}\n出 {{images/unit_dragon/gilded-man-at-arms-2.webp}} 并研究 {{images/technology_dragon/golden-cuirass-2.webp}}"
+        }
+      ]
+    }
+  ]
+}

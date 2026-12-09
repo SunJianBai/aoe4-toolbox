@@ -1,0 +1,173 @@
+{
+  "id": "preset-english-udD6mr1SGt1In4ougZhK",
+  "name": "Swaggy Professor English Fast Castle",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Darkspark",
+  "source": "https://aoe4guides.com/builds/udD6mr1SGt1In4ougZhK",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s1-n1",
+          "text": "6 vils to sheep. Scout your half of the map."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s2-n1",
+          "text": "first vil produced builds house, then to sheep. remember to {{general/build.webp}} house away from treeline and NOT between TC and gold."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s3-n1",
+          "text": "Next 3 vils to gold. then rally back to sheep."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s4-n1",
+          "text": "{{general/build.webp}} the Abey of Kings using 2 vils from sheep. {{images/landmark_english/abbey-of-kings.webp}} 4 sheep vils to wood."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s5-n1",
+          "text": "{{general/build.webp}} a mill and farms around it with the wood vils, the mill should be close to the gold."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s6",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s6-n1",
+          "text": "put 2 wood vils on gold, rally to sheep."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s7",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s7-n1",
+          "text": "use food vils to {{general/build.webp}} white tower. {{images/landmark_english/the-white-tower.webp}} place it in a way that covers the gold, the farms, the TC and if possible the wood line."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s8",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s8-n1",
+          "text": "8 vils on farms, 2 on sheep, 8 on gold and the rest rally to wood."
+        }
+      ]
+    }
+  ]
+}

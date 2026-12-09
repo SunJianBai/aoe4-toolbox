@@ -1,0 +1,196 @@
+{
+  "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3",
+  "name": "WAM 的 OOTD 双城镇中心 5:30 基准",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Acklex",
+  "source": "https://aoe4guides.com/builds/sdJhi9cS414N6SI9NeI3",
+  "description": "WAM 用这套 在 5:30 完成第 2 个城镇中心然后跳城堡，但你也可以拿它打进攻",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s2-n1",
+          "text": "第一个村民先建房屋，然后在金矿建采矿场"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s4-n1",
+          "text": "接下来 3 个村民去食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s5-n1",
+          "text": "用 2 个采金的村民升时代，进度过半后把其中 1 个建造者派去木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s6-n1",
+          "text": "放下地标地基后，把 4 个食物村民派去石料，1 个去木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s7-n1",
+          "text": "木材上约 7 个村民时，石料应该够第 2 个城镇中心了，把采石村民撤下放到木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s8-n1",
+          "text": "下一个产出的村民去木材，建地标的村民回食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s9",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s9-n1",
+          "text": "下一个产出的村民去食物，并从木材撤 10 个村民，在食物附近 {{general/build.webp}} 第 2 个城镇中心"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s10",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sdJhi9cS414N6SI9NeI3-s10-n1",
+          "text": "城镇中心应该建好了。之后如果想跳城堡，食物上到 17-18 个，黄金上到 6-7 个"
+        }
+      ]
+    }
+  ]
+}

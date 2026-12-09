@@ -1,0 +1,204 @@
+{
+  "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L",
+  "name": "马其顿速帝王具装骑兵海",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/T2PCEJ9rHCHxT7n6qm6L",
+  "description": "裸升快速帝王：走竞技场、金角塔、帕拉丁学院，然后靠白银无限出具装骑兵。到帝王后只采黄金和石料，缺的食物和木材全从市场买。用竞技场送的免费部队和弩手拖住对手；对上法国这类封建强势文明，先推迟采金，优先补兵营（瓦兰吉军械库）。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}}；如果 {{images/unit_cavalry/scout.webp}} 找到最近的 {{resources/deer.webp}} 就点 {{images/technology_economy/survival-techniques.webp}}；否则继续吃 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s2-n1",
+          "text": "第 7 个 {{general/build.webp}} {{images/building_economy/house.webp}}，然后去 {{resources/sheep.webp}}；接下来 4 个去 {{resources/gold.webp}}，之后 {{general/rally.webp}} 到 {{resources/sheep.webp}}，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s3-n1",
+          "text": "4 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}}；接下来 3 个去 {{resources/tree.webp}}；然后 {{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s4",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s4-n1",
+          "text": "2 个去 {{resources/gold.webp}}（共 6 个），2 个去 {{resources/sheep.webp}}；{{resources/wood.webp}} 村民转去造 {{images/building_macedonian/varangian_warcamp.webp}} 并点 {{images/technology_economy/specialized-pick.webp}}\n打 {{flags/french.webp}} 或类似文明时 {{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}} 出 {{images/unit_macedonian/atgeir-1.webp}}；用免费的 {{images/unit_macedonian/hippodrome_scout.webp}} 逼对手闲置"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s5",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s5-n1",
+          "text": "8 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_byzantines/golden-horn-tower-2.webp}}，靠近 {{resources/stone.webp}} 或 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s6",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s6-n1",
+          "text": "8 个从 {{images/landmark_byzantines/golden-horn-tower-2.webp}} 出来的 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}（共 14 个）；{{general/build.webp}} {{images/building_economy/market.webp}}\n点 {{images/technology_economy/shaft-mining.webp}} + {{images/technology_macedonian/scale-barding-2.webp}}；{{resources/food.webp}} 不够就用 {{resources/gold.webp}} 去市场买"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s7",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s7-n1",
+          "text": "{{general/build.webp}} {{images/landmark_byzantines/palatine-school-3.webp}}，用 8 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}}；用免费的 {{images/unit_infantry/crossbowman-3.webp}} 守家"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s8",
+      "age": 4,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 16,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s8-n1",
+          "text": "用白银排 {{images/unit_macedonian/palatine_cataphracts.webp}}；{{general/rally.webp}} 到 {{resources/gold.webp}} + {{resources/stone.webp}}，留 3 个采 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s9",
+      "age": 4,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 18,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s9-n1",
+          "text": "狂刷 {{images/unit_macedonian/palatine_cataphracts.webp}}；抢 {{resources/relics.webp}} + {{resources/sacred_sites.webp}}，用 {{images/unit_religious/monk-3.webp}} 回血"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s10",
+      "age": 4,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 20,
+        "stone": 12,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s10-n1",
+          "text": "升精锐 {{images/unit_infantry/crossbowman-3.webp}}，在图上到处 {{general/build.webp}} {{images/building_defensive/keep.webp}}，然后 {{images/building_military/siege-workshop.webp}} 收尾"
+        }
+      ]
+    }
+  ]
+}

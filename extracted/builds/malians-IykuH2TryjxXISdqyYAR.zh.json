@@ -1,0 +1,368 @@
+{
+  "id": "preset-malians-IykuH2TryjxXISdqyYAR",
+  "name": "奶牛发育 + sofa/弓箭手 —— 抄来学习理解用的系列",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/IykuH2TryjxXISdqyYAR",
+  "description": "抄自 Valdemar 的视频并做了修改，方便我理解\nValdemar 原版建序：https://aoe4guides.com/builds/gWpMen9bkD336MtQWFJg",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s1-n1",
+          "text": "5 个去一棵 {{resources/tree.webp}}，然后回 {{resources/food.webp}}\n1 个 {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} 和 7 个 {{images/building_economy/house.webp}}，然后回 {{resources/food.webp}}\n再 {{general/rally.webp}} 1 个到第二棵 {{resources/tree.webp}} 砍 25，然后去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s3-n1",
+          "text": "第 7 个房屋快建好时，村民可以顺路带一趟 {{resources/gold.webp}} 回城镇中心"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s5-n1",
+          "text": "开 {{ages/age_2.webp}} {{images/landmark_malians/mansa-quarry-2.webp}}，用 6 个采 {{resources/food.webp}} 的，之后 5 个回 {{resources/wood.webp}}、1 个回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s6-n1",
+          "text": "4 个从 {{resources/food.webp}} 转 {{resources/wood.webp}}\n{{general/rally.webp}} 设 {{resources/wood.webp}} 直到 12 个。{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s7-n1",
+          "text": "{{images/landmark_malians/mansa-quarry-2.webp}} 3:55 完成。（5 个回 {{resources/wood.webp}}，1 个去 {{resources/food.webp}} ）\n{{general/rally.webp}} 设 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}}，养 12-18 头 {{resources/cattle.webp}} *"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s9-n1",
+          "text": "研究 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s10-n1",
+          "text": "从 {{resources/wood.webp}} 拉 5 个去 {{general/build.webp}} {{images/building_military/stable.webp}}，然后回 {{resources/wood.webp}}\n{{general/rally.webp}} 设 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s11-n1",
+          "text": "研究 {{images/unit_malians/warrior-scout-2.webp}} 的兵种升级。{{general/build.webp}} 第 1 个 {{images/building_malians/cattle-ranch-2.webp}}\n去建第 2 个 {{images/building_malians/pit-mine-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 12,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s12-n1",
+          "text": "陆续再出 3 个 {{images/unit_malians/warrior-scout-2.webp}} 用来骚扰和自愈"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s13",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s13-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mining-camp.webp}}，{{resources/cattle.webp}} 和 {{images/unit_malians/sofa-2.webp}} 同时出\n2 个从 {{resources/food.webp}} 转 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s14-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}}、{{images/technology_economy/horticulture.webp}}。有图权就转去 {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s15",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s15-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}}，出 10 个 {{images/unit_infantry/archer-2.webp}} 保护 {{images/unit_malians/sofa-2.webp}} 不被长矛兵克制\n3 个从 {{resources/food.webp}} 转 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s16",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s16-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}，研究 {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s17",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 13,
+        "gold": 10,
+        "stone": 0,
+        "builder": 15
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s17-n1",
+          "text": "开 {{ages/age_3.webp}} {{images/landmark_malians/grand-fulani-corral-2.webp}}，用 15 个采 {{resources/food.webp}} 的"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-IykuH2TryjxXISdqyYAR-s18",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 14,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 735,
+      "notes": [
+        {
+          "id": "preset-malians-IykuH2TryjxXISdqyYAR-s18-n1",
+          "text": "{{images/landmark_malians/grand-fulani-corral-2.webp}} 12:15 完成。尽快拿兵种升级！\n持续出 {{images/unit_infantry/archer-2.webp}} + {{images/unit_malians/sofa-2.webp}}。捡 {{resources/relics.webp}}，加大骚扰 + 扩张\n木材重点分配 {{resources/wood.webp}}，用于产能和 {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    }
+  ]
+}

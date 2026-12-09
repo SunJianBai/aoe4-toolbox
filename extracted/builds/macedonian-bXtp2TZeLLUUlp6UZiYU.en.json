@@ -1,0 +1,179 @@
+{
+  "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU",
+  "name": "Beasty winery build",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Vakr",
+  "source": "https://aoe4guides.com/builds/bXtp2TZeLLUUlp6UZiYU",
+  "description": "PLAN IS TO MAKE THIS MY OWN. SO VERY RUSTIC AT THE MOMENT. WILL HAVE EDITS IN THE FUTURE TO MY PLAY STYLE",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s1-n1",
+          "text": "2 vills to farms\n3 to tree for 60 total wood then food\n2 to gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s2-n1",
+          "text": "rally food"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s4-n1",
+          "text": "4 sheep vills {{general/build.webp}} winery"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s5-n1",
+          "text": "3 food vills go to wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s6-n1",
+          "text": "rally wood till 16"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s7",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 16,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s7-n1",
+          "text": "rally food till 16"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s8",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s8-n1",
+          "text": "take 4 wood vills to gold rally gold till age up {{general/build.webp}} blacksmith thing"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s9",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-bXtp2TZeLLUUlp6UZiYU-s9-n1",
+          "text": "age up"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "preset-hre-qtmw2DRbHitBJXK4kcrE",
+  "name": "HRE FC Build - Copy for me to understand series",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/qtmw2DRbHitBJXK4kcrE",
+  "description": "From Valdemar's video (may change timings a little because of the inspiration nerf on season 11)",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s1-n1",
+          "text": "3 on {{resources/sheep.webp}} , 3 on {{resources/gold.webp}} (1 {{resources/gold.webp}} should {{general/build.webp}} {{images/building_economy/house.webp}} first, 2 others {{images/building_economy/mining-camp.webp}} first)\n{{images/unit_hre/prelate.webp}} inspire, but after the {{resources/gold.webp}} , focus on {{resources/sheep.webp}} vills\n{{general/rally.webp}} food until {{ages/age_2.webp}} AND {{ages/age_3.webp}} (about 17)"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s2-n1",
+          "text": "start {{ages/age_2.webp}} {{images/landmark_hre/aachen-chapel.webp}} with 4 from {{resources/food.webp}} . Rally 2 {{resources/gold.webp}} and 2 {{resources/food.webp}} after"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s3",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s3-n1",
+          "text": "{{images/landmark_hre/aachen-chapel.webp}} finishes at 3:50, {{general/build.webp}} 2nd {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s4",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s4-n1",
+          "text": "start {{ages/age_3.webp}} {{images/landmark_hre/regnitz-cathedral.webp}} with 8 from {{resources/food.webp}} , queue {{images/unit_hre/prelate.webp}} , be near {{resources/relics.webp}} to capture when aging up finishes."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s5",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s5-n1",
+          "text": "Send 6 {{resources/food.webp}} to {{resources/wood.webp}} (leave 3 {{resources/food.webp}} )\n{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s6",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} +3rd {{images/building_economy/house.webp}} + if needed {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s7",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s7-n1",
+          "text": "{{images/landmark_hre/regnitz-cathedral.webp}} finishes at 6:40. Try to have 3-4 {{images/unit_hre/prelate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s8",
+      "age": 3,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s8-n1",
+          "text": "immediately make 2 {{images/unit_cavalry/knight-2.webp}} , {{general/build.webp}} the 3rd {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s9",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s9-n1",
+          "text": "Now, you can send {{resources/sheep.webp}} to {{resources/deer.webp}} , {{general/build.webp}} {{images/building_economy/mill.webp}} and research {{images/technology_economy/survival-techniques.webp}} , WITH a {{images/unit_hre/prelate.webp}} on them"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s10",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_defensive/outpost.webp}} with {{resources/relics.webp}} if needed\nMay aim to {{images/landmark_hre/palace-of-swabia.webp}} with 12 {{images/unit_worker/villager.webp}} to have 4TC-like production and have easy farm transition around {{images/landmark_hre/aachen-chapel.webp}}\nRelic wise; if 2 {{resources/relics.webp}} , must take {{images/technology_religious/tithe-barns.webp}}\nif 4 {{resources/relics.webp}} , you can free up {{resources/gold.webp}}\nAlso go for ECO upgrades like {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/specialized-pick.webp}} {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    }
+  ]
+}

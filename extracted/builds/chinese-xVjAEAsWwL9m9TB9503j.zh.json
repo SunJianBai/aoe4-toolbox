@@ -1,0 +1,212 @@
+{
+  "id": "preset-chinese-xVjAEAsWwL9m9TB9503j",
+  "name": "中国第一",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "UnkemptKing",
+  "source": "https://aoe4guides.com/builds/xVjAEAsWwL9m9TB9503j",
+  "description": "玩转中国",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s1-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}}，排队 3 {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 35,
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s2-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}，把所有 {{images/unit_worker/villager-china.webp}} 压到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s3-n1",
+          "text": "派 3 个 {{images/unit_worker/villager-china.webp}} 去 {{resources/gold.webp}}，并 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s4-n1",
+          "text": "用 {{images/unit_cavalry/scout.webp}} 探图找 {{resources/sheep.webp}}，同时不断排队 {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s5-n1",
+          "text": "放 {{images/landmark_chinese/imperial-academy.webp}}，尽量覆盖 {{images/building_economy/mill.webp}} 和 {{resources/tree.webp}}，方便之后建 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 202,
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s6-n1",
+          "text": "继续排队 {{images/unit_worker/villager-china.webp}}，并用 {{images/unit_cavalry/scout.webp}} 探图找 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s7-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} 在 {{images/landmark_chinese/imperial-academy.webp}} 排队，并 {{images/ability_chinese/supervise.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s8-n1",
+          "text": "派 5-6 个 {{images/unit_worker/villager-china.webp}} 去采 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s9-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}：{{resources/wood.webp}} 够了就建"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-chinese-xVjAEAsWwL9m9TB9503j-s10-n1",
+          "text": "第 2 个 {{images/unit_chinese/imperial-official.webp}} 在 {{images/landmark_chinese/imperial-academy.webp}} 排队，并 {{images/ability_chinese/supervise.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    }
+  ]
+}

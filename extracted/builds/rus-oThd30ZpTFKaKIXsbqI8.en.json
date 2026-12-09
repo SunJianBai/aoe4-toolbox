@@ -1,0 +1,333 @@
+{
+  "id": "preset-rus-oThd30ZpTFKaKIXsbqI8",
+  "name": "Rus Feudal Aggression (S10)",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/oThd30ZpTFKaKIXsbqI8",
+  "description": "Golden Gate Feudal Aggression: This strategy focuses on early pressure in Feudal Age, using the Golden Gate to generate gold by selling tickets. It leverages the extra wood income from Wooden Fortresses, which are later sold for gold through the Golden Gate. Ideal for triple-unit compositions, all-ins, or a strong castle timing around the 12-minute mark.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s1-n1",
+          "text": "Send 5 {{images/unit_worker/villager.webp}} to gather 50 {{resources/wood.webp}} from a {{resources/tree.webp}} then go to {{resources/sheep.webp}} .\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} on first woodline then {{images/building_economy/house.webp}} then goes to {{resources/sheep.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s2-n1",
+          "text": "New {{images/unit_worker/villager.webp}} to {{general/build.webp}} 2nd {{images/building_rus/hunting-cabin.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s3-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 50,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s4-n1",
+          "text": "Queue 1 {{images/unit_cavalry/scout.webp}} out of each {{images/building_rus/hunting-cabin.webp}} ( you will have 3 scouts total )"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s5-n1",
+          "text": "{{general/build.webp}} {{images/landmark_rus/the-golden-gate.webp}} with 4 {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s6-n1",
+          "text": "Put 5 {{images/unit_worker/villager.webp}} on {{resources/tree.webp}} and rest on {{resources/sheep.webp}} for {{resources/bounty.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s7-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s8-n1",
+          "text": "Sell 100 {{resources/food.webp}} and get {{images/technology_economy/professional-scouts.webp}} . Queue up 2 more {{images/unit_cavalry/scout.webp}} from {{images/building_rus/hunting-cabin.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s9-n1",
+          "text": "Remacro onto {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s10-n1",
+          "text": "{{images/building_rus/wooden-fortress.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s11-n1",
+          "text": "{{images/building_military/stable.webp}} for constant {{images/unit_cavalry/knight-2.webp}} production & {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s12-n1",
+          "text": "Use tickets for more gold to get: {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s13",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s13-n1",
+          "text": "2x {{images/building_military/archery-range.webp}} for constant {{images/unit_infantry/archer-2.webp}} production"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s14",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s14-n1",
+          "text": "{{images/technology_economy/horticulture.webp}} & 2nd {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s15",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s15-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} for {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s16",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-rus-oThd30ZpTFKaKIXsbqI8-s16-n1",
+          "text": "DECISION: Around 11 mins in you should have 10 {{images/unit_cavalry/knight-2.webp}} and 25+ {{images/unit_infantry/archer-2.webp}} . This you can pressure with and keep producing if you can win with a feudal push. If not, then timing is going castle now. So switch {{resources/wood.webp}} vills to {{resources/gold.webp}} and get your upgrades and relics in castle age."
+        }
+      ]
+    }
+  ]
+}

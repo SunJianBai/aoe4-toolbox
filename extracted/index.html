@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age 4 Game Box</title>
+    <meta
+      name="description"
+      content="Create, edit, import, export, and follow Age of Empires IV build orders step by step — with a chrome-less overlay for a second monitor or your phone."
+    />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="帝国时代4游戏盒子 — AoE4 建造顺序编辑器与悬浮窗" />
+    <meta
+      property="og:description"
+      content="Create, edit, import, export, and follow Age of Empires IV build orders step by step."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="帝国时代4游戏盒子 — 帝国时代4建造顺序编辑器与悬浮窗" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="帝国时代4游戏盒子 — AoE4 建造顺序编辑器与悬浮窗" />
+    <meta
+      name="twitter:description"
+      content="Create, edit, import, export, and follow Age of Empires IV build orders step by step."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <script type="module" crossorigin src="/assets/index-D5ybXYOu.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-P64mde2W.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <!-- Apply the theme before hydration so a light (day) boot never flashes dark.
+         Default: light. Existing profiles are moved onto the new out-of-box
+         defaults (light theme + largest text) exactly once, by the marker key
+         below; bump it to `defaults-v3` if the defaults change again. -->
+    <script>
+      try {
+        if (!localStorage.getItem("aoe4bo:defaults-v2")) {
+          localStorage.removeItem("aoe4bo:theme");
+          localStorage.removeItem("aoe4bo:fontSize");
+          localStorage.setItem("aoe4bo:defaults-v2", "1");
+        }
+        var t = localStorage.getItem("aoe4bo:theme");
+        if (t === "dark") document.documentElement.classList.add("dark");
+        else document.documentElement.classList.remove("dark");
+      } catch (e) {}
+    </script>
+    <!-- Apply global font size before hydration. Allowed: 14/15/16/17/18/20, default 20. -->
+    <script>
+      try {
+        var fs = parseInt(localStorage.getItem("aoe4bo:fontSize") || "20", 10);
+        if ([14, 15, 16, 17, 18, 20].indexOf(fs) >= 0) {
+          document.documentElement.style.fontSize = fs + "px";
+        }
+      } catch (e) {}
+    </script>
+  </body>
+</html>

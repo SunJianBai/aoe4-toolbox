@@ -1,0 +1,292 @@
+{
+  "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ",
+  "name": "全骑士职业侦察贞德（S9）",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/oWCEbxLgWsIqrWchtgKZ",
+  "description": "简单高效的职业侦察 ，用贞德打进攻。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s1-n1",
+          "text": "开局 5 个 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}，{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 去 {{general/build.webp}} {{images/building_economy/house.webp}}，1 个 {{images/unit_worker/villager.webp}} {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}，直到有 8 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}，直到能造 {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s4-n1",
+          "text": "带 {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 和 1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s5-n1",
+          "text": "按左侧标签重新调配。"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s6-n1",
+          "text": "{{general/rally.webp}} {{images/building_economy/lumber-camp.webp}} {{resources/wood.webp}} & {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s7-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 252,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s8-n1",
+          "text": "排 {{images/unit_french/royal-knight-2.webp}} & {{images/technology_economy/professional-scouts.webp}}。\n{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} {{general/build.webp}} 一个 {{images/building_economy/house.webp}}，然后去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s9-n1",
+          "text": "调配经济，全力出 {{images/unit_french/royal-knight-2.webp}}，出自 {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s10-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} & 第 2 个 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 4,
+        "gold": 6,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s11-n1",
+          "text": "出 {{images/unit_cavalry/scout.webp}} & {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s12-n1",
+          "text": "用 {{images/unit_french/royal-knight-2.webp}} {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} 骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s13-n1",
+          "text": "{{images/building_military/archery-range.webp}} & 出 11-12 个 {{images/unit_infantry/archer-2.webp}}（需 3 分钟）"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s14",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 6,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s14-n1",
+          "text": "补产能，并用 {{images/technology_french/chivalry.webp}} 治疗受伤的骑士。继续刷经验，然后打全压或升时代 timing 进攻。\n3 级选 {{images/unit_jeanne/jeanne-darc-knight-3.webp}} 和 {{images/unit_jeanne/jeannes-champion-3.webp}}；如果对面是《女武者》或骑射手这类骑乘弓手，就选 {{images/unit_jeanne/jeannes-rider-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

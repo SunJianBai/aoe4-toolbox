@@ -1,0 +1,653 @@
+{
+  "id": "preset-french-CPwvVGI3cmJaLs1PPtTR",
+  "name": "法国 2TC 发育（Beastyqt 大师课 III - 2026年7月）",
+  "civilization": "french",
+  "matchup": "",
+  "author": "Moeshken",
+  "source": "https://aoe4guides.com/builds/CPwvVGI3cmJaLs1PPtTR",
+  "description": "是什么？\n改良版法国双城镇中心 流程。由于法国村民生产更快，这套打法能带来经济领先，或把对手逼进 3 TC 路线，从而让法国掌握全图控制权。\n什么时候用？\n- 当对手自己也打 2TC（例如英格兰、OTD、阿拔斯……），而你平时难以用进攻惩罚这种发育打法时（尤其是在偏好发育的 S13 版本环境里）。\n- 当地图食物资源丰富（例如 Carmel）因而撑得起法国贪发育时。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}}。{{general/rally.webp}} 设到 {{resources/sheep.webp}}（1 次）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 19,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s2-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/gold.webp}}（最多 4 个）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 36,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s3-n1",
+          "text": "在采 {{resources/gold.webp}} 之前，新出的 {{images/unit_worker/villager.webp}} 先建造一座 {{images/building_economy/house.webp}} 和一座 {{images/building_economy/mining-camp.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 54,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s4-n1",
+          "text": "第一个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 建造 {{images/building_economy/mining-camp.webp}} 的同时，另一个就可以先开始采了。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 71,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 89,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s6-n1",
+          "text": "{{general/rally.webp}} 设回 {{resources/sheep.webp}}（最多 10 个 / 直到升时代）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 106,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s8",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 124,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s8-n1",
+          "text": "采满 200 {{resources/gold.webp}} 后，采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} 一座 {{images/building_economy/lumber-camp.webp}} 并开始采 {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s9",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 142,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s10",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 147,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s10-n1",
+          "text": "2 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 开始建造 {{images/landmark_french/school-of-cavalry.webp}}。建议把它（连同其他军事建筑）建在前压位置，方便之后用 {{images/building_defensive/keep.webp}} 加成。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s11",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 153,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s11-n1",
+          "text": "再派 4 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 转去采 {{resources/stone.webp}}，当然要先造一座 {{images/building_economy/mining-camp.webp}}。{{general/rally.webp}} 设到 {{resources/wood.webp}}（最多 7 个）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s12",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 159,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s12-n1",
+          "text": "{{flags/french.webp}} 的 {{images/unit_worker/villager.webp}} 生产更快，所以你可能得强制交 {{resources/food.webp}}：哪怕只有 4 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}}，也要保证村民不停排队。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s13",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 177,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s14",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 194,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s14-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/stone.webp}}（最多 7 个）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s15",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "timeSeconds": 211,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s16",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 6,
+        "builder": 2
+      },
+      "timeSeconds": 233,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s16-n1",
+          "text": "用 {{images/unit_cavalry/scout.webp}} 确认对手是否真有打 2TC 的迹象，以及对方升的是哪个时代。同时也别忘了及时再交一批 {{resources/sheep.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s17",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 7,
+        "builder": 2
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s17-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/sheep.webp}}（最多 28 个 / 直到需要 {{ages/age_3.webp}} 或 {{images/unit_infantry/archer-2.webp}}）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s18",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 0,
+        "stone": 7,
+        "builder": 2
+      },
+      "timeSeconds": 268,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s18-n1",
+          "text": "升时代完成时，你应该已经有 400 {{resources/wood.webp}} 和 300 {{resources/stone.webp}}。如果是，7 个采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} 和 1 个额外采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 就可以动身前往预定的第二座 {{images/building_economy/town-center.webp}} 位置。这种情况下职业选手通常用 8 个 {{images/unit_worker/villager.webp}}；只有需要压制时才该用更多。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s19",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 288,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s20",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 292,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s20-n1",
+          "text": "建 {{images/landmark_french/school-of-cavalry.webp}} 的 {{images/unit_worker/villager.webp}} 回去采 {{resources/sheep.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s21",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 306,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s22",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 324,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s23",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 326,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s23-n1",
+          "text": "1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 在 {{images/landmark_french/school-of-cavalry.webp}} 旁边建造 {{images/building_military/stable.webp}}，之后转去采 {{resources/sheep.webp}}。记得给 {{images/building_defensive/keep.webp}} 留出空地。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s24",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 340,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s25",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s25-n1",
+          "text": "第二座 {{images/building_economy/town-center.webp}} 建好后，8 个 {{images/unit_worker/villager.webp}} 全部转去采 {{resources/gold.webp}}。{{general/rally.webp}} 仍然设在 {{resources/sheep.webp}}（如果还有）。现在光是持续生产 {{images/unit_worker/villager.webp}} 就至少需要 10 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s26",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 358,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s27",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 365,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s28",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 381,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s28-n1",
+          "text": "开始生产 {{images/unit_french/royal-knight-2.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s29",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 398,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s29-n1",
+          "text": "记得让 {{images/unit_cavalry/scout.webp}} 持续寻找对手。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s30",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 411,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s30-n1",
+          "text": "1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 建造 {{images/building_technology/blacksmith.webp}}。这局这样做是为了能用 {{images/unit_french/royal-knight-2.webp}} 骚扰，因为对手正打算发育转快速上城堡。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s31",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 416,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s31-n1",
+          "text": "1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 建造 {{images/building_economy/house.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s32",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 433,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s32-n1",
+          "text": "这局里，此时 {{resources/sheep.webp}} 快采完了，需要转 {{resources/food.webp}}。一批 {{images/unit_worker/villager.webp}} 在附近的 {{resources/deer.webp}} 上 {{general/build.webp}} 一座 {{images/building_economy/mill.webp}}。如果要走得更远而且还没拿到地图控制权，就每座 {{images/building_defensive/outpost.webp}} 只放 5 个 {{images/unit_worker/villager.webp}}。目标是拿到 {{images/technology_economy/survival-techniques.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s33",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s33-n1",
+          "text": "开始用 {{images/unit_french/royal-knight-2.webp}} 骚扰。目标是拿到 {{images/technology_military/iron-undermesh.webp}}，减少挨城镇中心打的伤害。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s34",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 468,
+      "notes": []
+    },
+    {
+      "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s35",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 28,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 486,
+      "notes": [
+        {
+          "id": "preset-french-CPwvVGI3cmJaLs1PPtTR-s35-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/gold.webp}}，停掉 {{images/unit_french/royal-knight-2.webp}} 的生产，慢慢往……过渡。目标是拿到 {{images/technology_economy/specialized-pick.webp}} 和 {{images/technology_economy/wheelbarrow.webp}}。"
+        }
+      ]
+    }
+  ]
+}

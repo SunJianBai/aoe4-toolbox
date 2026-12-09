@@ -1,0 +1,293 @@
+{
+  "id": "preset-malians-HhCfM2EIEHN7ryqffWff",
+  "name": "经典马里开局",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Astralfr",
+  "source": "https://aoe4guides.com/builds/HhCfM2EIEHN7ryqffWff",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-malians.webp}} 去 {{resources/tree.webp}} 取 150 {{resources/wood.webp}} 再回 {{resources/food.webp}}，1 个 {{images/unit_worker/villager-malians.webp}} 去 {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}}，7 {{images/building_economy/house.webp}} 取 10 {{resources/gold.webp}} 再回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s2-n1",
+          "text": "{{general/rally.webp}} 1 个 {{images/unit_worker/villager-malians.webp}} 到第 2 处 {{resources/tree.webp}}，取 25 {{resources/wood.webp}} 后回 {{resources/food.webp}}，{{general/rally.webp}} {{resources/food.webp}} 到 14 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s3-n1",
+          "text": "5 个 {{images/unit_worker/villager-malians.webp}} 造 {{images/landmark_malians/mansa-quarry-2.webp}}，之后回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s4-n1",
+          "text": "采 50 {{resources/wood.webp}} 去 {{resources/tree.webp}}，然后 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} 贴着木线，{{general/rally.webp}} 到 10 个采 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}} 在 {{resources/berries.webp}}，然后回 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 251,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s6-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} & {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s7-n1",
+          "text": "{{images/building_military/barracks.webp}} 出 {{images/unit_malians/donso-1.webp}}，用 1 个 {{images/unit_worker/villager-malians.webp}} 从 {{resources/food.webp}} 调来；{{general/rally.webp}} {{resources/food.webp}}，等 {{resources/wood.webp}} 上凑满 10 个再切回"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s8-n1",
+          "text": "造 {{images/building_military/archery-range.webp}} 出 {{images/unit_malians/javelin-thrower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s9-n1",
+          "text": "从 {{resources/wood.webp}} 抽 1 个 {{images/unit_worker/villager-malians.webp}} 去 {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}}，同时开始 {{general/build.webp}} {{images/building_economy/house.webp}}（共 7 座），用 2 个 Donso 和 2 个 Jav 保护他，然后 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}，再回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s10-n1",
+          "text": "升级 {{images/technology_economy/horticulture.webp}}，继续出兵：07 个 Donso 和 04 个 Jav"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 415,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s11-n1",
+          "text": "从 {{resources/food.webp}} 抽 1 个 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} 1 个 {{images/building_malians/cattle-ranch-2.webp}}，并产出 03 头 {{resources/cattle.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s12-n1",
+          "text": "5 个 {{images/unit_worker/villager-malians.webp}} 从 {{resources/food.webp}} 转 {{resources/deer.webp}}，4 个 {{general/build.webp}} {{images/building_economy/mill.webp}}，1 个 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_malians/toll-outpost-1.webp}}，用部队保护他们，并在磨坊附近杀鹿"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s13-n1",
+          "text": "07 个 Donso 和 04 个 Jav：重新开始出兵\n继续出兵，至少攒到 12 头牛就可以升 3 本；如果对手开 2TC 速城堡，就别再出兵，直接攒 20 头牛升 3 本"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 475,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s14-n1",
+          "text": "2 个 {{images/unit_worker/villager-malians.webp}} 从 {{resources/food.webp}} 转 {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

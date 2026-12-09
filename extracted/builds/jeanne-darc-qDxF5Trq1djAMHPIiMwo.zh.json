@@ -1,0 +1,173 @@
+{
+  "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo",
+  "name": "2TC 贞德",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "Dandylion",
+  "source": "https://aoe4guides.com/builds/qDxF5Trq1djAMHPIiMwo",
+  "description": "发育/压制",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s1-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} -> {{general/build.webp}} [ {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}} ] -> {{resources/gold.webp}} 并 {{general/rally.webp}} -> {{resources/food.webp}}，直到 8 个 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s2-n1",
+          "text": "{{general/rally.webp}} -> 2 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s3-n1",
+          "text": "{{general/rally.webp}} -> 2 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s4-n1",
+          "text": "{{general/rally.webp}} -> 7 {{resources/wood.webp}} @ 3900/4000 或 200 {{resources/gold.webp}} {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} +2[ {{resources/gold.webp}} {{images/unit_worker/villager.webp}} ] {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s5",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s5-n1",
+          "text": "排队 {{images/unit_cavalry/horseman-1.webp}} 到 5 个 | {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} +2 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}} + {{general/rally.webp}} -> 3 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s7-n1",
+          "text": "{{general/rally.webp}} -> 4 {{resources/gold.webp}}，第一个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s8",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-qDxF5Trq1djAMHPIiMwo-s8-n1",
+          "text": "350 {{resources/stone.webp}} 时 {{general/build.webp}} {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    }
+  ]
+}

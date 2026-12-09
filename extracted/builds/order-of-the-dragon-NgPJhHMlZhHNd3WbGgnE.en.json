@@ -1,0 +1,133 @@
+{
+  "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE",
+  "name": "ELITE 2TC",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "OutziderIIX",
+  "source": "https://aoe4guides.com/builds/NgPJhHMlZhHNd3WbGgnE",
+  "description": "09:20",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s1",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s1-n1",
+          "text": "All {{images/unit_worker/villager.webp}} @ {{resources/sheep.webp}}\n2x new {{images/unit_worker/villager.webp}} @ {{resources/gold.webp}} till {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 0,
+        "stone": 4,
+        "builder": 1
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s2-n1",
+          "text": "1x {{images/unit_worker/villager.webp}} from {{resources/gold.webp}} {{general/build.webp}} {{images/landmark_hre/meinwerk-palace.webp}} / {{images/landmark_hre/aachen-chapel.webp}}\n1x {{images/unit_worker/villager.webp}} from {{resources/gold.webp}} @ {{resources/tree.webp}}\n4 from {{resources/food.webp}} @ {{images/building_economy/mining-camp.webp}} > {{resources/stone.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} @ {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s3-n1",
+          "text": "1x New {{images/unit_worker/villager.webp}} to UPGRADE"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s4",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s4-n1",
+          "text": "10 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/town-center.webp}}\nLeave 5 {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} ( {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s5",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s5-n1",
+          "text": "{{images/building_defensive/outpost.webp}} @ {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s6",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 5,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 530,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NgPJhHMlZhHNd3WbGgnE-s6-n1",
+          "text": "9 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_hre/regnitz-cathedral.webp}}\n{{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/double-broadaxe.webp}} {{images/technology_military/iron-undermesh.webp}} {{images/technology_economy/specialized-pick.webp}}\n{{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    }
+  ]
+}

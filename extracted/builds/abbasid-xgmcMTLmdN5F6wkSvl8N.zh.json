@@ -1,0 +1,283 @@
+{
+  "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N",
+  "name": "阿拔斯直城，5:29 升时代，7:09 到城堡时代",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Lokey444",
+  "source": "https://aoe4guides.com/builds/xgmcMTLmdN5F6wkSvl8N",
+  "description": "严格说是第 14 赛季，不过无所谓",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s1-n1",
+          "text": "6 个去浆果\n其中一个建房屋\n两个 {{general/build.webp}} 磨坊\n3 个立刻去采集"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s2-n1",
+          "text": "2 个去黄金\n第一个建采矿场\n第二个建 H.O.W（注意：不要堵住城镇中心到黄金的路）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s3-n1",
+          "text": "2 个去羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s4-n1",
+          "text": "1 个去砍零散树"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s5-n1",
+          "text": "2 个去羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s6-n1",
+          "text": "点文化偏殿升封建时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s7-n1",
+          "text": "4 个去黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s8",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s8-n1",
+          "text": "伐木村民攒满 75 木材交回后 {{general/build.webp}} 房屋，然后 shift 点它们去羊\n集结点继续设在羊上"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s9-n1",
+          "text": "1 个去羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s10",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s10-n1",
+          "text": "1 个去黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s11",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s11-n1",
+          "text": "研究保存知识"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s12",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s12-n1",
+          "text": "房屋完成"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s13",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s13-n1",
+          "text": "集结点设在羊上，直到满足升时代所需"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s14",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 329,
+      "notes": [
+        {
+          "id": "preset-abbasid-xgmcMTLmdN5F6wkSvl8N-s14-n1",
+          "text": "看金矿剩余量\n显示 3345 时就去交黄金"
+        }
+      ]
+    }
+  ]
+}

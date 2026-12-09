@@ -1,0 +1,364 @@
+{
+  "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS",
+  "name": "朱熹快速升城堡转枪骑兵",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "cyberspacee",
+  "source": "https://aoe4guides.com/builds/imbfxmuHodr9uIwzh3RS",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s1-n1",
+          "text": "5 {{images/unit_worker/villager-china.webp}} 采木材，不要回城镇中心交资源，建磨坊并监督"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s2-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} 监督 {{images/building_economy/mill.webp}}\n从食物抽 1 个建 {{images/building_chinese/village.webp}}，然后回食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s3-n1",
+          "text": "接下来 4 个 {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s4-n1",
+          "text": "之后 {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s5-n1",
+          "text": "记得收 {{resources/gold.webp}}：用 {{images/unit_chinese/imperial-official.webp}} 从 {{images/building_economy/mill.webp}} 收"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s6-n1",
+          "text": "{{general/build.webp}} {{images/landmark_zhuxi/meditation-gardens-1.webp}}，如果可以就挨着 {{resources/berries.webp}} 和 {{resources/gold.webp}}；从 {{resources/food.webp}} 抽 3 个去建，再派 2 个去 {{resources/wood.webp}}，{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s8",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s8-n1",
+          "text": "升时代后把 {{images/unit_worker/villager-china.webp}} 从 {{resources/gold.webp}} 调到 {{resources/wood.webp}} 出 {{images/technology_economy/professional-scouts.webp}}，{{general/rally.webp}} {{resources/food.webp}}，有资源就排队 {{images/unit_chinese/imperial-official.webp}} 收税"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} 或 {{images/building_military/barracks.webp}}（看兵种），当敌人抢 {{resources/deer.webp}} 时"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s10-n1",
+          "text": "否则 {{general/build.webp}} 一个 {{images/building_military/stable.webp}}，排队 5-6 个 {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s11-n1",
+          "text": "从 {{resources/wood.webp}} 抽 7 个去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s12",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s12-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}，按需生产 {{images/unit_cavalry/horseman-1.webp}}、{{images/unit_chinese/zhuge-nu-2.webp}} 或 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s13",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s13-n1",
+          "text": "按需补生产建筑，并用 {{images/unit_chinese/imperial-official.webp}} 监督加速生产"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s15",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s15-n1",
+          "text": "{{general/build.webp}} {{images/landmark_zhuxi/mount-lu-academy-1.webp}}，用 7 个从 {{resources/food.webp}} 来的人；{{general/build.webp}} {{images/building_technology/blacksmith.webp}}，用 1 个从 {{resources/gold.webp}} 来的人"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s16",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 7,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s16-n1",
+          "text": "升时代后把 {{images/unit_worker/villager-china.webp}} 调回 {{resources/food.webp}}，{{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s17",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s17-n1",
+          "text": "立刻在 {{images/landmark_zhuxi/mount-lu-academy-1.webp}} 排队「巡视」，并研究 {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s18",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 6,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s18-n1",
+          "text": "把 {{images/building_military/stable.webp}} 交给 {{images/unit_chinese/imperial-official.webp}} 监督，{{general/rally.webp}} {{images/unit_cavalry/lancer-3.webp}} 到敌方基地"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s19",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 6,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s19-n1",
+          "text": "如果游戏继续，{{general/build.webp}} {{images/building_religious/monastery.webp}} 并抢 {{resources/relics.webp}}，持续生产 {{images/unit_cavalry/lancer-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

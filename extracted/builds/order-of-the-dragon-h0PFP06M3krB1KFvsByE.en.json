@@ -1,0 +1,227 @@
+{
+  "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE",
+  "name": "Ootd feudal rush proxy barracks",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "psilocybee",
+  "source": "https://aoe4guides.com/builds/h0PFP06M3krB1KFvsByE",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s1-n1",
+          "text": "If deer close send 5 to deer use 1 vil to {{general/build.webp}} mill and research surv tech immedietly {{images/building_economy/mill.webp}} {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s2-n1",
+          "text": "Next 3 vils to gold 1 to {{general/build.webp}} mining camp {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s3-n1",
+          "text": "2 on wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s4-n1",
+          "text": "Send vil 11 across map to {{general/build.webp}} proxy barracks and a house or lumbercamp next to barrack {{general/rally.webp}} {{images/building_military/barracks.webp}} {{images/building_economy/lumber-camp.webp}} s"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s5-n1",
+          "text": "1 more to straggler trees"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s6-n1",
+          "text": "Age up with 2 from gold if on deer. Or 1 from food and 1 from gold if on sheep"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s7",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s7-n1",
+          "text": "{{general/build.webp}} proxy barracs and house or lumberyard with forward vil make sure barracks is up before ahe uo complete"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s8",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s8-n1",
+          "text": "2 aging up. Shift click to gold then rally to gold during age up until 3 on gold {{images/landmark_hre/meinwerk-palace.webp}} {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s9",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s9-n1",
+          "text": "By now barracks right before age up there should be enough gold for wheelbarrel and 1 maa {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s10",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s10-n1",
+          "text": "Rally to food and you should have enough for constant vil and maa production"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s11-n1",
+          "text": "2 maa complete send to harass civ specific weakness. For example french, go for gold. Ottoman go stone or wood.... once 8 on food 5 on gold and 4 on wood rally to wood. Either go second barracks or siege engineering. Constantly make maa.. rally maa to assist first 2. Once second barracks is up make 3 rams. Get golden curass and appropriate upgrades. Micro wood vills to food as needed"
+        }
+      ]
+    }
+  ]
+}

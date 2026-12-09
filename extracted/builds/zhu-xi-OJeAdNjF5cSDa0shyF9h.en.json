@@ -1,0 +1,272 @@
+{
+  "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h",
+  "name": "1 TC Zhugenu All IN against Defensive Civs",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "schwarzfuß Sanji",
+  "source": "https://aoe4guides.com/builds/OJeAdNjF5cSDa0shyF9h",
+  "description": "Beastys 1tc all in .",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s1-n1",
+          "text": "all {{images/unit_worker/villager-china.webp}} to {{resources/wood.webp}} get 6, then take all {{general/build.webp}} {{images/building_economy/mill.webp}} and shift to sheeps. Supervise with {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s2-n1",
+          "text": "rally 7 to {{resources/sheep.webp}} then 1 to {{resources/gold.webp}} then 1 to {{resources/sheep.webp}} and 2 more to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s3-n1",
+          "text": "8 {{resources/sheep.webp}} 3 {{resources/gold.webp}} then rally to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s4-n1",
+          "text": "1 {{general/build.webp}} {{images/landmark_zhuxi/meditation-gardens-1.webp}} near berries. take 3 from {{resources/sheep.webp}} to {{resources/wood.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} supervise {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s5-n1",
+          "text": "make 1 {{images/unit_chinese/imperial-official.webp}} extra then villagers again."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s6-n1",
+          "text": "get {{images/technology_economy/wheelbarrow.webp}} and supervise it then {{images/technology_economy/double-broadaxe.webp}} , Supervise {{resources/wood.webp}} + {{resources/food.webp}} collect taxes sometimes"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s7",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s7-n1",
+          "text": "new {{images/unit_worker/villager-china.webp}} to {{resources/food.webp}} and {{resources/wood.webp}} . 1 vill builds {{images/building_military/archery-range.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/archery-range.webp}} {{images/unit_chinese/zhuge-nu-2.webp}} Asap"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s8",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s8-n1",
+          "text": "8 {{resources/food.webp}} 11 {{resources/wood.webp}} 3 {{resources/gold.webp}} rally more to wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s9",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}} get {{images/technology_military/platecutter-point.webp}} {{images/technology_military/fitted-leatherwork.webp}} {{images/technology_military/siege-engineering.webp}} new {{images/unit_worker/villager-china.webp}} to {{resources/gold.webp}} until 6"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s10",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 13,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s10-n1",
+          "text": "new vills to {{resources/wood.webp}} Constantly produce {{images/unit_chinese/zhuge-nu-2.webp}} {{images/unit_chinese/zhuge-nu-2.webp}} {{images/unit_chinese/zhuge-nu-2.webp}} + {{images/unit_siege/battering-ram.webp}} or {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s11",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 14,
+        "gold": 6,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s11-n1",
+          "text": "2 from {{resources/wood.webp}} {{general/build.webp}} 2 more {{images/building_military/archery-range.webp}} {{images/building_military/archery-range.webp}} back to {{resources/wood.webp}} , rally up to 20 on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s12",
+      "age": 1,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 20,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 680,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s12-n1",
+          "text": "rally new {{images/unit_worker/villager-china.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s13",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-OJeAdNjF5cSDa0shyF9h-s13-n1",
+          "text": "Finish Him / Her / He she it"
+        }
+      ]
+    }
+  ]
+}

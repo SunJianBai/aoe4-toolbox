@@ -1,0 +1,373 @@
+{
+  "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum",
+  "name": "Abbasi 4TC Eco",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Mad Max",
+  "source": "https://aoe4guides.com/builds/NhLDjLSjQpSPNEYtMGum",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s1-n1",
+          "text": "6 işçi {{images/unit_worker/villager-abbasid.webp}} değirmen inşa eder {{images/building_economy/mill.webp}} böğürtlen toplar {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s2-n1",
+          "text": "İlk çıkan işçi {{images/unit_worker/villager-abbasid.webp}} ev inşa eder {{images/building_economy/house.webp}} ve maden kampı {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s3-n1",
+          "text": "Sonraki 2 işçi {{images/unit_worker/villager-abbasid.webp}} altına gider"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s4",
+      "age": 1,
+      "villagerCount": 1,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s4-n1",
+          "text": "Yeni işçi {{images/unit_worker/villager-abbasid.webp}} beytül hikmet {{images/landmark_abbasid/house-of-wisdom.webp}} inşa eder"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s5-n1",
+          "text": "2 İşçi {{images/unit_worker/villager-abbasid.webp}} böğürtlene {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s6-n1",
+          "text": "Yeni işçiler {{images/unit_worker/villager-abbasid.webp}} oduna {{resources/wood.webp}} ve eko ile çağ atla {{images/landmark_abbasid/economic-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 3,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s7-n1",
+          "text": "50 odun olunca {{resources/wood.webp}} yiyecekten 4 işçi {{images/unit_worker/villager-abbasid.webp}} taş toplar"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s8-n1",
+          "text": "150 altın olunca {{resources/gold.webp}} altındaki 3 işçi {{images/unit_worker/villager-abbasid.webp}} oduna"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s9-n1",
+          "text": "çağ atlayınca {{images/technology_abbasid/fertile-crescent-2.webp}} ve {{images/technology_abbasid/fresh-foodstuffs.webp}} alıyoruz"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 5
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s10-n1",
+          "text": "5 odun {{resources/wood.webp}} işçisi {{images/unit_worker/villager-abbasid.webp}} 2.TC yi {{images/building_economy/town-center.webp}} inşa eder"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 5
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s11-n1",
+          "text": "Yeni işçiler {{images/unit_worker/villager-abbasid.webp}} 8 olana kadar taş'a {{resources/stone.webp}} gider inşadaki aynı işçiler 3.TC yi {{images/building_economy/town-center.webp}} inşa eder"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 5
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s12-n1",
+          "text": "2 TC {{images/building_economy/town-center.webp}} den yeni çıkan işçiler {{images/unit_worker/villager-abbasid.webp}} koyuna"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s13-n1",
+          "text": "225 taş {{resources/stone.webp}} toplanınca 8 işçi {{images/unit_worker/villager-abbasid.webp}} altına {{resources/gold.webp}} gider"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s14",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 2,
+        "gold": 8,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s14-n1",
+          "text": "Toplam 10 işçi {{images/unit_worker/villager-abbasid.webp}} 4.TC {{images/building_economy/town-center.webp}} yi inşa eder - 1TC {{images/building_economy/town-center.webp}} den yeni işçiler {{images/unit_worker/villager-abbasid.webp}} altına {{resources/gold.webp}} çıkar diğer 3 tc {{images/building_economy/town-center.webp}} dekiler koyuna {{resources/sheep.webp}} çıkar"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s15",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 2,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s15-n1",
+          "text": "4 TC inşaası bitti"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s16",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 27,
+        "wood": 2,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s16-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} al"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s17",
+      "age": 2,
+      "villagerCount": 52,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 25,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 565,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s17-n1",
+          "text": "Kale çağı geldi {{images/landmark_abbasid/culture-wing.webp}} ile geçiyoruz, 3TC den çıkanlar oduna 1TC den çıkanlar altına gidiyor"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s18",
+      "age": 3,
+      "villagerCount": 66,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 30,
+        "gold": 18,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 665,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s18-n1",
+          "text": "Kale çağına geçildi, 6-7 ahır {{images/building_military/stable.webp}} inşa edip deve {{images/unit_abbasid/camel-rider-3.webp}} üretebilirsin veya {{images/technology_abbasid/preservation-of-knowledge.webp}} alarak hızlı 4 e geçebilirsin"
+        }
+      ]
+    }
+  ]
+}

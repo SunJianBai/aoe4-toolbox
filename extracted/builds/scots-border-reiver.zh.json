@@ -1,0 +1,293 @@
+{
+  "id": "preset-scots-border-reiver",
+  "name": "苏格兰 边境掠夺者骚扰",
+  "civilization": "scots",
+  "author": "murtuk",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/ZDOq0hgMof9iDHZItWg5",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "79db518d-2829-474f-8512-22b30992c2eb",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "19248035-22f1-4830-bf60-758d058fc6e1",
+          "text": "5 个采 {{resources/food.webp}} 的 + 1 头 {{images/unit_scots/highland-cattle.webp}} 去 {{resources/berries.webp}}\n1 个村民去 {{general/build.webp}} {{images/building_scots/tower-house.webp}}，并在 {{resources/gold.webp}} 上造 {{images/building_economy/mining-camp.webp}}\n{{general/rally.webp}} 再拉 2 人去 {{resources/gold.webp}} 帮建造"
+        }
+      ]
+    },
+    {
+      "id": "2f61bbf0-6e09-4212-85a4-128ec9ccf812",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "ec63811e-0a66-4f6b-bb0c-f00191d43150",
+          "text": "3 个采 {{resources/food.webp}} 的转去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "c46640ba-2849-4189-b537-672d977e131b",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "8e0b8112-2457-4806-b5a7-fc5c98b80975",
+          "text": "现在 {{general/rally.webp}} 设到 {{resources/food.webp}}，直到升时代\n从 {{images/building_scots/tower-house.webp}} 再出 5 头 {{images/unit_scots/highland-cattle.webp}}，每头都去 {{resources/berries.webp}} 附近，但别断了村民的连续生产"
+        }
+      ]
+    },
+    {
+      "id": "64bde59d-3ca4-4c3f-ae68-d8a1851eec72",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "4d0e6c04-75a1-454c-9c9d-39357f66d62c",
+          "text": "采够 75 {{resources/wood.webp}} 后，那 3 人转回 {{resources/food.webp}}（木头留着在 {{resources/deer.webp}} 边造 {{images/building_economy/mill.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "193d94bc-580c-4f16-a17a-c3ce0951451c",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "2ae4b659-63a2-4f37-8ede-5d46c0fa34e4",
+          "text": "在 {{resources/deer.webp}} 边造 {{images/building_economy/mill.webp}}，把 8 个采 {{resources/sheep.webp}} 的调过去，研究 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "6e160759-07c8-4011-bae1-ce28306f6f6d",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 6,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "746a1d58-3246-4817-a1ae-6cbe47425a45",
+          "text": "用 2 个采 {{resources/food.webp}} 的村民起 {{ages/age_2.webp}} 的 {{images/landmark_scots/abbey-of-the-isles.webp}}，之后回到 {{resources/wood.webp}}\n1 个采 {{resources/sheep.webp}} 的转去 {{resources/wood.webp}}，其余采 {{resources/sheep.webp}} 的全去 {{resources/gold.webp}}，{{general/rally.webp}} 也设到 {{resources/gold.webp}}，直到凑够 8 人"
+        }
+      ]
+    },
+    {
+      "id": "0ab93a38-1f36-429f-a563-258195a2f2e1",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 1,
+        "gold": 8,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "8c874149-f788-41d3-9432-7a46e1a20e57",
+          "text": "现在 {{general/rally.webp}} 设到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "da98f918-7536-4e84-b635-1b2685f50601",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 1,
+        "gold": 8,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "1be2bf5e-6d91-43e2-a8fa-08ed2fea9500",
+          "text": "{{general/rally.webp}} 设到 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "92756026-4cd0-466c-a7ee-44f1a8de74e0",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "bcd6e89a-72e0-4653-b598-835dee901d01",
+          "text": "{{ages/age_2.webp}} 在 6:20 完成"
+        }
+      ]
+    },
+    {
+      "id": "fc17d2e3-8e37-4a23-8a19-31fc697e6848",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 381,
+      "notes": [
+        {
+          "id": "c85603bc-5474-44b0-bf7b-55bcf321760c",
+          "text": "用全部 8 个采 {{resources/gold.webp}} 的村民起 {{ages/age_3.webp}} 的 {{images/landmark_scots/tower-of-skye.webp}}，之后回到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "39accf28-bad2-4b41-8086-39fd47d6e224",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 435,
+      "notes": [
+        {
+          "id": "c1a96692-89e6-488c-8e69-392b3e4d4b96",
+          "text": "{{general/build.webp}} {{images/building_scots/mustering-hall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "8babba7a-adf6-4465-b7f8-e71d9c29422b",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 455,
+      "notes": [
+        {
+          "id": "57395d64-6ba8-4830-8a2f-1557ae8d0ee4",
+          "text": "{{ages/age_3.webp}} 在 7:35 完成\n现在 {{general/rally.webp}} 设到 {{resources/wood.webp}}，其余 7 个采 {{resources/food.webp}} 的派去"
+        }
+      ]
+    },
+    {
+      "id": "74628815-03cc-4228-b02a-8ddbcf248434",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 13,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "ad3ae482-dbd2-4a4f-ae20-74e87369ba7e",
+          "text": "集结 12 个 [::borderreiver]，去杀村民！\n10 个采 {{resources/food.webp}} 的转去 {{resources/wood.webp}}，研究 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "7ed592ad-7e13-4f65-a7fd-64642beff71b",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 13,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 525,
+      "notes": [
+        {
+          "id": "34ca99cc-3950-4d01-92f2-d1e8fdc5cb1a",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}，不停出 {{images/unit_cavalry/knight-2.webp}}\n把 [::saintsrelic] 放进 {{images/building_military/stable.webp}} 可以加快生产\n2 分钟后，在敌方附近造 {{images/building_technology/blacksmith.webp}}，把圣物放那儿用来回血\n这样就可以结束比赛了"
+        }
+      ]
+    }
+  ]
+}

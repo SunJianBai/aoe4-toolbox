@@ -1,0 +1,330 @@
+{
+  "id": "preset-rus-37ji2OYyqsavTBq1PObN",
+  "name": "Rus Pro Scout into Fast Castle (Beasty)",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Thoren",
+  "source": "https://aoe4guides.com/builds/37ji2OYyqsavTBq1PObN",
+  "description": "This is the newly updated Beastyqt's Rus order for Pro Scouting into Fast Castle for season 11.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} to get 50 {{resources/wood.webp}} from {{resources/tree.webp}} and 1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} and {{images/building_economy/house.webp}} on woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s2-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} to {{resources/sheep.webp}} and 1 new {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} on the other side of the woods"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s3-n1",
+          "text": "All {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}} and {{images/building_rus/hunting-cabin.webp}} produce 2 extra {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s4-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_rus/the-golden-gate.webp}} near {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s5-n1",
+          "text": "Add {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} to 8 and {{general/rally.webp}} back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}} on Woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s7-n1",
+          "text": "Sell {{resources/food.webp}} or {{resources/wood.webp}} at {{images/landmark_rus/the-golden-gate.webp}} to research {{images/technology_economy/professional-scouts.webp}} and produce {{images/unit_cavalry/scout.webp}} from other {{images/building_rus/hunting-cabin.webp}} untill 6/7 total."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s8-n1",
+          "text": "If opponent is making {{images/unit_infantry/spearman-1.webp}} to prevent you from Pro Scouting, {{general/build.webp}} {{images/building_military/archery-range.webp}} and make couple {{images/unit_infantry/archer-2.webp}} to escort scouts."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s9-n1",
+          "text": "If opponent is making {{images/unit_cavalry/knight-2.webp}} or {{images/unit_cavalry/horseman-1.webp}} , {{general/build.webp}} {{images/building_military/barracks.webp}} and make couple {{images/unit_infantry/spearman-1.webp}} to escort scouts."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s10-n1",
+          "text": "Bring back {{resources/deer.webp}} with your {{images/unit_cavalry/scout.webp}} and research {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_rus/wooden-fortress.webp}} near {{images/building_economy/lumber-camp.webp}} and switch {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} to {{resources/deer.webp}} when deer arrive under {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s12",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s12-n1",
+          "text": "{{images/landmark_rus/the-golden-gate.webp}} sell {{resources/wood.webp}} for {{resources/gold.webp}} , then 8 {{resources/food.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_rus/high-trade-house.webp}} near safe woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s13",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s13-n1",
+          "text": "Leave 8 {{images/unit_worker/villager.webp}} on {{resources/food.webp}} and {{general/rally.webp}} to {{resources/wood.webp}} and get {{images/technology_economy/double-broadaxe.webp}} and {{images/technology_economy/wheelbarrow.webp}} as you're ageing up."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s14",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 550,
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s14-n1",
+          "text": "{{general/build.webp}} {{images/building_religious/monastery.webp}} and 2 more {{images/building_military/archery-range.webp}} start producing {{images/unit_rus/horse-archer-3.webp}} and some {{images/unit_rus/warrior-monk.webp}} to get {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s15-n1",
+          "text": "If opponent is going all-in, {{general/build.webp}} {{images/building_military/barracks.webp}} and {{images/building_technology/blacksmith.webp}} and produce {{images/unit_infantry/man-at-arms-1.webp}} and get {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-37ji2OYyqsavTBq1PObN-s16",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-37ji2OYyqsavTBq1PObN-s16-n1",
+          "text": "Army Comp Recommendations:\nIf opponent has a lot of archers and ranged units, get {{images/unit_cavalry/horseman-1.webp}}\nIf opponent has a diverse army, get {{images/unit_cavalry/knight-2.webp}}\nIf your opponent has a lot of spearman, get {{images/unit_infantry/man-at-arms-1.webp}}\nIf your opponent has a lot of cavalry, get {{images/unit_infantry/spearman-1.webp}} and/or {{images/unit_infantry/crossbowman-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

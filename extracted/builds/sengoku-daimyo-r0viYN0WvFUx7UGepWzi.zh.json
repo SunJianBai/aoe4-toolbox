@@ -1,0 +1,184 @@
+{
+  "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi",
+  "name": "战国 2TC 精通",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "CloudX3rO",
+  "source": "https://aoe4guides.com/builds/r0viYN0WvFUx7UGepWzi",
+  "description": "我找到的最干净的战国团队战 2TC 打法",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s1-n1",
+          "text": "4 个采黄金的 {{images/unit_worker/villager-japanese.webp}} + {{images/building_sengoku/matsuri.webp}}，2 个去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s2-n1",
+          "text": "集结点 {{resources/sheep.webp}} + 在城镇中心附近 {{images/building_japanese/farmhouse-1.webp}}，给农田留出空间"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s3-n1",
+          "text": "{{images/unit_sengoku/yatai.webp}} {{images/unit_sengoku/yatai.webp}} {{images/unit_sengoku/yatai.webp}} x 3（用 {{images/building_sengoku/matsuri.webp}} 换木材）（尽量保住这几个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s4-n1",
+          "text": "把采木的 {{images/unit_worker/villager-japanese.webp}} 调去黄金，但要确保至少留 50 木材建第 2 个 {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s5-n1",
+          "text": "黄金到 200 后，{{images/unit_worker/villager-japanese.webp}} 去木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s6-n1",
+          "text": "用 2 个升时代（对侵略型文明用 3 个）\n把所有食物村民调去石料，反正木材不够建 {{images/building_japanese/forge-1.webp}}，就先调去石料，等采木的 {{images/unit_worker/villager-japanese.webp}} 交回后再建锻造坊"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 6,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s7-n1",
+          "text": "300 石料会比 400 木材来得快，到 300 就把石料村民调去木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s8-n1",
+          "text": "建 {{images/building_economy/town-center.webp}} 在 {{resources/deer.webp}} 或 {{resources/gold.webp}} 处，如果 {{images/building_sengoku/matsuri.webp}} 是前置的，也可以放在它旁边保护祭典"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s9",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 2,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s9-n1",
+          "text": "接下来就由你决定怎么打了……"
+        }
+      ]
+    }
+  ]
+}

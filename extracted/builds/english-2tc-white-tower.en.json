@@ -1,0 +1,413 @@
+{
+  "id": "preset-english-2tc-white-tower",
+  "name": "English 2 TC into White Tower",
+  "civilization": "english",
+  "author": "MicroMindGG",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/j4qoTJleWDnW0P0zpFwC",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "9f0228eb-9e5f-48e7-aed3-79f6cefe00cc",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "2d712b91-01ea-42f7-967a-346a96326f9d",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}\n6 {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}} , scout brings {{resources/sheep.webp}} home\nMake villagers nonstop from the {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "101bbd8c-1430-4010-9e84-7d6dee90d974",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 35,
+      "notes": [
+        {
+          "id": "26bb2f1d-bcc9-450e-ba9c-3c3ccb5ead4e",
+          "text": "1 sheep villager builds a {{images/building_economy/house.webp}} , then back to {{resources/sheep.webp}}\nNew villager to {{resources/gold.webp}} with a {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "fca3cdb7-1c6d-4f4b-b295-db22697d9ba4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "85d49eb8-d359-4864-b424-158ee65e5e17",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}\n2nd villager to {{resources/gold.webp}} (2 on gold)\nEvery new villager to {{resources/sheep.webp}} now"
+        }
+      ]
+    },
+    {
+      "id": "b9b54c06-3850-40d3-bca1-a1805c103c65",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "4f48e99d-a3e2-4c71-b17e-f8a14f139fcd",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}\nKeep 2 on {{resources/gold.webp}} until you have 200 gold"
+        }
+      ]
+    },
+    {
+      "id": "10a11463-2889-48b7-82e9-927398f3bfc9",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "caa09694-039c-42cc-8cbc-22d0ff98e91b",
+          "text": "The 2 {{resources/gold.webp}} villagers place {{images/landmark_english/abbey-of-kings.webp}} and {{general/build.webp}} it alone"
+        }
+      ]
+    },
+    {
+      "id": "fdbe3263-a12d-47b1-ac56-237aff2f5155",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "a0e0b53e-47ec-45db-af73-bcc6a6c70ce9",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}\n6 villagers leave {{resources/sheep.webp}} , plus the new ones: 4 to {{resources/stone.webp}} with a {{images/building_economy/mining-camp.webp}} , 4 to {{resources/wood.webp}} with a {{images/building_economy/lumber-camp.webp}}\n1 builds a {{images/building_economy/house.webp}} (~2:20)"
+        }
+      ]
+    },
+    {
+      "id": "2f63a3cb-f64c-47da-a776-d93d1e41d99d",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "98f7bf42-12af-47e3-92f9-c49011b0a600",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}\nAll new villagers to {{resources/wood.webp}}\nKeep 4 on {{resources/sheep.webp}} and 4 on {{resources/stone.webp}} until Feudal"
+        }
+      ]
+    },
+    {
+      "id": "62c5b323-e3da-4429-b714-8bb191cf4ceb",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "ebcec5cd-4083-4a82-8ee0-66d9a9b26d3d",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}\n{{images/building_economy/house.webp}} at 18/20 pop or you get housed"
+        }
+      ]
+    },
+    {
+      "id": "de6a1f48-245c-4600-b69c-2376021278aa",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "3434adbe-aaaa-4c1b-b40a-c895729248c5",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}\nBank 300+ {{resources/stone.webp}} for the 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "4fbf1d32-7602-45bd-ab91-29322e8be46d",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "816b1176-982c-4a1a-a4fa-61aaacad1d50",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}\nFeudal: {{images/landmark_english/abbey-of-kings.webp}} done, the {{images/unit_english/king-2.webp}} appears - send him to harass\n4 {{resources/stone.webp}} villagers + 2 Abbey builders to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "79b12afe-890a-4f43-885b-73ea656c38cb",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "b671c996-fcc4-4801-9968-ebfb6b5ff4ea",
+          "text": "8 {{resources/wood.webp}} villagers walk to the {{resources/deer.webp}} pack by the cliff\nPlace the 2nd {{images/building_economy/town-center.webp}} on the {{resources/deer.webp}} (~5:03)"
+        }
+      ]
+    },
+    {
+      "id": "29c3ca38-286a-4866-8676-bbd5de82b720",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "dfab8f60-fde4-41f3-bef5-5114ca3d6b8d",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}\n2nd {{images/building_economy/town-center.webp}} done: its builders hunt the {{resources/deer.webp}} under it\nBoth TCs make villagers nonstop"
+        }
+      ]
+    },
+    {
+      "id": "8329624d-b96e-48a8-bd1d-e261d7dee760",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 5,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "a3aac663-19ff-4489-98f3-bccd4ff3958f",
+          "text": "Villagers back to {{resources/gold.webp}} and {{resources/stone.webp}}\nFrom here on: averages, keep this split roughly"
+        }
+      ]
+    },
+    {
+      "id": "3456f26b-e528-48f8-9d35-002582ab9219",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 8,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 435,
+      "notes": [
+        {
+          "id": "e4614040-e0d6-47f9-862e-e3a4c2190b67",
+          "text": "{{general/build.webp}} a {{images/building_military/barracks.webp}} , {{images/unit_infantry/spearman-1.webp}} against raids"
+        }
+      ]
+    },
+    {
+      "id": "564368a2-d4b3-4889-b4a7-c78737d99626",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "dee7da63-bacf-41f9-8ffe-a320550a1024",
+          "text": "Gold up to ~11 for the Castle age-up"
+        }
+      ]
+    },
+    {
+      "id": "d82900ad-6e81-48c5-b2fd-0395c7ee7f6c",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 5,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "c5939aca-3db5-4b37-97e9-a3600659266d",
+          "text": "Defend raids at home with {{images/unit_infantry/spearman-1.webp}} + the {{images/unit_english/king-2.webp}}\nKeep up with {{images/building_economy/house.webp}} s (39/40)"
+        }
+      ]
+    },
+    {
+      "id": "0a79490e-bcc3-4167-b5ed-f7f854da5b35",
+      "age": 2,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 12,
+        "stone": 0,
+        "builder": 19
+      },
+      "timeSeconds": 575,
+      "notes": [
+        {
+          "id": "58a97c43-69be-4289-9b14-53bb5bd9ec4d",
+          "text": "Place {{images/landmark_english/the-white-tower.webp}} with ~19 villagers for a fast Castle"
+        }
+      ]
+    },
+    {
+      "id": "22df84b1-8ce2-4df5-a70f-84568f9560d7",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 20,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 620,
+      "notes": [
+        {
+          "id": "d6c4092b-62d5-481d-93d2-4e76eca36548",
+          "text": "Castle: White Tower builders to {{resources/wood.webp}}\n{{images/technology_economy/textiles.webp}} , {{images/technology_economy/double-broadaxe.webp}} , {{images/technology_economy/wheelbarrow.webp}} around 9-12 min"
+        }
+      ]
+    },
+    {
+      "id": "f0a19c07-861b-4dfa-bac0-b583cd7dec6c",
+      "age": 3,
+      "villagerCount": 46,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 21,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "3c7cb35d-8512-4184-9f49-2f4e8dd4522a",
+          "text": "{{images/building_economy/farm.webp}} s around the TCs\nArmy: men-at-arms in front, crossbows + {{images/unit_english/longbowman-2.webp}} behind"
+        }
+      ]
+    },
+    {
+      "id": "02dbac5d-9c2f-41b7-ac12-8ea579e0afac",
+      "age": 3,
+      "villagerCount": 49,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 20,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "fc4cc4f5-ffff-48dd-9d25-f3b20b32565c",
+          "text": "Keep both TCs making villagers, add blacksmith upgrades"
+        }
+      ]
+    }
+  ]
+}

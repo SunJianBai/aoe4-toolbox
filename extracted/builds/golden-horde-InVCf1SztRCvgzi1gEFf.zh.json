@@ -1,0 +1,251 @@
+{
+  "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf",
+  "name": "（2026）快速怯薛 + torguud 转压制/直城",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/InVCf1SztRCvgzi1gEFf",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s1-n1",
+          "text": "4 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/sheep.webp}}，1 {{images/unit_worker/villager-mongols.webp}} 去 {{general/build.webp}} {{images/building_mongols/ovoo.webp}} -> {{images/landmark_golden_horde/golden_tent.webp}} -> {{images/building_mongols/ger.webp}}，放在 {{resources/gold.webp}} 上，让这个村民就地采金"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 37,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s2-n1",
+          "text": "补到 7 {{images/unit_worker/villager-mongols.webp}} 采 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 76,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s3-n1",
+          "text": "然后 2 个采 {{resources/gold.webp}}（含建 {{images/building_mongols/ger.webp}} 的村民）"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 112,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s4-n1",
+          "text": "{{general/rally.webp}} 收回 {{resources/sheep.webp}}，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 171,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s5-n1",
+          "text": "可汗升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s6-n1",
+          "text": "分 {{images/unit_worker/villager-mongols.webp}}，{{general/rally.webp}} 设 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s7",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s7-n1",
+          "text": "提前把 {{resources/wood.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 调去第二处石料，给 {{images/building_mongols/ovoo.webp}} 用"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 277,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s8-n1",
+          "text": "立刻 {{general/build.webp}} {{images/building_mongols/ovoo.webp}} 和 {{images/building_military/stable.webp}}，排队 {{images/unit_golden_horde/khan.webp}} 和 {{images/unit_golden_horde/torguud.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 316,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s9-n1",
+          "text": "排队 {{images/unit_mongols/keshik-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s10-n1",
+          "text": "2 个怯薛、2 个 torguud 和可汗到齐后开始骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s11-n1",
+          "text": "去吃 {{resources/deer.webp}}，拉 5 个 {{images/unit_worker/villager-mongols.webp}} 过去，并 {{general/build.webp}} {{images/building_golden_horde/fortified_outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s12-n1",
+          "text": "按自己的节奏打。对手在封建出兵、你能打，就打封建。对手上城堡，就出兵、断资源，然后跟着上城堡。\n升三本始终选 {{images/technology_golden_horde/golden_tent_lumber_shields_age3.webp}}，每分钟 200 木材 +2 护甲。四本两个地标都不错"
+        }
+      ]
+    }
+  ]
+}

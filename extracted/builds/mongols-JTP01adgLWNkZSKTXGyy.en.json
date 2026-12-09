@@ -1,0 +1,229 @@
+{
+  "id": "preset-mongols-JTP01adgLWNkZSKTXGyy",
+  "name": "4:25 Feudal Rush",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/JTP01adgLWNkZSKTXGyy",
+  "description": "Feudal Rush for aggro play vs civs you cant tower rush lilke Rus, ayy, eng, etc\nWin by outscaling with traders. Dont dive, just resource deny and protect traders. Add in towers on the trade line for protection and speed bonus. Then try to hit castle between 12-14 mins (if it makes sense in the moment",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s1-n1",
+          "text": "Pop \"\"Maneuver Arrow\",\n5 {{images/unit_worker/villager-mongols.webp}} on {{resources/food.webp}} and place {{images/building_mongols/ger.webp}} on {{resources/gold.webp}} .\n1 {{images/unit_worker/villager-mongols.webp}} to {{general/build.webp}} {{images/building_mongols/ovoo.webp}} on {{resources/stone.webp}} then {{resources/food.webp}}\n{{images/building_economy/town-center.webp}} unpacked at {{resources/wood.webp}} ( {{general/rally.webp}} starting {{resources/sheep.webp}} to {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} 2 {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s4-n1",
+          "text": "{{general/build.webp}} {{images/landmark_mongols/the-silver-tree.webp}} with 3 {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s5-n1",
+          "text": "Remacro {{general/rally.webp}} {{resources/wood.webp}} until 5. Then {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s6-n1",
+          "text": "{{images/building_military/stable.webp}} when 150 {{resources/wood.webp}} after remacro again by removing all wood vills and macroing food. {{images/building_military/stable.webp}} unpacks at {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} when 11 on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s8-n1",
+          "text": "3 age up {{images/unit_worker/villager-mongols.webp}} to {{resources/gold.webp}} and start {{images/unit_mongols/keshik-2.webp}} (dont double produce, save stone for archers)"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s9-n1",
+          "text": "Send {{images/landmark_mongols/the-silver-tree.webp}} to corner opposite trade post."
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s10-n1",
+          "text": "{{images/building_military/archery-range.webp}} then double produce {{images/unit_infantry/archer-2.webp}} nonstop"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s11-n1",
+          "text": "Time to start trading. {{general/build.webp}} {{images/unit_worker/trader.webp}}"
+        }
+      ]
+    }
+  ]
+}

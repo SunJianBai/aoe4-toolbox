@@ -1,0 +1,272 @@
+{
+  "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP",
+  "name": "2 TC",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Perry",
+  "source": "https://aoe4guides.com/builds/nlxHE4i1PhNNXqD2XTAP",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}}\n{{general/rally.webp}} -> {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}} (2)"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s2-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} (3) don't send these to {{resources/tree.webp}} unless {{resources/wood.webp}} is far from {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s3-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s4-n1",
+          "text": "After gathering 200 {{resources/gold.webp}} send your 2 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s5-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} Send 5 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} to {{resources/stone.webp}} and the other 2 to a different {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s6-n1",
+          "text": "{{images/civilization_flag/hos.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s7-n1",
+          "text": "At 300 {{resources/stone.webp}} move the {{resources/stone.webp}} {{images/unit_worker/villager.webp}} to second {{images/building_economy/town-center.webp}} position. Prio {{resources/deer.webp}} unless attacked, in which case {{general/build.webp}} next to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s8",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s8-n1",
+          "text": "At 400 {{resources/wood.webp}} move 5 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} and {{general/build.webp}} second {{images/building_economy/town-center.webp}} ( {{general/rally.webp}} -> {{resources/deer.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s9-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s10",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_military/barracks.webp}} (If {{flags/english.webp}} {{general/build.webp}} {{images/building_military/stable.webp}} , elif {{flags/mongols.webp}} {{flags/ayyubids.webp}} {{general/build.webp}} {{images/building_military/archery-range.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s11",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} , {{images/building_defensive/palisade-wall.webp}} and {{images/building_defensive/outpost.webp}}\nAdd {{images/building_economy/mill.webp}} on the next source of {{resources/food.webp}} to research {{images/technology_economy/survival-techniques.webp}}\nProduce {{images/unit_templar/hospitaller_knight_age_2.webp}} (or {{images/unit_infantry/spearman-1.webp}} against horse raids)\nAdd {{images/building_military/archery-range.webp}} for {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s12",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s12-n1",
+          "text": "Both {{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-nlxHE4i1PhNNXqD2XTAP-s13-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}} and research {{images/technology_military/iron-undermesh.webp}} and/or {{images/technology_military/fitted-leatherwork.webp}}\nAfter securing your base, research {{images/technology_templar/safepassage.webp}} and {{images/technology_templar/sanctuary.webp}} . {{general/build.webp}} {{images/landmark_templar/fortress.webp}} and {{ages/age_3.webp}}"
+        }
+      ]
+    }
+  ]
+}

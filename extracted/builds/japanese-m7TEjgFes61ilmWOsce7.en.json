@@ -1,0 +1,284 @@
+{
+  "id": "preset-japanese-m7TEjgFes61ilmWOsce7",
+  "name": "Drush-Samurai->proscout->mountedsamurai-byVortix /copymodified(Rush-Samurais)",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Javert",
+  "source": "https://aoe4guides.com/builds/m7TEjgFes61ilmWOsce7",
+  "description": "Rush Samurais Dark Age by VortiX93",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s1-n1",
+          "text": "3 {{images/unit_worker/villager-japanese.webp}} -> {{resources/sheep.webp}}\n1 {{images/unit_worker/villager-japanese.webp}} -> {{resources/tree.webp}}\n1 {{images/unit_worker/villager-japanese.webp}} -> {{images/building_japanese/farmhouse-1.webp}} on {{resources/berries.webp}} .\n1 {{images/unit_worker/villager-japanese.webp}} -> {{images/building_military/barracks.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}} till 7"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s2-n1",
+          "text": "1 {{images/building_japanese/farmhouse-1.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s3-n1",
+          "text": "1 {{images/building_military/barracks.webp}} -> {{resources/sheep.webp}}\n{{images/building_military/barracks.webp}} Queue {{images/unit_japanese/samurai-1.webp}}\n{{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s5",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s5-n1",
+          "text": "50 wood\n1 {{resources/wood.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} till 10"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s7-n1",
+          "text": "{{general/rally.webp}} oneto {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s8-n1",
+          "text": "{{general/rally.webp}} {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s9",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s9-n1",
+          "text": "5 {{resources/sheep.webp}} -> {{ages/age_2.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}}\n1 {{resources/sheep.webp}} -> {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s10",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s11",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s11-n1",
+          "text": "1 {{resources/berries.webp}} -> {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s12",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s13-n1",
+          "text": "5 {{ages/age_2.webp}} -> {{resources/wood.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s14",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s14-n1",
+          "text": "{{images/technology_economy/professional-scouts.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-m7TEjgFes61ilmWOsce7-s15-n1",
+          "text": "1 {{resources/wood.webp}} -> {{images/building_military/stable.webp}} ."
+        }
+      ]
+    }
+  ]
+}

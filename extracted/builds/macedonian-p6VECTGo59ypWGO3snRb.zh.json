@@ -1,0 +1,273 @@
+{
+  "id": "preset-macedonian-p6VECTGo59ypWGO3snRb",
+  "name": "马其顿王朝 - 快速城堡",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "BAD CAT IRL",
+  "source": "https://aoe4guides.com/builds/p6VECTGo59ypWGO3snRb",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s1-n1",
+          "text": "开局 5 个 {{images/unit_worker/villager-japanese.webp}} 采 {{resources/tree.webp}} 攒 50 {{resources/wood.webp}}，最后一个 {{images/unit_worker/villager-japanese.webp}} 去 {{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s2-n1",
+          "text": "接下来 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}，把 2 个 {{images/building_economy/farm.webp}} 造在你的 {{resources/berries.webp}} 旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s3-n1",
+          "text": "接下来 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s4-n1",
+          "text": "接下来 5 个 {{images/unit_worker/villager.webp}} 去已经砍倒的 {{resources/tree.webp}}，{{general/build.webp}} 一座 {{images/building_economy/lumber-camp.webp}}，完成后造一个房屋"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s5-n1",
+          "text": "点击 {{ages/age_2.webp}}，用 4 个 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 来，{{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}} 盖在 {{resources/berries.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s6-n1",
+          "text": "接下来 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s7-n1",
+          "text": "接下来 6 个 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}，直到 14 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s8-n1",
+          "text": "用采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} 一座 {{images/building_macedonian/varangian_stronghold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s9-n1",
+          "text": "用采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} 一座 {{images/building_macedonian/varangian_arsenal.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s10-n1",
+          "text": "接下来 10 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}，直到 14 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s11",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 9,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s11-n1",
+          "text": "点击 {{ages/age_3.webp}}，用 8 个 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 来，并 {{general/build.webp}} {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s12",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s12-n1",
+          "text": "接下来 11 个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}，直到 16 个；生产 3 个 {{images/unit_religious/monk-3.webp}} 和 10 个 {{images/unit_macedonian/riddari-3.webp}}，并把 {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}} 用在 2 个 {{images/building_economy/farm.webp}}、1 个 {{images/building_economy/mining-camp.webp}} 和 {{images/building_macedonian/varangian_stronghold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s13",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s13-n1",
+          "text": "把 {{images/unit_macedonian/bogmadr-2.webp}} 加入阵容并开始升级"
+        }
+      ]
+    }
+  ]
+}

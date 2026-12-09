@@ -1,0 +1,353 @@
+{
+  "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X",
+  "name": "Corvinus' Tower of victory+2TC+Fort BOOM - CookieRexYum",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "CookieRexYum",
+  "source": "https://aoe4guides.com/builds/wh7c1nYszaIezngFNa1X",
+  "description": "Transcripted from Corvinus1's video for me to understand",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s1-n1",
+          "text": "All to {{resources/berries.webp}} , {{general/rally.webp}} {{resources/gold.webp}}\nMake 1 {{images/unit_tughluq/worker_elephant.webp}} try to get {{resources/sheep.webp}}\n{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s3-n1",
+          "text": "Start {{ages/age_2.webp}} {{images/landmark_delhi/tower-of-victory.webp}} with 2 from {{resources/gold.webp}} and back to {{resources/wood.webp}}\n6 from {{resources/berries.webp}} to {{resources/stone.webp}} bring {{images/unit_tughluq/worker_elephant.webp}} send rest from berry to sheep"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s4-n1",
+          "text": "2 {{resources/food.webp}} to {{resources/wood.webp}} bring {{images/unit_tughluq/worker_elephant.webp}} from {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 4,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s6",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s6-n1",
+          "text": "{{images/landmark_delhi/tower-of-victory.webp}} finishes at 4:25"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s7",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s7-n1",
+          "text": "Make 2nd {{images/building_economy/town-center.webp}} on {{resources/gold.webp}} or {{resources/deer.webp}} with 10 from {{resources/wood.webp}} back to {{resources/food.webp}}\n1 {{resources/wood.webp}} to {{resources/food.webp}}\n{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s8",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}} on {{resources/gold.webp}} or {{resources/deer.webp}} with 6 from {{resources/stone.webp}} back to {{resources/gold.webp}}\n{{images/unit_tughluq/worker_elephant.webp}} from {{resources/stone.webp}} to {{images/building_tughluq/tughluqabad_fort.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s9",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s9-n1",
+          "text": "2nd {{images/building_economy/town-center.webp}} finishes. {{general/rally.webp}} {{resources/food.webp}} + {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s10",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s10-n1",
+          "text": "{{images/building_tughluq/tughluqabad_fort.webp}} finishes. Select Multan"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s11",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s11-n1",
+          "text": "Both {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s12",
+      "age": 1,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s12-n1",
+          "text": "8 {{resources/food.webp}} to {{resources/wood.webp}}\n{{general/rally.webp}} {{resources/food.webp}} + {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s13",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 485,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s13-n1",
+          "text": "Start {{ages/age_3.webp}} {{images/landmark_delhi/compound-of-the-defender.webp}} with 9 from {{resources/gold.webp}} , back to {{resources/wood.webp}}\ncreate {{images/unit_tughluq/worker_elephant.webp}} send to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s14",
+      "age": 1,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 6,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 495,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s14-n1",
+          "text": "8 {{resources/wood.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s15",
+      "age": 1,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 8,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s15-n1",
+          "text": "split to 8-8-8-8"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s16",
+      "age": 1,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 19,
+        "gold": 8,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 545,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s16-n1",
+          "text": "{{images/landmark_delhi/compound-of-the-defender.webp}} finishes at 9:05\nUpgrade fort\nResearch Elephant Economics 1 + {{images/technology_economy/wheelbarrow.webp}}\nNow go production ( {{images/unit_infantry/spearman-1.webp}} + {{images/unit_infantry/archer-2.webp}} ) then {{images/unit_tughluq/elephant_raider_age2.webp}} and WIN!"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s17",
+      "age": 1,
+      "villagerCount": 48,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 23,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 625,
+      "notes": [
+        {
+          "id": "preset-tughluqid-wh7c1nYszaIezngFNa1X-s17-n1",
+          "text": "Research Elephant Economics 2"
+        }
+      ]
+    }
+  ]
+}

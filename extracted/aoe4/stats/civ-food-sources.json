@@ -1,0 +1,154 @@
+{
+  "default": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "boar",
+      "fish"
+    ],
+    "bonus": {}
+  },
+  "abbasid": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "fish"
+    ],
+    "bonus": {
+      "berries": 25
+    },
+    "note": "不能采集野猪；浆果采集 +25%"
+  },
+  "ayyubids": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "fish"
+    ],
+    "bonus": {
+      "berries": 25
+    },
+    "note": "不能采集野猪；浆果采集 +25%"
+  },
+  "delhi": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "fish"
+    ],
+    "bonus": {
+      "berries": 25
+    },
+    "note": "不能采集野猪；浆果采集 +25%"
+  },
+  "malians": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "fish",
+      "cattle"
+    ],
+    "bonus": {},
+    "note": "不能采集野猪；额外食物来源「牛」（48.6/分）"
+  },
+  "ottomans": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "fish"
+    ],
+    "bonus": {},
+    "note": "禁止野猪"
+  },
+  "english": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "boar",
+      "fish"
+    ],
+    "bonus": {},
+    "default": "sheep",
+    "note": "参考版英格兰默认食物来源为绵羊；农田受磨坊范围影响"
+  },
+  "french": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "boar",
+      "fish"
+    ],
+    "bonus": {},
+    "default": "sheep",
+    "note": "参考版法国默认食物来源为绵羊"
+  },
+  "hre": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "boar",
+      "fish"
+    ],
+    "bonus": {},
+    "default": "sheep",
+    "note": "参考版神罗默认食物来源为绵羊"
+  },
+  "golden-horde": {
+    "sources": [
+      "berries",
+      "sheep",
+      "stockyard",
+      "deer",
+      "boar",
+      "fish"
+    ],
+    "bonus": {},
+    "default": "stockyard",
+    "note": "不能建农田（参考版把农田排除）；牲畜围栏是食物交存点、每座最多 4 名村民，食物按采羊尸的绵羊速率 45/分 估算"
+  },
+  "house-of-lancaster": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "boar",
+      "fish"
+    ],
+    "bonus": {
+      "sheep": 20
+    },
+    "note": "绵羊采集 +20%（其他来源不套用）"
+  },
+  "tughluqid": {
+    "sources": [
+      "berries",
+      "sheep",
+      "farm",
+      "deer",
+      "fish"
+    ],
+    "bonus": {
+      "berries": 30
+    },
+    "note": "不能采集野猪；浆果采集 +30%"
+  }
+}

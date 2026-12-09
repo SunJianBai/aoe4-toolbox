@@ -1,0 +1,222 @@
+{
+  "id": "preset-ottomans-xvvUiGnj11be3owLmu9k",
+  "name": "Ottoman 1-3-1-1 2026",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Ainswurf",
+  "source": "https://aoe4guides.com/builds/xvvUiGnj11be3owLmu9k",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s1-n1",
+          "text": "All {{images/unit_worker/villager-ottomans.webp}} on {{resources/sheep.webp}} then go into the 1-3-1-1 Split and {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s2-n1",
+          "text": "At 50 {{resources/wood.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} with {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s3",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s3-n1",
+          "text": "At 200 {{resources/stone.webp}} Move {{resources/stone.webp}} {{images/unit_worker/villager-ottomans.webp}} to {{resources/gold.webp}} and {{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s4",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s4-n1",
+          "text": "{{images/building_ottomans/military-school-1.webp}} -> {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s5-n1",
+          "text": "4 or 5 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} then {{general/rally.webp}} {{resources/wood.webp}} until 10"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s6-n1",
+          "text": "5 {{images/unit_worker/villager-ottomans.webp}} -> {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} {{resources/berries.webp}} and {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s7",
+      "age": 2,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s7-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_ottomans/military-school-1.webp}} then {{images/building_ottomans/military-school-1.webp}} -> {{images/unit_ottomans/mehter-2.webp}} and {{images/unit_ottomans/sipahi-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s8",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s8-n1",
+          "text": "Move 1 {{images/unit_worker/villager-ottomans.webp}} -> {{resources/gold.webp}} {{general/build.webp}} {{images/building_military/stable.webp}} {{images/building_military/archery-range.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s9",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s9-n1",
+          "text": "Get {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/horticulture.webp}} -> {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/steeled-arrow.webp}} as you see fit ( {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} can support 5 villagers - level of {{images/technology_economy/horticulture.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s10",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s10-n1",
+          "text": "At 15-17 {{resources/food.webp}} {{images/unit_worker/villager-ottomans.webp}} . {{general/rally.webp}} {{resources/gold.webp}} for Age Up"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s11",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 10,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-xvvUiGnj11be3owLmu9k-s11-n1",
+          "text": "When close to {{images/landmark_ottomans/mehmed-imperial-armory-2.webp}} 4 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{resources/stone.webp}} for {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    }
+  ]
+}

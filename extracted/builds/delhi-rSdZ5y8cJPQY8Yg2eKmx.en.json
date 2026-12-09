@@ -1,0 +1,249 @@
+{
+  "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx",
+  "name": "Delhi Fast Imperial build into Elephants",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "FiddyWow",
+  "source": "https://aoe4guides.com/builds/rSdZ5y8cJPQY8Yg2eKmx",
+  "description": "Delhi Fast Imperial into Elephants inspired by Corvinus1 - video starts at 01:17\nhttps://www.twitch.tv/videos/2293374213?t=4624s",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s1-n1",
+          "text": "5 {{images/unit_worker/villager-delhi.webp}} to {{resources/tree.webp}} for one trip\n1 {{images/unit_worker/villager-delhi.webp}} to {{general/build.webp}} {{images/building_religious/mosque.webp}} + {{images/building_economy/house.webp}} near {{resources/berries.webp}} (stays on berrys)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s2-n1",
+          "text": "{{general/rally.webp}} 2 new {{images/unit_worker/villager-delhi.webp}} to {{resources/gold.webp}} and first {{images/unit_worker/villager-delhi.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}}\n5 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} to {{general/build.webp}} {{images/building_economy/mill.webp}} near {{resources/berries.webp}} (stays on berrys)\n{{general/rally.webp}} 3 new {{images/unit_worker/villager-delhi.webp}} to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s3-n1",
+          "text": "{{images/landmark_delhi/dome-of-the-faith.webp}} with 5 {{resources/berries.webp}} {{images/unit_worker/villager-delhi.webp}} then back to {{resources/berries.webp}}\n{{general/rally.webp}} 7 new {{images/unit_worker/villager-delhi.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s4",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s4-n1",
+          "text": "{{general/rally.webp}} 3 new {{images/unit_worker/villager.webp}} to {{resources/food.webp}} (12 total) and 4 new {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}\n{{general/rally.webp}} {{images/unit_delhi/scholar.webp}} from {{images/landmark_delhi/dome-of-the-faith.webp}} to {{images/building_religious/mosque.webp}} and research all upgrades\n{{general/build.webp}} {{images/building_military/stable.webp}} to harass/pressure the enemy then {{images/building_technology/blacksmith.webp}}\n{{general/build.webp}} second {{images/building_economy/mill.webp}} on {{resources/berries.webp}} and research {{images/technology_economy/professional-scouts.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s5",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 7,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s5-n1",
+          "text": "{{general/rally.webp}} 4 new {{images/unit_worker/villager.webp}} to {{resources/food.webp}}\n{{general/build.webp}} second {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s6",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 13,
+        "builder": 11
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s6-n1",
+          "text": "{{general/rally.webp}} all {{resources/wood.webp}} and {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to {{resources/stone.webp}} (for 750 stone)\n{{images/landmark_delhi/compound-of-the-defender.webp}} with 11 {{resources/food.webp}} {{images/unit_worker/villager.webp}} then to {{resources/gold.webp}}\n{{general/rally.webp}} new {{images/unit_worker/villager.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s7",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 11,
+        "stone": 13,
+        "builder": 0
+      },
+      "timeSeconds": 560,
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s7-n1",
+          "text": "Research {{images/technology_delhi/village-fortresses.webp}} and {{images/technology_defensive/boiling-oil.webp}} from {{images/landmark_delhi/compound-of-the-defender.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s8",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 11
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s8-n1",
+          "text": "{{general/rally.webp}} {{resources/stone.webp}} {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}\n{{general/build.webp}} {{images/building_defensive/keep.webp}} with {{resources/gold.webp}} {{images/unit_worker/villager.webp}} near {{resources/gold.webp}} then to {{resources/food.webp}}\n{{general/rally.webp}} new {{images/unit_worker/villager.webp}} to {{resources/food.webp}} (40 + in total)\n{{general/rally.webp}} 3/4 {{images/unit_cavalry/scout.webp}} and bring {{resources/deer.webp}} under your TC"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s9",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 17,
+        "gold": 0,
+        "stone": 0,
+        "builder": 18
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s9-n1",
+          "text": "7 {{images/unit_worker/villager.webp}} on {{resources/food.webp}}\n17 {{images/unit_worker/villager.webp}} on {{resources/wood.webp}}\n{{images/landmark_delhi/palace-of-the-sultan.webp}} with remaining {{images/unit_worker/villager.webp}} then send 13 {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} and rest on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s10",
+      "age": 4,
+      "villagerCount": 47,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 30,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s10-n1",
+          "text": "{{general/rally.webp}} 4 {{images/unit_delhi/scholar.webp}} into {{images/landmark_delhi/palace-of-the-sultan.webp}}\n{{general/rally.webp}} new {{images/unit_worker/villager.webp}} to {{resources/food.webp}} (30 total) then to {{resources/gold.webp}}\n{{general/build.webp}} 3x {{images/building_technology/university.webp}} + 1x {{images/building_military/archery-range.webp}} + 3x {{images/building_military/stable.webp}} + 3rd {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s11",
+      "age": 4,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 15,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 900,
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s11-n1",
+          "text": "Keep 15 {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} and sent remaining {{images/unit_worker/villager.webp}} to {{resources/food.webp}}\nStart producing ONLY {{images/unit_byzantines/war-elephant.webp}} form your stables. {{images/technology_delhi/armored-beasts.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s12",
+      "age": 4,
+      "villagerCount": 65,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 15,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-rSdZ5y8cJPQY8Yg2eKmx-s12-n1",
+          "text": "At this point you can start {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}} and add more keeps on the map or kill your enemy with mass elephants + keeps insider their base."
+        }
+      ]
+    }
+  ]
+}

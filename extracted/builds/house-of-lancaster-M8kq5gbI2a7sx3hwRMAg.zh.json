@@ -1,0 +1,293 @@
+{
+  "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg",
+  "name": "国王修道院快速城堡 → 白塔时机 by Swaggy Professor",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "Swaggy Professor",
+  "source": "https://aoe4guides.com/builds/M8kq5gbI2a7sx3hwRMAg",
+  "description": "灵活的国王修道院快速城堡接白塔，搭配随机应变的封建防守。早期采石造庄园吃影响，可选领主压制，并用庄园和圣物完成强势经济转型。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s1-n1",
+          "text": "把**所有村民**派去 {{resources/sheep.webp}}。\n用 {{images/unit_cavalry/scout.webp}} 绕基地找更多羊。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s2-n1",
+          "text": "前 **3 个新村民** {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}，再在城镇中心旁造 {{images/building_economy/house.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s3-n1",
+          "text": "接着 **3 个村民 → {{resources/sheep.webp}}**（最后 9 食物 / 3 黄金）。\n资源够时用**3 个黄金村民**升时代（图标缺失，请勿从其他来源复制粘贴图片）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s4-n1",
+          "text": "把 **2 个食物村民 → {{resources/stone.webp}}**，**4 个 → 零散树**。\n城镇中心 {{general/rally.webp}} 设 {{resources/gold.webp}} 直到那里有 4 个村民，然后回羊。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 4,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s5-n1",
+          "text": "采完 100 {{resources/stone.webp}} 后，两个采石村民全转 {{resources/wood.webp}}。\n攒到 175 {{resources/wood.webp}} 后，把 4 个砍零散树的村民转 {{resources/sheep.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s6-n1",
+          "text": "升完封建后：用 4 个黄金村民 {{general/build.webp}} {{images/building_lancaster/manor.webp}}，去影响 {{resources/gold.webp}} + {{resources/sheep.webp}}（近的话带上 {{resources/wood.webp}}）。\n侦察对手基地——若对面龟缩，派 {{images/unit_lancaster/lord_lancaster.webp}} 骚扰露在外面的村民。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s7-n1",
+          "text": "若遭遇早期压制，可以：\n- 改为把庄园造在 {{resources/wood.webp}} 旁做封建防守。\n- 在庄园周边转军事生产建筑。\n- 必要时用领主或塔守黄金。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s8-n1",
+          "text": "安全的话继续正常 {{general/build.webp}}：保持 **7 黄金 / 2 木材 / 其余食物**。\n约 6:20 用 **8 个食物村民** 起 {{images/landmark_english/the-white-tower.webp}}（被压制就多派些）。\n地标造在 {{resources/gold.webp}} 旁，或黄金与木线之间。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s9-n1",
+          "text": "地标建造期间，城镇中心 {{general/rally.webp}} 设 {{resources/wood.webp}}，之后一直如此。\n用 2–3 个黄金村民在附近 {{general/build.webp}} 2 个 {{images/building_military/stable.webp}}。\n再训 1 个 {{images/unit_lancaster/lord_lancaster.webp}}（出自 {{images/landmark_english/abbey-of-kings.webp}}）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s10",
+      "age": 1,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 12,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s10-n1",
+          "text": "升完时代后经济分配：10 食物 / 12 黄金 / 1 石料 / 其余木材。\n马厩开始不断出 {{images/unit_cavalry/knight-2.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s11",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 12,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s11-n1",
+          "text": "若被压制：用刷出的重装步兵 + 领主防守。\n否则用骑士 + 领主压制，拿下地图控制和圣物。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s12",
+      "age": 1,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 12,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s12-n1",
+          "text": "补 {{images/building_technology/blacksmith.webp}} + {{images/building_religious/monastery.webp}} 拿圣物和科技升级。\n可选科技路线：敌人出长矛/弩手就补 {{images/building_military/archery-range.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s13",
+      "age": 1,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 12,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s13-n1",
+          "text": "羊吃完 → 转 {{resources/berries.webp}} 或外部食物。\n你那 1 个采石村民足够再造一个 {{images/building_lancaster/manor.webp}} → 放新食物点旁，保持影响 ≥10 个村民。\n每个庄园下常驻 10+ 村民，吃满被动加成。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s14",
+      "age": 1,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 12,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s14-n1",
+          "text": "持续出兵、补完经济升级，并在庄园周围 {{general/build.webp}} {{images/building_economy/farm.webp}} 群。\n这阶段你的经济应该极强：圣物 + 庄园被动收入。\n可用骑士/领主一波结束，或按地图控制稳稳升帝王。"
+        }
+      ]
+    }
+  ]
+}

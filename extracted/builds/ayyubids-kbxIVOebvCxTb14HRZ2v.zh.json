@@ -1,0 +1,260 @@
+{
+  "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v",
+  "name": "Beastyqt 第 12 赛季 阿尤布直城",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "inberkewetrust",
+  "source": "https://aoe4guides.com/builds/kbxIVOebvCxTb14HRZ2v",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s1-n1",
+          "text": "前 7 {{images/unit_worker/villager-abbasid.webp}} -> {{images/building_economy/house.webp}} {{images/building_economy/mill.webp}} {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s2-n1",
+          "text": "新 {{images/unit_worker/villager-abbasid.webp}} 造 {{images/landmark_abbasid/house-of-wisdom.webp}} ，然后 --->> {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s3-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/gold.webp}} ，直到 4 {{images/unit_worker/villager-abbasid.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s4-n1",
+          "text": "集结点放 {{resources/food.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s5-n1",
+          "text": "{{images/landmark_abbasid/culture-wing.webp}} {{images/technology_ayyubids/culture-wing-logistics-1.webp}} 文化侧翼 & 后勤"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s6-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/wood.webp}} ，直到够 50 {{resources/wood.webp}} 造一个 {{images/building_economy/house.webp}} ，不用再多"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s7-n1",
+          "text": "拿到 {{resources/wood.webp}} 后造 {{images/building_economy/house.webp}} ，然后把他们送去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s8-n1",
+          "text": "把 2 个 {{images/unit_ayyubids/dervish-3.webp}} 派到 {{images/unit_worker/villager-abbasid.webp}} 旁边，那些在采 {{resources/berries.webp}} 的，{{general/rally.webp}} 到 {{resources/sheep.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s9-n1",
+          "text": "派 4 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}} （原先在 {{resources/sheep.webp}} 上）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s10",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s10-n1",
+          "text": "{{images/landmark_abbasid/economic-wing.webp}} {{images/technology_ayyubids/economic-wing-industry-1.webp}} 经济侧翼 & 工业"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 1,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s11-n1",
+          "text": "{{general/rally.webp}} {{resources/tree.webp}} 采 {{resources/wood.webp}} ，直到 12 {{images/unit_worker/villager-abbasid.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s12",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s12-n1",
+          "text": "派 2 个 {{images/unit_ayyubids/dervish-3.webp}} 去 {{resources/relics.webp}} ，一升到 {{ages/age_3.webp}} 就捡起来带回基地"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s13",
+      "age": 3,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-kbxIVOebvCxTb14HRZ2v-s13-n1",
+          "text": "现在是时候造产兵建筑了，4 个军事产兵建筑优先 {{images/building_military/stable.webp}} ，而 {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}} 看对手，还有 {{images/building_technology/blacksmith.webp}} {{images/building_economy/market.webp}} 和 {{images/building_religious/mosque.webp}} 。"
+        }
+      ]
+    }
+  ]
+}

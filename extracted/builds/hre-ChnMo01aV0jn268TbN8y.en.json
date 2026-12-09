@@ -1,0 +1,70 @@
+{
+  "id": "preset-hre-ChnMo01aV0jn268TbN8y",
+  "name": "HRE Burger Rush",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "DopeLamar",
+  "source": "https://aoe4guides.com/builds/ChnMo01aV0jn268TbN8y",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-ChnMo01aV0jn268TbN8y-s1",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-ChnMo01aV0jn268TbN8y-s1-n1",
+          "text": "Age up with 2 from {{resources/food.webp}} . Rally 5 on {{resources/tree.webp}} until 2 are felled - then rally {{resources/food.webp}} for the rest of age. {{general/build.webp}} 2nd {{images/unit_hre/prelate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ChnMo01aV0jn268TbN8y-s2",
+      "age": 2,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-ChnMo01aV0jn268TbN8y-s2-n1",
+          "text": "Get one trip of {{resources/stone.webp}} for {{images/technology_defensive/arrow-slits.webp}} . {{general/build.webp}} 1-2 {{images/building_defensive/stone-wall-tower.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ChnMo01aV0jn268TbN8y-s3",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-hre-ChnMo01aV0jn268TbN8y-s3-n1",
+          "text": "Age up with 6 from {{resources/food.webp}} . Rally to {{resources/wood.webp}} for the rest of {{ages/age_3.webp}} . {{general/build.webp}} {{images/building_economy/farm.webp}} slowly. Re-Macro"
+        }
+      ]
+    }
+  ]
+}

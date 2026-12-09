@@ -1,0 +1,329 @@
+{
+  "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm",
+  "name": "Fast Bannerman Into FC into 2TC",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/AwmiAnM1UQDVqmg0ybQm",
+  "description": "The modernized FC",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s1-n1",
+          "text": "Split your first 6 {{images/unit_worker/villager-japanese.webp}} according to tab. (2 {{resources/stone.webp}} , 1 {{resources/gold.webp}} , 3 {{resources/food.webp}} ) and then {{general/rally.webp}} new {{images/unit_worker/villager-japanese.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s2-n1",
+          "text": "Take 4 {{images/unit_worker/villager-japanese.webp}} and {{general/build.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}} towards woodline."
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 1,
+        "stone": 2,
+        "builder": 4
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s3-n1",
+          "text": "Take 3 from {{resources/food.webp}} and put on {{resources/tree.webp}} and chop 2x {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s4-n1",
+          "text": "When 225 {{resources/stone.webp}} pull your 2 {{resources/stone.webp}} {{images/unit_worker/villager-japanese.webp}} to chop the 2x {{resources/tree.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s5-n1",
+          "text": "{{images/technology_japanese/daimyo-manor-1.webp}} & keep {{general/rally.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s6",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s6-n1",
+          "text": "4 age up {{images/unit_worker/villager-japanese.webp}} go to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s7-n1",
+          "text": "Take 2 {{resources/food.webp}} {{images/unit_worker/villager-japanese.webp}} and {{general/build.webp}} a {{images/building_military/stable.webp}} then {{images/building_japanese/farmhouse-1.webp}} & queue {{images/unit_japanese/uma-bannerman-2.webp}} to harass and defend (dont take unnecessary damage, you want him alive)"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 304,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s8-n1",
+          "text": "{{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s9-n1",
+          "text": "When 16 on {{resources/food.webp}} then {{general/rally.webp}} new {{images/unit_worker/villager-japanese.webp}} to {{resources/gold.webp}} until {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s10-n1",
+          "text": "{{images/technology_defensive/arrow-slits.webp}} '"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s11-n1",
+          "text": "{{images/landmark_japanese/floating-gate-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s12",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s12-n1",
+          "text": "Setup barrack for Yorishiro in case of feudal and other necessities like walls and stuff"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s13",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s13-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} and {{resources/food.webp}} . Spam {{images/unit_japanese/mounted-samurai-3.webp}} for Map Control and {{resources/relics.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s14",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s14-n1",
+          "text": "{{images/building_japanese/shinto-shrine-3.webp}} for {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s15",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 13,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s15-n1",
+          "text": "Time for 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s16",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s16-n1",
+          "text": "Afterwards start prepping barracks to deal with enemy Spear/crossbow comp through the use of {{images/unit_japanese/onna-bugeisha-2.webp}} spam. (dont forget full melee att upgrades for these)\nOtherwise, you can choose to play the long or short game here. Again, be flexible and reactive, dont go 2nd TC if opponent is trying to kill you or you dont have control. Play intelligently :P"
+        }
+      ]
+    }
+  ]
+}

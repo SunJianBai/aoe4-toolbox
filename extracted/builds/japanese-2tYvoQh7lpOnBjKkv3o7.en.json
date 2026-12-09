@@ -1,0 +1,206 @@
+{
+  "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7",
+  "name": "Japan Dark Age Barracks to Feudal Aggro",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Ajom",
+  "source": "https://aoe4guides.com/builds/2tYvoQh7lpOnBjKkv3o7",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s1-n1",
+          "text": "1 {{images/unit_worker/villager-japanese.webp}} builds {{images/building_military/barracks.webp}} and then {{images/building_japanese/farmhouse-1.webp}} , {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s2-n1",
+          "text": "Send {{general/build.webp}} to {{resources/food.webp}} , {{general/build.webp}} 2 {{images/unit_infantry/spearman-1.webp}} and harass, OPTIONAL tower rush with {{general/build.webp}} {{images/unit_worker/villager-japanese.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s3-n1",
+          "text": "Move {{resources/wood.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/gold.webp}} , {{general/build.webp}} {{images/building_japanese/forge-1.webp}} , {{general/rally.webp}} 2 to {{resources/food.webp}} and then to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s4-n1",
+          "text": "2 {{resources/food.webp}} {{images/unit_worker/villager-japanese.webp}} and 2 {{resources/gold.webp}} {{images/unit_worker/villager-japanese.webp}} age up to {{ages/age_2.webp}} with {{images/landmark_japanese/kura-storehouse-1.webp}} on woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s5",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s5-n1",
+          "text": "{{general/rally.webp}} to {{resources/wood.webp}} , research {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s6-n1",
+          "text": "Stay on {{resources/wood.webp}} until gathered enough (300) to {{general/build.webp}} 2 {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s7-n1",
+          "text": "{{general/rally.webp}} 1 to {{resources/gold.webp}} and then to {{resources/wood.webp}} . Start producing {{images/unit_japanese/yumi-ashigaru-2.webp}} ASAP along with {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s8-n1",
+          "text": "{{general/rally.webp}} to {{resources/gold.webp}} , research {{images/technology_military/steeled-arrow.webp}} and {{images/technology_military/iron-undermesh.webp}} , continue producing {{images/unit_japanese/yumi-ashigaru-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s9",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s9-n1",
+          "text": "Move {{resources/food.webp}} {{images/unit_worker/villager-japanese.webp}} to farms around {{images/landmark_japanese/kura-storehouse-1.webp}} and {{resources/berries.webp}} , research {{images/technology_japanese/takezaiku-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s10-n1",
+          "text": "Age up to {{ages/age_3.webp}} with {{images/landmark_japanese/floating-gate-2.webp}} with like 10 {{resources/wood.webp}} {{images/unit_worker/villager-japanese.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1933 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-06T09:16:06.822Z",
+ "source": "public/aoe4/stats/{units,buildings,technologies,civ-zh}.json",
+ "id": "malians",
+ "code": "ma",
+ "name": "Malians",
+ "nameZh": "马里",
+ "variantOf": null,
+ "tagline": "露天矿区与养牛场提供持续收入，特色步兵和隐身伏击形成不同的克制体系。",
+ "focus": [
+  "黄金",
+  "养牛",
+  "伏击"
+ ],
+ "bonuses": [
+  "在金矿上建露天矿区，可持续产生黄金而不消耗矿藏。",
+  "黑暗时代（I）可在磨坊生产牛；村民从牛采食更快，牛也可驻入养牛场持续产食物。",
+  "穆索法迪单位可主动隐身，准备伏击。",
+  "特色单位改变常规的兵种克制方式。",
+  "老练单位升级的研究费用与时间减半。",
+  "商人完成贸易获得的黄金会缩短后续科技研究时间。",
+  "商人和商船经过收费哨站可立即提供额外黄金；收费哨站范围互相重叠时不产生额外税收。",
+  "渔船交存食物时额外获得相当于食物 10% 的黄金。",
+  "舰船靠近码头时移动更快；运输船每驻入一个单位，就能增加标枪攻击。",
+  "房屋建造快一倍，费用和人口容量减半。",
+  "不能采集野猪。"
+ ],
+ "features": [
+  {
+   "title": "露天矿区",
+   "text": "黑暗时代（I）可在金矿上建露天矿区，持续产金且不消耗矿藏；村民仍可同时采金，矿藏耗尽后露天矿区继续产金。"
+  },
+  {
+   "title": "采矿社区",
+   "text": "露天矿区影响范围内的每座房屋与采矿场提高产金量；城镇中心以黄金替代石料支付建造费用。"
+  },
+  {
+   "title": "牛与牧场",
+   "text": "黑暗时代（I）可在磨坊生产牛；马里村民采牛更快，牛也能驻入养牛场持续产食物。"
+  },
+  {
+   "title": "穆索法迪伏击",
+   "text": "穆索法迪战士和穆索法迪火枪兵可主动隐身，绕行并发动伏击。"
+  },
+  {
+   "title": "法拉里知识",
+   "text": "城堡时代（III）解锁的老练单位升级，研究费用与时间减半。"
+  },
+  {
+   "title": "收费与知识贸易",
+   "text": "经过收费哨站的贸易单位按贸易目标提供额外资源，重叠的哨站不重复征税；商人完成贸易取得的黄金缩短后续科技研究时间。"
+  },
+  {
+   "title": "水上行动",
+   "text": "渔船交存食物时获得其 10% 的黄金；舰船在码头附近移动更快，运输船可由驻军投掷标枪。"
+  }
+ ],
+ "counts": {
+  "units": 44,
+  "buildings": 32,
+  "techs": 69,
+  "uniqueUnits": 26,
+  "uniqueBuildings": 10,
+  "uniqueTechs": 7,
+  "landmarks": 6,
+  "wonders": 1
+ },
+ "units": [
+  {
+   "id": "donso-1",
+   "baseId": "donso",
+   "name": "Donso",
+   "nameZh": "当佐兵",
+   "age": 1,
+   "icon": "images/unit_malians/donso-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "scout-1",
+   "baseId": "scout",
+   "name": "Vanguard Scout",
+   "nameZh": "先锋侦察兵",
+   "age": 1,
+   "icon": "images/unit_cavalry/scout.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "villager-1",
+   "baseId": "villager",
+   "name": "Villager",
+   "nameZh": "村民",
+   "age": 1,
+   "icon": "images/unit_worker/villager.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "archer-2",
+   "baseId": "archer",
+   "name": "Archer",
+   "nameZh": "步弓手",
+   "age": 2,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "battering-ram-2",
+   "baseId": "battering-ram",
+   "name": "Battering Ram",
+   "nameZh": "攻城锤",
+   "age": 2,
+   "icon": "images/unit_siege/battering-ram.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "demolition-ship-2",
+   "baseId": "demolition-ship",
+   "name": "Demolition Ship",
+   "nameZh": "爆破船",
+   "age": 2,
+   "icon": "images/unit_ship/explosive-dhow.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fishing-boat-2",
+   "baseId": "fishing-boat",
+   "name": "Fishing Boat",
+   "nameZh": "渔船",
+   "age": 2,
+   "icon": "images/unit_ship/fishing-boat.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "donso-2",
+   "baseId": "donso",
+   "name": "Hardened Donso",
+   "nameZh": "强化当佐兵",
+   "age": 2,
+   "icon": "images/unit_malians/donso-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "hunting-canoe-2",
+   "baseId": "hunting-canoe",
+   "name": "Hunting Canoe",
+   "nameZh": "狩猎独木舟",
+   "age": 2,
+   "icon": "images/aoe4world/hunting-canoe-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "javelin-thrower-2",
+   "baseId": "javelin-thrower",
+   "name": "Javelin Thrower",
+   "nameZh": "掷枪兵",
+   "age": 2,
+   "icon": "images/unit_malians/javelin-thrower-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "mansa-javelineer-2",
+   "baseId": "mansa-javelineer",
+   "name": "Mansa Javelineer",
+   "nameZh": "曼萨掷枪兵",
+   "age": 2,
+   "icon": "images/unit_malians/javelin-thrower-mansa.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range",
+    "farimba-garrison"
+   ]
+  },
+  {
+   "id": "mansa-musofadi-warrior-2",
+   "baseId": "mansa-musofadi-warrior",
+   "name": "Mansa Musofadi Warrior",
+   "nameZh": "曼萨穆索法迪战士",
+   "age": 2,
+   "icon": "images/unit_malians/mansa-musofadi-warrior.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "farimba-garrison"
+   ]
+  },
+  {
+   "id": "musofadi-warrior-2",
+   "baseId": "musofadi-warrior",
+   "name": "Musofadi Warrior",
+   "nameZh": "穆索法迪战士",
+   "age": 2,
+   "icon": "images/unit_malians/musofadi-warrior-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "siege-tower-2",
+   "baseId": "siege-tower",
+   "name": "Siege Tower",
+   "nameZh": "攻城塔",
+   "age": 2,
+   "icon": "images/unit_siege/siege-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "archer",
+    "donso",
+    "freeborn-warrior",
+    "javelin-thrower"
+   ]
+  },
+  {
+   "id": "sofa-2",
+   "baseId": "sofa",
+   "name": "Sofa",
+   "nameZh": "索法骑手",
+   "age": 2,
+   "icon": "images/unit_malians/sofa-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "trade-ship-2",
+   "baseId": "trade-ship",
+   "name": "Trade Ship",
+   "nameZh": "商船",
+   "age": 2,
+   "icon": "images/unit_ship/trade-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "trader-2",
+   "baseId": "trader",
+   "name": "Trader",
+   "nameZh": "商人",
+   "age": 2,
+   "icon": "images/unit_worker/trader.webp",
+   "tags": [],
+   "producedBy": [
+    "market"
+   ]
+  },
+  {
+   "id": "transport-ship-2",
+   "baseId": "transport-ship",
+   "name": "Transport Ship",
+   "nameZh": "运输船",
+   "age": 2,
+   "icon": "images/unit_ship/transport-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "war-canoe-2",
+   "baseId": "war-canoe",
+   "name": "War Canoe",
+   "nameZh": "战斗独木舟",
+   "age": 2,
+   "icon": "images/aoe4world/war-canoe-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "warrior-scout-2",
+   "baseId": "warrior-scout",
+   "name": "Warrior Scout",
+   "nameZh": "战士侦察兵",
+   "age": 2,
+   "icon": "images/unit_malians/warrior-scout-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "counterweight-trebuchet-3",
+   "baseId": "counterweight-trebuchet",
+   "name": "Counterweight Trebuchet",
+   "nameZh": "配重式巨型投石机",
+   "age": 3,
+   "icon": "images/unit_siege/trebuchet.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "freeborn-warrior-3",
+   "baseId": "freeborn-warrior",
+   "name": "Freeborn Warrior",
+   "nameZh": "自由民战士",
+   "age": 3,
+   "icon": "images/aoe4world/freeborn-warrior-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "farimba-garrison"
+   ]
+  },
+  {
+   "id": "imam-3",
+   "baseId": "imam",
+   "name": "Imam",
+   "nameZh": "伊玛目",
+   "age": 3,
+   "icon": "images/unit_abbasid/imam.webp",
+   "tags": [],
+   "producedBy": [
+    "mosque"
+   ]
+  },
+  {
+   "id": "mangonel-3",
+   "baseId": "mangonel",
+   "name": "Mangonel",
+   "nameZh": "轻型投石车",
+   "age": 3,
+   "icon": "images/unit_siege/mangonel-3.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "springald-3",
+   "baseId": "springald",
+   "name": "Springald",
+   "nameZh": "扭力弩炮",
+   "age": 3,
+   "icon": "images/unit_siege/springald.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "archer-3",
+   "baseId": "archer",
+   "name": "Veteran Archer",
+   "nameZh": "老练步弓手",
+   "age": 3,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "donso-3",
+   "baseId": "donso",
+   "name": "Veteran Donso",
+   "nameZh": "老练当佐兵",
+   "age": 3,
+   "icon": "images/unit_malians/donso-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "javelin-thrower-3",
+   "baseId": "javelin-thrower",
+   "name": "Veteran Javelin Thrower",
+   "nameZh": "老练掷枪兵",
+   "age": 3,
+   "icon": "images/unit_malians/javelin-thrower-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "mansa-javelineer-3",
+   "baseId": "mansa-javelineer",
+   "name": "Veteran Mansa Javelineer",
+   "nameZh": "老练曼萨掷枪兵",
+   "age": 3,
+   "icon": "images/unit_malians/javelin-thrower-mansa.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range",
+    "farimba-garrison"
+   ]
+  },
+  {
+   "id": "mansa-musofadi-warrior-3",
+   "baseId": "mansa-musofadi-warrior",
+   "name": "Veteran Mansa Musofadi Warrior",
+   "nameZh": "老练曼萨穆索法迪战士",
+   "age": 3,
+   "icon": "images/unit_malians/mansa-musofadi-warrior.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "farimba-garrison"
+   ]
+  },
+  {
+   "id": "musofadi-warrior-3",
+   "baseId": "musofadi-warrior",
+   "name": "Veteran Musofadi Warrior",
+   "nameZh": "老练穆索法迪战士",
+   "age": 3,
+   "icon": "images/unit_malians/musofadi-warrior-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "sofa-3",
+   "baseId": "sofa",
+   "name": "Veteran Sofa",
+   "nameZh": "老练索法骑手",
+   "age": 3,
+   "icon": "images/unit_malians/sofa-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "warrior-scout-3",
+   "baseId": "warrior-scout",
+   "name": "Veteran Warrior Scout",
+   "nameZh": "老练战士侦察兵",
+   "age": 3,
+   "icon": "images/unit_malians/warrior-scout-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "bombard-4",
+   "baseId": "bombard",
+   "name": "Bombard",
+   "nameZh": "手推炮",
+   "age": 4,
+   "icon": "images/unit_siege/bombard.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "archer-4",
+   "baseId": "archer",
+   "name": "Elite Archer",
+   "nameZh": "精锐步弓手",
+   "age": 4,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "donso-4",
+   "baseId": "donso",
+   "name": "Elite Donso",
+   "nameZh": "精锐当佐兵",
+   "age": 4,
+   "icon": "images/unit_malians/donso-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "freeborn-warrior-4",
+   "baseId": "freeborn-warrior",
+   "name": "Elite Freeborn Warrior",
+   "nameZh": "精锐自由民战士",
+   "age": 4,
+   "icon": "images/aoe4world/freeborn-warrior-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "farimba-garrison"
+   ]
+  },
+  {
+   "id": "javelin-thrower-4",
+   "baseId": "javelin-thrower",
+   "name": "Elite Javelin Thrower",
+   "nameZh": "精锐掷枪兵",
+   "age": 4,
+   "icon": "images/unit_malians/javelin-thrower-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "mansa-javelineer-4",
+   "baseId": "mansa-javelineer",
+   "name": "Elite Mansa Javelineer",
+   "nameZh": "精锐曼萨掷枪兵",
+   "age": 4,
+   "icon": "images/unit_malians/javelin-thrower-mansa.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range",
+    "farimba-garrison"
+   ]
+  },
+  {
+   "id": "mansa-musofadi-warrior-4",
+   "baseId": "mansa-musofadi-warrior",
+   "name": "Elite Mansa Musofadi Warrior",
+   "nameZh": "精锐曼萨穆索法迪战士",
+   "age": 4,
+   "icon": "images/unit_malians/mansa-musofadi-warrior.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "farimba-garrison"
+   ]
+  },
+  {
+   "id": "musofadi-warrior-4",
+   "baseId": "musofadi-warrior",
+   "name": "Elite Musofadi Warrior",
+   "nameZh": "精锐穆索法迪战士",
+   "age": 4,
+   "icon": "images/unit_malians/musofadi-warrior-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "sofa-4",
+   "baseId": "sofa",
+   "name": "Elite Sofa",
+   "nameZh": "精锐索法骑手",
+   "age": 4,
+   "icon": "images/unit_malians/sofa-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "warrior-scout-4",
+   "baseId": "warrior-scout",
+   "name": "Elite Warrior Scout",
+   "nameZh": "精锐战士侦察兵",
+   "age": 4,
+   "icon": "images/unit_malians/warrior-scout-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "musofadi-gunner-4",
+   "baseId": "musofadi-gunner",
+   "name": "Musofadi Gunner",
+   "nameZh": "穆索法迪火枪兵",
+   "age": 4,
+   "icon": "images/unit_malians/musofadi-gunner-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "barracks-1",
+   "baseId": "barracks",
+   "name": "Barracks",
+   "nameZh": "兵营",
+   "age": 1,
+   "icon": "images/building_military/barracks.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "capital-town-center-1",
+   "baseId": "capital-town-center",
+   "name": "Capital Town Center",
+   "nameZh": "首都城镇中心",
+   "age": 1,
+   "icon": "images/aoe4world/capital-town-center.png",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "dock-1",
+   "baseId": "dock",
+   "name": "Dock",
+   "nameZh": "码头",
+   "age": 1,
+   "icon": "images/building_military/dock.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "farm-1",
+   "baseId": "farm",
+   "name": "Farm",
+   "nameZh": "农田",
+   "age": 1,
+   "icon": "images/building_economy/farm.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "house-1",
+   "baseId": "house",
+   "name": "House",
+   "nameZh": "房屋",
+   "age": 1,
+   "icon": "images/building_economy/house.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "lumber-camp-1",
+   "baseId": "lumber-camp",
+   "name": "Lumber Camp",
+   "nameZh": "伐木场",
+   "age": 1,
+   "icon": "images/building_economy/lumber-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mansa-quarry-1",
+   "baseId": "mansa-quarry",
+   "name": "Mansa Quarry",
+   "nameZh": "皇家采石场",
+   "age": 1,
+   "icon": "images/landmark_malians/mansa-quarry-2.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mill-1",
+   "baseId": "mill",
+   "name": "Mill",
+   "nameZh": "磨坊",
+   "age": 1,
+   "icon": "images/building_economy/mill.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mining-camp-1",
+   "baseId": "mining-camp",
+   "name": "Mining Camp",
+   "nameZh": "采矿场",
+   "age": 1,
+   "icon": "images/building_economy/mining-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-1",
+   "baseId": "palisade",
+   "name": "Palisade",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-gate-1",
+   "baseId": "palisade-gate",
+   "name": "Palisade Gate",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "pit-mine-1",
+   "baseId": "pit-mine",
+   "name": "Pit Mine",
+   "nameZh": "露天矿区",
+   "age": 1,
+   "icon": "images/building_malians/pit-mine-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "saharan-trade-network-1",
+   "baseId": "saharan-trade-network",
+   "name": "Saharan Trade Network",
+   "nameZh": "撒哈拉贸易网络",
+   "age": 1,
+   "icon": "images/landmark_malians/saharan-trade-network-1.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "toll-outpost-1",
+   "baseId": "toll-outpost",
+   "name": "Toll Outpost",
+   "nameZh": "收费哨站",
+   "age": 1,
+   "icon": "images/building_malians/toll-outpost-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "town-center-1",
+   "baseId": "town-center",
+   "name": "Town Center",
+   "nameZh": "城镇中心",
+   "age": 1,
+   "icon": "images/building_economy/town-center.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "archery-range-2",
+   "baseId": "archery-range",
+   "name": "Archery Range",
+   "nameZh": "靶场",
+   "age": 2,
+   "icon": "images/building_military/archery-range.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "blacksmith-2",
+   "baseId": "blacksmith",
+   "name": "Blacksmith",
+   "nameZh": "铁匠铺",
+   "age": 2,
+   "icon": "images/building_technology/blacksmith.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "cattle-ranch-2",
+   "baseId": "cattle-ranch",
+   "name": "Cattle Ranch",
+   "nameZh": "养牛场",
+   "age": 2,
+   "icon": "images/building_malians/cattle-ranch-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "farimba-garrison-2",
+   "baseId": "farimba-garrison",
+   "name": "Farimba Garrison",
+   "nameZh": "死士驻军",
+   "age": 2,
+   "icon": "images/landmark_malians/farimba-garrison-2.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "grand-fulani-corral-2",
+   "baseId": "grand-fulani-corral",
+   "name": "Grand Fulani Corral",
+   "nameZh": "富拉尼大围栏",
+   "age": 2,
+   "icon": "images/landmark_malians/grand-fulani-corral-2.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "market-2",
+   "baseId": "market",
+   "name": "Market",
+   "nameZh": "市场",
+   "age": 2,
+   "icon": "images/building_economy/market.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stable-2",
+   "baseId": "stable",
+   "name": "Stable",
+   "nameZh": "马厩",
+   "age": 2,
+   "icon": "images/building_military/stable.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-2",
+   "baseId": "stone-wall",
+   "name": "Stone Wall",
+   "nameZh": "石墙",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-gate-2",
+   "baseId": "stone-wall-gate",
+   "name": "Stone Wall Gate",
+   "nameZh": "石墙城门",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-tower-2",
+   "baseId": "stone-wall-tower",
+   "name": "Stone Wall Tower",
+   "nameZh": "石墙塔",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "fort-of-the-huntress-3",
+   "baseId": "fort-of-the-huntress",
+   "name": "Fort of the Huntress",
+   "nameZh": "女猎手要塞",
+   "age": 3,
+   "icon": "images/landmark_malians/fort-of-the-huntress-3.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "griot-bara-3",
+   "baseId": "griot-bara",
+   "name": "Griot Bara",
+   "nameZh": "说书人巴拉鼓",
+   "age": 3,
+   "icon": "images/landmark_malians/griot-bara-3.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "keep-3",
+   "baseId": "keep",
+   "name": "Keep",
+   "nameZh": "城堡",
+   "age": 3,
+   "icon": "images/building_defensive/keep.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mosque-3",
+   "baseId": "mosque",
+   "name": "Mosque",
+   "nameZh": "清真寺",
+   "age": 3,
+   "icon": "images/building_religious/mosque.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "siege-workshop-3",
+   "baseId": "siege-workshop",
+   "name": "Siege Workshop",
+   "nameZh": "攻城武器厂",
+   "age": 3,
+   "icon": "images/building_military/siege-workshop.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "great-mosque-4",
+   "baseId": "great-mosque",
+   "name": "Great Mosque",
+   "nameZh": "大清真寺",
+   "age": 4,
+   "icon": "images/landmark_malians/great-mosque-4.webp",
+   "tags": [
+    "unique",
+    "wonder"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "madrasa-4",
+   "baseId": "madrasa",
+   "name": "Madrasa",
+   "nameZh": "穆斯林学塾",
+   "age": 4,
+   "icon": "images/building_technology/madrasa.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  }
+ ],
+ "techs": [
+  {
+   "id": "forestry-1",
+   "baseId": "forestry",
+   "name": "Forestry",
+   "nameZh": "林业",
+   "age": 1,
+   "icon": "images/technology_economy/forestry.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "survival-techniques-1",
+   "baseId": "survival-techniques",
+   "name": "Survival Techniques",
+   "nameZh": "生存技术",
+   "age": 1,
+   "icon": "images/technology_economy/survival-techniques.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "wheelbarrow-1",
+   "baseId": "wheelbarrow",
+   "name": "Wheelbarrow",
+   "nameZh": "独轮推车",
+   "age": 1,
+   "icon": "images/technology_economy/wheelbarrow.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "arrowslits-2",
+   "baseId": "arrowslits",
+   "name": "Arrowslits",
+   "nameZh": "射箭槽",
+   "age": 2,
+   "icon": "images/technology_defensive/arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "toll-outpost"
+   ]
+  },
+  {
+   "id": "banco-repairs-2",
+   "baseId": "banco-repairs",
+   "name": "Banco Repairs",
+   "nameZh": "堤岸修复",
+   "age": 2,
+   "icon": "images/technology_malians/banco-repairs-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "bloomery-2",
+   "baseId": "bloomery",
+   "name": "Bloomery",
+   "nameZh": "熟铁块吹炼法",
+   "age": 2,
+   "icon": "images/technology_military/bloomery.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "canoe-tactics-2",
+   "baseId": "canoe-tactics",
+   "name": "Canoe Tactics",
+   "nameZh": "独木舟战术",
+   "age": 2,
+   "icon": "images/technology_malians/canoe-tactics-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "double-broadax-2",
+   "baseId": "double-broadax",
+   "name": "Double Broadax",
+   "nameZh": "双阔斧",
+   "age": 2,
+   "icon": "images/technology_economy/double-broadaxe.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "extended-lines-2",
+   "baseId": "extended-lines",
+   "name": "Extended Lines",
+   "nameZh": "延绳钓",
+   "age": 2,
+   "icon": "images/technology_economy/extended-lines.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fitted-leatherwork-2",
+   "baseId": "fitted-leatherwork",
+   "name": "Fitted Leatherwork",
+   "nameZh": "合身皮具",
+   "age": 2,
+   "icon": "images/technology_military/fitted-leatherwork.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "fortify-outpost-2",
+   "baseId": "fortify-outpost",
+   "name": "Fortify Outpost",
+   "nameZh": "强化哨站",
+   "age": 2,
+   "icon": "images/technology_defensive/fortify-outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "toll-outpost"
+   ]
+  },
+  {
+   "id": "horticulture-2",
+   "baseId": "horticulture",
+   "name": "Horticulture",
+   "nameZh": "园艺学",
+   "age": 2,
+   "icon": "images/technology_economy/horticulture.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "iron-undermesh-2",
+   "baseId": "iron-undermesh",
+   "name": "Iron Undermesh",
+   "nameZh": "铁制底网",
+   "age": 2,
+   "icon": "images/technology_military/iron-undermesh.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "javelin-emplacement-2",
+   "baseId": "javelin-emplacement",
+   "name": "Javelin Emplacement",
+   "nameZh": "标枪炮台",
+   "age": 2,
+   "icon": "images/technology_malians/javelin-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "toll-outpost"
+   ]
+  },
+  {
+   "id": "local-knowledge-2",
+   "baseId": "local-knowledge",
+   "name": "Local Knowledge",
+   "nameZh": "本地知识",
+   "age": 2,
+   "icon": "images/technology_malians/local-knowledge-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "naval-arrowslits-2",
+   "baseId": "naval-arrowslits",
+   "name": "Naval Arrowslits",
+   "nameZh": "海军射箭槽",
+   "age": 2,
+   "icon": "images/technology_naval/naval-arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "professional-scouts-2",
+   "baseId": "professional-scouts",
+   "name": "Professional Scouts",
+   "nameZh": "专业侦察兵",
+   "age": 2,
+   "icon": "images/technology_economy/professional-scouts.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "siege-engineering-2",
+   "baseId": "siege-engineering",
+   "name": "Siege Engineering",
+   "nameZh": "攻城工程学",
+   "age": 2,
+   "icon": "images/technology_military/siege-engineering.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "specialized-pick-2",
+   "baseId": "specialized-pick",
+   "name": "Specialized Pick",
+   "nameZh": "特制矿锄",
+   "age": 2,
+   "icon": "images/technology_economy/specialized-pick.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "steeled-arrow-2",
+   "baseId": "steeled-arrow",
+   "name": "Steeled Arrow",
+   "nameZh": "钢制箭头",
+   "age": 2,
+   "icon": "images/technology_military/steeled-arrow.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "textiles-2",
+   "baseId": "textiles",
+   "name": "Textiles",
+   "nameZh": "纺织品",
+   "age": 2,
+   "icon": "images/technology_economy/textiles.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "armored-hull-3",
+   "baseId": "armored-hull",
+   "name": "Armored Hull",
+   "nameZh": "装甲船身",
+   "age": 3,
+   "icon": "images/technology_naval/armored-hull.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "balanced-projectiles-3",
+   "baseId": "balanced-projectiles",
+   "name": "Balanced Projectiles",
+   "nameZh": "平衡炮弹",
+   "age": 3,
+   "icon": "images/technology_military/balanced-projectiles.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "boiling-oil-3",
+   "baseId": "boiling-oil",
+   "name": "Boiling Oil",
+   "nameZh": "沸油",
+   "age": 3,
+   "icon": "images/technology_defensive/boiling-oil.webp",
+   "tags": [],
+   "producedBy": [
+    "fort-of-the-huntress",
+    "keep"
+   ]
+  },
+  {
+   "id": "decarbonization-3",
+   "baseId": "decarbonization",
+   "name": "Decarbonization",
+   "nameZh": "脱碳",
+   "age": 3,
+   "icon": "images/technology_military/decarbonization.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "drift-nets-3",
+   "baseId": "drift-nets",
+   "name": "Drift Nets",
+   "nameZh": "流刺网",
+   "age": 3,
+   "icon": "images/technology_economy/drift-nets.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "extra-hammocks-3",
+   "baseId": "extra-hammocks",
+   "name": "Extra Hammocks",
+   "nameZh": "额外吊床",
+   "age": 3,
+   "icon": "images/technology_chinese/extra-hammocks.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fertilization-3",
+   "baseId": "fertilization",
+   "name": "Fertilization",
+   "nameZh": "施肥",
+   "age": 3,
+   "icon": "images/technology_economy/fertilization.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "greased-axles-3",
+   "baseId": "greased-axles",
+   "name": "Greased Axles",
+   "nameZh": "润滑轮轴",
+   "age": 3,
+   "icon": "images/technology_military/greased-axles.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "herbal-medicine-3",
+   "baseId": "herbal-medicine",
+   "name": "Herbal Medicine",
+   "nameZh": "草药",
+   "age": 3,
+   "icon": "images/technology_religious/herbal-medicine.webp",
+   "tags": [],
+   "producedBy": [
+    "mosque"
+   ]
+  },
+  {
+   "id": "imported-armor-3",
+   "baseId": "imported-armor",
+   "name": "Imported Armor",
+   "nameZh": "进口护甲",
+   "age": 3,
+   "icon": "images/technology_malians/imported-armor-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "incendiaries-3",
+   "baseId": "incendiaries",
+   "name": "Incendiaries",
+   "nameZh": "燃烧弹",
+   "age": 3,
+   "icon": "images/technology_naval/incendiaries-3.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "insulated-helm-3",
+   "baseId": "insulated-helm",
+   "name": "Insulated Helm",
+   "nameZh": "绝缘头盔",
+   "age": 3,
+   "icon": "images/technology_military/insulated-helm.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "lumber-preservation-3",
+   "baseId": "lumber-preservation",
+   "name": "Lumber Preservation",
+   "nameZh": "木材保存",
+   "age": 3,
+   "icon": "images/technology_economy/lumber-preservation.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "military-academy-3",
+   "baseId": "military-academy",
+   "name": "Military Academy",
+   "nameZh": "军事学院",
+   "age": 3,
+   "icon": "images/technology_military/military-academy.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "poisoned-arrows-3",
+   "baseId": "poisoned-arrows",
+   "name": "Poisoned Arrows",
+   "nameZh": "毒箭",
+   "age": 3,
+   "icon": "images/technology_malians/poisoned-arrows-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "shaft-mining-3",
+   "baseId": "shaft-mining",
+   "name": "Shaft Mining",
+   "nameZh": "竖井开采",
+   "age": 3,
+   "icon": "images/technology_economy/shaft-mining.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "springald-crews-3",
+   "baseId": "springald-crews",
+   "name": "Springald Crews",
+   "nameZh": "扭力弩炮队",
+   "age": 3,
+   "icon": "images/technology_naval/springald-crews-3.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "springald-emplacement-3",
+   "baseId": "springald-emplacement",
+   "name": "Springald Emplacement",
+   "nameZh": "扭力弩炮炮台",
+   "age": 3,
+   "icon": "images/technology_defensive/springald-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "fort-of-the-huntress",
+    "keep"
+   ]
+  },
+  {
+   "id": "wedge-rivets-3",
+   "baseId": "wedge-rivets",
+   "name": "Wedge Rivets",
+   "nameZh": "楔形铆钉",
+   "age": 3,
+   "icon": "images/technology_military/wedge-rivets.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "adjustable-crossbars-4",
+   "baseId": "adjustable-crossbars",
+   "name": "Adjustable Crossbars",
+   "nameZh": "可调式横杆",
+   "age": 4,
+   "icon": "images/technology_units/adjustable-crossbars.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "angled-surfaces-4",
+   "baseId": "angled-surfaces",
+   "name": "Angled Surfaces",
+   "nameZh": "斜面",
+   "age": 4,
+   "icon": "images/technology_military/angled-surfaces.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "biology-4",
+   "baseId": "biology",
+   "name": "Biology",
+   "nameZh": "生物学",
+   "age": 4,
+   "icon": "images/technology_military/biology.webp",
+   "tags": [],
+   "producedBy": [
+    "madrasa"
+   ]
+  },
+  {
+   "id": "cannon-emplacement-4",
+   "baseId": "cannon-emplacement",
+   "name": "Cannon Emplacement",
+   "nameZh": "加农炮炮台",
+   "age": 4,
+   "icon": "images/technology_defensive/cannon-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "fort-of-the-huntress",
+    "keep"
+   ]
+  },
+  {
+   "id": "chemistry-4",
+   "baseId": "chemistry",
+   "name": "Chemistry",
+   "nameZh": "化学",
+   "age": 4,
+   "icon": "images/technology_military/chemistry.webp",
+   "tags": [],
+   "producedBy": [
+    "madrasa"
+   ]
+  },
+  {
+   "id": "court-architects-4",
+   "baseId": "court-architects",
+   "name": "Court Architects",
+   "nameZh": "宫廷建筑师",
+   "age": 4,
+   "icon": "images/technology_defensive/court-architects.webp",
+   "tags": [],
+   "producedBy": [
+    "madrasa"
+   ]
+  },
+  {
+   "id": "crosscut-saw-4",
+   "baseId": "crosscut-saw",
+   "name": "Crosscut Saw",
+   "nameZh": "横切锯",
+   "age": 4,
+   "icon": "images/technology_economy/crosscut-saw.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "cupellation-4",
+   "baseId": "cupellation",
+   "name": "Cupellation",
+   "nameZh": "灰吹法",
+   "age": 4,
+   "icon": "images/technology_economy/cupellation.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "damascus-steel-4",
+   "baseId": "damascus-steel",
+   "name": "Damascus Steel",
+   "nameZh": "大马士革钢",
+   "age": 4,
+   "icon": "images/technology_military/damascus-steel.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "elite-army-tactics-4",
+   "baseId": "elite-army-tactics",
+   "name": "Elite Army Tactics",
+   "nameZh": "精锐军队战术",
+   "age": 4,
+   "icon": "images/technology_military/elite-army-tactics.webp",
+   "tags": [],
+   "producedBy": [
+    "madrasa"
+   ]
+  },
+  {
+   "id": "explosives-4",
+   "baseId": "explosives",
+   "name": "Explosives",
+   "nameZh": "炸药",
+   "age": 4,
+   "icon": "images/technology_japanese/explosives-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "farima-leadership-4",
+   "baseId": "farima-leadership",
+   "name": "Farima Leadership",
+   "nameZh": "法里玛领导制",
+   "age": 4,
+   "icon": "images/technology_malians/farima-leadership-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "geometry-4",
+   "baseId": "geometry",
+   "name": "Geometry",
+   "nameZh": "几何学",
+   "age": 4,
+   "icon": "images/technology_military/geometry.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "heated-shot-4",
+   "baseId": "heated-shot",
+   "name": "Heated Shot",
+   "nameZh": "加热射击",
+   "age": 4,
+   "icon": "images/technology_japanese/heated-shot-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "lightweight-beams-4",
+   "baseId": "lightweight-beams",
+   "name": "Lightweight Beams",
+   "nameZh": "轻质横梁",
+   "age": 4,
+   "icon": "images/technology_units/lightweight-beams-4.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "master-smiths-4",
+   "baseId": "master-smiths",
+   "name": "Master Smiths",
+   "nameZh": "铁匠大师",
+   "age": 4,
+   "icon": "images/technology_military/master-smiths.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "mounted-guns-4",
+   "baseId": "mounted-guns",
+   "name": "Mounted Guns",
+   "nameZh": "舰载炮",
+   "age": 4,
+   "icon": "images/technology_malians/mounted-guns.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "piety-4",
+   "baseId": "piety",
+   "name": "Piety",
+   "nameZh": "虔诚",
+   "age": 4,
+   "icon": "images/technology_religious/piety.webp",
+   "tags": [],
+   "producedBy": [
+    "mosque"
+   ]
+  },
+  {
+   "id": "platecutter-point-4",
+   "baseId": "platecutter-point",
+   "name": "Platecutter Point",
+   "nameZh": "箭头穿孔板甲",
+   "age": 4,
+   "icon": "images/technology_military/platecutter-point.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "precision-cross-breeding-4",
+   "baseId": "precision-cross-breeding",
+   "name": "Precision Cross-Breeding",
+   "nameZh": "精准杂交育种",
+   "age": 4,
+   "icon": "images/technology_economy/precision-cross-breeding.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "precision-training-4",
+   "baseId": "precision-training",
+   "name": "Precision Training",
+   "nameZh": "精准训练",
+   "age": 4,
+   "icon": "images/technology_malians/precision-training-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "roller-shutter-triggers-4",
+   "baseId": "roller-shutter-triggers",
+   "name": "Roller Shutter Triggers",
+   "nameZh": "卷帘式触发器",
+   "age": 4,
+   "icon": "images/technology_units/roller-shutter-triggers.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "serpentine-powder-4",
+   "baseId": "serpentine-powder",
+   "name": "Serpentine Powder",
+   "nameZh": "蛇纹石粉末",
+   "age": 4,
+   "icon": "images/technology_military/serpentine-powder.webp",
+   "tags": [],
+   "producedBy": [
+    "madrasa"
+   ]
+  },
+  {
+   "id": "shipwrights-4",
+   "baseId": "shipwrights",
+   "name": "Shipwrights",
+   "nameZh": "造船工",
+   "age": 4,
+   "icon": "images/technology_naval/shipwrights-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "siege-works-4",
+   "baseId": "siege-works",
+   "name": "Siege Works",
+   "nameZh": "攻城武器",
+   "age": 4,
+   "icon": "images/technology_military/siege-works.webp",
+   "tags": [],
+   "producedBy": [
+    "madrasa"
+   ]
+  },
+  {
+   "id": "silk-bowstrings-4",
+   "baseId": "silk-bowstrings",
+   "name": "Silk Bowstrings",
+   "nameZh": "蚕丝弓弦",
+   "age": 4,
+   "icon": "images/technology_military/silk-bowstrings.webp",
+   "tags": [],
+   "producedBy": [
+    "madrasa"
+   ]
+  },
+  {
+   "id": "spyglass-4",
+   "baseId": "spyglass",
+   "name": "Spyglass",
+   "nameZh": "小型望远镜",
+   "age": 4,
+   "icon": "images/technology_units/spyglass-4.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "swivel-cannon-4",
+   "baseId": "swivel-cannon",
+   "name": "Swivel Cannon",
+   "nameZh": "旋转加农炮",
+   "age": 4,
+   "icon": "images/technology_japanese/swivel-cannon-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "tithe-barns-4",
+   "baseId": "tithe-barns",
+   "name": "Tithe Barns",
+   "nameZh": "什一税仓库",
+   "age": 4,
+   "icon": "images/technology_religious/tithe-barns.webp",
+   "tags": [],
+   "producedBy": [
+    "mosque"
+   ]
+  }
+ ]
+}

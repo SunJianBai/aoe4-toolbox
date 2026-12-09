@@ -1,0 +1,212 @@
+{
+  "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU",
+  "name": "封建一波（女武者）",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/GCCKUzy9o8JOXhXiFUKU",
+  "description": "快速封建 timing，立刻压制并转型",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s1-n1",
+          "text": "5 / 1 {{images/unit_worker/villager-japanese.webp}} -分开，然后 +1 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/gold.webp}}。{{general/build.webp}} 一个 {{images/building_japanese/farmhouse-1.webp}} + {{images/building_japanese/forge-1.webp}} 放在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s2-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 128,
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s3-n1",
+          "text": "{{resources/food.webp}} 交掉，然后 {{general/build.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}} 贴着 {{images/building_economy/town-center.webp}} 边缘"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 128,
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s4-n1",
+          "text": "重新分配。{{general/rally.webp}} {{resources/wood.webp}} 到 150"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s5-n1",
+          "text": "{{images/technology_japanese/tatara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 212,
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_military/barracks.webp}}，用 2 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-japanese.webp}}，然后拉回"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s7",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s7-n1",
+          "text": "开始出 {{images/unit_japanese/onna-bugeisha-2.webp}}。{{images/building_economy/farm.webp}} 每在 {{images/landmark_japanese/kura-storehouse-1.webp}} 上生成一块，就派一个采食物的村民过去。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s8-n1",
+          "text": "派 5 个村民去采石，为 {{images/technology_japanese/daimyo-manor-1.webp}} 做准备，之后一直留在石上直到 {{images/technology_japanese/daimyo-palace-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 2,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s9-n1",
+          "text": "{{images/technology_japanese/hizukuri-2.webp}}，然后根据对手的防守兵种转 {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-GCCKUzy9o8JOXhXiFUKU-s10-n1",
+          "text": "9-12 分钟左右是升 {{ages/age_3.webp}} 配合 {{images/unit_japanese/samurai-1.webp}} timing 的好时机。晚于这个时间，对手要么全在封建、要么已经进城堡，timing 就废了。永远出 {{images/landmark_japanese/floating-gate-2.webp}}（{{images/landmark_japanese/temple-of-equality-2.webp}} 是对上 {{flags/order-of-the-dragon.webp}} 或其他小规模高质量阵容时的选择）\n记得拿 {{resources/relics.webp}} 和升科技。"
+        }
+      ]
+    }
+  ]
+}

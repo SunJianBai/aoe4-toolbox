@@ -1,0 +1,232 @@
+{
+  "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr",
+  "name": "酒庄速城堡 + 标枪兵（S9）",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/HIcJEcpoCP0WfYTaqsFr",
+  "description": "拜占庭老派经典打法的优化版：用标枪兵和边防军骚扰，同时铺农田经济并升城堡。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}}（{{general/rally.webp}} {{images/unit_worker/villager.webp}} 直到 7 个采 {{resources/sheep.webp}}）\n1 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}}，覆盖 {{resources/gold.webp}} {{resources/berries.webp}} {{resources/sheep.webp}}（尽量）\n顺便造 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s2-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 直到 3 个采 {{resources/gold.webp}}，然后 {{general/rally.webp}} {{resources/sheep.webp}} 到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s3-n1",
+          "text": "{{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}}，交完资源后让 5 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 站到 {{resources/berries.webp}} 上。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} 到 9 个 {{images/unit_worker/villager.webp}}（之后回 {{resources/food.webp}} 和 {{resources/gold.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s5",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s5-n1",
+          "text": "研究 {{images/technology_economy/double-broadaxe.webp}} + {{images/technology_economy/wheelbarrow.webp}}。{{general/build.webp}} 第 2 个 {{images/building_byzantines/cistern-1.webp}}，用 {{images/building_byzantines/aqueduct-1.webp}} 连接。{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s6-n1",
+          "text": "造 {{images/building_military/barracks.webp}}，然后造 {{images/building_byzantines/mercenary-house-2.webp}} 并升 {{images/technology_byzantines/silk-road-mercenary-contract-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s7-n1",
+          "text": "{{images/technology_economy/horticulture.webp}} + {{images/technology_economy/forestry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s8-n1",
+          "text": "开始造 {{images/building_byzantines/olive-grove-1.webp}}。一直造到 8 个以上，看封建时代持续多久。（我的目标是 9 分钟 10 块田）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s9-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} 出 {{images/technology_military/iron-undermesh.webp}} + {{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s10",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 9,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s10-n1",
+          "text": "用 {{images/landmark_byzantines/golden-horn-tower-2.webp}} 升时代，第 3 个 {{images/building_byzantines/cistern-1.webp}} 等够 150 {{resources/stone.webp}} 再建"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s11",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 6,
+        "gold": 15,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-byzantines-HIcJEcpoCP0WfYTaqsFr-s11-n1",
+          "text": "这段时间我的调配很偏食物和黄金，用来出 {{images/unit_byzantines/javelin-thrower-2.webp}}、{{images/unit_byzantines/varangian-guard-3.webp}} 和 {{images/unit_infantry/crossbowman-3.webp}}。你的调配会按局势不同，所以从这里开始不必照 {{general/build.webp}} 顺序。你在城堡期打圣物阶段，之后自行决定是单城镇中心全力压制还是 2 城镇中心长局。GLHF"
+        }
+      ]
+    }
+  ]
+}

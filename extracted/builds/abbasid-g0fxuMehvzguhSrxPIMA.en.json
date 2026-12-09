@@ -1,0 +1,310 @@
+{
+  "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA",
+  "name": "Abbasid 5:15 2tc Mili wing",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/g0fxuMehvzguhSrxPIMA",
+  "description": "Rush + boom + timing? This does it all\nLinked videoguide",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} to {{resources/berries.webp}}\n2 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} the {{images/building_economy/mill.webp}} on {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s2-n1",
+          "text": "+1 {{images/unit_worker/villager-abbasid.webp}} to {{images/building_economy/house.webp}} then to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s3-n1",
+          "text": "{{general/rally.webp}} 4 {{images/unit_worker/villager-abbasid.webp}} to {{resources/gold.webp}} . 1st {{images/unit_worker/villager-abbasid.webp}} builds {{images/building_economy/mining-camp.webp}} . 2nd {{images/unit_worker/villager-abbasid.webp}} builds {{images/landmark_abbasid/house-of-wisdom.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 122,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s4-n1",
+          "text": "+1 {{images/unit_worker/villager-abbasid.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s5-n1",
+          "text": "Click up! {{ages/age_2.webp}} ( {{images/landmark_abbasid/military-wing.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s6-n1",
+          "text": "Immediately move 4 {{resources/berries.webp}} {{images/unit_worker/villager-abbasid.webp}} to {{resources/tree.webp}} and {{general/rally.webp}} new {{images/unit_worker/villager-abbasid.webp}} to {{resources/wood.webp}} until 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 143,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s7-n1",
+          "text": "+1 {{images/unit_worker/villager-abbasid.webp}} to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s8",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 161,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s8-n1",
+          "text": "When gold mine is 3825/4000 (enough {{resources/gold.webp}} for {{images/technology_abbasid/fresh-foodstuffs.webp}} ) move the 4 {{resources/gold.webp}} {{images/unit_worker/villager-abbasid.webp}} to {{general/build.webp}} {{images/building_economy/mining-camp.webp}} at {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s9-n1",
+          "text": "{{images/building_economy/house.webp}} + {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s10-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s11",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 237,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s11-n1",
+          "text": "Send {{images/landmark_abbasid/military-wing.webp}} : 2x {{images/unit_infantry/spearman-1.webp}} 2x {{images/unit_infantry/archer-2.webp}} towards enemy base to harass, but if enemy is rushing you, then keep them at your 2nd {{images/building_economy/town-center.webp}} to defend"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s12-n1",
+          "text": "{{images/building_economy/house.webp}} + {{images/building_economy/house.webp}} = Golden Age Tier 1 (4:22)"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s13",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 14
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s13-n1",
+          "text": "Research {{images/technology_abbasid/fresh-foodstuffs.webp}}\n10-14 ish vills {{general/build.webp}} {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s14",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s14-n1",
+          "text": "{{images/building_economy/town-center.webp}} TC is up and now you macro towards units. Adapt."
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s15-n1",
+          "text": "This {{general/build.webp}} is not gonna work against {{flags/english.webp}} longbow rush\nMacro 50f/50w for longer feudals and get upgrades too with 2-3 vills on gold if possible.\nAvoid making farms until castle age Economic Wing {{images/technology_abbasid/fertile-crescent-2.webp}} .\nCastle age also unlocks {{images/technology_abbasid/composite-bows.webp}} in the {{images/landmark_abbasid/military-wing.webp}} which is incredibly strong."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q",
+  "name": "Golden Horde Feudal Rush 2026 After Patch",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Ultrabars",
+  "source": "https://aoe4guides.com/builds/Ona5Y6sOPJRiflXGby3q",
+  "description": "Beasty Opening but modified after patch. The only difference is you do not make Torguuds at the beginning to compensate for the 1100 stone upgrade at castle age. Boosts your survivalibility for the cost of a less aggressive feudal push.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s1-n1",
+          "text": "4 {{images/unit_worker/villager-mongols.webp}} on {{resources/sheep.webp}} , 1 {{images/unit_worker/villager-mongols.webp}} builds {{images/building_mongols/ovoo.webp}} > {{images/building_mongols/ger.webp}} {{resources/gold.webp}} > {{images/landmark_golden_horde/golden_tent.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s2-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/sheep.webp}} until 8 {{resources/food.webp}} {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s3-n1",
+          "text": "Next 2 {{images/unit_worker/villager-mongols.webp}} to {{resources/gold.webp}} , then {{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s4-n1",
+          "text": "Final look untill 400 food, 200 gold."
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s5-n1",
+          "text": "Age-up with {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} at {{images/landmark_golden_horde/golden_tent.webp}}\nSend 5 {{resources/sheep.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/tree.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} to {{images/building_mongols/ger.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s6-n1",
+          "text": "1 {{resources/wood.webp}} {{images/unit_worker/villager-mongols.webp}} builds 2nd {{images/building_mongols/ovoo.webp}}\nMake {{images/building_military/stable.webp}} + {{images/building_military/archery-range.webp}} if against non-knight civs\nor {{images/building_military/stable.webp}} + {{images/building_military/barracks.webp}} against knight civs using the 2 {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}}\nGet {{images/unit_golden_horde/khan.webp}} at {{images/landmark_golden_horde/golden_tent.webp}}\nAlways make {{images/unit_mongols/keshik-2.webp}} and {{images/unit_infantry/archer-2.webp}} (or {{images/unit_mongols/keshik-2.webp}} and {{images/unit_infantry/spearman-1.webp}} ) and harass enemy resources\n{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s7-n1",
+          "text": "When all {{resources/sheep.webp}} are done, either make {{images/building_golden_horde/stockyard.webp}} (If enemy is aggressive)\nor send {{resources/sheep.webp}} {{images/unit_worker/villager-mongols.webp}} to {{images/building_mongols/ger.webp}} {{resources/deer.webp}} with {{images/building_golden_horde/fortified_outpost.webp}} (outpost if needed)\nGet {{images/technology_economy/double-broadaxe.webp}} -> {{images/technology_economy/wheelbarrow.webp}}\nDistribute {{images/unit_worker/villager-mongols.webp}} to resources as needed"
+        }
+      ]
+    }
+  ]
+}

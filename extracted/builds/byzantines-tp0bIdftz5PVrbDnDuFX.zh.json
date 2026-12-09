@@ -1,0 +1,248 @@
+{
+  "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX",
+  "name": "Corvinus1 拜占庭 怯薛 S10",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "DsT.Sol",
+  "source": "https://aoe4guides.com/builds/tp0bIdftz5PVrbDnDuFX",
+  "description": "Corvinus1 怯薛建序",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}，1 个 {{general/build.webp}} {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}} 在 {{resources/stone.webp}} 上，"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 1,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s2-n1",
+          "text": "第 1 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} 第 2 个 {{images/building_economy/mining-camp.webp}} 在 {{resources/gold.webp}}，第 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}，再 2 个去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s3-n1",
+          "text": "1 {{resources/food.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 1,
+        "builder": 4
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s4-n1",
+          "text": "4 {{resources/food.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 1,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/tree.webp}}，并把 1 {{resources/food.webp}} 调到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 3,
+        "stone": 1,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 3,
+        "stone": 1,
+        "builder": 1
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s7-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} 之后 {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 3,
+        "stone": 1,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 3,
+        "stone": 1,
+        "builder": 3
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_byzantines/mercenary-house-2.webp}}，尽快研究 {{images/technology_byzantines/eastern-mercenary-contract-1.webp}}，开始生产 {{images/unit_byzantines/keshik-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 3,
+        "stone": 1,
+        "builder": 1
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} 和 {{images/building_military/barracks.webp}}，等 {{resources/wood.webp}} 够。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 3,
+        "stone": 1,
+        "builder": 2
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s11-n1",
+          "text": "{{general/build.webp}} 第 3 个 {{images/building_byzantines/cistern-1.webp}}，开始生产 {{images/unit_infantry/archer-2.webp}} 和 {{images/unit_byzantines/limitanei-1.webp}}，研究 {{images/technology_economy/horticulture.webp}} 并升级边防军。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s12",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 3,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-byzantines-tp0bIdftz5PVrbDnDuFX-s12-n1",
+          "text": "{{general/rally.webp}} 至 {{resources/sheep.webp}}"
+        }
+      ]
+    }
+  ]
+}

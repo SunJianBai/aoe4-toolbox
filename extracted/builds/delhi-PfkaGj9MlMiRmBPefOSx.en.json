@@ -1,0 +1,945 @@
+{
+  "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx",
+  "name": "Delhi | Feudal tempo (ToV)",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/PfkaGj9MlMiRmBPefOSx",
+  "description": "Defensive order with early spears to counter early raids and block pro scouts and relics.\nGood to secure sacred sites early against cavalry civs and in team games to protect your allies building walls around the bases.\nCheck my other delhi guides:\n- Ghazi aggression / Fast Castle: https://aoe4guides.com/builds/lqCTiEwm9Awa7szrZFig",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s1-n1",
+          "text": "5 {{images/unit_worker/villager-delhi.webp}} -> {{resources/wood.webp}}\n1 {{images/unit_worker/villager-delhi.webp}} builds {{images/building_economy/mill.webp}} -> {{images/building_economy/house.webp}} -> {{resources/berries.webp}}\nFirst {{images/unit_worker/villager-delhi.webp}} builds {{images/building_religious/mosque.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s2-n1",
+          "text": "After dropping 50 {{resources/wood.webp}} , {{images/unit_worker/villager-delhi.webp}} -> {{resources/berries.webp}}\nSecond {{images/unit_worker/villager-delhi.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s3-n1",
+          "text": "Research {{images/technology_economy/wheelbarrow.webp}} , {{images/technology_economy/survival-techniques.webp}} , {{images/technology_delhi/efficient-production.webp}} & {{images/technology_religious/piety.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s4-n1",
+          "text": "Third {{images/unit_worker/villager-delhi.webp}} -> {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\n{{general/rally.webp}} -> {{resources/gold.webp}} (3)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s5-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} (2, 10 total in {{resources/food.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s6-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} (8)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s7-n1",
+          "text": "2 {{resources/sheep.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{images/landmark_delhi/tower-of-victory.webp}} -> {{resources/sheep.webp}}\n5 {{resources/berries.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s8-n1",
+          "text": "1 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s9-n1",
+          "text": "{{general/rally.webp}} -> {{resources/berries.webp}} (14)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s10-n1",
+          "text": "1 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s11",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s11-n1",
+          "text": "{{images/building_religious/mosque.webp}} cancel {{images/technology_religious/piety.webp}} and make 1 {{images/unit_delhi/scholar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s12",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s12-n1",
+          "text": "1 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s13",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s13-n1",
+          "text": "Make 2 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s14",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s14-n1",
+          "text": "Queue UPGRADES: {{images/technology_economy/double-broadaxe.webp}} , {{images/technology_economy/professional-scouts.webp}} , {{images/technology_economy/survival-techniques.webp}} , {{images/technology_economy/horticulture.webp}} , {{images/technology_economy/specialized-pick.webp}}\n{{images/landmark_delhi/tower-of-victory.webp}} : {{images/technology_military/iron-undermesh.webp}} -> {{images/technology_military/steeled-arrow.webp}} -> {{images/technology_military/bloomery.webp}} -> {{images/technology_military/fitted-leatherwork.webp}} -> {{images/technology_military/siege-engineering.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s15-n1",
+          "text": "Make {{images/unit_delhi/scholar.webp}} at {{images/building_religious/mosque.webp}} and queue {{images/technology_delhi/sanctity.webp}} , {{images/technology_religious/piety.webp}} & {{images/technology_delhi/all-seeing-eye.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s16",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s16-n1",
+          "text": "1 {{resources/gold.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s17",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s17-n1",
+          "text": "Research {{images/unit_infantry/spearman-1.webp}} {{ages/age_2.webp}} while you spend {{resources/food.webp}} on {{images/unit_delhi/ghazi-raider-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s18",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s18-n1",
+          "text": "1 {{resources/gold.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s19",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s19-n1",
+          "text": "Two options:"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s20",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s20-n1",
+          "text": "---------------------------------------- {{ages/age_2.webp}} aggro -------------------------------------------\n{{general/rally.webp}} -> {{resources/wood.webp}} (16)\nPut 1 {{images/unit_delhi/scholar.webp}} inside {{images/building_military/archery-range.webp}} once you start floating {{resources/wood.webp}} and mass a big ball of {{images/unit_infantry/archer-2.webp}} . Make enough {{images/unit_infantry/spearman-1.webp}} to defend the {{images/unit_infantry/archer-2.webp}} and spend the rest of the {{resources/food.webp}} on {{images/unit_delhi/ghazi-raider-2.webp}}\nIf you want to all-in, change {{images/landmark_delhi/tower-of-victory.webp}} upgrade order to: {{images/technology_military/iron-undermesh.webp}} -> {{images/technology_military/steeled-arrow.webp}} -> {{images/technology_military/siege-engineering.webp}} -> {{images/technology_military/bloomery.webp}} -> {{images/technology_military/fitted-leatherwork.webp}}\nSo you can start making {{images/unit_siege/battering-ram.webp}} early."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s21",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s21-n1",
+          "text": "----------------------------------------- Fast {{ages/age_3.webp}} --------------------------------------------\n{{general/rally.webp}} -> {{resources/gold.webp}} (8)\nMake only units if necessary to defend.\n{{general/build.webp}} {{images/building_defensive/palisade-wall.webp}} with {{images/unit_infantry/spearman-1.webp}} and {{images/unit_infantry/archer-2.webp}} while {{images/unit_delhi/ghazi-raider-2.webp}} raid enemy economy.\nMove 3 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} to {{resources/gold.webp}} if you are not making {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s22",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s22-n1",
+          "text": "Move {{images/unit_delhi/scholar.webp}} to {{resources/sacred_sites.webp}} a few seconds before {{images/technology_delhi/sanctity.webp}} finishes. If a {{resources/sacred_sites.webp}} is not safe, scort the {{images/unit_delhi/scholar.webp}} with your army.\nNever risk loosing {{images/unit_delhi/scholar.webp}} , they are very expensive without {{images/landmark_delhi/dome-of-the-faith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s23",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s23-n1",
+          "text": "After {{images/technology_delhi/sanctity.webp}} is researched, spend {{resources/gold.webp}} on {{images/unit_delhi/scholar.webp}} (at least 5 before {{ages/age_3.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s24",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s24-n1",
+          "text": "{{images/building_military/stable.webp}} make {{images/unit_cavalry/scout.webp}} to grab {{resources/deer.webp}} once {{images/technology_economy/professional-scouts.webp}} finishes"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s25",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s25-n1",
+          "text": "If you are forced to stay in {{ages/age_2.webp}} for too long, train additional {{images/unit_delhi/scholar.webp}} so you don't float over 600 {{resources/gold.webp}} , or trade it for {{resources/food.webp}} at a {{images/building_economy/market.webp}} for a faster {{ages/age_3.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s26",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s26-n1",
+          "text": "{{general/build.webp}} small {{images/building_defensive/palisade-wall.webp}} around {{resources/relics.webp}} to deny them from opponents playing for Fast Castle."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s27",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 12
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s27-n1",
+          "text": "8 {{resources/food.webp}} {{images/unit_worker/villager-delhi.webp}} & 4 {{resources/gold.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s28",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s28-n1",
+          "text": "{{images/landmark_delhi/house-of-learning.webp}} : Better in most situations. Good for scaling both the army and the economy.\n{{images/landmark_delhi/compound-of-the-defender.webp}} : Good in match-ups where you want to play defensive and boom your economy as soon as possible, extending {{ages/age_3.webp}} until you can safely go to {{ages/age_4.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s29",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s29-n1",
+          "text": "Move 2 {{resources/gold.webp}} {{images/unit_worker/villager-delhi.webp}} to {{resources/food.webp}} per {{resources/sacred_sites.webp}} captured."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s30",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s30-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s31",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s31-n1",
+          "text": "Train additional {{images/unit_delhi/scholar.webp}} . At least 5 before {{ages/age_3.webp}} , but never going below 200 {{resources/gold.webp}} , you will need it for units.\n{{general/build.webp}} second {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s32",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s32-n1",
+          "text": "Put 1 {{images/unit_delhi/scholar.webp}} inside {{images/building_military/stable.webp}} right before landmark is completed"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s33",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s33-n1",
+          "text": "{{images/building_military/stable.webp}} with {{images/unit_delhi/scholar.webp}} make {{images/unit_cavalry/lancer-3.webp}} nonstop."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s34",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s34-n1",
+          "text": "Research:\n{{images/landmark_delhi/house-of-learning.webp}} : {{images/technology_delhi/honed-blades.webp}} {{images/technology_delhi/hearty-rations.webp}} {{images/technology_delhi/paiks.webp}} {{images/technology_delhi/tranquil-venue.webp}} {{images/technology_delhi/reinforced-foundations.webp}} {{images/technology_delhi/mahouts.webp}}\n{{images/landmark_delhi/compound-of-the-defender.webp}} : {{images/technology_delhi/village-fortresses.webp}} {{images/technology_defensive/boiling-oil.webp}} {{images/technology_defensive/court-architects.webp}} {{images/technology_delhi/slow-burning-defenses.webp}}\n{{images/building_economy/mill.webp}} , {{images/building_economy/lumber-camp.webp}} , {{images/building_economy/mining-camp.webp}} : {{images/technology_economy/fertilization.webp}} {{images/technology_economy/lumber-preservation.webp}} Acid Distilization\n{{images/building_religious/mosque.webp}} : {{images/technology_delhi/swiftness.webp}} {{images/technology_religious/herbal-medicine.webp}}\n{{images/building_technology/blacksmith.webp}} : {{images/technology_military/balanced-projectiles.webp}} {{images/technology_military/wedge-rivets.webp}} {{images/technology_military/decarbonization.webp}} {{images/technology_military/insulated-helm.webp}} {{images/technology_military/military-academy.webp}} {{images/technology_delhi/forced-march.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s35",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s35-n1",
+          "text": "If you have enough economy, make {{images/unit_infantry/crossbowman-3.webp}} and {{images/unit_infantry/man-at-arms-1.webp}} depending on the enemy army.\nResearch {{images/unit_infantry/spearman-1.webp}} , {{images/unit_infantry/archer-2.webp}} and {{images/unit_delhi/ghazi-raider-2.webp}} {{ages/age_3.webp}} upgrade with the second {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s36",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s36-n1",
+          "text": "Depending on how defensive the enemies are playing:\n{{general/build.webp}} {{images/building_defensive/keep.webp}} in your base to defend against raids.\nOR\n{{general/build.webp}} {{images/building_defensive/keep.webp}} to protect key resources in the middle of the map.\n* {{images/landmark_delhi/compound-of-the-defender.webp}} : {{general/build.webp}} {{images/building_defensive/stone-wall.webp}} with infantry to protect your base.\n3 {{images/building_defensive/keep.webp}} is a good amount to stop gathering {{resources/stone.webp}} .\nAfter that move {{resources/stone.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{resources/wood.webp}} for {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s37",
+      "age": 3,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 0,
+        "gold": 10,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s37-n1",
+          "text": "<- Ideal economy should look like this"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s38",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s38-n1",
+          "text": "Production buildings:\n2 {{images/building_military/barracks.webp}} ; 2 {{images/building_military/archery-range.webp}} ; 2 {{images/building_military/stable.webp}} ; 1 {{images/building_military/siege-workshop.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s39",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s39-n1",
+          "text": "After technologies are done, garrison {{images/unit_delhi/scholar.webp}} inside military buildings or move them out to heal units after fights."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s40",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s40-n1",
+          "text": "Delay {{images/building_economy/farm.webp}} transition as much as possible, gather from {{resources/berries.webp}} and {{resources/deer.webp}} instead."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s41",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s41-n1",
+          "text": "{{images/landmark_delhi/hisar-academy.webp}} : for faster tempo (faster late game upgrades) and better food economy. Allows you to liberate population space for a bigger army while keeping high production of {{images/unit_infantry/man-at-arms-1.webp}} and {{images/unit_delhi/ghazi-raider-2.webp}}\n{{images/landmark_delhi/palace-of-the-sultan.webp}} : produces {{images/unit_delhi/sultans-elite-tower-elephant-4.webp}} , which are very strong, but not quite as strong as {{images/unit_infantry/handcannoneer-4.webp}} with {{images/landmark_delhi/tower-of-victory.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s42",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s42-n1",
+          "text": "Make {{images/unit_delhi/scholar.webp}} up to 20, but don't {{general/build.webp}} more than 3 {{images/building_religious/mosque.webp}} , the other will garrison on {{images/landmark_delhi/hisar-academy.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s43",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s43-n1",
+          "text": "Garrison {{images/unit_delhi/scholar.webp}} inside {{images/landmark_delhi/hisar-academy.webp}} / {{images/building_technology/madrasa.webp}} .\nResearch:\n{{images/landmark_delhi/hisar-academy.webp}} / {{images/building_technology/madrasa.webp}} : {{images/technology_military/elite-army-tactics.webp}} {{images/technology_military/biology.webp}} {{images/technology_military/serpentine-powder.webp}} {{images/technology_military/siege-works.webp}} {{images/technology_military/chemistry.webp}} {{images/technology_defensive/court-architects.webp}} {{images/technology_military/incendiary-arrows.webp}} {{images/technology_military/silk-bowstrings.webp}}\nDon't forget about {{images/building_religious/mosque.webp}} : {{images/technology_delhi/zeal.webp}} {{images/technology_religious/tithe-barns.webp}}\nResearch all upgrades, both economic and military, even the ones from {{images/building_military/dock.webp}} if the map has water."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s44",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s44-n1",
+          "text": "{{general/build.webp}} 1 {{images/building_technology/madrasa.webp}} to speed up upgrades."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s45",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s45-n1",
+          "text": "After unit upgrades, economic technologies, {{images/technology_military/elite-army-tactics.webp}} and {{images/technology_military/biology.webp}} are completed: Garrison a few {{images/unit_delhi/scholar.webp}} inside military buildings.\nWith this army composition, {{images/unit_delhi/scholar.webp}} healing is not as important as if we were playing with elephants."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s46",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s46-n1",
+          "text": "{{general/build.webp}} {{images/building_defensive/palisade-wall.webp}} / {{images/building_defensive/stone-wall.webp}} with your units as you push into the opponent's side of the map to protect reinforcements and control resources."
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s47",
+      "age": 4,
+      "villagerCount": 90,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 40,
+        "wood": 20,
+        "gold": 30,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s47-n1",
+          "text": "<- Ideal economy should look like this"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s48",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s48-n1",
+          "text": "Production buildings:\n10 {{images/building_military/barracks.webp}} ; 5 {{images/building_military/archery-range.webp}} ; 10 {{images/building_military/stable.webp}} ; 1 {{images/building_military/siege-workshop.webp}}"
+        }
+      ]
+    }
+  ]
+}

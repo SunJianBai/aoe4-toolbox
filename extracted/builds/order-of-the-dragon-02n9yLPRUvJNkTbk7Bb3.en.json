@@ -1,0 +1,431 @@
+{
+  "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3",
+  "name": "Beastyqt’s OOTD Aggresive Strategy - Simplified",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "othmen",
+  "source": "https://aoe4guides.com/builds/02n9yLPRUvJNkTbk7Bb3",
+  "description": "* This Order focuses on early pressure using powerful units from the Order of the Dragon.\n* It highlights resource management to sustain the expensive army units.\n* The strategy allows you to create two unit types to counter your opponent's forces and change unit types as needed.\nThis Order was created by Beastyqt.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s2-n1",
+          "text": "{{general/rally.webp}} 2 to {{resources/gold.webp}} first builds {{images/building_economy/house.webp}} then {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s3-n1",
+          "text": "{{general/rally.webp}} to {{resources/sheep.webp}} until 9"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s4-n1",
+          "text": "Send 2 {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} to {{general/build.webp}} {{images/landmark_hre/meinwerk-palace.webp}} for {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s5-n1",
+          "text": "Send 3 {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s6-n1",
+          "text": "{{general/rally.webp}} to {{resources/wood.webp}} until 6"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s7-n1",
+          "text": "Send a {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} to {{general/build.webp}} a {{images/building_economy/mill.webp}} and then to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s8-n1",
+          "text": "{{general/build.webp}} a {{images/building_economy/lumber-camp.webp}} with a {{images/unit_worker/villager.webp}} from {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s9-n1",
+          "text": "Research {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s10",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s10-n1",
+          "text": "{{general/rally.webp}} to {{resources/sheep.webp}} until you have 12"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s11",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s11-n1",
+          "text": "Send {{images/unit_worker/villager.webp}} {{images/landmark_hre/meinwerk-palace.webp}} to {{general/build.webp}} {{images/building_military/stable.webp}} and then to {{resources/sheep.webp}} (Immediately start producing {{images/unit_dragon/gilded-horseman-2.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s12",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s12-n1",
+          "text": "{{general/build.webp}} a {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s13",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s13-n1",
+          "text": "With your first {{images/unit_dragon/gilded-horseman-2.webp}} , go harass enemy {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s14",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s14-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} and start producing {{images/unit_dragon/gilded-archer-2.webp}} . If your enemy goes cavalry, {{general/build.webp}} a {{images/building_military/barracks.webp}} instead and produce {{images/unit_dragon/gilded-spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s15",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s15-n1",
+          "text": "Research {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s16",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s16-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} . Then {{general/rally.webp}} to {{resources/food.webp}} until you have 14"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s17",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s17-n1",
+          "text": "Research {{images/technology_military/iron-undermesh.webp}} / {{images/technology_military/fitted-leatherwork.webp}} / {{images/technology_military/steeled-arrow.webp}} / {{images/technology_military/bloomery.webp}} depending on your enemy’s army composition"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s18",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s18-n1",
+          "text": "watch over the population limit {{flags/order-of-the-dragon.webp}} military units take 2 population spaces. {{general/build.webp}} {{images/building_economy/house.webp}} when you need it"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s19",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s19-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} / {{images/building_military/barracks.webp}} and keep the producting {{images/unit_dragon/gilded-archer-2.webp}} / {{images/unit_dragon/gilded-spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s20",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s20-n1",
+          "text": "When you run out of food, go for {{resources/boar.webp}} or {{resources/deer.webp}} if it is safe. then research {{images/technology_economy/survival-techniques.webp}} . Slowly {{general/build.webp}} {{images/building_economy/farm.webp}} before running out of food sources. Research {{images/technology_economy/horticulture.webp}} in that case"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s21",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s21-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} until 15. Then rally to {{resources/food.webp}} again"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s22",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 15,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-02n9yLPRUvJNkTbk7Bb3-s22-n1",
+          "text": "From now on, the match depends on your enemy’s response and army composition. Research {{images/technology_military/iron-undermesh.webp}} / {{images/technology_military/fitted-leatherwork.webp}} / {{images/technology_military/steeled-arrow.webp}} / {{images/technology_military/bloomery.webp}} , {{general/build.webp}} more {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}} , research {{images/technology_military/siege-engineering.webp}} to {{general/build.webp}} {{images/unit_siege/battering-ram.webp}} , save resources to age up to {{ages/age_3.webp}} and send more {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} to produce {{images/unit_dragon/gilded-knight-3.webp}} / {{images/unit_dragon/gilded-crossbowman-3.webp}} , or decide what you believe is best for the match."
+        }
+      ]
+    }
+  ]
+}

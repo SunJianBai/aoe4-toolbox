@@ -1,0 +1,23 @@
+{
+ "generatedAt": "2026-12-01T02:27:54.405Z",
+ "events": [
+  {
+   "id": 962,
+   "name": "VES Arena #1",
+   "games": 8,
+   "civCount": 9
+  },
+  {
+   "id": 950,
+   "name": "Challenger Cup 2",
+   "games": 102,
+   "civCount": 25
+  },
+  {
+   "id": 873,
+   "name": "EGC Masters Winter - Season 2",
+   "games": 58,
+   "civCount": 21
+  }
+ ]
+}

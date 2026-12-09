@@ -1,0 +1,252 @@
+{
+  "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi",
+  "name": "快速城堡（2026）",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/yeDbJIwrrgHzUdJJb7gi",
+  "description": "攻略见视频链接",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s1-n1",
+          "text": "5 个去 {{resources/sheep.webp}}，1 个 {{images/unit_worker/villager-japanese.webp}} 去 {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}}（拿到 {{images/technology_japanese/towara-1.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s2-n1",
+          "text": "{{general/rally.webp}} 3 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 62,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s3-n1",
+          "text": "把采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 调去 {{resources/berries.webp}}，等 {{images/technology_japanese/towara-1.webp}} 完成"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s4-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s5-n1",
+          "text": "{{general/build.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}}：1 个 {{images/unit_worker/villager-japanese.webp}} 从 {{resources/sheep.webp}} 抽出来"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 154,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s6-n1",
+          "text": "调配 3 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/wood.webp}} 造 {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_defensive/outpost.webp}} 在黄金上，并升级 {{images/technology_defensive/arrow-slits.webp}} {{images/technology_defensive/fortify-outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s8-n1",
+          "text": "继续调配 {{resources/food.webp}}，再补 1 个去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 341,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s9-n1",
+          "text": "已升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s10",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 394,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s10-n1",
+          "text": "升到 {{ages/age_3.webp}}，用 {{images/landmark_japanese/floating-gate-2.webp}}，8 个 {{images/unit_worker/villager-japanese.webp}} 从 {{resources/food.webp}} 抽"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s11",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s11-n1",
+          "text": "调配 5-8 个到 {{resources/wood.webp}}，看需要 {{images/building_military/barracks.webp}} 还是 {{images/building_military/stable.webp}}（对面木材兵种 all-in 就出兵营，对面骑士或没压力就出马厩）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s12",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s12-n1",
+          "text": "{{images/building_military/stable.webp}} 不停出 {{images/unit_japanese/mounted-samurai-3.webp}} 并去拿圣物。主力组合是 {{images/unit_japanese/yumi-ashigaru-2.webp}} + {{images/unit_japanese/mounted-samurai-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

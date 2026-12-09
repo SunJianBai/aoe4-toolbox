@@ -1,0 +1,353 @@
+{
+  "id": "preset-english-AaAiUzwbdVYp1BS7KgSP",
+  "name": "新版英王 2TC 快速城堡要点",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Mr14",
+  "source": "https://aoe4guides.com/builds/AaAiUzwbdVYp1BS7KgSP",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 1,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s1-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}}，直到 7 个 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 50,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s2-n1",
+          "text": "然后 {{general/rally.webp}} 3 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}，第一个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s3-n1",
+          "text": "3 个上 {{resources/gold.webp}} 后，{{general/rally.webp}} 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s4-n1",
+          "text": "当有 200 {{resources/gold.webp}} 时把 3 个 {{images/unit_worker/villager.webp}} 转去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s5-n1",
+          "text": "并 {{general/build.webp}} {{images/landmark_english/abbey-of-kings.webp}}，用 4 个 {{images/unit_worker/villager.webp}} 砍 {{resources/food.webp}}，再调 2 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/tree.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 248,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s8-n1",
+          "text": "升时代后，4 个 {{images/unit_worker/villager.webp}} 从 {{images/landmark_english/abbey-of-kings.webp}} 调去 {{resources/tree.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s9-n1",
+          "text": "当 350 {{resources/stone.webp}} 时，5 个 {{images/unit_worker/villager.webp}} 从 {{resources/stone.webp}} 转去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 291,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s10-n1",
+          "text": "{{images/unit_english/king-2.webp}} 去骚扰，需要回血时回 {{images/landmark_english/abbey-of-kings.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 307,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s11-n1",
+          "text": "当 400 {{resources/wood.webp}} 时，操作 8 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/town-center.webp}}，建在 {{resources/gold.webp}} 处"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 316,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s12-n1",
+          "text": "砍完 {{resources/tree.webp}} 后，把 9 个 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 调去 {{resources/food.webp}}，{{general/rally.webp}} 设到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s13-n1",
+          "text": "两个 {{images/building_economy/town-center.webp}} 的 {{general/rally.webp}} 都设到 {{resources/food.webp}}，有资源时 {{general/build.webp}} {{images/building_economy/farm.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s14",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 8,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s14-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s15",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 8,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 555,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s15-n1",
+          "text": "升时代 {{images/landmark_english/the-white-tower.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s16",
+      "age": 2,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 574,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s16-n1",
+          "text": "继续补经济科技 {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/horticulture.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s17",
+      "age": 3,
+      "villagerCount": 46,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 8,
+        "gold": 17,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-english-AaAiUzwbdVYp1BS7KgSP-s17-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} 和 {{resources/food.webp}} {{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    }
+  ]
+}

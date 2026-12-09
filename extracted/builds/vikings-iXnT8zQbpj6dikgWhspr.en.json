@@ -1,0 +1,253 @@
+{
+  "id": "preset-vikings-iXnT8zQbpj6dikgWhspr",
+  "name": "Beasty Build",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "daltor",
+  "source": "https://aoe4guides.com/builds/iXnT8zQbpj6dikgWhspr",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s1-n1",
+          "text": "{{images/building_vikings/longhouse.webp}} next to TC\nrally {{resources/food.webp}} until 150 food, enough for 2 {{images/unit_vikings/bondi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s2-n1",
+          "text": "queue 2 {{images/unit_vikings/bondi.webp}} from {{images/building_vikings/longhouse.webp}}\nif vs another dark age civ, keep producing spearmen to protect deer\neither way, use spears to complete {{images/technology_vikings/hrafn-saga.webp}} if possible"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s3-n1",
+          "text": "stay rallied {{resources/sheep.webp}}\nsend 6 {{images/unit_worker/villager.webp}} to {{resources/deer.webp}} to work toward {{images/technology_vikings/jofurr-saga.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s4-n1",
+          "text": "once 50 {{resources/wood.webp}} , send 2 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} and {{general/build.webp}} {{images/building_economy/mining-camp.webp}}\nRally {{resources/gold.webp}} till 5 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s5-n1",
+          "text": "{{images/landmark_vikings/baugr-fort.webp}} age up next to {{resources/deer.webp}} with 4 {{resources/deer.webp}} {{images/unit_worker/villager.webp}} (if you dont use food villagers u have way too much food)\nonly leave 2 {{images/unit_worker/villager.webp}} on {{resources/deer.webp}} for {{resources/food.webp}}\nRally {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s6-n1",
+          "text": "{{images/technology_economy/survival-techniques.webp}}\nRally {{resources/food.webp}} (sheep if deer is not safe)"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s7-n1",
+          "text": "{{images/landmark_vikings/baugr-fort.webp}} complete, produce units from it based on opponent\nproduce 3 {{images/unit_vikings/volur.webp}} for free berserker production (69 rpm, per tree) from trees\n{{general/build.webp}} {{images/building_vikings/longhouse.webp}} for villager pop"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s8",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_vikings/longhouse.webp}}\nshould have 6-7 units harassing and trying to get your {{images/technology_vikings/bjorn-saga.webp}} from enemy food\nrally {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s9",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s9-n1",
+          "text": "{{images/technology_vikings/pasture-and-loom.webp}} ASAP for armor, then {{images/technology_vikings/smithy.webp}} upgrades from {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s10",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s10-n1",
+          "text": "{{images/building_defensive/outpost.webp}} on deer\nshould have around 15 units"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s11",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s11-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s12",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s12-n1",
+          "text": "If you want to age up, put 10 {{images/unit_worker/villager.webp}} {{resources/gold.webp}} and stop unit production"
+        }
+      ]
+    }
+  ]
+}

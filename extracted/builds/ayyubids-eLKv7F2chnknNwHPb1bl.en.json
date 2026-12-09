@@ -1,0 +1,478 @@
+{
+  "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl",
+  "name": "2024 Ayyubids Castle Rush [Beasty]",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "snoasis",
+  "source": "https://aoe4guides.com/builds/eLKv7F2chnknNwHPb1bl",
+  "description": "Fast Castle Order based on Beasty's March 7th, 2024 guide.\nFocused on first order covered in video (delayed production of military units). Be sure to watch video to see different adaptations based on your choices in House of Wisdom and opponent playstyles.\nTried to include more info than necessary to help new players to Ayyubid (myself).",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s1-n1",
+          "text": "All 6 villagers {{images/unit_worker/villager-abbasid.webp}} to berries {{resources/berries.webp}} (2 villagers {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} mill {{images/building_economy/mill.webp}} )\n*** Try to not completely exhaust berries. Future age-up will provide bonus to berry bushes that still remain"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s2-n1",
+          "text": "Send next villager {{images/unit_worker/villager-abbasid.webp}} to berries {{resources/berries.webp}} ({{general/build.webp}} 1 {{images/building_economy/house.webp}} on the way)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s3-n1",
+          "text": "Send next villager {{images/unit_worker/villager-abbasid.webp}} to gold {{resources/gold.webp}} ({{general/build.webp}} mine {{images/building_economy/mining-camp.webp}} on the way)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s4-n1",
+          "text": "Rally next 3 villagers {{images/unit_worker/villager-abbasid.webp}} to gold {{resources/gold.webp}} ({{general/build.webp}} House of Wisdom {{images/landmark_abbasid/house-of-wisdom.webp}} on the way)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s5-n1",
+          "text": "Rally villagers {{images/unit_worker/villager-abbasid.webp}} to straggler trees {{resources/tree.webp}} until 4 vills on wood (Need wood for outposts {{images/building_defensive/outpost.webp}} . Depending on Civ you're playing against, gather enough wood for 1-2 outposts)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s6-n1",
+          "text": "{{ages/age_2.webp}} Age up to Feudal with appropriate Wing\n- Reinforcements {{images/technology_ayyubids/military-wing-reinforcement-1.webp}} : Good against horse Civs (MAKE SURE TO HAVE ENOUGH ROOM FOR NEW UNITS ON AGE UP)\n- Master Smiths {{images/technology_ayyubids/military-wing-master-smiths-1.webp}} : Good against archers Civs\n- Growth {{images/technology_ayyubids/economic-wing-growth-1.webp}} : Save for Castle age up (MAKE SURE TO HAVE ENOUGH ROOM FOR NEW UNITS ON AGE UP)\n----------------------------------------------------------------------\n- Logistics {{images/technology_ayyubids/culture-wing-logistics-1.webp}} : Save for Castle age up if against Civs that prioritize Relics, otherwise, save for Imperial age up\n- Advancement {{images/technology_ayyubids/culture-wing-advancement-1.webp}} : Save for later (when a quick age up can be decisive)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s7-n1",
+          "text": "Send wood villagers {{resources/wood.webp}} {{images/unit_worker/villager-abbasid.webp}} to stone {{resources/stone.webp}} (One trip provides enough stone (50) to upgrade 1 outpost {{images/building_defensive/outpost.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 4,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s8-n1",
+          "text": "Rally {{general/rally.webp}} villagers {{images/unit_worker/villager-abbasid.webp}} to food {{resources/food.webp}}\n*** Try to not completely exhaust berries. Future age-up will provide bonus to berry bushes that still remain"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s9",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s9-n1",
+          "text": "Send stone villagers {{resources/stone.webp}} {{images/unit_worker/villager-abbasid.webp}} back to wood {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s10-n1",
+          "text": "Send Desert Raider {{images/unit_ayyubids/desert-raider-2.webp}} from House of Wisdom {{images/landmark_abbasid/house-of-wisdom.webp}} to harass (MAKE SURE TO HAVE ENOUGH ROOM FOR NEW UNITS ON AGE UP)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s11-n1",
+          "text": "Rally villagers {{images/unit_worker/villager-abbasid.webp}} to food {{resources/food.webp}}\n*** Try to not completely exhaust berries. Future age-up will provide bonus to berry bushes that still remain"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s12",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s12-n1",
+          "text": "Send berry villagers {{resources/berries.webp}} {{images/unit_worker/villager-abbasid.webp}} (should be around 7-8) to gold {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s13",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 395,
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s13-n1",
+          "text": "{{ages/age_3.webp}} Age up to Castle with appropriate Wing\n- Growth {{images/technology_ayyubids/economic-wing-growth-1.webp}} : Get 8 villagers on age up, best in 90% of scenarios. Rally {{general/rally.webp}} to berries {{resources/berries.webp}} (MAKE SURE TO HAVE ENOUGH ROOM FOR NEW UNITS ON AGE UP)\n- Logistics {{images/technology_ayyubids/culture-wing-logistics-1.webp}} : Great if against Civs that prioritize Relics\n----------------------------------------------------------------------\n- Advancement {{images/technology_ayyubids/culture-wing-advancement-1.webp}} : Save for when a quick age up can be decisive"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s14",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s14-n1",
+          "text": "Rally villagers {{images/unit_worker/villager-abbasid.webp}} to wood {{resources/wood.webp}} until 12 ({{general/build.webp}} {{images/building_economy/lumber-camp.webp}} when necessary)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s15",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s15-n1",
+          "text": "Get eco upgrades {{images/technology_economy/wheelbarrow.webp}} + {{images/technology_economy/double-broadaxe.webp}} + {{images/technology_economy/specialized-pick.webp}}\nRally villagers {{images/unit_worker/villager-abbasid.webp}} to food {{resources/food.webp}} until 18\n***MAKE SURE TO HAVE ENOUGH ROOM FOR NEW UNITS ON AGE UP***"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s16",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s16-n1",
+          "text": "{{general/build.webp}} Stables x2 {{images/building_military/stable.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s17",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s17-n1",
+          "text": "Immediately queue Camel Lancers {{images/unit_ayyubids/camel-lancer-3.webp}} and harass"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s18",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s18-n1",
+          "text": "Rally villagers {{images/unit_worker/villager-abbasid.webp}} to wood {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s19",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s19-n1",
+          "text": "{{general/build.webp}} Mosque {{images/building_religious/mosque.webp}} (consider building 2) and get relics {{resources/relics.webp}} (1 Relic = 2 Villagers on Gold)\n***If opponent is massing units and playing aggressively, prioritize military production buildings"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s20",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s20-n1",
+          "text": "{{general/build.webp}} blacksmith {{images/building_technology/blacksmith.webp}} get appropriate upgrades ( {{images/technology_military/iron-undermesh.webp}} + {{images/technology_military/bloomery.webp}} + etc)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s21",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s21-n1",
+          "text": "Upgrade to Veteran Camel Lancers {{images/unit_ayyubids/camel-lancer-3.webp}} at stables {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s22",
+      "age": 3,
+      "villagerCount": 46,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 16,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s22-n1",
+          "text": "Rally villagers {{images/unit_worker/villager-abbasid.webp}} to gold {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s23",
+      "age": 3,
+      "villagerCount": 48,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 18,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s23-n1",
+          "text": "Depending on how the game is being played at this point, prioritize military production {{images/building_military/stable.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}} or {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} or 3rd TC {{images/building_economy/town-center.webp}} {{images/building_economy/town-center.webp}} to boom."
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s24",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-eLKv7F2chnknNwHPb1bl-s24-n1",
+          "text": "If opponent is attacking actively in Feudal with spearman {{images/unit_infantry/spearman-1.webp}} and archers {{images/building_military/archery-range.webp}} , don't {{general/build.webp}} Camel Lancers {{images/unit_ayyubids/camel-lancer-3.webp}} .\nInstead, {{general/build.webp}} barracks {{images/building_military/barracks.webp}} and Ghulam {{images/unit_abbasid/ghulam-3.webp}} to break out. Add {{images/building_military/archery-range.webp}} {{images/unit_infantry/archer-2.webp}} {{images/unit_infantry/crossbowman-3.webp}} to support.\nCamel Lancers {{images/unit_ayyubids/camel-lancer-3.webp}} in general are better because than Ghulam {{images/unit_abbasid/ghulam-3.webp}} because you can more easily harass and keep your opponent on defense.\nDon't forget to {{general/build.webp}} siege {{images/building_military/siege-workshop.webp}} units, specifically Manjaniq's {{images/unit_ayyubids/manjaniq-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

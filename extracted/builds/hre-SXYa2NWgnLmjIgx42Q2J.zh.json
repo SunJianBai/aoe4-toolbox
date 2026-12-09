@@ -1,0 +1,146 @@
+{
+  "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J",
+  "name": "神罗（HRE）新手指南",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Shaada",
+  "source": "https://aoe4guides.com/builds/SXYa2NWgnLmjIgx42Q2J",
+  "description": "非常基础、无花哨的神罗（HRE） 建序，适合新玩家。视频在下面！\n目标是 出一支均衡部队（1-1-1）然后进攻。这套打法任何陆地地图、任何文明都能用，让你在任何一局里先站稳脚跟，再自行变招。组队局同样适用！\n完成下面的 后，有 2 个推荐选择：\n1. 全力压制！多补产能，造重装步兵，在迈因维克宫拿攻城工程，这样步兵就能造攻城槌；同时用农田、或把人派去鹿/浆果，让食物村民继续干活。\n2. 升城堡时代！多派几名村民去黄金，用城主宫殿升时代。升完后升级现有部队，用超强化的重装步兵压垮对手（+2 远程护甲、双手武器、重钉锤，还有城主宫殿本身提供的 +50% 冲锋伤害！）\n等你对这套 熟练之后，再去找更进阶、更优化的 建序。神罗非常全能，几乎什么打法都能玩，尤其直城非常强。可以试试亚琛教堂和/或雷格尼茨大教堂地标——用起来稍难，但很强也很有意思。推荐看看高手近期的 建序教学视频，Beastyqt 和 Valdemar 都是不错的选择。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s1-n1",
+          "text": "集结点设 {{resources/sheep.webp}} 直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s2-n1",
+          "text": "{{general/build.webp}} {{images/landmark_hre/meinwerk-palace.webp}} ：用 3 名采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} （建完回 {{resources/food.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s3-n1",
+          "text": "集结点设 {{resources/wood.webp}} 直到 10 名 {{images/unit_worker/villager.webp}} ，穿插出 1 个 {{images/unit_hre/prelate.webp}} （{{resources/gold.webp}} 到 100 时）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s4",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s4-n1",
+          "text": "从 {{images/landmark_hre/meinwerk-palace.webp}} 出的 1 名 {{images/unit_worker/villager.webp}} 依次建 {{images/building_military/stable.webp}} > {{images/building_military/archery-range.webp}} > {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s5",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s5-n1",
+          "text": "有余力就训练 {{images/unit_cavalry/horseman-1.webp}} 、 {{images/unit_infantry/archer-2.webp}} 、 {{images/unit_infantry/spearman-1.webp}} 。有余力就研发 {{images/technology_hre/awl-pike.webp}} 、 {{images/technology_military/iron-undermesh.webp}} 、 {{images/technology_military/steeled-arrow.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s6-n1",
+          "text": "{{resources/sheep.webp}} 采完后，把最多 10 名 {{images/unit_worker/villager.webp}} 转到 {{resources/deer.webp}} 或 {{resources/berries.webp}} 。集结点改设 {{resources/wood.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s7",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s7-n1",
+          "text": "多余的 {{resources/wood.webp}} 拿来造 {{images/building_economy/farm.webp}} ，多余的 {{resources/gold.webp}} 拿来出 1-2 个 {{images/unit_hre/prelate.webp}} 、 {{images/unit_infantry/man-at-arms-1.webp}} ，并升级比如 {{images/technology_economy/wheelbarrow.webp}} 、 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    }
+  ]
+}

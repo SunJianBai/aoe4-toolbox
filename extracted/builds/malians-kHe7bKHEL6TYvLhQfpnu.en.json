@@ -1,0 +1,345 @@
+{
+  "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu",
+  "name": "Malian | 2 TC",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/kHe7bKHEL6TYvLhQfpnu",
+  "description": "2TC order for a strong timing attack in Castle Age with Farimba Garrison.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s1-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} -> {{resources/tree.webp}} -> {{resources/sheep.webp}}\n1 {{images/unit_worker/villager-malians.webp}} -> {{images/building_malians/pit-mine-1.webp}} -> 2 {{images/building_economy/house.webp}} -> 2 {{images/building_economy/house.webp}} -> 2 {{images/building_economy/house.webp}}\n{{general/rally.webp}} -> {{resources/sheep.webp}} (12)"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s2-n1",
+          "text": "{{general/build.webp}} {{images/unit_worker/villager-malians.webp}} -> {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s3-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s4-n1",
+          "text": "3 {{resources/sheep.webp}} {{images/unit_worker/villager-malians.webp}} -> {{ages/age_2.webp}}\n5 {{resources/sheep.webp}} {{images/unit_worker/villager-malians.webp}} -> {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s5-n1",
+          "text": "{{images/landmark_malians/mansa-quarry-2.webp}} : Standard. The passive {{resources/gold.webp}} helps even more to boom your economy.\n{{images/landmark_malians/saharan-trade-network-1.webp}} : Against {{ages/age_1.webp}} aggression or {{ages/age_2.webp}} heavy cavalry ( {{flags/french.webp}} , {{flags/jeanne-darc.webp}} , {{flags/golden-horde.webp}} , {{flags/mongols.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s6-n1",
+          "text": "Next 2 {{images/unit_worker/villager-malians.webp}} {{general/rally.webp}} -> {{resources/gold.webp}} (only 2, then {{general/rally.webp}} back to {{resources/wood.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}} on woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s8-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s9-n1",
+          "text": "3 {{general/build.webp}} {{images/unit_worker/villager-malians.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s10-n1",
+          "text": "Drop {{resources/wood.webp}} and {{general/build.webp}} {{images/building_economy/town-center.webp}} with 8 {{resources/wood.webp}} {{images/unit_worker/villager-malians.webp}} between {{resources/wood.webp}} and {{resources/gold.webp}} (or between {{resources/wood.webp}} and {{resources/berries.webp}} depending on spawn)."
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s11-n1",
+          "text": "Next, {{general/build.webp}} {{images/building_military/barracks.webp}} or {{images/building_military/archery-range.webp}} (or both) to defend.\nAfter making the necessary buildings, move most {{resources/wood.webp}} {{images/unit_worker/villager-malians.webp}} to {{resources/food.webp}} and {{resources/gold.webp}} to go {{ages/age_3.webp}} , and change {{general/rally.webp}} to {{resources/food.webp}} / {{resources/gold.webp}} accordingly."
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s12-n1",
+          "text": "If you expect your opponent to play very aggressive in {{ages/age_2.webp}} , then research {{images/technology_economy/double-broadaxe.webp}} and macro towards {{resources/food.webp}} and {{resources/wood.webp}} instead, play defensive and slowly add {{images/building_malians/cattle-ranch-2.webp}} and {{resources/cattle.webp}} .\nOtherwise don't make any upgrade or {{resources/cattle.webp}} and try to reach {{ages/age_3.webp}} as soon as possible."
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s13-n1",
+          "text": "If you run out of {{resources/sheep.webp}} and don't feel confident enough to go for {{resources/deer.webp}} , make {{resources/cattle.webp}} at a {{images/building_economy/mill.webp}} and gather from it, although this will slow down your {{ages/age_3.webp}} timing considerably. If you are floating {{resources/wood.webp}} , you may also add {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s14-n1",
+          "text": "{{general/build.webp}} {{images/landmark_malians/farimba-garrison-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s15-n1",
+          "text": "{{general/build.webp}} a few {{images/building_military/barracks.webp}} and 1 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s16",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s16-n1",
+          "text": "Make {{images/unit_malians/musofadi-mansa.webp}} and/or {{images/unit_malians/freeborn-mansa.webp}} from {{images/landmark_malians/farimba-garrison-2.webp}} and {{images/building_military/barracks.webp}} nonstop to counter your opponent's army. Add {{images/unit_malians/sofa-2.webp}} to force opponent into making {{images/unit_infantry/spearman-1.webp}} and {{images/unit_infantry/crossbowman-3.webp}} , which are terrible against both {{images/unit_malians/musofadi-mansa.webp}} and {{images/unit_malians/freeborn-mansa.webp}} respectively."
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s17",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-kHe7bKHEL6TYvLhQfpnu-s17-n1",
+          "text": "Slowly add {{images/building_malians/cattle-ranch-2.webp}} and {{images/building_economy/farm.webp}} to further boost your economy.\nDon't forget to {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} once it's safe."
+        }
+      ]
+    }
+  ]
+}

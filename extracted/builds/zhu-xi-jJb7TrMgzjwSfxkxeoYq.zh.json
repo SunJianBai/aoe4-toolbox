@@ -1,0 +1,225 @@
+{
+  "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq",
+  "name": "朱熹 | 赛季 09 | 天梯",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "OutziderIIX",
+  "source": "https://aoe4guides.com/builds/jJb7TrMgzjwSfxkxeoYq",
+  "description": "朱熹 | 赛季 09 | 天梯",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s1-n1",
+          "text": "6 {{resources/wood.webp}} 每名 {{images/unit_worker/villager-china.webp}} >> {{images/building_economy/mill.webp}}，{{images/unit_chinese/imperial-official.webp}} 监督\n{{general/build.webp}} {{images/building_chinese/village.webp}}\n2 个新 {{images/unit_worker/villager-china.webp}} 采 {{resources/sheep.webp}} 到 7"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s2-n1",
+          "text": "{{general/rally.webp}} 3 个 {{images/unit_worker/villager-china.webp}} 去 {{resources/gold.webp}}\n{{general/rally.webp}} 回 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 159,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s3-n1",
+          "text": "用 {{ages/age_2.webp}} {{images/landmark_zhuxi/meditation-gardens-1.webp}} 升时代：1. 食物，2. 黄金，3. 木材\n{{general/rally.webp}} {{resources/wood.webp}} 并重新分配"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s4-n1",
+          "text": "4 个 {{resources/food.webp}}、3 个 {{resources/gold.webp}}，其余 {{resources/wood.webp}}，{{general/rally.webp}} {{resources/wood.webp}}\n尽快 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s5-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s6-n1",
+          "text": "造 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s7-n1",
+          "text": "1 个 {{images/unit_worker/villager-china.webp}} 采 {{resources/wood.webp}}，{{general/build.webp}} 2 个 {{images/building_military/archery-range.webp}}\n{{general/rally.webp}} > {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s8-n1",
+          "text": "{{images/unit_chinese/zhuge-nu-2.webp}} {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s9",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s9-n1",
+          "text": "{{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s10",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s10-n1",
+          "text": "第三个 {{images/building_military/archery-range.webp}} & {{images/building_technology/blacksmith.webp}} & {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s11",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-jJb7TrMgzjwSfxkxeoYq-s11-n1",
+          "text": "{{images/technology_military/siege-engineering.webp}} {{images/technology_military/steeled-arrow.webp}}\n监督 {{images/building_military/barracks.webp}} 出 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    }
+  ]
+}

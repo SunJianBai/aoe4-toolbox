@@ -1,0 +1,173 @@
+{
+  "id": "preset-scots-ccVjKpIlNutx5DqzpGPM",
+  "name": "The Only SCOTS Build You'll Need To Get Conqueror",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "Pavani",
+  "source": "https://aoe4guides.com/builds/ccVjKpIlNutx5DqzpGPM",
+  "description": "Swaggy Professor order video - adapted to me",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s1-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} .\n3 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}\n{{images/unit_scots/highland-cattle.webp}} to {{resources/berries.webp}} .\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_scots/tower-house.webp}} between {{resources/berries.webp}} and {{resources/gold.webp}} if possible.\nSend the upcoming {{images/unit_worker/villager.webp}} to {{images/building_scots/tower-house.webp}} .\nSend the nearby {{resources/sheep.webp}} to {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 28,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s2-n1",
+          "text": "Once you get 30 {{resources/wood.webp}} , send the 3 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 42,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s3-n1",
+          "text": "Send the upcoming {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s4-n1",
+          "text": "Send the 3 building {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} . {{general/build.webp}} 6 {{images/unit_scots/highland-cattle.webp}} (total).\nPut the rally point to {{resources/sheep.webp}} until age up."
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s5",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 208,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s5-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/landmark_scots/stone-of-destiny.webp}} .\nPut all the {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} into {{resources/wood.webp}} . Put the rally point into wood.\nWhen 200 {{resources/wood.webp}} , {{general/build.webp}} {{images/building_military/barracks.webp}} or {{images/building_military/archery-range.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s6",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 294,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s6-n1",
+          "text": "Rally the 5 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} .\nProduce {{images/unit_scots/kirkman.webp}} and {{images/building_scots/fishpond.webp}} near {{resources/wood.webp}} .\n{{general/build.webp}} {{images/building_military/barracks.webp}} or {{images/building_military/archery-range.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s7-n1",
+          "text": "Dont forget to {{general/build.webp}} {{images/building_economy/house.webp}} . Produce some units, like {{images/unit_scots/pikeman.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s8-n1",
+          "text": "Procuce another {{images/unit_scots/kirkman.webp}} , and {{images/building_scots/fishpond.webp}} in the {{resources/deer.webp}} . Put the {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_scots/tower-house.webp}} on {{resources/deer.webp}} ."
+        }
+      ]
+    }
+  ]
+}

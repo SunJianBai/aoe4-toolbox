@@ -1,0 +1,453 @@
+{
+  "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB",
+  "name": "Japanese Fast Castle (Vortix)",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "dinotreehouse",
+  "source": "https://aoe4guides.com/builds/sEH4r3gElVcuQjP3g2sB",
+  "description": "Aussie Drongo walkthrough of Vortix's Japanese Fast Castle",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s1-n1",
+          "text": "Rally on berries, 2 {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} , 4 on {{resources/berries.webp}} , research {{images/technology_japanese/towara-1.webp}} when house is built"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s2-n1",
+          "text": "Rally to gold, first Villager builds Forge"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s3-n1",
+          "text": "After 3 on gold, rally TC to sheep"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s4-n1",
+          "text": "Ready for age up with 4 villagers on sheep"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 175,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s5-n1",
+          "text": "Take Sheep Villagers and {{general/build.webp}} Kura Storehouse on Wood line, Rally TC to wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s6-n1",
+          "text": "1 Berry Villager builds second {{images/building_japanese/farmhouse-1.webp}} near {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s7",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s7-n1",
+          "text": "Move 2 Villagers from Storehouse to Gold, Move other 2 on Sheep, Rally TC on sheep, Move Sheep villagers to farms as they become available"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s8-n1",
+          "text": "5 Gold Villagers {{general/build.webp}} Outpost to guard Gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s9-n1",
+          "text": "Outpost done, research {{images/technology_defensive/arrow-slits.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s10",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s10-n1",
+          "text": "Take 5 Villagers off food, {{general/build.webp}} 2nd outpost near gold and move to gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s11",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s11-n1",
+          "text": "{{general/build.webp}} another house with Wood or Food villager"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s12",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 485,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s12-n1",
+          "text": "Take 9-10 Villagers off food, {{general/build.webp}} floating gate near TC"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s13",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 10,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 495,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s13-n1",
+          "text": "Take 1 Wood Villager and {{general/build.webp}} Stable near Floating Gate"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s14",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s14-n1",
+          "text": "First Yorishiro into Stable, train Mounted Samurai, get {{images/technology_japanese/takezaiku-2.webp}} , Second Yorishiro into TC"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s15",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 6,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 550,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s15-n1",
+          "text": "Use priests to get Relics, {{general/build.webp}} Shrine with 4 Villagers off Gold. Use Mounted Samurai to protect priests"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s16",
+      "age": 3,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s16-n1",
+          "text": "Research {{images/technology_japanese/tatara-1.webp}} , {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s17",
+      "age": 3,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 9,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s17-n1",
+          "text": "Research {{images/technology_military/fitted-leatherwork.webp}} or {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s18",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s18-n1",
+          "text": "Check Villager mix"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s19",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 650,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s19-n1",
+          "text": "{{general/build.webp}} 2-3 Archery Range or Barracks to counter"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s20",
+      "age": 3,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 695,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s20-n1",
+          "text": "Research Archer or Infantry upgrade, Research {{images/technology_military/steeled-arrow.webp}} if going Archers"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s21",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 27,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 790,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s21-n1",
+          "text": "Research {{images/technology_military/balanced-projectiles.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s22",
+      "age": 3,
+      "villagerCount": 46,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 870,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s22-n1",
+          "text": "Check Villager mix"
+        }
+      ]
+    }
+  ]
+}

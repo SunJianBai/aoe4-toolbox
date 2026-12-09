@@ -1,0 +1,185 @@
+{
+  "id": "preset-french-Rv9oFQn354X31wZYjPaW",
+  "name": "无脑运营法国速封建",
+  "civilization": "french",
+  "matchup": "",
+  "author": "",
+  "source": "https://aoe4guides.com/builds/Rv9oFQn354X31wZYjPaW",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-Rv9oFQn354X31wZYjPaW-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-Rv9oFQn354X31wZYjPaW-s1-n1",
+          "text": "所有 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-Rv9oFQn354X31wZYjPaW-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-Rv9oFQn354X31wZYjPaW-s2-n1",
+          "text": "{{general/rally.webp}} 集结点：1 {{images/unit_worker/villager.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-Rv9oFQn354X31wZYjPaW-s3",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-Rv9oFQn354X31wZYjPaW-s3-n1",
+          "text": "{{general/rally.webp}} 集结点：3 {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}，第一个先造 {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-Rv9oFQn354X31wZYjPaW-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-Rv9oFQn354X31wZYjPaW-s4-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/sheep.webp}}，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-Rv9oFQn354X31wZYjPaW-s5",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-french-Rv9oFQn354X31wZYjPaW-s5-n1",
+          "text": "{{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}：5 个 {{images/unit_worker/villager.webp}} 造，从 {{resources/sheep.webp}} 抽人"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-Rv9oFQn354X31wZYjPaW-s6",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-Rv9oFQn354X31wZYjPaW-s6-n1",
+          "text": "{{general/rally.webp}} 集结点一直设 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-Rv9oFQn354X31wZYjPaW-s7",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-Rv9oFQn354X31wZYjPaW-s7-n1",
+          "text": "排队 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}，然后 {{general/build.webp}} {{images/building_economy/house.webp}}，再出 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-Rv9oFQn354X31wZYjPaW-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-Rv9oFQn354X31wZYjPaW-s8-n1",
+          "text": "12 个 {{images/unit_worker/villager.webp}} 在 {{resources/food.webp}} 时，集结点设 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-Rv9oFQn354X31wZYjPaW-s9",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-Rv9oFQn354X31wZYjPaW-s9-n1",
+          "text": "{{general/rally.webp}} 集结点改回 {{resources/food.webp}}，{{general/build.webp}} {{images/building_economy/mill.webp}} 升 {{images/technology_economy/wheelbarrow.webp}}，再造 {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    }
+  ]
+}

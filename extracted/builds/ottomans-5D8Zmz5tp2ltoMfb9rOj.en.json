@@ -1,0 +1,208 @@
+{
+  "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj",
+  "name": "1-3-1-1",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Boldice",
+  "source": "https://aoe4guides.com/builds/5D8Zmz5tp2ltoMfb9rOj",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s1-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s2-n1",
+          "text": "{{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s3-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s4",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s4-n1",
+          "text": "4 {{images/unit_worker/villager-ottomans.webp}} {{ages/age_2.webp}} 4 {{images/unit_worker/villager-ottomans.webp}} {{resources/food.webp}} -> {{resources/wood.webp}} {{general/rally.webp}} {{resources/wood.webp}} 10"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s5",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s5-n1",
+          "text": "{{ages/age_2.webp}} {{images/unit_worker/villager-ottomans.webp}} {{resources/stone.webp}} -> {{resources/gold.webp}} {{images/building_ottomans/military-school-1.webp}} {{general/rally.webp}} {{resources/gold.webp}} 1 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s6",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s6-n1",
+          "text": "{{images/building_ottomans/military-school-1.webp}} {{images/unit_ottomans/sipahi-2.webp}} {{images/unit_ottomans/mehter-2.webp}} 1"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s7",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s8",
+      "age": 1,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 620,
+      "notes": [
+        {
+          "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s8-n1",
+          "text": "4 {{images/unit_worker/villager-ottomans.webp}} {{resources/wood.webp}} -> {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s9",
+      "age": 1,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 12,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 680,
+      "notes": [
+        {
+          "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s9-n1",
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5D8Zmz5tp2ltoMfb9rOj-s10",
+      "age": 1,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 10,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 750,
+      "notes": []
+    }
+  ]
+}

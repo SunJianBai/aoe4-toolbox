@@ -1,0 +1,47 @@
+{
+ "name": "Masters of Steel",
+ "startDate": "2025-07-20",
+ "endDate": "2025-08-02",
+ "participants": 7,
+ "generatedAt": "2026-11-29T10:53:32.732Z",
+ "source": "aoe4world games + Liquipedia participants",
+ "games": 4,
+ "civCount": 5,
+ "civs": [
+  {
+   "civ": "holy_roman_empire",
+   "games": 1,
+   "wins": 1,
+   "winRate": 100,
+   "shrunkWinRate": 54.54545454545454
+  },
+  {
+   "civ": "mongols",
+   "games": 1,
+   "wins": 1,
+   "winRate": 100,
+   "shrunkWinRate": 54.54545454545454
+  },
+  {
+   "civ": "knights_templar",
+   "games": 3,
+   "wins": 2,
+   "winRate": 66.66666666666666,
+   "shrunkWinRate": 53.84615384615385
+  },
+  {
+   "civ": "macedonian_dynasty",
+   "games": 1,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 45.45454545454545
+  },
+  {
+   "civ": "japanese",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  }
+ ]
+}

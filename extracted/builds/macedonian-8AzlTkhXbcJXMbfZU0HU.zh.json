@@ -1,0 +1,333 @@
+{
+  "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU",
+  "name": "速帝王 - Swaggy - 供我理解该系列的副本",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/8AzlTkhXbcJXMbfZU0HU",
+  "description": "这是我用来理解 Swaggie 那期“这是 AoE4 里最离谱的 ”的副本\n视频里城镇中心有空闲时间，所以本指南按村民不停产算出的村民数会不一样。（注：村民不停产的话，实际升时代时间应该更快）",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s1-n1",
+          "text": "6 个全去 {{resources/sheep.webp}}，但发现 {{resources/deer.webp}} 后尽快转过去，研究 {{images/technology_economy/survival-techniques.webp}}\n{{general/rally.webp}} 4 个到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s2-n1",
+          "text": "第一个村民建 {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}} ，建在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s3-n1",
+          "text": "现在 {{general/rally.webp}} 到 {{resources/food.webp}}，直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s4-n1",
+          "text": "开始 {{ages/age_2.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}} ，抽 4 个 {{resources/food.webp}} 的，之后回到 2 {{resources/food.webp}} + 2 {{resources/gold.webp}}\n现在 {{general/rally.webp}} 3 个到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s5-n1",
+          "text": "现在 {{general/rally.webp}} 到 {{resources/food.webp}}\n{{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s6-n1",
+          "text": "{{ages/age_2.webp}} 在 04:15 完成，升时代的人去 2 {{resources/food.webp}} + 2 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s7-n1",
+          "text": "研究 {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}} 建在 {{resources/gold.webp}} 附近，或者 {{images/building_defensive/outpost.webp}} / {{images/building_defensive/palisade-wall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s9-n1",
+          "text": "开始 {{ages/age_3.webp}} {{images/landmark_byzantines/golden-horn-tower-2.webp}} ，建在 {{resources/gold.webp}} / {{resources/stone.webp}} 附近，抽 8 个 {{resources/food.webp}} 的，之后回到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s10",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 490,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s10-n1",
+          "text": "{{ages/age_3.webp}} 在 8:10 完成。升时代的人去 {{resources/gold.webp}} 。\n{{general/build.webp}} {{images/building_economy/market.webp}}，用多余的 {{resources/gold.webp}} 买东西升时代\n把 {{images/building_macedonian/varangian_warcamp.webp}} 设为 {{images/unit_macedonian/riddari-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s11",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s11-n1",
+          "text": "研究 {{images/technology_macedonian/scale-barding-2.webp}} 等级 I"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s12",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 615,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s12-n1",
+          "text": "研究 {{images/technology_economy/shaft-mining.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s13",
+      "age": 3,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 675,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s13-n1",
+          "text": "开始 {{ages/age_4.webp}} {{images/landmark_byzantines/palatine-school-3.webp}} ，抽 14 个或更多 {{resources/food.webp}} 的，之后回到 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s14",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 715,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s14-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s15",
+      "age": 4,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 14,
+        "stone": 14,
+        "builder": 0
+      },
+      "timeSeconds": 730,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s15-n1",
+          "text": "{{ages/age_4.webp}} 在 12:10 完成。留 6-7 个在 {{resources/food.webp}} ，3 个在 {{resources/wood.webp}} ，以最大化 {{resources/silver.webp}} 。\n你应该有足够的白银，立刻出 2 批（2x3）{{images/unit_macedonian/palatine_cataphracts.webp}}\n{{general/rally.webp}} {{resources/gold.webp}} / {{resources/stone.webp}}\n在更多 {{resources/gold.webp}} / {{resources/stone.webp}} 上建主楼，拿更多 {{resources/silver.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s16",
+      "age": 4,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 21,
+        "stone": 14,
+        "builder": 0
+      },
+      "timeSeconds": 825,
+      "notes": [
+        {
+          "id": "preset-macedonian-8AzlTkhXbcJXMbfZU0HU-s16-n1",
+          "text": "研究 {{images/technology_economy/cupellation.webp}}"
+        }
+      ]
+    }
+  ]
+}

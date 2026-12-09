@@ -1,0 +1,289 @@
+{
+  "id": "preset-english-6h1f95Kn675pXVo7lCg2",
+  "name": "2TC 标准开局",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/6h1f95Kn675pXVo7lCg2",
+  "description": "经典 2TC ，配封建时代防守兵种。适合对付冲车 all in、白塔不好用的局面。当然你也可以试试白塔。:P\n当长弓压制或马厩国王开局不好用时，用这套 打这些文明。\n附带视频",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s1-n1",
+          "text": "建 {{images/building_economy/house.webp}} 用 1 {{images/unit_worker/villager.webp}}，然后采 {{resources/food.webp}}。\n集结点拉 2 {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s2-n1",
+          "text": "{{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s3-n1",
+          "text": "{{general/rally.webp}} 拉回 {{resources/food.webp}}，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s4-n1",
+          "text": "{{images/landmark_english/abbey-of-kings.webp}} 用 2 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 来造"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s5-n1",
+          "text": "把 2 {{images/unit_worker/villager.webp}} 从 {{resources/gold.webp}} 调去 {{resources/stone.webp}}。其余村民按左侧标签页重新分配。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s6-n1",
+          "text": "集结点累计拉 6 {{images/unit_worker/villager.webp}} 到 {{resources/tree.webp}}（别把树弄乱，不然就得造伐木场了。）"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/stone.webp}}，直到 7 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s8-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} 从 {{images/landmark_english/abbey-of-kings.webp}} 抽去 {{resources/tree.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s9-n1",
+          "text": "{{general/build.webp}} 第 2 个 {{images/building_economy/town-center.webp}} 放在 {{resources/gold.webp}} 上，主基地和二基地之间留出 {{images/building_economy/farm.webp}} 的位置。\n{{general/build.webp}} 这个用 8+ {{images/unit_worker/villager.webp}} 一起造"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s10",
+      "age": 2,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s10-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}} 直到 8 个。补到 15 {{images/unit_worker/villager.webp}} 采 {{resources/wood.webp}}。\n{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 15,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s11-n1",
+          "text": "{{general/rally.webp}} 3 个 {{resources/gold.webp}} {{images/unit_worker/villager.webp}}，来自第 2 个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s12",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 15,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s12-n1",
+          "text": "产能方面补 {{images/building_military/archery-range.webp}} + {{images/building_military/barracks.webp}}，再慢慢补 {{images/building_economy/farm.webp}}。目标是 11 分钟至少 25 个单位，因为大多数冲车 timing 都卡这个点。对面要是晚了，通常你就占优了，因为收益正好在这个节点开始回收。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s13-n1",
+          "text": "现在试着把经济和产能按 50/50 平衡。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s14-n1",
+          "text": "如果对面要进攻，优先出 +1 远程攻击。否则专注经济科技，造完农田再升时代。"
+        }
+      ]
+    }
+  ]
+}

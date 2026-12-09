@@ -1,0 +1,146 @@
+{
+  "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN",
+  "name": "朱熹 不升职业侦察 全家桶一波",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "mrpinstripesuit",
+  "source": "https://aoe4guides.com/builds/3IsD9WKQYqBQflWkSyZN",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s1-n1",
+          "text": "所有 {{images/unit_worker/villager-china.webp}} 去 {{general/build.webp}} {{images/building_economy/mill.webp}} ，建在 {{images/building_economy/town-center.webp}} 后面，{{images/unit_chinese/imperial-official.webp}} {{images/ability_chinese/supervise.webp}} -> {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s2-n1",
+          "text": "{{general/rally.webp}} 2 个 {{images/unit_worker/villager-china.webp}} 到 {{resources/gold.webp}} ，{{general/build.webp}} {{images/building_chinese/village.webp}} + {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s3-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s4-n1",
+          "text": "1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-china.webp}} 去 {{general/build.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s5-n1",
+          "text": "{{resources/food.webp}} 留 4 个，其余去 {{resources/wood.webp}} ，尽快 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} 并 {{images/ability_chinese/supervise.webp}} ，{{general/rally.webp}} 到 {{resources/wood.webp}} 直到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s6-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}} ，再出 1 个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s7-n1",
+          "text": "建 {{images/landmark_zhuxi/jiangnan-tower-2.webp}} 的村民去 {{general/build.webp}} {{images/building_military/archery-range.webp}} 和 {{images/building_military/stable.webp}} （对面是骑士文明就建 {{images/building_military/barracks.webp}} ）\n{{resources/wood.webp}} 和 {{resources/food.webp}} 各一半，2 个去 {{resources/gold.webp}}\n升 {{images/technology_economy/wheelbarrow.webp}} ，第 3 个 {{images/unit_chinese/imperial-official.webp}} 收税，{{images/building_technology/blacksmith.webp}} -> {{images/technology_military/steeled-arrow.webp}} ，量产 {{images/unit_chinese/zhuge-nu-2.webp}} 和 {{images/unit_cavalry/horseman-1.webp}}\n{{general/build.webp}} 更多 {{images/building_military/archery-range.webp}} ，如果 {{resources/wood.webp}} 有富余\n尽量打赚的交换、杀 {{images/unit_worker/villager-china.webp}}\n想拆家就 {{images/technology_military/siege-engineering.webp}} -> {{images/unit_siege/battering-ram.webp}}\n否则直接上 {{ages/age_3.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "preset-jin-NxPmyPVheiCqhBn3DoRi",
+  "name": "BeastyqtSC2 时机进攻建序。",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "Zubatch",
+  "source": "https://aoe4guides.com/builds/NxPmyPVheiCqhBn3DoRi",
+  "description": "进攻型 ，参考 BeastyqtSC2 视频",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s1-n1",
+          "text": "{{images/unit_jin/mounted-villager.webp}} {{general/build.webp}} 房屋和采矿场 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s2-n1",
+          "text": "{{images/unit_jin/mounted-villager.webp}} {{general/build.webp}} 只负责建造"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s4-n1",
+          "text": "2x {{images/unit_jin/mounted-villager.webp}}：{{images/landmark_jin/great-pasture.webp}} 2:30 开始 3:55 结束，之后这 2x {{images/unit_jin/mounted-villager.webp}} 去采羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s5",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s6",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s7",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s7-n1",
+          "text": "一直造 {{images/unit_jin/iron-pagoda.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s8-n1",
+          "text": "加 1 个马厩 {{images/building_military/stable.webp}}，继续伐木直到 6 个\n如果对面是步兵文明，就出 {{images/unit_jin/iron-pagoda.webp}} 和 {{images/unit_jin/mohe-tribesman.webp}} 打进攻。木材 6 个就够爆 2x {{images/unit_jin/mohe-tribesman.webp}}\n如果对面是骑兵文明，只出 {{images/unit_jin/iron-pagoda.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s11",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s11-n1",
+          "text": "先这样，之后可以调整黄金 {{resources/gold.webp}} 和木材 {{resources/wood.webp}} 的人数，{{general/build.webp}} 1 个铁匠铺 {{images/building_technology/blacksmith.webp}} 并研究科技升级"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s12",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s12-n1",
+          "text": "10x {{images/unit_jin/mohe-tribesman.webp}} 和 6 到 8 个 {{images/unit_jin/iron-pagoda.webp}}，还有 {{images/technology_military/iron-undermesh.webp}} 和 {{images/technology_economy/double-broadaxe.webp}}。去拿一个鹿群或野猪，木材要够 {{resources/wood.webp}}，建 1 个前哨站 {{images/building_defensive/outpost.webp}} 保护 5x {{images/unit_jin/mounted-villager.webp}}"
+        }
+      ]
+    }
+  ]
+}

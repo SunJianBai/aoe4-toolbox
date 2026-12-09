@@ -1,0 +1,1928 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-06T09:16:06.830Z",
+ "source": "public/aoe4/stats/{units,buildings,technologies,civ-zh}.json",
+ "id": "knights-templar",
+ "code": "kt",
+ "name": "Knights Templar",
+ "nameZh": "圣殿骑士团",
+ "variantOf": "french",
+ "tagline": "通过骑士团分部召集各地盟军，在要塞保护下护送朝圣者取得黄金。",
+ "focus": [
+  "朝圣",
+  "分部",
+  "骑士"
+ ],
+ "bonuses": [
+  "在城镇中心建立骑士团分部升时代，永久解锁单位与加成。",
+  "朝圣者前往圣地时产生黄金。",
+  "封建时代即可建造要塞。",
+  "要塞提高附近单位射程和附近石墙生命。",
+  "要塞按地标处理，但能被彻底摧毁。",
+  "伐木工自动交存木材，且采集速度随时代提高。",
+  "攻城武器厂和攻城器械木材费用更低。",
+  "巨型投石机额外发射弹射。"
+ ],
+ "features": [
+  {
+   "title": "建立分部",
+   "text": "在城镇中心从 3 种骑士团分部中选择其一升时代，每个分部永久解锁一种特色单位和加成。"
+  },
+  {
+   "title": "要塞防线",
+   "text": "要塞替代城堡，封建时代即可建造。附近远程单位射程 +15%；要塞或圣殿骑士团总部影响范围内的石墙生命 +25%，并获得默认箭矢攻击。要塞按地标处理，但可以彻底摧毁。"
+  },
+  {
+   "title": "朝圣之旅",
+   "text": "不能训练普通商人；封建时代（II）在总部研究安全通道后，可选择未被敌方占领的圣地，每 60 秒派出朝圣者，抵达后按路程产生黄金。每群基础 1 人，每座有效要塞再增加 1 人，最多 10 人。开局显示圣地和圣物。"
+  },
+  {
+   "title": "沿海巨港",
+   "text": "巨港替代码头，费用更高，但生命、炮台、渔船驻扎容量和附近舰船生命加成都更强。"
+  },
+  {
+   "title": "林地经济",
+   "text": "村民伐木无需伐木场即可自动交存；伐木速度随时代依次提高 20%、15%、15%，采得木材的 20% 额外转为食物。"
+  },
+  {
+   "title": "攻城专家",
+   "text": "巨型投石机可发射额外弹射，并可通过独有炮台部署在要塞上；攻城武器厂和攻城器械木材费用 -25%。"
+  }
+ ],
+ "counts": {
+  "units": 49,
+  "buildings": 24,
+  "techs": 74,
+  "uniqueUnits": 22,
+  "uniqueBuildings": 4,
+  "uniqueTechs": 13,
+  "landmarks": 1,
+  "wonders": 1
+ },
+ "units": [
+  {
+   "id": "scout-1",
+   "baseId": "scout",
+   "name": "Scout",
+   "nameZh": "侦察兵",
+   "age": 1,
+   "icon": "images/unit_cavalry/scout.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "spearman-1",
+   "baseId": "spearman",
+   "name": "Spearman",
+   "nameZh": "长矛兵",
+   "age": 1,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "villager-1",
+   "baseId": "villager",
+   "name": "Villager",
+   "nameZh": "村民",
+   "age": 1,
+   "icon": "images/unit_worker/villager.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "archer-2",
+   "baseId": "archer",
+   "name": "Archer",
+   "nameZh": "步弓手",
+   "age": 2,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "battering-ram-2",
+   "baseId": "battering-ram",
+   "name": "Battering Ram",
+   "nameZh": "攻城锤",
+   "age": 2,
+   "icon": "images/unit_siege/battering-ram.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "chevalier-confrere-2",
+   "baseId": "chevalier-confrere",
+   "name": "Chevalier Confrere",
+   "nameZh": "同伴骑士",
+   "age": 2,
+   "icon": "images/unit_templar/chevalier_confrere_age_2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "demolition-ship-2",
+   "baseId": "demolition-ship",
+   "name": "Demolition Ship",
+   "nameZh": "爆破船",
+   "age": 2,
+   "icon": "images/unit_ship/explosive-dhow.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "fishing-boat-2",
+   "baseId": "fishing-boat",
+   "name": "Fishing Boat",
+   "nameZh": "渔船",
+   "age": 2,
+   "icon": "images/unit_ship/fishing-boat.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "galley-2",
+   "baseId": "galley",
+   "name": "Galley",
+   "nameZh": "箭船",
+   "age": 2,
+   "icon": "images/unit_ship/dhow.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "spearman-2",
+   "baseId": "spearman",
+   "name": "Hardened Spearman",
+   "nameZh": "强化长矛兵",
+   "age": 2,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "horseman-2",
+   "baseId": "horseman",
+   "name": "Horseman",
+   "nameZh": "骑手",
+   "age": 2,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "hospitaller-knight-2",
+   "baseId": "hospitaller-knight",
+   "name": "Hospitaller Knight",
+   "nameZh": "医院骑士",
+   "age": 2,
+   "icon": "images/unit_templar/hospitaller_knight_age_2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "hulk-2",
+   "baseId": "hulk",
+   "name": "Hulk",
+   "nameZh": "趸船",
+   "age": 2,
+   "icon": "images/unit_ship/baghlah.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "serjeant-2",
+   "baseId": "serjeant",
+   "name": "Serjeant",
+   "nameZh": "萨金特卫兵",
+   "age": 2,
+   "icon": "images/unit_templar/serjeant_age_2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "siege-tower-2",
+   "baseId": "siege-tower",
+   "name": "Siege Tower",
+   "nameZh": "攻城塔",
+   "age": 2,
+   "icon": "images/unit_siege/siege-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "archer",
+    "condottiero",
+    "crossbowman",
+    "genoese-crossbowman"
+   ]
+  },
+  {
+   "id": "transport-ship-2",
+   "baseId": "transport-ship",
+   "name": "Transport Ship",
+   "nameZh": "运输船",
+   "age": 2,
+   "icon": "images/unit_ship/transport-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "counterweight-trebuchet-3",
+   "baseId": "counterweight-trebuchet",
+   "name": "Counterweight Trebuchet",
+   "nameZh": "配重式巨型投石机",
+   "age": 3,
+   "icon": "images/unit_siege/trebuchet.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "crossbowman-3",
+   "baseId": "crossbowman",
+   "name": "Crossbowman",
+   "nameZh": "弩手",
+   "age": 3,
+   "icon": "images/unit_infantry/crossbowman-3.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "genitour-3",
+   "baseId": "genitour",
+   "name": "Genitour",
+   "nameZh": "标枪骑兵",
+   "age": 3,
+   "icon": "images/unit_templar/genitour_age_3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "genoese-crossbowman-3",
+   "baseId": "genoese-crossbowman",
+   "name": "Genoese Crossbowman",
+   "nameZh": "热那亚弩手",
+   "age": 3,
+   "icon": "images/unit_templar/genoese_crossbowman_age_3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "heavy-spearman-3",
+   "baseId": "heavy-spearman",
+   "name": "Heavy Spearman",
+   "nameZh": "重装长矛兵",
+   "age": 3,
+   "icon": "images/unit_templar/heavy_spearman_age_3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "man-at-arms-3",
+   "baseId": "man-at-arms",
+   "name": "Man-at-Arms",
+   "nameZh": "武士",
+   "age": 3,
+   "icon": "images/unit_infantry/man-at-arms-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "mangonel-3",
+   "baseId": "mangonel",
+   "name": "Mangonel",
+   "nameZh": "轻型投石车",
+   "age": 3,
+   "icon": "images/unit_siege/mangonel-3.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "monk-3",
+   "baseId": "monk",
+   "name": "Monk",
+   "nameZh": "僧侣",
+   "age": 3,
+   "icon": "images/unit_religious/monk-3.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery"
+   ]
+  },
+  {
+   "id": "springald-3",
+   "baseId": "springald",
+   "name": "Springald",
+   "nameZh": "扭力弩炮",
+   "age": 3,
+   "icon": "images/unit_siege/springald.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "templar-brother-3",
+   "baseId": "templar-brother",
+   "name": "Templar Brother",
+   "nameZh": "圣殿骑士修士",
+   "age": 3,
+   "icon": "images/unit_templar/templar_brother_age_3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "archer-3",
+   "baseId": "archer",
+   "name": "Veteran Archer",
+   "nameZh": "老练步弓手",
+   "age": 3,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "chevalier-confrere-3",
+   "baseId": "chevalier-confrere",
+   "name": "Veteran Chevalier Confrere",
+   "nameZh": "老练同伴骑士",
+   "age": 3,
+   "icon": "images/unit_templar/chevalier_confrere_age_2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "horseman-3",
+   "baseId": "horseman",
+   "name": "Veteran Horseman",
+   "nameZh": "老练骑手",
+   "age": 3,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "hospitaller-knight-3",
+   "baseId": "hospitaller-knight",
+   "name": "Veteran Hospitaller Knight",
+   "nameZh": "老练医院骑士",
+   "age": 3,
+   "icon": "images/unit_templar/hospitaller_knight_age_2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "serjeant-3",
+   "baseId": "serjeant",
+   "name": "Veteran Serjeant",
+   "nameZh": "老练萨金特卫兵",
+   "age": 3,
+   "icon": "images/unit_templar/serjeant_age_2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "spearman-3",
+   "baseId": "spearman",
+   "name": "Veteran Spearman",
+   "nameZh": "老练长矛兵",
+   "age": 3,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "condottiero-4",
+   "baseId": "condottiero",
+   "name": "Condottiero",
+   "nameZh": "意大利佣兵",
+   "age": 4,
+   "icon": "images/unit_templar/condottiere.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "archer-4",
+   "baseId": "archer",
+   "name": "Elite Archer",
+   "nameZh": "精锐步弓手",
+   "age": 4,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "chevalier-confrere-4",
+   "baseId": "chevalier-confrere",
+   "name": "Elite Chevalier Confrere",
+   "nameZh": "精锐同伴骑士",
+   "age": 4,
+   "icon": "images/unit_templar/chevalier_confrere_age_2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "crossbowman-4",
+   "baseId": "crossbowman",
+   "name": "Elite Crossbowman",
+   "nameZh": "精锐弩手",
+   "age": 4,
+   "icon": "images/unit_infantry/crossbowman-3.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "genitour-4",
+   "baseId": "genitour",
+   "name": "Elite Genitour",
+   "nameZh": "精锐标枪骑兵",
+   "age": 4,
+   "icon": "images/unit_templar/genitour_age_3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "genoese-crossbowman-4",
+   "baseId": "genoese-crossbowman",
+   "name": "Elite Genoese Crossbowman",
+   "nameZh": "精锐热那亚弩手",
+   "age": 4,
+   "icon": "images/unit_templar/genoese_crossbowman_age_3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "heavy-spearman-4",
+   "baseId": "heavy-spearman",
+   "name": "Elite Heavy Spearman",
+   "nameZh": "精锐重装长矛兵",
+   "age": 4,
+   "icon": "images/unit_templar/heavy_spearman_age_3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "horseman-4",
+   "baseId": "horseman",
+   "name": "Elite Horseman",
+   "nameZh": "精锐骑手",
+   "age": 4,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "hospitaller-knight-4",
+   "baseId": "hospitaller-knight",
+   "name": "Elite Hospitaller Knight",
+   "nameZh": "精锐医院骑士",
+   "age": 4,
+   "icon": "images/unit_templar/hospitaller_knight_age_2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "man-at-arms-4",
+   "baseId": "man-at-arms",
+   "name": "Elite Man-at-Arms",
+   "nameZh": "精锐武士",
+   "age": 4,
+   "icon": "images/unit_infantry/man-at-arms-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "serjeant-4",
+   "baseId": "serjeant",
+   "name": "Elite Serjeant",
+   "nameZh": "精锐萨金特卫兵",
+   "age": 4,
+   "icon": "images/unit_templar/serjeant_age_2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "spearman-4",
+   "baseId": "spearman",
+   "name": "Elite Spearman",
+   "nameZh": "精锐长矛兵",
+   "age": 4,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "templar-brother-4",
+   "baseId": "templar-brother",
+   "name": "Elite Templar Brother",
+   "nameZh": "精锐圣殿骑士修士",
+   "age": 4,
+   "icon": "images/unit_templar/templar_brother_age_3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "szlachta-cavalry-4",
+   "baseId": "szlachta-cavalry",
+   "name": "Szlachta Cavalry",
+   "nameZh": "什拉赫塔骑兵",
+   "age": 4,
+   "icon": "images/unit_templar/szlachta_age_4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "teutonic-knight-4",
+   "baseId": "teutonic-knight",
+   "name": "Teutonic Knight",
+   "nameZh": "条顿骑士",
+   "age": 4,
+   "icon": "images/unit_templar/teutonic_knight.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "venetian-galley-4",
+   "baseId": "venetian-galley",
+   "name": "Venetian Galley",
+   "nameZh": "威尼斯箭船",
+   "age": 4,
+   "icon": "images/unit_templar/venetian_galley.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "venetian-trader-4",
+   "baseId": "venetian-trader",
+   "name": "Venetian Trader",
+   "nameZh": "威尼斯商人",
+   "age": 4,
+   "icon": "images/aoe4world/venetian-trader-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "market"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "barracks-1",
+   "baseId": "barracks",
+   "name": "Barracks",
+   "nameZh": "兵营",
+   "age": 1,
+   "icon": "images/building_military/barracks.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "capital-town-center-1",
+   "baseId": "capital-town-center",
+   "name": "Capital Town Center",
+   "nameZh": "首都城镇中心",
+   "age": 1,
+   "icon": "images/aoe4world/capital-town-center.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "farm-1",
+   "baseId": "farm",
+   "name": "Farm",
+   "nameZh": "农田",
+   "age": 1,
+   "icon": "images/building_economy/farm.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "harbor-1",
+   "baseId": "harbor",
+   "name": "Harbor",
+   "nameZh": "巨港",
+   "age": 1,
+   "icon": "images/building_templar/harbor.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "house-1",
+   "baseId": "house",
+   "name": "House",
+   "nameZh": "房屋",
+   "age": 1,
+   "icon": "images/building_economy/house.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "landscape-preservation-1",
+   "baseId": "landscape-preservation",
+   "name": "Landscape Preservation",
+   "nameZh": "景观保护",
+   "age": 1,
+   "icon": "images/aoe4world/landscape-preservation-1.png",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mill-1",
+   "baseId": "mill",
+   "name": "Mill",
+   "nameZh": "磨坊",
+   "age": 1,
+   "icon": "images/building_economy/mill.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mining-camp-1",
+   "baseId": "mining-camp",
+   "name": "Mining Camp",
+   "nameZh": "采矿场",
+   "age": 1,
+   "icon": "images/building_economy/mining-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "outpost-1",
+   "baseId": "outpost",
+   "name": "Outpost",
+   "nameZh": "哨站",
+   "age": 1,
+   "icon": "images/building_defensive/outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-1",
+   "baseId": "palisade",
+   "name": "Palisade",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-gate-1",
+   "baseId": "palisade-gate",
+   "name": "Palisade Gate",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "town-center-1",
+   "baseId": "town-center",
+   "name": "Town Center",
+   "nameZh": "城镇中心",
+   "age": 1,
+   "icon": "images/building_economy/town-center.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "archery-range-2",
+   "baseId": "archery-range",
+   "name": "Archery Range",
+   "nameZh": "靶场",
+   "age": 2,
+   "icon": "images/building_military/archery-range.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "blacksmith-2",
+   "baseId": "blacksmith",
+   "name": "Blacksmith",
+   "nameZh": "铁匠铺",
+   "age": 2,
+   "icon": "images/building_technology/blacksmith.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "fortress-2",
+   "baseId": "fortress",
+   "name": "Fortress",
+   "nameZh": "要塞",
+   "age": 2,
+   "icon": "images/landmark_templar/fortress.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "market-2",
+   "baseId": "market",
+   "name": "Market",
+   "nameZh": "市场",
+   "age": 2,
+   "icon": "images/building_economy/market.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stable-2",
+   "baseId": "stable",
+   "name": "Stable",
+   "nameZh": "马厩",
+   "age": 2,
+   "icon": "images/building_military/stable.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-2",
+   "baseId": "stone-wall",
+   "name": "Stone Wall",
+   "nameZh": "石墙",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-gate-2",
+   "baseId": "stone-wall-gate",
+   "name": "Stone Wall Gate",
+   "nameZh": "石墙城门",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-tower-2",
+   "baseId": "stone-wall-tower",
+   "name": "Stone Wall Tower",
+   "nameZh": "石墙塔",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "monastery-3",
+   "baseId": "monastery",
+   "name": "Monastery",
+   "nameZh": "修道院",
+   "age": 3,
+   "icon": "images/building_religious/monastery.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "siege-workshop-3",
+   "baseId": "siege-workshop",
+   "name": "Siege Workshop",
+   "nameZh": "攻城武器厂",
+   "age": 3,
+   "icon": "images/building_military/siege-workshop.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "notre-dame-4",
+   "baseId": "notre-dame",
+   "name": "Notre Dame",
+   "nameZh": "圣母院",
+   "age": 4,
+   "icon": "images/landmark_french/notre-dame.webp",
+   "tags": [
+    "unique",
+    "wonder"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "university-4",
+   "baseId": "university",
+   "name": "University",
+   "nameZh": "大学",
+   "age": 4,
+   "icon": "images/building_technology/university.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  }
+ ],
+ "techs": [
+  {
+   "id": "kingdom-of-france-1",
+   "baseId": "kingdom-of-france",
+   "name": "Kingdom of France",
+   "nameZh": "法兰西王国",
+   "age": 1,
+   "icon": "images/civilization_flag/kof.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "knights-hospitaller-1",
+   "baseId": "knights-hospitaller",
+   "name": "Knights Hospitaller",
+   "nameZh": "医院骑士团",
+   "age": 1,
+   "icon": "images/civilization_flag/hos.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "principality-of-antioch-1",
+   "baseId": "principality-of-antioch",
+   "name": "Principality of Antioch",
+   "nameZh": "安条克公国",
+   "age": 1,
+   "icon": "images/civilization_flag/ant.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "sanctuary-1",
+   "baseId": "sanctuary",
+   "name": "Sanctuary",
+   "nameZh": "庇护所",
+   "age": 1,
+   "icon": "images/technology_templar/sanctuary.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center"
+   ]
+  },
+  {
+   "id": "survival-techniques-1",
+   "baseId": "survival-techniques",
+   "name": "Survival Techniques",
+   "nameZh": "生存技术",
+   "age": 1,
+   "icon": "images/technology_economy/survival-techniques.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "wheelbarrow-1",
+   "baseId": "wheelbarrow",
+   "name": "Wheelbarrow",
+   "nameZh": "独轮推车",
+   "age": 1,
+   "icon": "images/technology_economy/wheelbarrow.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "angevin-empire-2",
+   "baseId": "angevin-empire",
+   "name": "Angevin Empire",
+   "nameZh": "安茹帝国",
+   "age": 2,
+   "icon": "images/civilization_flag/ang.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "arrowslits-2",
+   "baseId": "arrowslits",
+   "name": "Arrowslits",
+   "nameZh": "射箭槽",
+   "age": 2,
+   "icon": "images/technology_defensive/arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "bloomery-2",
+   "baseId": "bloomery",
+   "name": "Bloomery",
+   "nameZh": "熟铁块吹炼法",
+   "age": 2,
+   "icon": "images/technology_military/bloomery.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "desert-citadels-2",
+   "baseId": "desert-citadels",
+   "name": "Desert Citadels",
+   "nameZh": "沙漠城堡",
+   "age": 2,
+   "icon": "images/technology_templar/desert_citadel.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "fortress"
+   ]
+  },
+  {
+   "id": "extended-lines-2",
+   "baseId": "extended-lines",
+   "name": "Extended Lines",
+   "nameZh": "延绳钓",
+   "age": 2,
+   "icon": "images/technology_economy/extended-lines.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "fitted-leatherwork-2",
+   "baseId": "fitted-leatherwork",
+   "name": "Fitted Leatherwork",
+   "nameZh": "合身皮具",
+   "age": 2,
+   "icon": "images/technology_military/fitted-leatherwork.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "fortify-outpost-2",
+   "baseId": "fortify-outpost",
+   "name": "Fortify Outpost",
+   "nameZh": "强化哨站",
+   "age": 2,
+   "icon": "images/technology_defensive/fortify-outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "horticulture-2",
+   "baseId": "horticulture",
+   "name": "Horticulture",
+   "nameZh": "园艺学",
+   "age": 2,
+   "icon": "images/technology_economy/horticulture.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "iron-undermesh-2",
+   "baseId": "iron-undermesh",
+   "name": "Iron Undermesh",
+   "nameZh": "铁制底网",
+   "age": 2,
+   "icon": "images/technology_military/iron-undermesh.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "kingdom-of-castile-2",
+   "baseId": "kingdom-of-castile",
+   "name": "Kingdom of Castile",
+   "nameZh": "卡斯蒂利亚王国",
+   "age": 2,
+   "icon": "images/civilization_flag/koc.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "naval-springald-emplacement-2",
+   "baseId": "naval-springald-emplacement",
+   "name": "Naval Springald Emplacement",
+   "nameZh": "海军扭力弩炮炮台",
+   "age": 2,
+   "icon": "images/technology_templar/naval-springald-emplacement.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "professional-scouts-2",
+   "baseId": "professional-scouts",
+   "name": "Professional Scouts",
+   "nameZh": "专业侦察兵",
+   "age": 2,
+   "icon": "images/technology_economy/professional-scouts.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "republic-of-genoa-2",
+   "baseId": "republic-of-genoa",
+   "name": "Republic of Genoa",
+   "nameZh": "热那亚共和国",
+   "age": 2,
+   "icon": "images/civilization_flag/gen.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "safe-passage-2",
+   "baseId": "safe-passage",
+   "name": "Safe Passage",
+   "nameZh": "安全通道",
+   "age": 2,
+   "icon": "images/technology_templar/safepassage.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center"
+   ]
+  },
+  {
+   "id": "siege-engineering-2",
+   "baseId": "siege-engineering",
+   "name": "Siege Engineering",
+   "nameZh": "攻城工程学",
+   "age": 2,
+   "icon": "images/technology_military/siege-engineering.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "specialized-pick-2",
+   "baseId": "specialized-pick",
+   "name": "Specialized Pick",
+   "nameZh": "特制矿锄",
+   "age": 2,
+   "icon": "images/technology_economy/specialized-pick.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "steeled-arrow-2",
+   "baseId": "steeled-arrow",
+   "name": "Steeled Arrow",
+   "nameZh": "钢制箭头",
+   "age": 2,
+   "icon": "images/technology_military/steeled-arrow.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "textiles-2",
+   "baseId": "textiles",
+   "name": "Textiles",
+   "nameZh": "纺织品",
+   "age": 2,
+   "icon": "images/technology_economy/textiles.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "armored-hull-3",
+   "baseId": "armored-hull",
+   "name": "Armored Hull",
+   "nameZh": "装甲船身",
+   "age": 3,
+   "icon": "images/technology_naval/armored-hull.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "balanced-projectiles-3",
+   "baseId": "balanced-projectiles",
+   "name": "Balanced Projectiles",
+   "nameZh": "平衡炮弹",
+   "age": 3,
+   "icon": "images/technology_military/balanced-projectiles.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "boiling-oil-3",
+   "baseId": "boiling-oil",
+   "name": "Boiling Oil",
+   "nameZh": "沸油",
+   "age": 3,
+   "icon": "images/technology_defensive/boiling-oil.webp",
+   "tags": [],
+   "producedBy": [
+    "fortress"
+   ]
+  },
+  {
+   "id": "decarbonization-3",
+   "baseId": "decarbonization",
+   "name": "Decarbonization",
+   "nameZh": "脱碳",
+   "age": 3,
+   "icon": "images/technology_military/decarbonization.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "drift-nets-3",
+   "baseId": "drift-nets",
+   "name": "Drift Nets",
+   "nameZh": "流刺网",
+   "age": 3,
+   "icon": "images/technology_economy/drift-nets.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "extra-hammocks-3",
+   "baseId": "extra-hammocks",
+   "name": "Extra Hammocks",
+   "nameZh": "额外吊床",
+   "age": 3,
+   "icon": "images/technology_chinese/extra-hammocks.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "fertilization-3",
+   "baseId": "fertilization",
+   "name": "Fertilization",
+   "nameZh": "施肥",
+   "age": 3,
+   "icon": "images/technology_economy/fertilization.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "greased-axles-3",
+   "baseId": "greased-axles",
+   "name": "Greased Axles",
+   "nameZh": "润滑轮轴",
+   "age": 3,
+   "icon": "images/technology_military/greased-axles.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "herbal-medicine-3",
+   "baseId": "herbal-medicine",
+   "name": "Herbal Medicine",
+   "nameZh": "草药",
+   "age": 3,
+   "icon": "images/technology_religious/herbal-medicine.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery"
+   ]
+  },
+  {
+   "id": "incendiaries-3",
+   "baseId": "incendiaries",
+   "name": "Incendiaries",
+   "nameZh": "燃烧弹",
+   "age": 3,
+   "icon": "images/technology_naval/incendiaries-3.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "insulated-helm-3",
+   "baseId": "insulated-helm",
+   "name": "Insulated Helm",
+   "nameZh": "绝缘头盔",
+   "age": 3,
+   "icon": "images/technology_military/insulated-helm.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "kingdom-of-poland-3",
+   "baseId": "kingdom-of-poland",
+   "name": "Kingdom of Poland",
+   "nameZh": "波兰王国",
+   "age": 3,
+   "icon": "images/civilization_flag/pol.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "lettre-de-change-3",
+   "baseId": "lettre-de-change",
+   "name": "Lettre de Change",
+   "nameZh": "本票",
+   "age": 3,
+   "icon": "images/technology_templar/lettre_de_change.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "market"
+   ]
+  },
+  {
+   "id": "military-academy-3",
+   "baseId": "military-academy",
+   "name": "Military Academy",
+   "nameZh": "军事学院",
+   "age": 3,
+   "icon": "images/technology_military/military-academy.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "republic-of-venice-3",
+   "baseId": "republic-of-venice",
+   "name": "Republic of Venice",
+   "nameZh": "威尼斯共和国",
+   "age": 3,
+   "icon": "images/civilization_flag/ven.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "rule-of-templars-3",
+   "baseId": "rule-of-templars",
+   "name": "Rule of Templars",
+   "nameZh": "圣殿骑士的规矩",
+   "age": 3,
+   "icon": "images/technology_templar/ruleoftemplar.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "shaft-mining-3",
+   "baseId": "shaft-mining",
+   "name": "Shaft Mining",
+   "nameZh": "竖井开采",
+   "age": 3,
+   "icon": "images/technology_economy/shaft-mining.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "springald-crews-3",
+   "baseId": "springald-crews",
+   "name": "Springald Crews",
+   "nameZh": "扭力弩炮队",
+   "age": 3,
+   "icon": "images/technology_naval/springald-crews-3.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "springald-emplacement-3",
+   "baseId": "springald-emplacement",
+   "name": "Springald Emplacement",
+   "nameZh": "扭力弩炮炮台",
+   "age": 3,
+   "icon": "images/technology_defensive/springald-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "fortress"
+   ]
+  },
+  {
+   "id": "teutonic-order-3",
+   "baseId": "teutonic-order",
+   "name": "Teutonic Order",
+   "nameZh": "条顿骑士团",
+   "age": 3,
+   "icon": "images/civilization_flag/teu.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "treasure-towers-3",
+   "baseId": "treasure-towers",
+   "name": "Treasure Towers",
+   "nameZh": "藏宝塔",
+   "age": 3,
+   "icon": "images/technology_templar/treasure_tower.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "fortress"
+   ]
+  },
+  {
+   "id": "wedge-rivets-3",
+   "baseId": "wedge-rivets",
+   "name": "Wedge Rivets",
+   "nameZh": "楔形铆钉",
+   "age": 3,
+   "icon": "images/technology_military/wedge-rivets.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "adjustable-crossbars-4",
+   "baseId": "adjustable-crossbars",
+   "name": "Adjustable Crossbars",
+   "nameZh": "可调式横杆",
+   "age": 4,
+   "icon": "images/technology_units/adjustable-crossbars.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "angled-surfaces-4",
+   "baseId": "angled-surfaces",
+   "name": "Angled Surfaces",
+   "nameZh": "斜面",
+   "age": 4,
+   "icon": "images/technology_military/angled-surfaces.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "biology-4",
+   "baseId": "biology",
+   "name": "Biology",
+   "nameZh": "生物学",
+   "age": 4,
+   "icon": "images/technology_military/biology.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "brigandine-4",
+   "baseId": "brigandine",
+   "name": "Brigandine",
+   "nameZh": "布面甲",
+   "age": 4,
+   "icon": "images/technology_templar/brigandine.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "counterweight-defenses-4",
+   "baseId": "counterweight-defenses",
+   "name": "Counterweight Defenses",
+   "nameZh": "配重式防御",
+   "age": 4,
+   "icon": "images/technology_templar/counterweight_defenses.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "court-architects-4",
+   "baseId": "court-architects",
+   "name": "Court Architects",
+   "nameZh": "宫廷建筑师",
+   "age": 4,
+   "icon": "images/technology_defensive/court-architects.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "cranequins-4",
+   "baseId": "cranequins",
+   "name": "Cranequins",
+   "nameZh": "齿轮弩",
+   "age": 4,
+   "icon": "images/technology_templar/cranequins.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "cupellation-4",
+   "baseId": "cupellation",
+   "name": "Cupellation",
+   "nameZh": "灰吹法",
+   "age": 4,
+   "icon": "images/technology_economy/cupellation.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "damascus-steel-4",
+   "baseId": "damascus-steel",
+   "name": "Damascus Steel",
+   "nameZh": "大马士革钢",
+   "age": 4,
+   "icon": "images/technology_military/damascus-steel.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "elite-army-tactics-4",
+   "baseId": "elite-army-tactics",
+   "name": "Elite Army Tactics",
+   "nameZh": "精锐军队战术",
+   "age": 4,
+   "icon": "images/technology_military/elite-army-tactics.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "explosives-4",
+   "baseId": "explosives",
+   "name": "Explosives",
+   "nameZh": "炸药",
+   "age": 4,
+   "icon": "images/technology_japanese/explosives-4.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "fanaticism-4",
+   "baseId": "fanaticism",
+   "name": "Fanaticism",
+   "nameZh": "盲信主义",
+   "age": 4,
+   "icon": "images/technology_templar/fanaticism.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "monastery"
+   ]
+  },
+  {
+   "id": "geometry-4",
+   "baseId": "geometry",
+   "name": "Geometry",
+   "nameZh": "几何学",
+   "age": 4,
+   "icon": "images/technology_military/geometry.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "heated-shot-4",
+   "baseId": "heated-shot",
+   "name": "Heated Shot",
+   "nameZh": "加热射击",
+   "age": 4,
+   "icon": "images/technology_japanese/heated-shot-4.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "incendiary-arrows-4",
+   "baseId": "incendiary-arrows",
+   "name": "Incendiary Arrows",
+   "nameZh": "燃烧箭",
+   "age": 4,
+   "icon": "images/technology_military/incendiary-arrows.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "iron-clamps-4",
+   "baseId": "iron-clamps",
+   "name": "Iron Clamps",
+   "nameZh": "铁钳",
+   "age": 4,
+   "icon": "images/technology_templar/iron_clamps.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "fortress"
+   ]
+  },
+  {
+   "id": "lightweight-beams-4",
+   "baseId": "lightweight-beams",
+   "name": "Lightweight Beams",
+   "nameZh": "轻质横梁",
+   "age": 4,
+   "icon": "images/technology_units/lightweight-beams-4.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "master-smiths-4",
+   "baseId": "master-smiths",
+   "name": "Master Smiths",
+   "nameZh": "铁匠大师",
+   "age": 4,
+   "icon": "images/technology_military/master-smiths.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "piety-4",
+   "baseId": "piety",
+   "name": "Piety",
+   "nameZh": "虔诚",
+   "age": 4,
+   "icon": "images/technology_religious/piety.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery"
+   ]
+  },
+  {
+   "id": "platecutter-point-4",
+   "baseId": "platecutter-point",
+   "name": "Platecutter Point",
+   "nameZh": "箭头穿孔板甲",
+   "age": 4,
+   "icon": "images/technology_military/platecutter-point.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "precision-cross-breeding-4",
+   "baseId": "precision-cross-breeding",
+   "name": "Precision Cross-Breeding",
+   "nameZh": "精准杂交育种",
+   "age": 4,
+   "icon": "images/technology_economy/precision-cross-breeding.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "roller-shutter-triggers-4",
+   "baseId": "roller-shutter-triggers",
+   "name": "Roller Shutter Triggers",
+   "nameZh": "卷帘式触发器",
+   "age": 4,
+   "icon": "images/technology_units/roller-shutter-triggers.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "shipwrights-4",
+   "baseId": "shipwrights",
+   "name": "Shipwrights",
+   "nameZh": "造船工",
+   "age": 4,
+   "icon": "images/technology_naval/shipwrights-4.webp",
+   "tags": [],
+   "producedBy": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "siege-works-4",
+   "baseId": "siege-works",
+   "name": "Siege Works",
+   "nameZh": "攻城武器",
+   "age": 4,
+   "icon": "images/technology_military/siege-works.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "silk-bowstrings-4",
+   "baseId": "silk-bowstrings",
+   "name": "Silk Bowstrings",
+   "nameZh": "蚕丝弓弦",
+   "age": 4,
+   "icon": "images/technology_military/silk-bowstrings.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "spyglass-4",
+   "baseId": "spyglass",
+   "name": "Spyglass",
+   "nameZh": "小型望远镜",
+   "age": 4,
+   "icon": "images/technology_units/spyglass-4.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "tithe-barns-4",
+   "baseId": "tithe-barns",
+   "name": "Tithe Barns",
+   "nameZh": "什一税仓库",
+   "age": 4,
+   "icon": "images/technology_religious/tithe-barns.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery"
+   ]
+  },
+  {
+   "id": "trebuchet-emplacement-4",
+   "baseId": "trebuchet-emplacement",
+   "name": "Trebuchet Emplacement",
+   "nameZh": "巨型投石机炮台",
+   "age": 4,
+   "icon": "images/technology_templar/trebuchet_emplacement.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "fortress"
+   ]
+  }
+ ]
+}

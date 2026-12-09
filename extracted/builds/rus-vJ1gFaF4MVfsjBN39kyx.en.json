@@ -1,0 +1,313 @@
+{
+  "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx",
+  "name": "[Beastyqt] Rus S5 2TC {zaka} - Detailed",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "zaka",
+  "source": "https://aoe4guides.com/builds/vJ1gFaF4MVfsjBN39kyx",
+  "description": "This is is a transcription for Rus begginers from the latest Beastyqt's Rus video with emphasis on Scouting Tips and 2nd TC placement. I recommend practicing this vs A.I where you have time to pause and read the step by step. Once your familiar with the , I would suggest you to check my non detailed version of this , which is the same exact but with less information, making it easier to read.\nLet me know your opinion on this transcription either by leaving a Like, Dislike or a Comment, that way I'll know if I should continue doing this transcriptions from Beasty's videos.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s1-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} , 2 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} -> {{resources/sheep.webp}} .\n{{general/rally.webp}} to {{resources/food.webp}} until 10.\n1st {{images/unit_cavalry/scout.webp}} goes through the middle to either left or right\nand kills {{resources/deer.webp}} in that enemy side of the map."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 21,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s2-n1",
+          "text": "New {{images/unit_worker/villager.webp}} builds {{images/building_economy/house.webp}} -> {{resources/sheep.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 26,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s3-n1",
+          "text": "{{images/building_rus/hunting-cabin.webp}} Complete. Produce 2 {{images/unit_cavalry/scout.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 50,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s4-n1",
+          "text": "2nd {{images/unit_cavalry/scout.webp}} Produced. Send him as you did with the first scout,\nbut e.g. if the 1st {{images/unit_cavalry/scout.webp}} was send to the right, this one goes to the left,\nbe carefull not to overlap scouted areas. Kill {{resources/deer.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 75,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s5-n1",
+          "text": "3rd {{images/unit_cavalry/scout.webp}} Produced. Immediately scout for 1-3 {{resources/sheep.webp}} near {{images/building_economy/town-center.webp}} ,\ndeliver them and kill the {{resources/deer.webp}} leftover on your side of the map.\nBy that time, the 1st {{images/unit_cavalry/scout.webp}} should be able to help you with that.\nResearch {{images/technology_economy/wheelbarrow.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 82,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s6-n1",
+          "text": "Once you have 10 on {{resources/food.webp}} , {{general/rally.webp}} to {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 154,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s7-n1",
+          "text": "{{general/build.webp}} {{images/landmark_rus/kremlin.webp}} with 5 {{resources/food.webp}} {{images/unit_worker/villager.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 6,
+        "builder": 5
+      },
+      "timeSeconds": 217,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s8-n1",
+          "text": "Once you have 150 {{resources/wood.webp}} , {{general/build.webp}} a {{images/building_economy/house.webp}} and\nSend all {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{resources/stone.webp}} .\n{{general/rally.webp}} to {{resources/stone.webp}} until 8."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s9-n1",
+          "text": "{{images/landmark_rus/kremlin.webp}} {{images/unit_worker/villager.webp}} go to {{resources/wood.webp}} .\nOnce you have 8 {{images/unit_worker/villager.webp}} on {{resources/stone.webp}} , {{general/rally.webp}} to {{resources/wood.webp}} .\nResearch {{images/technology_economy/double-broadaxe.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s10-n1",
+          "text": "Once you have 350 {{resources/stone.webp}} , move {{resources/stone.webp}} {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} .\nIf you're being rushed, {{general/build.webp}} {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 338,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s11-n1",
+          "text": "Once you have enough for 2nd {{images/building_economy/town-center.webp}} , leave 8 {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} ,\n{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} either on {{resources/deer.webp}} or {{resources/boar.webp}} with the rest of them.\n{{general/rally.webp}} to {{resources/gold.webp}} until 8.\nResearch {{images/technology_economy/survival-techniques.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s12",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 373,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s12-n1",
+          "text": "{{general/build.webp}} 2 {{images/building_military/stable.webp}} and start harassing with {{images/unit_cavalry/knight-2.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 404,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s13-n1",
+          "text": "2nd {{images/building_economy/town-center.webp}} Completed, keep it {{general/rally.webp}} to {{resources/food.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s14",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 468,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s14-n1",
+          "text": "Once 8 on {{resources/gold.webp}} , {{general/rally.webp}} to {{resources/wood.webp}} .\n{{general/build.webp}} 3 {{images/building_military/archery-range.webp}} and {{images/building_technology/blacksmith.webp}} .\nGet {{images/technology_military/iron-undermesh.webp}} -> {{images/technology_military/steeled-arrow.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s15",
+      "age": 2,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 12,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 587,
+      "notes": [
+        {
+          "id": "preset-rus-vJ1gFaF4MVfsjBN39kyx-s15-n1",
+          "text": "Fight in {{ages/age_2.webp}} with {{images/unit_cavalry/knight-2.webp}} / {{images/unit_infantry/archer-2.webp}} .\nIf the opponent goes to {{ages/age_3.webp}} , keep harashing so you can buy\nyourself time to slowly go {{ages/age_3.webp}} with {{images/landmark_rus/high-trade-house.webp}} ."
+        }
+      ]
+    }
+  ]
+}

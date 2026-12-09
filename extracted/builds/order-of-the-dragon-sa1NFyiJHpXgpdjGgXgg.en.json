@@ -1,0 +1,229 @@
+{
+  "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg",
+  "name": "Drush into Full Feudal",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/sa1NFyiJHpXgpdjGgXgg",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s1-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} to {{resources/food.webp}} && 2 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} && 1 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_military/barracks.webp}} (goes back to food)"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s2-n1",
+          "text": "{{general/rally.webp}} new {{images/unit_worker/villager.webp}} to {{resources/food.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s3-n1",
+          "text": "Queue {{images/unit_dragon/gilded-spearman-1.webp}} and attack {{resources/gold.webp}} / {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 49,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s4-n1",
+          "text": "{{images/building_economy/house.webp}} with 1 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s5-n1",
+          "text": "When 60/150 {{resources/wood.webp}} in {{resources/tree.webp}} OR 50 {{resources/wood.webp}} in bank {{general/build.webp}} a {{images/building_economy/mining-camp.webp}} with your 2 {{resources/wood.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 167,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s6-n1",
+          "text": "Age up with 2 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} && 1 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s7",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s7-n1",
+          "text": "Divide vills and gather {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s8",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s8-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s9-n1",
+          "text": "Go to 5 on {{resources/wood.webp}} for normal {{images/building_military/barracks.webp}} + {{images/building_military/stable.webp}} Production. Go to 7-8 ish for {{images/unit_dragon/gilded-archer-2.webp}} production."
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s10",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s10-n1",
+          "text": "{{general/build.webp}} 2nd production building. {{images/building_military/stable.webp}} or {{images/building_military/archery-range.webp}} .\nf opponent goes {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} you can run {{images/unit_dragon/gilded-man-at-arms-2.webp}} + {{images/unit_dragon/gilded-archer-2.webp}} . If you need mobility, then run tri-comp / 1-1-1 comp"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s11-n1",
+          "text": "From here on, macro for offense, dont go 2nd TC or FC unless 100% necessary. Try to get an archer ball going with maa and horsemen. Add spearmen if they go for Horsemen after your archer followup.\nThis is just an opener. You decide where you want to take the feudal game, but it is usually best to go 1tc all in :)\nCheck macro here: https://www.aoe4-production-calculator.com/\nCheck video for additional tips on dealing with feudal aggro or FC from opponent."
+        }
+      ]
+    }
+  ]
+}

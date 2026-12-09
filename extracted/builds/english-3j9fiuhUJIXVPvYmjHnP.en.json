@@ -1,0 +1,251 @@
+{
+  "id": "preset-english-3j9fiuhUJIXVPvYmjHnP",
+  "name": "Longbow Rush Into Age 3 Timing (2026)",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/3j9fiuhUJIXVPvYmjHnP",
+  "description": "See linked video for the guided tutorial",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} and {{general/build.webp}} a {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s2-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} and {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s3-n1",
+          "text": "{{general/rally.webp}} new {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s4-n1",
+          "text": "When 3900 left in {{resources/gold.webp}} vein pull ALL {{images/unit_worker/villager.webp}} {{resources/gold.webp}} to {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 131,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s5-n1",
+          "text": "{{ages/age_2.webp}} with {{images/landmark_english/council-hall.webp}} with 4 {{images/unit_worker/villager.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 141,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s6-n1",
+          "text": "rally {{resources/wood.webp}} until 11 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s7-n1",
+          "text": "1 age up- {{images/unit_worker/villager.webp}} builds {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s8-n1",
+          "text": "another age up- {{images/unit_worker/villager.webp}} builds {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s9-n1",
+          "text": "All age up {{images/unit_worker/villager.webp}} go back to {{resources/sheep.webp}} when finished constructing {{images/landmark_english/council-hall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s10-n1",
+          "text": "Queue {{images/unit_english/longbowman-2.webp}} {{images/unit_infantry/spearman-1.webp}} and send them forward when u have 5 {{images/unit_english/longbowman-2.webp}} & 2-3 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s11-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} to {{resources/food.webp}} then {{general/rally.webp}} {{resources/gold.webp}} until 5"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-3j9fiuhUJIXVPvYmjHnP-s12-n1",
+          "text": "Use {{resources/deer.webp}} when u have map control over {{images/building_economy/farm.webp}} . Then stop producing units at min 10-11 and age up to {{ages/age_3.webp}} with {{images/landmark_english/the-white-tower.webp}} for {{images/unit_cavalry/knight-2.webp}} production and secure res. Alternatively {{images/landmark_english/kings-palace.webp}} for scaling into the lategame."
+        }
+      ]
+    }
+  ]
+}

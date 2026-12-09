@@ -1,0 +1,223 @@
+{
+  "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe",
+  "name": "中国 Beastyqt",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Cozy",
+  "source": "https://aoe4guides.com/builds/tlpXIYsdCcTqwdxNQTSe",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s1-n1",
+          "text": "1 个村民 {{general/build.webp}} {{images/building_economy/mill.webp}}，然后集结点放 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s2-n1",
+          "text": "50 木材时，尽量在磨坊建好时把资源交到磨坊"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_chinese/village.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s4-n1",
+          "text": "集结点放 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s5",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s5-n1",
+          "text": "集结点"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s6-n1",
+          "text": "4 个村民 {{general/build.webp}} {{images/landmark_chinese/imperial-academy.webp}}，建好后继续补"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s7",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s7-n1",
+          "text": "集结点放 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s8-n1",
+          "text": "黄金大约到 300 时，把采金的人拉去木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s9",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s9-n1",
+          "text": "集结点设 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s10",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s10-n1",
+          "text": "研究 {{images/technology_economy/professional-scouts.webp}}，然后 {{images/technology_chinese/imperial-examination.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s11",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-tlpXIYsdCcTqwdxNQTSe-s11-n1",
+          "text": "快城堡或封建 all-in"
+        }
+      ]
+    }
+  ]
+}

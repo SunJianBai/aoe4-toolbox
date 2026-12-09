@@ -1,0 +1,431 @@
+{
+  "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK",
+  "name": "Beastyqt’s Jeanne d’Arc Fast Feudal Level 3 Hero",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "RMSeba13",
+  "source": "https://aoe4guides.com/builds/DScmlWgGVjboZFJshXSK",
+  "description": "This Order is meant to level up Jeanne d’Arc fast and fight in Feudal Age with a level 3 (even 4) Jeanne and a powerful army.\nExplore the map with your scout and the beginning of the match and find the boars because you will need to hunt them with Jeanne d’Arc to gain EXP.\nThis Order was created by Beastyqt",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s1-n1",
+          "text": "Send all 5 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s2-n1",
+          "text": "Send {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} to {{general/build.webp}} a {{images/building_economy/house.webp}} and then send her to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s3-n1",
+          "text": "Send the next {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s4-n1",
+          "text": "Send the next {{images/unit_worker/villager.webp}} to {{general/build.webp}} a {{images/building_economy/mining-camp.webp}} and then to {{resources/gold.webp}} . Send the next 3 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} as well"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s5-n1",
+          "text": "Send the next 2 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s6-n1",
+          "text": "Send {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} to {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}} to age up to {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s7-n1",
+          "text": "Send a {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} to {{general/build.webp}} a {{images/building_economy/mill.webp}} and then to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s8",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s8-n1",
+          "text": "Rally {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s9-n1",
+          "text": "Research {{images/technology_economy/wheelbarrow.webp}} when you have enough resources"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s10",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s10-n1",
+          "text": "{{general/build.webp}} a {{images/building_economy/house.webp}} and a {{images/building_economy/lumber-camp.webp}} with a {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} when you have enough resources"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s11",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s11-n1",
+          "text": "When {{images/landmark_french/school-of-cavalry.webp}} is at 60 - 70 %, send a {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} to help {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} to {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}} and then back to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s12",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s12-n1",
+          "text": "Immediately start queuing {{images/unit_french/royal-knight-2.webp}} permanently and research {{images/technology_economy/double-broadaxe.webp}} and {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s13-n1",
+          "text": "Level up {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} to {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} with {{images/ability_jeanne/ability-path-of-the-warrior-1.webp}} when she has enough EXP and immediately send her to hunt {{resources/boar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s14",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s14-n1",
+          "text": "Depending on your enemy’s army or Military Buildings, {{general/build.webp}} an {{images/building_military/archery-range.webp}} or {{images/building_military/barracks.webp}} with a {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} and immediately start queuing {{images/unit_infantry/archer-2.webp}} or {{images/unit_infantry/spearman-1.webp}} permanently"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s15",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s15-n1",
+          "text": "Send a {{images/unit_worker/villager.webp}} from {{resources/food.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s16",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s16-n1",
+          "text": "{{general/build.webp}} a {{images/building_economy/house.webp}} with the villager who just built {{images/building_military/archery-range.webp}} or {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s17",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s17-n1",
+          "text": "{{general/build.webp}} a {{images/building_technology/blacksmith.webp}} with a {{images/unit_worker/villager.webp}} from {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s18",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s18-n1",
+          "text": "Rally {{images/unit_worker/villager.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s19",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s19-n1",
+          "text": "Use {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} ‘s ability {{images/ability_jeanne/ability-consecrate-1.webp}} on {{images/building_economy/town-center.webp}} , {{images/landmark_french/school-of-cavalry.webp}} , and {{images/building_military/archery-range.webp}} / {{images/building_military/barracks.webp}} (in that order)"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s20",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s20-n1",
+          "text": "Go fight the enemy with {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} , {{images/unit_french/royal-knight-2.webp}} and {{images/unit_infantry/archer-2.webp}} / {{images/unit_infantry/spearman-1.webp}} . DO NOT LET {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} DIE. If she dies, immediately bring her back in your {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s21",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s21-n1",
+          "text": "Research {{images/technology_military/iron-undermesh.webp}} , {{images/technology_military/steeled-arrow.webp}} , {{images/technology_military/fitted-leatherwork.webp}} and {{images/technology_military/bloomery.webp}} depending on your enemy’s army composition and your own resources"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s22",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s22-n1",
+          "text": "From now on, the match depends on the enemy’s response and your plans. Make your choices according to that. Keep building Military Buildings to keep pressure on your enemy, or go for a second {{images/building_economy/town-center.webp}} to try to boom and age up to {{ages/age_3.webp}} . Level up {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} to {{images/unit_jeanne/jeanne-darc-knight-3.webp}} depending on your enemy’s army composition ( {{images/ability_jeanne/ability-champion-companions-1.webp}} if your opponent is going {{images/unit_infantry/spearman-1.webp}} - {{images/unit_infantry/archer-2.webp}} , or {{images/ability_jeanne/ability-rider-companions-1.webp}} if your opponent is going {{images/unit_infantry/crossbowman-3.webp}} )"
+        }
+      ]
+    }
+  ]
+}

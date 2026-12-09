@@ -1,0 +1,53 @@
+/* Shared native semantic controls. No browser-white spinboxes or checkboxes. */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="hidden"]):not([type="file"]):not([type="color"]),textarea,select {
+  color:hsl(var(--foreground)); background-color:hsl(var(--background));
+  border:1px solid hsl(var(--input)); border-radius:7px; color-scheme:dark;
+  outline:none; font:inherit; transition:border-color .12s,box-shadow .12s;
+}
+html:not(.dark) input,html:not(.dark) textarea,html:not(.dark) select {color-scheme:light}
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="hidden"]):not([type="file"]):not([type="color"]):focus,textarea:focus,select:focus {
+  border-color:hsl(var(--primary)); box-shadow:0 0 0 2px hsl(var(--primary)/.14);
+}
+input::placeholder,textarea::placeholder {color:hsl(var(--muted-foreground)/.7)}
+input:disabled,textarea:disabled,select:disabled {opacity:.45;cursor:not-allowed}
+input[aria-invalid="true"],textarea[aria-invalid="true"],select[aria-invalid="true"] {border-color:hsl(var(--destructive))!important}
+input[type="number"] {appearance:textfield!important;-moz-appearance:textfield!important}
+input[type="number"]::-webkit-outer-spin-button,input[type="number"]::-webkit-inner-spin-button {appearance:none!important;-webkit-appearance:none!important;margin:0!important;display:none!important}
+.box-number {position:relative;display:inline-flex;align-items:stretch;min-width:0;max-width:100%;width:100%;padding:0!important;border:0!important;border-radius:7px;box-shadow:none!important;background:transparent!important;font:inherit;vertical-align:middle;box-sizing:border-box}
+.box-number[hidden] {display:none!important}
+.box-number > input.box-number-input {display:block;min-width:0;max-width:100%;padding-right:35px!important;box-sizing:border-box}
+.box-number > .box-number-buttons {position:absolute;right:1px;top:1px;bottom:1px;display:grid;grid-template-rows:1fr 1fr;width:27px;border-left:1px solid hsl(var(--border));border-radius:0 6px 6px 0;overflow:hidden;background:hsl(var(--muted)/.35)}
+.box-number-buttons > button {display:grid;place-items:center;min-height:0;width:100%;border:0;border-radius:0;background:transparent;padding:0!important;color:hsl(var(--muted-foreground));cursor:pointer;line-height:1;box-shadow:none}
+.box-number-buttons > button:first-child {border-bottom:1px solid hsl(var(--border)/.7)}
+.box-number-buttons > button:hover {color:hsl(var(--primary));background:hsl(var(--primary)/.12)}
+.box-number-buttons > button:active {background:hsl(var(--primary)/.22)}
+.box-number-buttons > button:focus-visible {outline:2px solid hsl(var(--primary));outline-offset:-2px}
+.box-number-buttons > button:disabled {opacity:.35;cursor:default;background:transparent}
+.box-count .box-number {width:100px;flex:none}
+.box-count .box-number input {width:100%!important;max-width:none!important}
+.box-overlay-field > .box-number {min-height:38px}
+.box-key-field > input {min-width:0}
+input[type="checkbox"],input[type="radio"] {
+  appearance:none!important;-webkit-appearance:none!important;display:inline-block;flex:none;
+  width:16px!important;height:16px!important;min-width:16px;max-width:16px;padding:0!important;margin:0;
+  vertical-align:middle;border:1px solid hsl(var(--muted-foreground)/.65)!important;
+  background-color:hsl(var(--background))!important;background-position:center;background-repeat:no-repeat;
+  border-radius:4px!important;cursor:pointer;transition:border-color .12s,background-color .12s;
+}
+input[type="checkbox"]:checked {
+  background-color:hsl(var(--primary))!important;border-color:hsl(var(--primary))!important;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3.5 8 3 3 6-6' fill='none' stroke='%23101820' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important;
+}
+input[type="checkbox"]:indeterminate {background-color:hsl(var(--primary))!important;border-color:hsl(var(--primary))!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8h8' stroke='%23101820' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")!important}
+input[type="radio"] {border-radius:50%!important}
+input[type="radio"]:checked {border-color:hsl(var(--primary))!important;background-image:radial-gradient(circle,hsl(var(--primary)) 0 4px,transparent 4.5px)!important}
+input[type="checkbox"]:hover,input[type="radio"]:hover {border-color:hsl(var(--primary))!important}
+input[type="checkbox"]:focus-visible,input[type="radio"]:focus-visible {outline:2px solid hsl(var(--primary));outline-offset:3px}
+input[type="checkbox"]:disabled,input[type="radio"]:disabled {opacity:.4;cursor:not-allowed}
+input[type="range"] {appearance:none;-webkit-appearance:none;height:5px;border:0;border-radius:99px;background:hsl(var(--muted));accent-color:hsl(var(--primary));cursor:pointer}
+input[type="range"]::-webkit-slider-runnable-track {height:5px;border-radius:99px;background:hsl(var(--muted))}
+input[type="range"]::-webkit-slider-thumb {appearance:none;-webkit-appearance:none;width:15px;height:15px;border:2px solid hsl(var(--background));border-radius:50%;background:hsl(var(--primary));margin-top:-5px;box-shadow:0 0 0 1px hsl(var(--primary)/.65)}
+input[type="range"]:focus-visible {outline:2px solid hsl(var(--primary)/.6);outline-offset:5px}
+input[type="color"] {background:hsl(var(--background));border:1px solid hsl(var(--border));border-radius:6px;padding:3px}
+input[type="file"]::file-selector-button {background:hsl(var(--muted));color:hsl(var(--foreground));border:1px solid hsl(var(--border));border-radius:6px;padding:6px 12px;margin-right:10px;cursor:pointer}
+select:not([multiple]) {appearance:none;-webkit-appearance:none;padding-right:30px!important;background-repeat:no-repeat;background-position:right 10px center;background-size:12px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m2 2 4 4 4-4' fill='none' stroke='%23baa777' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}

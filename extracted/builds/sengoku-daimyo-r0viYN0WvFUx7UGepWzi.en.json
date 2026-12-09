@@ -1,0 +1,184 @@
+{
+  "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi",
+  "name": "Sengoku 2TC Mastery",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "CloudX3rO",
+  "source": "https://aoe4guides.com/builds/r0viYN0WvFUx7UGepWzi",
+  "description": "Cleanest way I have found to go 2TC for team games with Sengoku",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s1-n1",
+          "text": "4 Gold {{images/unit_worker/villager-japanese.webp}} + {{images/building_sengoku/matsuri.webp}} , 2 to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s2-n1",
+          "text": "Rally {{resources/sheep.webp}} + {{images/building_japanese/farmhouse-1.webp}} close to TC, leave room for farms"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s3-n1",
+          "text": "{{images/unit_sengoku/yatai.webp}} {{images/unit_sengoku/yatai.webp}} {{images/unit_sengoku/yatai.webp}} x 3 (Trade for wood with {{images/building_sengoku/matsuri.webp}} ) (Keep these as safe as possible)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s4-n1",
+          "text": "Move wood {{images/unit_worker/villager-japanese.webp}} to gold but make sure you have at least a minimum of 50 wood for a 2nd {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s5-n1",
+          "text": "Once 200 gold, {{images/unit_worker/villager-japanese.webp}} go to wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s6-n1",
+          "text": "Age Up with 2 - (3 if against Aggressive civs)\nSEND ALL FOOD TO STONE, You will not have enough wood for {{images/building_japanese/forge-1.webp}} send to stone anyways, when your wood {{images/unit_worker/villager-japanese.webp}} drop off, make a Forge"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 6,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s7-n1",
+          "text": "You will get 300 stone faster than 400 wood, send stone to wood once at 300"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s8-n1",
+          "text": "Make {{images/building_economy/town-center.webp}} on {{resources/deer.webp}} or {{resources/gold.webp}} , Can also put it next to {{images/building_sengoku/matsuri.webp}} to protect Matsuri if its forward"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s9",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 2,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-r0viYN0WvFUx7UGepWzi-s9-n1",
+          "text": "Here's where you get to decide what to do next...."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F",
+  "name": "龙之骑士团城堡压制",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Mr14",
+  "source": "https://aoe4guides.com/builds/W6IzaUGrQc8VMRzgH84F",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s1",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s1-n1",
+          "text": "找到 {{resources/deer.webp}} ，{{images/building_economy/mill.webp}} {{images/technology_economy/survival-techniques.webp}} ，然后 3 个 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}} ，补 {{images/building_economy/house.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} ，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 184,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s3-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 去 {{general/build.webp}} {{images/landmark_hre/aachen-chapel.webp}} ，{{general/rally.webp}} {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s4",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 5,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s4-n1",
+          "text": "{{images/unit_worker/villager.webp}} 从 {{resources/deer.webp}} -->> {{resources/sheep.webp}} ，{{images/unit_worker/villager.webp}} 从 {{resources/gold.webp}} -->> {{resources/stone.webp}} ，{{images/building_defensive/outpost.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s5",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s5-n1",
+          "text": "攒到 50 {{resources/stone.webp}} 后研究 {{images/technology_defensive/arrow-slits.webp}} （微操 {{general/rally.webp}} {{resources/food.webp}} {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s6-n1",
+          "text": "造 {{images/building_military/barracks.webp}} ，需要时出 {{images/unit_dragon/gilded-spearman-1.webp}} x2"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": []
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 473,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s8-n1",
+          "text": "{{images/unit_worker/villager.webp}} x2 {{general/build.webp}} {{images/building_technology/blacksmith.webp}} {{images/building_military/stable.webp}} ，{{images/unit_worker/villager.webp}} x6 {{general/build.webp}} {{images/landmark_hre/regnitz-cathedral.webp}} ，微操"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s9",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 505,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s9-n1",
+          "text": "把敌人全清光，{{images/technology_economy/specialized-pick.webp}} ，{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s10",
+      "age": 3,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 6,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 543,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s10-n1",
+          "text": "微操 {{images/technology_military/iron-undermesh.webp}} ，拿 {{resources/relics.webp}} {{resources/relics.webp}} {{resources/relics.webp}} ，{{images/unit_hre/prelate.webp}} x3"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s11",
+      "age": 3,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 6,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 629,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-W6IzaUGrQc8VMRzgH84F-s11-n1",
+          "text": "{{images/unit_dragon/gilded-spearman-1.webp}} x4 {{images/unit_dragon/gilded-knight-3.webp}} x2 {{images/unit_hre/prelate.webp}} x3 ，开始造 {{images/building_economy/farm.webp}} {{images/building_economy/farm.webp}} {{images/building_economy/farm.webp}}"
+        }
+      ]
+    }
+  ]
+}

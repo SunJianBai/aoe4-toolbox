@@ -1,0 +1,292 @@
+{
+  "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC",
+  "name": "Sengoku Fast Daimyo (2026)",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/1RhBij4kaJESj1anpCIC",
+  "description": "See video link for guide",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s1-n1",
+          "text": "Start 6 {{images/unit_worker/villager-japanese.webp}} on {{resources/wood.webp}} and {{general/build.webp}} a {{images/building_sengoku/matsuri.webp}} as a drop off point (similar to a {{images/building_economy/lumber-camp.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s2-n1",
+          "text": "1 {{images/unit_worker/villager-japanese.webp}} to {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} on {{resources/berries.webp}} (research {{images/technology_japanese/towara-1.webp}} immediately)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s3-n1",
+          "text": "{{general/rally.webp}} 3 more {{images/unit_worker/villager-japanese.webp}} to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 68,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s4-n1",
+          "text": "{{images/unit_sengoku/yatai.webp}} (goes to {{resources/boar.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 114,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s6-n1",
+          "text": "2nd {{images/unit_sengoku/yatai.webp}} (goes to {{resources/deer.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 142,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s7-n1",
+          "text": "3rd {{images/unit_sengoku/yatai.webp}} (goes to base between {{resources/sheep.webp}} and {{resources/berries.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s8-n1",
+          "text": "When 100 {{resources/wood.webp}} pull whole 6 vills from woodline to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 1,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s9-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s10",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s10-n1",
+          "text": "Age up with 5 {{resources/sheep.webp}} {{images/unit_worker/villager-japanese.webp}} {{images/landmark_japanese/koka-township-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s11",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s11-n1",
+          "text": "Simply {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s12",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 6,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 312,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s12-n1",
+          "text": "Purchase 100 {{resources/wood.webp}} TWICE with surplus {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s13",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 6,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s13-n1",
+          "text": "{{general/build.webp}} 2x {{images/building_military/stable.webp}} into 1 {{images/technology_sengoku/takeda_daimyo_1.webp}} and get {{images/technology_sengoku/horse_training.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-1RhBij4kaJESj1anpCIC-s14-n1",
+          "text": "Get {{images/unit_sengoku/daimyo.webp}} and {{images/unit_japanese/yumi-ashigaru-2.webp}} if needed. Raid opponent alot and play game out to get castle and lancers. See video for more tips."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "preset-french-CECvHmhQZslwv5Xc2kaP",
+  "name": "FRE | 2TC | Feudal Pressure | School of Cavalry",
+  "civilization": "french",
+  "matchup": "",
+  "author": "exe",
+  "source": "https://aoe4guides.com/builds/CECvHmhQZslwv5Xc2kaP",
+  "description": "Based on Beasty's guide.\nFight in Feudal.\nLeave room in between your production building to add a keep later in the game.\nKeep villagers safe on the map to get further ahead.\nGroups of 5 villagers per resource.\n Outpost next to resources.\nSemantics:\nVillagers count is target after following all steps in the description.\nTime is start trigger per step and can be used as a benchmark.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s1-n1",
+          "text": "vs. {{flags/english.webp}} : {{images/unit_cavalry/horseman-1.webp}} {{images/unit_infantry/archer-2.webp}}\nvs. {{flags/french.webp}} {{flags/rus.webp}} : {{images/building_military/barracks.webp}} {{images/unit_infantry/spearman-1.webp}} {{images/unit_french/royal-knight-2.webp}}\n{{ages/age_3.webp}} {{images/landmark_french/royal-institute.webp}} {{images/technology_french/royal-bloodlines.webp}} to end the game or {{images/landmark_french/guild-hall.webp}} to prepare for lategame\n{{ages/age_4.webp}} {{images/landmark_french/red-palace.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s2-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} > {{resources/sheep.webp}} (until 7)"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mining-camp.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} > {{resources/gold.webp}} (until 4)"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s4-n1",
+          "text": "Optional:\nEarly {{images/building_economy/mill.webp}} > {{resources/deer.webp}} (except vs. {{flags/english.webp}} {{flags/mongols.webp}} {{flags/ottomans.webp}} )\nResearch {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s5-n1",
+          "text": "{{images/unit_worker/villager.webp}} > {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} > {{resources/wood.webp}} (until 4)"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s6-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_french/school-of-cavalry.webp}} with 4 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_economy/mill.webp}} close to {{images/building_economy/town-center.webp}}\nResearch {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s7",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s7-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} > {{resources/food.webp}}\nLeave {{images/unit_worker/villager.webp}} > {{resources/gold.webp}} (until 200 {{resources/gold.webp}} for 2 {{images/unit_french/royal-knight-2.webp}} )\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} > {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s8-n1",
+          "text": "Train 2 {{images/unit_french/royal-knight-2.webp}}\n{{general/build.webp}} {{images/unit_worker/villager.webp}} > {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}\nResearch {{images/technology_economy/forestry.webp}} {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s9-n1",
+          "text": "Move {{resources/gold.webp}} {{images/unit_worker/villager.webp}} > {{resources/stone.webp}} (until {{images/building_economy/town-center.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s10-n1",
+          "text": "Send {{images/unit_french/royal-knight-2.webp}} immediately across the map\nCheck {{resources/gold.webp}} and {{resources/stone.webp}} since easier to Attack\n{{general/build.webp}} {{images/building_military/archery-range.webp}} to counter the spearmen"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s11",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}} with {{images/unit_worker/villager.webp}} from {{resources/stone.webp}} and {{resources/wood.webp}}\nMove {{resources/stone.webp}} {{images/unit_worker/villager.webp}} > {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s12",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 16,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s12-n1",
+          "text": "Train {{images/unit_french/royal-knight-2.webp}} {{images/unit_infantry/archer-2.webp}} and pressure for idle time\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}} {{images/building_military/stable.webp}}\nResearch {{images/technology_military/bloomery.webp}} {{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s13",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 16,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s13-n1",
+          "text": "Research {{images/technology_french/chivalry.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s14",
+      "age": 2,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 20,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s14-n1",
+          "text": "Research {{images/technology_military/iron-undermesh.webp}} {{images/technology_economy/horticulture.webp}}\nPrepare Attack and use line formation for {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    }
+  ]
+}

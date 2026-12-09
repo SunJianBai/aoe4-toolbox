@@ -1,0 +1,447 @@
+{
+  "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f",
+  "name": "Jiglypuf622 的拜占庭快速城堡转具装骑兵 + 怯薛",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Patatasfritas",
+  "source": "https://aoe4guides.com/builds/EfxuX0psu3KYbAbXD84f",
+  "description": "Beastyqt 说：\n如果敌人不会应对，这套 非常强；一旦他学会应对，就一般了。\n在团队局里这套 非常好用，用起来。\n怎么打？\n别怕长矛兵，有火瓶你能赢下这波。别忘了用具装骑兵的践踏。\n注意：第一山蓄水池被削后，这套 弱了很多，顶着城镇中心强杀或正面打赢长矛兵都不像以前那么容易了\n（火瓶冷却（单位使用技能的频率）20→45（秒））",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s1-n1",
+          "text": "1 个 {{images/unit_worker/villager.webp}} 建造 {{images/building_byzantines/cistern-1.webp}}，另 1 个建造 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s2-n1",
+          "text": "第一个 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s3-n1",
+          "text": "{{images/unit_worker/villager.webp}} 造完 {{images/building_byzantines/cistern-1.webp}} 后接着建 {{images/building_economy/mining-camp.webp}}，{{general/rally.webp}} {{resources/gold.webp}} 直到 3 人采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s4-n1",
+          "text": "当 3 个 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}} 后，{{general/rally.webp}} {{resources/food.webp}} 直到 8 人采 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 122,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s5-n1",
+          "text": "当 8 个 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}} 后，{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s6-n1",
+          "text": "{{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}}，用 4 个采 {{resources/food.webp}} 的村民"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 232,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s7-n1",
+          "text": "尽快研究 {{images/technology_economy/wheelbarrow.webp}}（在 {{images/landmark_byzantines/grand-winery-1.webp}}），并把那 4 个 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 转去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 251,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s8-n1",
+          "text": "当 6 个 {{images/unit_worker/villager.webp}} 采 {{resources/wood.webp}} 后，{{general/rally.webp}} {{resources/gold.webp}}，研究 {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s9-n1",
+          "text": "{{general/build.webp}} 第二座 {{images/building_byzantines/cistern-1.webp}}：派 {{images/unit_worker/villager.webp}}（从 {{resources/gold.webp}} 抽 1 人），建完他回 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s10-n1",
+          "text": "{{general/build.webp}} 一座 {{images/building_byzantines/mercenary-house-2.webp}}：派 {{images/unit_worker/villager.webp}}（从 {{resources/wood.webp}} 抽 1 人），建完他去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 286,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s11-n1",
+          "text": "当 5 人采 {{resources/gold.webp}} 后，{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s12-n1",
+          "text": "研究 {{images/technology_economy/horticulture.webp}}（在 {{images/landmark_byzantines/grand-winery-1.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s13",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s13-n1",
+          "text": "研究 {{images/technology_byzantines/eastern-mercenary-contract-1.webp}}（在 {{images/building_byzantines/mercenary-house-2.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s14",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s14-n1",
+          "text": "橄榄油应该够买 {{images/unit_byzantines/keshik-2.webp}} 了"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s15",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 332,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s15-n1",
+          "text": "把 1 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 调到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s16",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s16-n1",
+          "text": "开始建若干 {{images/building_byzantines/olive-grove-1.webp}}（6:45 停止建造）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s17",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": []
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s18",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s18-n1",
+          "text": "用 8 个 {{images/unit_worker/villager.webp}}（从 {{resources/food.webp}} 调）升时代，地标选 {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}}（其中 1 人先去建 {{images/building_byzantines/aqueduct-1.webp}}，所以实际 7 人升时代）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s19",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 495,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s19-n1",
+          "text": "用 1 个 {{images/unit_worker/villager.webp}}（从 {{resources/food.webp}} 抽）{{general/build.webp}} 一座 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s20",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 555,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s20-n1",
+          "text": "{{images/unit_worker/villager.webp}} 建完 {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}} 后转去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s21",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 555,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s21-n1",
+          "text": "研究 {{images/technology_byzantines/veteran-mercenaries-3.webp}}，开始产 {{images/unit_byzantines/cataphract-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s22",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 5,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 582,
+      "notes": [
+        {
+          "id": "preset-byzantines-EfxuX0psu3KYbAbXD84f-s22-n1",
+          "text": "把 6 人从 {{resources/food.webp}} 调到 {{resources/gold.webp}}，{{general/rally.webp}} {{resources/wood.webp}} 开始造 {{images/building_byzantines/olive-grove-1.webp}}"
+        }
+      ]
+    }
+  ]
+}

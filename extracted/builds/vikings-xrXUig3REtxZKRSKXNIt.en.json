@@ -1,0 +1,184 @@
+{
+  "id": "preset-vikings-xrXUig3REtxZKRSKXNIt",
+  "name": "BO Vikings Maison longue Jeando",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "spikountry",
+  "source": "https://aoe4guides.com/builds/xrXUig3REtxZKRSKXNIt",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} > {{resources/wood.webp}} | 1 > {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s2-n1",
+          "text": "Rally point > {{resources/wood.webp}} > {{images/technology_vikings/bee-skeps.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s3-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s4",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s4-n1",
+          "text": "Quand les {{resources/tree.webp}} du forum sont fini 5 {{images/unit_worker/villager.webp}} restent sur {{resources/wood.webp}} les autres >"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s5",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s5-n1",
+          "text": "{{images/building_vikings/longhouse.webp}} > {{images/technology_vikings/bee-skeps.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s6",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s6-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} > {{images/landmark_vikings/konungr-hall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s7",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s7-n1",
+          "text": "Tous les {{images/unit_worker/villager.webp}} > {{resources/wood.webp}} pour chercher 4 {{images/building_vikings/longhouse.webp}} > {{images/technology_vikings/bee-skeps.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s8-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s9-n1",
+          "text": "Quand on veut passer age 3 on envoie des {{images/unit_worker/villager.webp}} sur la"
+        }
+      ]
+    }
+  ]
+}

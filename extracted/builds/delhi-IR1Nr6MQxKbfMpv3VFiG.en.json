@@ -1,0 +1,315 @@
+{
+  "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG",
+  "name": "Delhi 2TC",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Neirnik",
+  "source": "https://aoe4guides.com/builds/IR1Nr6MQxKbfMpv3VFiG",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s1-n1",
+          "text": "{{general/build.webp}} {{images/building_religious/mosque.webp}} {{images/building_economy/mill.webp}} --> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s2",
+      "age": 1,
+      "villagerCount": 2,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s2-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} --> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s3-n1",
+          "text": "100 {{resources/wood.webp}} --> {{resources/berries.webp}} (make {{images/building_economy/lumber-camp.webp}} for {{images/technology_economy/forestry.webp}} if convenient)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} 360 for {{ages/age_2.webp}} + 2 {{images/unit_delhi/scholar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s7",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 0,
+        "stone": 1,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s8-n1",
+          "text": "4 {{general/build.webp}} --> {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s9",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s9-n1",
+          "text": "{{general/rally.webp}} {{resources/stone.webp}} + {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s10-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}} on {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s12",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 13,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": []
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s13-n1",
+          "text": "2 {{images/building_military/stable.webp}} FOR {{images/unit_delhi/ghazi-raider-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s14-n1",
+          "text": "3 {{images/building_military/archery-range.webp}} FOR {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s15",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 16,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s15-n1",
+          "text": "move {{resources/gold.webp}} for {{images/unit_delhi/scholar.webp}} after {{resources/sacred_sites.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s16",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-IR1Nr6MQxKbfMpv3VFiG-s16-n1",
+          "text": "get {{resources/sacred_sites.webp}} 's, look to {{ages/age_3.webp}}"
+        }
+      ]
+    }
+  ]
+}

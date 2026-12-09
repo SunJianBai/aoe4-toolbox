@@ -1,0 +1,230 @@
+{
+  "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb",
+  "name": "德里快速加齐掠袭者转 3 时代（2026）",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/S3FUuhz7WEB8VYUL5qPb",
+  "description": "更多技巧见视频链接",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s1-n1",
+          "text": "开局 5 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/tree.webp}} 砍 50 {{resources/wood.webp}}，然后 {{general/build.webp}} {{images/building_economy/mill.webp}} 在 {{resources/berries.webp}} 上\n1 个 {{images/unit_worker/villager-delhi.webp}} 造 {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s2-n1",
+          "text": "新出的 {{images/unit_worker/villager-delhi.webp}} 造 {{images/building_economy/house.webp}}，然后去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s3-n1",
+          "text": "1 个新 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/food.webp}}（共 8 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s4-n1",
+          "text": "3 个新 {{images/unit_worker/villager-delhi.webp}} 去 {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s5-n1",
+          "text": "2 个新 {{images/unit_worker/villager-delhi.webp}} 去砍过的 {{resources/tree.webp}}，然后 1 个新 {{images/unit_worker/villager-delhi.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} 在林子边（那 2 个 {{images/unit_worker/villager-delhi.webp}} 到 50 {{resources/wood.webp}} 时从散木拉过来）\n一直把集结点放到 {{resources/wood.webp}} 直到 5 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s6-n1",
+          "text": "{{images/landmark_delhi/dome-of-the-faith.webp}} 建在 {{resources/berries.webp}} 上，配 4 个采 {{resources/berries.webp}} 的 {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s7-n1",
+          "text": "当 5 人在 {{resources/wood.webp}} 时，{{general/rally.webp}} 回 {{resources/sheep.webp}} 直到 12 人。然后再转 {{resources/wood.webp}} 直到 12 人"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s8-n1",
+          "text": "把所有封建时代科技升级排上\n把 2 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/wood.webp}} 抽过来 {{general/build.webp}} {{images/building_military/stable.webp}}（把 {{images/unit_delhi/scholar.webp}} 放进 {{images/building_military/stable.webp}}，不停出 {{images/unit_delhi/ghazi-raider-2.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s9",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s9-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}} 顺序看情况（一般先出军事建筑，8-10 分钟左右再补 2 个铁匠铺）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s10-n1",
+          "text": "只有用 {{images/technology_economy/professional-scouts.webp}} 控住 2 片鹿群后才升 3 时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s11",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-S3FUuhz7WEB8VYUL5qPb-s11-n1",
+          "text": "进 3 时代立刻排队 {{images/unit_delhi/war-elephant.webp}}，再补 2 个 {{images/building_military/archery-range.webp}} 出 {{images/unit_infantry/archer-2.webp}} + {{images/unit_infantry/crossbowman-3.webp}}\n同时开始采 {{resources/stone.webp}} 建 {{images/building_defensive/keep.webp}} 并研究 {{images/technology_delhi/village-fortresses.webp}}"
+        }
+      ]
+    }
+  ]
+}

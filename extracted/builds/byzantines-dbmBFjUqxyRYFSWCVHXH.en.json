@@ -1,0 +1,392 @@
+{
+  "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH",
+  "name": "Grand Winery 3 Stone Opener",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/dbmBFjUqxyRYFSWCVHXH",
+  "description": "This is the standard byzantines 3 stone opener, which can be used against French, JD, Malians etc. This is very prone to early rushes, so stick to the mill opener in those matchups: https://aoe4guides.com/builds/D7Jsk12Fl2FCyiJf7q9L\nenjoy!",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 1,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s1-n1",
+          "text": "Split {{images/unit_worker/villager.webp}} : 3 to {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}} + 1 to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}} + 1 to {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} & {{images/building_economy/house.webp}} and rest to {{resources/sheep.webp}} until ageup"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 1
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s3-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_byzantines/cistern-1.webp}} and connect with {{images/building_byzantines/aqueduct-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 158,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s4-n1",
+          "text": "3rd {{images/building_byzantines/cistern-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 1,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 177,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s5-n1",
+          "text": "Now take 4 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} and {{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 197,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s6-n1",
+          "text": "Take all {{images/unit_worker/villager.webp}} off {{resources/stone.webp}} and go to {{resources/tree.webp}} + {{general/build.webp}} your 4th {{images/building_byzantines/cistern-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 1,
+        "stone": 3,
+        "builder": 4
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s7-n1",
+          "text": "remacro and {{general/rally.webp}} {{resources/tree.webp}} until 8 on wood. Take {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to {{resources/tree.webp}} as well after you bank 35 gold for {{images/unit_byzantines/limitanei-1.webp}} upgrade."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s8",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s8-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s9",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 267,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s9-n1",
+          "text": "{{images/building_military/barracks.webp}} & make {{images/unit_byzantines/limitanei-1.webp}} constantly"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 278,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s10-n1",
+          "text": "Put all {{resources/food.webp}} {{images/unit_worker/villager.webp}} on {{resources/berries.webp}} by the {{images/landmark_byzantines/grand-winery-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s11",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s11-n1",
+          "text": "{{images/building_byzantines/mercenary-house-2.webp}} and contract: {{images/unit_byzantines/javelin-thrower-2.webp}} if against knight civs, and {{images/unit_byzantines/longbowman-2.webp}} as default."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s12",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s12-n1",
+          "text": "{{images/unit_byzantines/longbowman-2.webp}} in queue"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s13-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} and queue {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s14-n1",
+          "text": "Start building {{images/building_defensive/outpost.webp}} & {{images/building_economy/mill.webp}} + 5th {{images/building_byzantines/cistern-1.webp}} on 2nd {{resources/berries.webp}} with 5 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s15",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 428,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s15-n1",
+          "text": "2nd {{images/unit_byzantines/longbowman-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s16",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 498,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s16-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s17",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s17-n1",
+          "text": "3rd {{images/unit_byzantines/longbowman-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s18",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 3,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s18-n1",
+          "text": "11 mins in you stop making units and macro towards castle age with 2-3 on wood and rest on food and gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s19",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 3,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-dbmBFjUqxyRYFSWCVHXH-s19-n1",
+          "text": "{{general/build.webp}} {{images/landmark_byzantines/golden-horn-tower-2.webp}} with 8-12 vills and {{images/building_military/stable.webp}} . Keep gathering wood for {{images/building_religious/monastery.webp}} and then start making {{images/unit_byzantines/cataphract-3.webp}} + {{images/unit_byzantines/longbowman-2.webp}} and take {{resources/relics.webp}} . This is also crucial timing for attack since your upgrades come in very rapidly with Byz cistern scaling, so find dmg! GL!"
+        }
+      ]
+    }
+  ]
+}

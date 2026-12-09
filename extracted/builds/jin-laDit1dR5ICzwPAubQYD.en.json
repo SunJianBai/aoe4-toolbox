@@ -1,0 +1,198 @@
+{
+  "id": "preset-jin-laDit1dR5ICzwPAubQYD",
+  "name": "Imperial Rush",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "boron06",
+  "source": "https://aoe4guides.com/builds/laDit1dR5ICzwPAubQYD",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-laDit1dR5ICzwPAubQYD-s2-n1",
+          "text": "{{images/unit_jin/mounted-villager.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} at {{resources/deer.webp}} // research {{images/technology_jin/mohe-ancestry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-laDit1dR5ICzwPAubQYD-s3-n1",
+          "text": "next {{images/unit_jin/mounted-villager.webp}} to {{resources/wood.webp}} then regular {{images/unit_worker/villager-china.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-laDit1dR5ICzwPAubQYD-s4-n1",
+          "text": "{{images/unit_jin/mounted-villager.webp}} gather 30 {{resources/wood.webp}} then move to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jin-laDit1dR5ICzwPAubQYD-s5-n1",
+          "text": "when 10 {{images/unit_jin/mounted-villager.webp}} -> switch to regular {{images/unit_worker/villager-china.webp}} and {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s6",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-laDit1dR5ICzwPAubQYD-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} for {{images/unit_jin/mounted-villager.webp}} // {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} then {{images/landmark_jin/flower-pagoda.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s7",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jin-laDit1dR5ICzwPAubQYD-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s8",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jin-laDit1dR5ICzwPAubQYD-s8-n1",
+          "text": "when 10 {{images/unit_jin/mounted-villager.webp}} -> switch to regular {{images/unit_worker/villager-china.webp}} and {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-laDit1dR5ICzwPAubQYD-s9-n1",
+          "text": "WHEN 1300 GOLD MINED MOVE {{resources/gold.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-laDit1dR5ICzwPAubQYD-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-laDit1dR5ICzwPAubQYD-s10-n1",
+          "text": "When enough {{resources/food.webp}} to age up. Move {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/food.webp}} {{resources/gold.webp}} spot"
+        }
+      ]
+    }
+  ]
+}

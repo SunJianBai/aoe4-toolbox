@@ -1,0 +1,332 @@
+{
+  "id": "preset-malians-hXttcVQcMxTniZjgS79s",
+  "name": "Mali for Reeve Overlay",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "kndhvh",
+  "source": "https://aoe4guides.com/builds/hXttcVQcMxTniZjgS79s",
+  "description": "dynamic overlay tool - https://github.com/KndHvH/reeve",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s1-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} collect one {{resources/tree.webp}}\n1 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}}\n{{general/rally.webp}} on second {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s2-n1",
+          "text": "next {{images/unit_worker/villager-malians.webp}} get 25 {{resources/wood.webp}} from other {{resources/tree.webp}}\n{{images/unit_worker/villager-malians.webp}} from {{images/building_malians/pit-mine-1.webp}} start to {{general/build.webp}} {{images/building_economy/house.webp}} until 7\n{{general/rally.webp}} on {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s3-n1",
+          "text": "move 5 {{images/unit_worker/villager-malians.webp}} from {{resources/tree.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s4-n1",
+          "text": "move {{images/unit_worker/villager-malians.webp}} from {{resources/tree.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s5-n1",
+          "text": "when around 370 {{resources/food.webp}} take 5 {{images/unit_worker/villager-malians.webp}} back to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s6-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/landmark_malians/mansa-quarry-2.webp}}\n{{general/rally.webp}} 1 on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s7-n1",
+          "text": "{{general/rally.webp}} on {{resources/wood.webp}} first {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} on tree line"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s8",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s8-n1",
+          "text": "3 {{images/unit_worker/villager-malians.webp}} from {{images/landmark_malians/mansa-quarry-2.webp}} to {{resources/wood.webp}} and 2 to {{resources/food.webp}}\n{{general/build.webp}} {{images/building_economy/mill.webp}} on {{resources/berries.webp}} with all {{images/unit_worker/villager-malians.webp}} from {{resources/sheep.webp}} then start producing 3 {{resources/cattle.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s9-n1",
+          "text": "research {{images/technology_economy/double-broadaxe.webp}}\n{{general/build.webp}} {{images/building_malians/cattle-ranch-2.webp}} with space for {{images/landmark_malians/grand-fulani-corral-2.webp}} with one {{images/unit_worker/villager-malians.webp}} from {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s10-n1",
+          "text": "{{general/build.webp}} second {{images/building_malians/pit-mine-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 13,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s11-n1",
+          "text": "{{general/rally.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 13,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_military/barracks.webp}} for {{images/unit_malians/donso-1.webp}} or {{images/building_military/archery-range.webp}} for {{images/unit_infantry/archer-2.webp}} to protect {{images/building_malians/pit-mine-1.webp}} and {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s13",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 13,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s13-n1",
+          "text": "{{general/build.webp}} 7 {{images/building_economy/house.webp}} on second {{images/building_malians/pit-mine-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s14",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s14-n1",
+          "text": "produce 2 more {{images/building_malians/cattle-ranch-2.webp}} {{resources/cattle.webp}} and equivalent"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s15",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 7,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s15-n1",
+          "text": "use 5 {{images/unit_worker/villager-malians.webp}} from {{resources/gold.webp}} to {{general/build.webp}} second {{images/building_economy/town-center.webp}} on {{resources/food.webp}} if not harassed\ngather recourse for age up or to {{general/build.webp}} defending army"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-hXttcVQcMxTniZjgS79s-s16",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 13,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-hXttcVQcMxTniZjgS79s-s16-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} for {{images/unit_malians/sofa-2.webp}} and {{images/building_military/archery-range.webp}} for {{images/unit_infantry/archer-2.webp}} or {{images/unit_malians/javelin-thrower-2.webp}} with {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    }
+  ]
+}

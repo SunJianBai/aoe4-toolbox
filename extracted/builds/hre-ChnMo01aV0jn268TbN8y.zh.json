@@ -1,0 +1,70 @@
+{
+  "id": "preset-hre-ChnMo01aV0jn268TbN8y",
+  "name": "HRE 汉堡快攻",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "DopeLamar",
+  "source": "https://aoe4guides.com/builds/ChnMo01aV0jn268TbN8y",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-ChnMo01aV0jn268TbN8y-s1",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-ChnMo01aV0jn268TbN8y-s1-n1",
+          "text": "用 2 个采 {{resources/food.webp}} 的村民升时代。集结点拉 5 个到 {{resources/tree.webp}} 直到砍倒 2 棵 - 之后集结点改到 {{resources/food.webp}} 到升完时代。{{general/build.webp}} 第 2 个 {{images/unit_hre/prelate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ChnMo01aV0jn268TbN8y-s2",
+      "age": 2,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-ChnMo01aV0jn268TbN8y-s2-n1",
+          "text": "采一趟 {{resources/stone.webp}} 出 {{images/technology_defensive/arrow-slits.webp}} 。{{general/build.webp}} 1-2 个 {{images/building_defensive/stone-wall-tower.webp}} ，放在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ChnMo01aV0jn268TbN8y-s3",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-hre-ChnMo01aV0jn268TbN8y-s3-n1",
+          "text": "用 6 个采 {{resources/food.webp}} 的村民升时代。其余村民集结点拉到 {{resources/wood.webp}} 直到 {{ages/age_3.webp}} 升完。慢慢 {{general/build.webp}} {{images/building_economy/farm.webp}} 。重新分配"
+        }
+      ]
+    }
+  ]
+}

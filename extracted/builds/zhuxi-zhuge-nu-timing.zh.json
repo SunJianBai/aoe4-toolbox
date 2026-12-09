@@ -1,0 +1,253 @@
+{
+  "id": "preset-zhuxi-zhuge-nu-timing",
+  "name": "朱子遗训 诸葛弩 timing",
+  "civilization": "zhu-xi",
+  "author": "Yufka1954",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/r6hqDCES2nryqKqyml5z",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "e0639b48-b690-4529-a0c8-97e43591cd41",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "b91a9037-a003-4d29-9a02-71b073a219cb",
+          "text": "5 个 {{images/unit_worker/villager-china.webp}} 全部 {{general/build.webp}} {{images/building_economy/mill.webp}}，把所有采 {{resources/sheep.webp}} 的集结点都设到磨坊上，再用 {{images/unit_chinese/imperial-official.webp}} 监督建 {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "f7244726-1200-43b1-92fd-a17e8a75f14c",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "9ea8dd1e-dea4-496f-8bdd-edabb7ee6577",
+          "text": "7 个 {{images/unit_worker/villager-china.webp}} 采 {{resources/sheep.webp}}，第 7 个 {{images/unit_worker/villager-china.webp}} 去建 {{images/building_chinese/village.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "03827e25-5a33-4777-9696-c408335272c2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "1d909744-7c42-4b2b-abfb-54670e5e0608",
+          "text": "3 个 {{images/unit_worker/villager-china.webp}} 采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "dfd8d597-8c22-4d58-bdee-e66926b59959",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "b951b50b-9a8d-48fa-93d1-d8d7b950e5b8",
+          "text": "1 个 {{images/unit_worker/villager-china.webp}} 采 {{resources/sheep.webp}}，其余 {{images/unit_worker/villager-china.webp}} 采 {{resources/wood.webp}}，大约 130 {{resources/gold.webp}} 时从 {{images/building_economy/mill.webp}} 收税"
+        }
+      ]
+    },
+    {
+      "id": "776980b6-3079-4e3e-b5ac-e64807f055af",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "5836cf3a-5c08-40ea-a1e8-cfc814d51de6",
+          "text": "用 1 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-china.webp}} 在 {{images/landmark_zhuxi/jiangnan-tower-2.webp}} 升时代，再把 3 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-china.webp}} 拉到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "e302ca95-37a9-43d6-99b6-22843f8142b2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "e9bcba50-1273-4475-acb6-51954bfee849",
+          "text": "出 1 个 {{images/unit_chinese/imperial-official.webp}} 并建 {{images/building_economy/lumber-camp.webp}}，用 {{images/unit_chinese/imperial-official.webp}} 监督建 {{images/building_economy/lumber-camp.webp}}，把 {{images/unit_worker/villager-china.webp}} 的集结点设到 {{resources/wood.webp}}，直到凑到 9 人"
+        }
+      ]
+    },
+    {
+      "id": "67239332-3834-405c-8eec-ba44706315a8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "97eaa080-8f85-4bc5-8084-f3f6783d3fce",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "c07bec50-d5ab-498f-a2d2-335b3223d653",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "01852a9a-4570-4a6d-b3b2-2f392cb5731c",
+          "text": "在 {{images/landmark_zhuxi/jiangnan-tower-2.webp}} 开始建 3 个 {{images/building_military/archery-range.webp}}，需要时再补 {{images/building_military/barracks.webp}}，把 {{images/landmark_zhuxi/jiangnan-tower-2.webp}} 设为 City Guard"
+        }
+      ]
+    },
+    {
+      "id": "70ce1fe4-10d9-4e1b-9d0a-50c74004c8ef",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "6bd68cfe-7e53-42e3-8b95-20706deb4adf",
+          "text": "靠收税攒出 {{images/technology_economy/double-broadaxe.webp}} 的钱，把 {{resources/sheep.webp}} 上凑到 8 个 {{images/unit_worker/villager-china.webp}}，并研究 {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "01b21d1c-4e94-4228-8510-7c950f747fd6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "da13b072-6074-4d30-a79b-0e8115ccf92b",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}，开始出 {{images/unit_chinese/zhuge-nu-2.webp}}，把 {{images/unit_worker/villager-china.webp}} 的集结点设到木材，直到 13 人"
+        }
+      ]
+    },
+    {
+      "id": "38b3e0ba-0922-4729-8a00-afeba73f8917",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "4b530f18-8f74-4c49-913a-9f45aac8dc49",
+          "text": "出 1 个 {{images/unit_chinese/imperial-official.webp}}，把 {{images/unit_worker/villager-china.webp}} 的集结点设到 {{resources/gold.webp}} 直到 6 人；有 7-10 个 {{images/unit_chinese/zhuge-nu-2.webp}} 时出门骚扰敌方 {{resources/gold.webp}}，同时停一下兵，先补 {{images/technology_military/steeled-arrow.webp}} 和 {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "3ada4d4d-f23d-430d-804a-0fab0f0f8274",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 13,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 515,
+      "notes": [
+        {
+          "id": "d50ed682-9117-4ff8-8f4b-0b1f7fa8ba56",
+          "text": "现在把 {{images/unit_worker/villager-china.webp}} 的集结点设到 {{resources/food.webp}}，46 人口时 {{general/build.webp}} {{images/building_chinese/village.webp}}，开始出 {{images/unit_chinese/zhuge-nu-2.webp}} 并研究 {{images/technology_military/siege-engineering.webp}}，在前线补新的 {{images/building_economy/lumber-camp.webp}} 把收入拉满"
+        }
+      ]
+    }
+  ]
+}

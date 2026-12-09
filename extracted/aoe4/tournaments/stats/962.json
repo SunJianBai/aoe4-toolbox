@@ -1,0 +1,76 @@
+{
+ "tournamentId": 962,
+ "name": "VES Arena #1",
+ "startDate": "2026-11-26",
+ "endDate": "2026-11-26",
+ "participants": 26,
+ "generatedAt": "2026-12-01T02:26:15.555Z",
+ "source": "aoe4world games + Liquipedia participants",
+ "games": 8,
+ "civCount": 9,
+ "civs": [
+  {
+   "civ": "abbasid_dynasty",
+   "games": 8,
+   "wins": 6,
+   "winRate": 75,
+   "shrunkWinRate": 61.111111111111114
+  },
+  {
+   "civ": "french",
+   "games": 8,
+   "wins": 6,
+   "winRate": 75,
+   "shrunkWinRate": 61.111111111111114
+  },
+  {
+   "civ": "ayyubids",
+   "games": 2,
+   "wins": 2,
+   "winRate": 100,
+   "shrunkWinRate": 58.333333333333336
+  },
+  {
+   "civ": "scots",
+   "games": 10,
+   "wins": 6,
+   "winRate": 60,
+   "shrunkWinRate": 55.00000000000001
+  },
+  {
+   "civ": "vikings",
+   "games": 14,
+   "wins": 6,
+   "winRate": 42.857142857142854,
+   "shrunkWinRate": 45.83333333333333
+  },
+  {
+   "civ": "knights_templar",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  },
+  {
+   "civ": "zhu_xis_legacy",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  },
+  {
+   "civ": "english",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  },
+  {
+   "civ": "chinese",
+   "games": 4,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 35.714285714285715
+  }
+ ]
+}

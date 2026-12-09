@@ -1,0 +1,222 @@
+{
+  "id": "preset-french-LrenBCTt2AjddTZzE5Jt",
+  "name": "激进法国",
+  "civilization": "french",
+  "matchup": "",
+  "author": "era",
+  "source": "https://aoe4guides.com/builds/LrenBCTt2AjddTZzE5Jt",
+  "description": "Beastyqt 最新建序。手推车开局",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s1-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}，3 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}，1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} 和 {{images/building_economy/house.webp}}，然后去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s2-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s3-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s4-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s5-n1",
+          "text": "3 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s6-n1",
+          "text": "村民分配成这样后，{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s7-n1",
+          "text": "{{images/technology_economy/specialized-pick.webp}}。吃 {{resources/sheep.webp}} 就升 {{images/technology_economy/horticulture.webp}}。吃 {{resources/deer.webp}} 就升 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} 或 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s9-n1",
+          "text": "走了 {{images/building_military/archery-range.webp}} 就 {{general/rally.webp}} {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}。走了 {{images/building_military/stable.webp}} 就 {{general/rally.webp}} {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}，到 10 个采金村民后再 {{general/rally.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-LrenBCTt2AjddTZzE5Jt-s11-n1",
+          "text": "{{images/technology_military/iron-undermesh.webp}}、{{images/technology_military/bloomery.webp}} 给 {{images/unit_french/royal-knight-2.webp}}。{{images/technology_military/steeled-arrow.webp}} 给 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    }
+  ]
+}

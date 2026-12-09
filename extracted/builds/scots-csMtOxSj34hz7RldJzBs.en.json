@@ -1,0 +1,213 @@
+{
+  "id": "preset-scots-csMtOxSj34hz7RldJzBs",
+  "name": "Swaggy's Scot Starter - Copy for me to understand series",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/csMtOxSj34hz7RldJzBs",
+  "description": "The first Scot from Swaggy Professor",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s1-n1",
+          "text": "2 {{resources/food.webp}} + 3 {{resources/wood.webp}} (1 trip only-30), +1 {{images/unit_scots/highland-cattle.webp}} to {{resources/berries.webp}}\n1 {{general/build.webp}} to {{resources/gold.webp}} with {{images/building_scots/tower-house.webp}} + {{images/building_economy/mining-camp.webp}} on gold\n2 more {{general/rally.webp}} to {{resources/gold.webp}} to help builders"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s2-n1",
+          "text": "After 1 trip, 3 {{resources/wood.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s3-n1",
+          "text": "Now {{general/rally.webp}} {{resources/food.webp}} until age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s4-n1",
+          "text": "{{images/building_scots/tower-house.webp}} finishes\nMake 5 more {{images/unit_scots/highland-cattle.webp}} from {{images/building_scots/tower-house.webp}} to each near {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s5-n1",
+          "text": "Start {{ages/age_2.webp}} {{images/landmark_scots/stone-of-destiny.webp}} with 5 from {{resources/food.webp}} and back to {{resources/food.webp}}\nNow {{general/rally.webp}} to {{resources/wood.webp}} , Send all other (7) {{resources/food.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s6",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s7-n1",
+          "text": "{{ages/age_2.webp}} finishes at 4:55, Make 2x {{images/unit_scots/kirkman.webp}}\nNow {{general/rally.webp}} {{resources/food.webp}}\n{{general/build.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s8-n1",
+          "text": "Make {{images/unit_scots/cateran.webp}} , {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s9-n1",
+          "text": "Now {{general/rally.webp}} to {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_scots/fishpond.webp}} with {{images/unit_scots/kirkman.webp}} on {{resources/wood.webp}} + {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s10-n1",
+          "text": "{{images/building_scots/fishpond.webp}} finishes, {{images/unit_scots/kirkman.webp}} works there as {{resources/gold.webp}} collector\n3 {{resources/gold.webp}} vil go {{general/build.webp}} 2nd {{images/building_scots/tower-house.webp}} on {{resources/deer.webp}}\n{{general/build.webp}} {{images/building_scots/fishpond.webp}} with {{images/unit_scots/kirkman.webp}} on {{resources/deer.webp}}"
+        }
+      ]
+    }
+  ]
+}

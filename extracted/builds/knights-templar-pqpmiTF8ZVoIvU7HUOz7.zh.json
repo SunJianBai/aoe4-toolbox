@@ -1,0 +1,130 @@
+{
+  "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7",
+  "name": "圣殿骑士团 2TC 4 分钟 by CrackedyHere",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "ElPavelo",
+  "source": "https://aoe4guides.com/builds/pqpmiTF8ZVoIvU7HUOz7",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager.webp}} > {{resources/sheep.webp}}，{{general/rally.webp}} > {{resources/gold.webp}} 直到 2 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s2-n1",
+          "text": "{{general/rally.webp}} > {{resources/wood.webp}} 直到 3 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s3-n1",
+          "text": "{{general/rally.webp}} > {{resources/food.webp}} 直到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s4-n1",
+          "text": "2 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} > {{resources/stone.webp}}，5 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} > {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s5-n1",
+          "text": "所有采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} > {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s6",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-pqpmiTF8ZVoIvU7HUOz7-s6-n1",
+          "text": "{{images/building_economy/town-center.webp}}，{{resources/wood.webp}} {{images/unit_worker/villager.webp}} > {{resources/food.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2319 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-06T09:16:06.817Z",
+ "source": "public/aoe4/stats/{units,buildings,technologies,civ-zh}.json",
+ "id": "mongols",
+ "code": "mo",
+ "name": "Mongols",
+ "nameZh": "蒙古",
+ "variantOf": null,
+ "tagline": "可迁移的营地紧随骑兵，用掠夺、敖包与贸易维持进攻。",
+ "focus": [
+  "进攻",
+  "骑兵",
+  "游牧"
+ ],
+ "bonuses": [
+  "开局拥有收起的蒙古包和最大人口上限，无需建房。",
+  "建筑可以打包迁移到新位置。",
+  "点燃敌方建筑，或摧毁正在施工的敌方建筑，可掠夺 25 食物和 25 黄金。",
+  "黑暗时代（I）即可建马厩；骑手生产速度 +25%。",
+  "哨站使附近骑兵与商人移动速度 +15%。",
+  "可消耗石料双倍生产单位或研究强化科技。",
+  "丝绸之路：活跃商人达到 5／10／15 时，贸易额外获得 10% 食物／木材／黄金。",
+  "运输船生命 +50%，移动速度 +15%。"
+ ],
+ "features": [
+  {
+   "title": "游牧领域",
+   "text": "建筑可以打包并重新部署；开局即有最大人口上限。哨站网络使附近骑兵和商人移动速度 +15%。"
+  },
+  {
+   "title": "汗的号令",
+   "text": "信号箭持续 5 秒：黑暗时代（I）的机动箭使附近军队移动速度 +33%（不含村民）；封建时代（II）的速射箭使附近远程单位攻击速度 +50%；城堡时代（III）的护甲箭使附近军队护甲 +2，均包括汗自身。汗与侦察兵还可释放侦察猎鹰。"
+  },
+  {
+   "title": "骑术专家",
+   "text": "黑暗时代即可建造马厩，骑手生产速度 +25%；封建时代（II）建成鹿石后，可训练能移动射击、提供远程射程光环的汗的猎人。"
+  },
+  {
+   "title": "游牧食源",
+   "text": "牧场替代农田来生产绵羊，敖包影响范围内的牧场产羊更快。"
+  },
+  {
+   "title": "掠夺奖励",
+   "text": "点燃敌方建筑或摧毁敌方未完工建筑，取得 25 食物和 25 黄金。"
+  },
+  {
+   "title": "强化运输",
+   "text": "运输船生命 +50%，移动速度 +15%。"
+  },
+  {
+   "title": "丝绸之路",
+   "text": "活跃商人达到 5 人时额外获得 10% 食物；10 人时获得 10% 食物和木材；15 人时获得 10% 食物、木材和黄金。"
+  },
+  {
+   "title": "敖包影响",
+   "text": "在石矿上建敖包，无需村民即可按时代每分钟采集 70／100／140／170 石料；范围内建筑可用石料双倍生产单位或研究强化科技。"
+  }
+ ],
+ "counts": {
+  "units": 53,
+  "buildings": 21,
+  "techs": 99,
+  "uniqueUnits": 13,
+  "uniqueBuildings": 10,
+  "uniqueTechs": 40,
+  "landmarks": 6,
+  "wonders": 1
+ },
+ "units": [
+  {
+   "id": "horseman-1",
+   "baseId": "horseman",
+   "name": "Early Horseman",
+   "nameZh": "早期骑手",
+   "age": 1,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "khan-1",
+   "baseId": "khan",
+   "name": "Khan",
+   "nameZh": "汗",
+   "age": 1,
+   "icon": "images/unit_mongols/khan-1.webp",
+   "tags": [
+    "unique"
+   ]
+  },
+  {
+   "id": "scout-1",
+   "baseId": "scout",
+   "name": "Scout",
+   "nameZh": "侦察兵",
+   "age": 1,
+   "icon": "images/unit_cavalry/scout.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "spearman-1",
+   "baseId": "spearman",
+   "name": "Spearman",
+   "nameZh": "长矛兵",
+   "age": 1,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "trader-1",
+   "baseId": "trader",
+   "name": "Trader",
+   "nameZh": "商人",
+   "age": 1,
+   "icon": "images/unit_worker/trader.webp",
+   "tags": [],
+   "producedBy": [
+    "market",
+    "the-silver-tree"
+   ]
+  },
+  {
+   "id": "villager-1",
+   "baseId": "villager",
+   "name": "Villager",
+   "nameZh": "村民",
+   "age": 1,
+   "icon": "images/unit_worker/villager.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "archer-2",
+   "baseId": "archer",
+   "name": "Archer",
+   "nameZh": "步弓手",
+   "age": 2,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "battering-ram-2",
+   "baseId": "battering-ram",
+   "name": "Battering Ram",
+   "nameZh": "攻城锤",
+   "age": 2,
+   "icon": "images/unit_siege/battering-ram.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "explosive-junk-2",
+   "baseId": "explosive-junk",
+   "name": "Explosive Junk",
+   "nameZh": "爆破帆船",
+   "age": 2,
+   "icon": "images/aoe4world/explosive-junk-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fishing-boat-2",
+   "baseId": "fishing-boat",
+   "name": "Fishing Boat",
+   "nameZh": "渔船",
+   "age": 2,
+   "icon": "images/unit_ship/fishing-boat.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "khan-2",
+   "baseId": "khan",
+   "name": "Hardened Khan",
+   "nameZh": "强化拔都汗",
+   "age": 2,
+   "icon": "images/unit_golden_horde/khan.webp",
+   "tags": [
+    "unique"
+   ]
+  },
+  {
+   "id": "spearman-2",
+   "baseId": "spearman",
+   "name": "Hardened Spearman",
+   "nameZh": "强化长矛兵",
+   "age": 2,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "horseman-2",
+   "baseId": "horseman",
+   "name": "Horseman",
+   "nameZh": "骑手",
+   "age": 2,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "keshik-2",
+   "baseId": "keshik",
+   "name": "Keshik",
+   "nameZh": "怯薛骑兵",
+   "age": 2,
+   "icon": "images/unit_mongols/keshik-2.webp",
+   "tags": [],
+   "producedBy": [
+    "khaganate-palace",
+    "stable"
+   ]
+  },
+  {
+   "id": "khans-hunter-2",
+   "baseId": "khans-hunter",
+   "name": "Khan's Hunter",
+   "nameZh": "可汗猎手",
+   "age": 2,
+   "icon": "images/unit_mongols/khans-hunter.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "light-junk-2",
+   "baseId": "light-junk",
+   "name": "Light Junk",
+   "nameZh": "轻型帆船",
+   "age": 2,
+   "icon": "images/aoe4world/light-junk-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "mangudai-2",
+   "baseId": "mangudai",
+   "name": "Mangudai",
+   "nameZh": "蒙古突骑",
+   "age": 2,
+   "icon": "images/unit_mongols/mangudai.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "siege-tower-2",
+   "baseId": "siege-tower",
+   "name": "Siege Tower",
+   "nameZh": "攻城塔",
+   "age": 2,
+   "icon": "images/unit_siege/siege-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "archer",
+    "crossbowman",
+    "handcannoneer",
+    "man-at-arms"
+   ]
+  },
+  {
+   "id": "trade-ship-2",
+   "baseId": "trade-ship",
+   "name": "Trade Ship",
+   "nameZh": "商船",
+   "age": 2,
+   "icon": "images/unit_ship/trade-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "transport-ship-2",
+   "baseId": "transport-ship",
+   "name": "Transport Ship",
+   "nameZh": "运输船",
+   "age": 2,
+   "icon": "images/unit_ship/transport-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "crossbowman-3",
+   "baseId": "crossbowman",
+   "name": "Crossbowman",
+   "nameZh": "弩手",
+   "age": 3,
+   "icon": "images/unit_infantry/crossbowman-3.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "man-at-arms-3",
+   "baseId": "man-at-arms",
+   "name": "Man-at-Arms",
+   "nameZh": "武士",
+   "age": 3,
+   "icon": "images/unit_infantry/man-at-arms-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "mangonel-3",
+   "baseId": "mangonel",
+   "name": "Mangonel",
+   "nameZh": "轻型投石车",
+   "age": 3,
+   "icon": "images/unit_siege/mangonel-3.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "shaman-3",
+   "baseId": "shaman",
+   "name": "Shaman",
+   "nameZh": "萨满",
+   "age": 3,
+   "icon": "images/unit_mongols/shaman.webp",
+   "tags": [],
+   "producedBy": [
+    "prayer-tent"
+   ]
+  },
+  {
+   "id": "springald-3",
+   "baseId": "springald",
+   "name": "Springald",
+   "nameZh": "扭力弩炮",
+   "age": 3,
+   "icon": "images/unit_siege/springald.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "traction-trebuchet-3",
+   "baseId": "traction-trebuchet",
+   "name": "Traction Trebuchet",
+   "nameZh": "牵引式巨型投石机",
+   "age": 3,
+   "icon": "images/unit_mongols/traction-trebuchet.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "archer-3",
+   "baseId": "archer",
+   "name": "Veteran Archer",
+   "nameZh": "老练步弓手",
+   "age": 3,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "horseman-3",
+   "baseId": "horseman",
+   "name": "Veteran Horseman",
+   "nameZh": "老练骑手",
+   "age": 3,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "keshik-3",
+   "baseId": "keshik",
+   "name": "Veteran Keshik",
+   "nameZh": "老练怯薛骑兵",
+   "age": 3,
+   "icon": "images/unit_mongols/keshik-2.webp",
+   "tags": [],
+   "producedBy": [
+    "khaganate-palace",
+    "stable"
+   ]
+  },
+  {
+   "id": "khan-3",
+   "baseId": "khan",
+   "name": "Veteran Khan",
+   "nameZh": "老练拔都汗",
+   "age": 3,
+   "icon": "images/unit_golden_horde/khan.webp",
+   "tags": [
+    "unique"
+   ]
+  },
+  {
+   "id": "khans-hunter-3",
+   "baseId": "khans-hunter",
+   "name": "Veteran Khan's Hunter",
+   "nameZh": "老练可汗猎手",
+   "age": 3,
+   "icon": "images/unit_mongols/khans-hunter.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "mangudai-3",
+   "baseId": "mangudai",
+   "name": "Veteran Mangudai",
+   "nameZh": "老练蒙古突骑",
+   "age": 3,
+   "icon": "images/unit_mongols/mangudai.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "spearman-3",
+   "baseId": "spearman",
+   "name": "Veteran Spearman",
+   "nameZh": "老练长矛兵",
+   "age": 3,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "war-junk-3",
+   "baseId": "war-junk",
+   "name": "War Junk",
+   "nameZh": "战舰",
+   "age": 3,
+   "icon": "images/aoe4world/war-junk-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "baochuan-4",
+   "baseId": "baochuan",
+   "name": "Baochuan",
+   "nameZh": "宝船",
+   "age": 4,
+   "icon": "images/aoe4world/baochuan-4.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "bombard-4",
+   "baseId": "bombard",
+   "name": "Bombard",
+   "nameZh": "手推炮",
+   "age": 4,
+   "icon": "images/unit_siege/bombard.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "archer-4",
+   "baseId": "archer",
+   "name": "Elite Archer",
+   "nameZh": "精锐步弓手",
+   "age": 4,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "crossbowman-4",
+   "baseId": "crossbowman",
+   "name": "Elite Crossbowman",
+   "nameZh": "精锐弩手",
+   "age": 4,
+   "icon": "images/unit_infantry/crossbowman-3.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "horseman-4",
+   "baseId": "horseman",
+   "name": "Elite Horseman",
+   "nameZh": "精锐骑手",
+   "age": 4,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "keshik-4",
+   "baseId": "keshik",
+   "name": "Elite Keshik",
+   "nameZh": "精锐怯薛骑兵",
+   "age": 4,
+   "icon": "images/unit_mongols/keshik-2.webp",
+   "tags": [],
+   "producedBy": [
+    "khaganate-palace",
+    "stable"
+   ]
+  },
+  {
+   "id": "khan-4",
+   "baseId": "khan",
+   "name": "Elite Khan",
+   "nameZh": "精锐拔都汗",
+   "age": 4,
+   "icon": "images/unit_golden_horde/khan.webp",
+   "tags": [
+    "unique"
+   ]
+  },
+  {
+   "id": "khans-hunter-4",
+   "baseId": "khans-hunter",
+   "name": "Elite Khan's Hunter",
+   "nameZh": "精锐可汗猎手",
+   "age": 4,
+   "icon": "images/unit_mongols/khans-hunter.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "man-at-arms-4",
+   "baseId": "man-at-arms",
+   "name": "Elite Man-at-Arms",
+   "nameZh": "精锐武士",
+   "age": 4,
+   "icon": "images/unit_infantry/man-at-arms-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "mangudai-4",
+   "baseId": "mangudai",
+   "name": "Elite Mangudai",
+   "nameZh": "精锐蒙古突骑",
+   "age": 4,
+   "icon": "images/unit_mongols/mangudai.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "spearman-4",
+   "baseId": "spearman",
+   "name": "Elite Spearman",
+   "nameZh": "精锐长矛兵",
+   "age": 4,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "handcannoneer-4",
+   "baseId": "handcannoneer",
+   "name": "Handcannoneer",
+   "nameZh": "火枪兵",
+   "age": 4,
+   "icon": "images/unit_infantry/handcannoneer-4.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "huihui-pao-4",
+   "baseId": "huihui-pao",
+   "name": "Huihui Pao",
+   "nameZh": "回回炮",
+   "age": 4,
+   "icon": "images/unit_mongols/huihui-pao-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "khaganate-palace"
+   ]
+  },
+  {
+   "id": "khaganate-horse-archer-4",
+   "baseId": "khaganate-horse-archer",
+   "name": "Khaganate Elite Horse Archer",
+   "nameZh": "汗国弓骑兵",
+   "age": 4,
+   "icon": "images/unit_mongols/khaganate-horse-archer.webp",
+   "tags": [],
+   "producedBy": [
+    "khaganate-palace"
+   ]
+  },
+  {
+   "id": "khaganate-knight-4",
+   "baseId": "khaganate-knight",
+   "name": "Khaganate Elite Knight",
+   "nameZh": "汗国骑士",
+   "age": 4,
+   "icon": "images/unit_mongols/khaganate-knight.webp",
+   "tags": [],
+   "producedBy": [
+    "khaganate-palace"
+   ]
+  },
+  {
+   "id": "khaganate-mangudai-4",
+   "baseId": "khaganate-mangudai",
+   "name": "Khaganate Elite Mangudai",
+   "nameZh": "汗国曼古歹",
+   "age": 4,
+   "icon": "images/unit_mongols/khaganate-mangudai.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "khaganate-palace"
+   ]
+  },
+  {
+   "id": "khaganate-palace-guard-4",
+   "baseId": "khaganate-palace-guard",
+   "name": "Khaganate Elite Palace Guard",
+   "nameZh": "汗国禁卫军",
+   "age": 4,
+   "icon": "images/unit_mongols/khaganate-palace-guard.webp",
+   "tags": [],
+   "producedBy": [
+    "khaganate-palace"
+   ]
+  },
+  {
+   "id": "khaganate-nest-of-bees-3",
+   "baseId": "khaganate-nest-of-bees",
+   "name": "Khaganate Nest of Bees",
+   "nameZh": "汗国蜂窝炮",
+   "age": 4,
+   "icon": "images/unit_mongols/khaganate-nest-of-bees.webp",
+   "tags": [],
+   "producedBy": [
+    "khaganate-palace"
+   ]
+  },
+  {
+   "id": "khaganate-warrior-monk-1",
+   "baseId": "khaganate-warrior-monk",
+   "name": "Khaganate Warrior Monk",
+   "nameZh": "汗国武僧",
+   "age": 4,
+   "icon": "images/unit_mongols/khaganate-warrior-monk.webp",
+   "tags": [],
+   "producedBy": [
+    "khaganate-palace"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "barracks-1",
+   "baseId": "barracks",
+   "name": "Barracks",
+   "nameZh": "兵营",
+   "age": 1,
+   "icon": "images/building_military/barracks.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "capital-town-center-1",
+   "baseId": "capital-town-center",
+   "name": "Capital Town Center",
+   "nameZh": "首都城镇中心",
+   "age": 1,
+   "icon": "images/aoe4world/capital-town-center.png",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "deer-stones-1",
+   "baseId": "deer-stones",
+   "name": "Deer Stones",
+   "nameZh": "鹿石",
+   "age": 1,
+   "icon": "images/landmark_mongols/deer-stones.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "dock-1",
+   "baseId": "dock",
+   "name": "Dock",
+   "nameZh": "码头",
+   "age": 1,
+   "icon": "images/building_military/dock.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "ger-1",
+   "baseId": "ger",
+   "name": "Ger",
+   "nameZh": "蒙古包",
+   "age": 1,
+   "icon": "images/building_mongols/ger.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "outpost-1",
+   "baseId": "outpost",
+   "name": "Outpost",
+   "nameZh": "哨站",
+   "age": 1,
+   "icon": "images/building_defensive/outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "ovoo-1",
+   "baseId": "ovoo",
+   "name": "Ovoo",
+   "nameZh": "敖包",
+   "age": 1,
+   "icon": "images/building_mongols/ovoo.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "pasture-1",
+   "baseId": "pasture",
+   "name": "Pasture",
+   "nameZh": "牧场",
+   "age": 1,
+   "icon": "images/building_mongols/pasture.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stable-1",
+   "baseId": "stable",
+   "name": "Stable",
+   "nameZh": "马厩",
+   "age": 1,
+   "icon": "images/building_military/stable.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "the-silver-tree-1",
+   "baseId": "the-silver-tree",
+   "name": "The Silver Tree",
+   "nameZh": "银之树",
+   "age": 1,
+   "icon": "images/landmark_mongols/the-silver-tree.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "town-center-1",
+   "baseId": "town-center",
+   "name": "Town Center",
+   "nameZh": "城镇中心",
+   "age": 1,
+   "icon": "images/building_economy/town-center.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "archery-range-2",
+   "baseId": "archery-range",
+   "name": "Archery Range",
+   "nameZh": "靶场",
+   "age": 2,
+   "icon": "images/building_military/archery-range.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "blacksmith-2",
+   "baseId": "blacksmith",
+   "name": "Blacksmith",
+   "nameZh": "铁匠铺",
+   "age": 2,
+   "icon": "images/building_technology/blacksmith.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "kurultai-2",
+   "baseId": "kurultai",
+   "name": "Kurultai",
+   "nameZh": "忽里勒台",
+   "age": 2,
+   "icon": "images/landmark_mongols/kurultai.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "market-2",
+   "baseId": "market",
+   "name": "Market",
+   "nameZh": "市场",
+   "age": 2,
+   "icon": "images/building_economy/market.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "steppe-redoubt-2",
+   "baseId": "steppe-redoubt",
+   "name": "Steppe Redoubt",
+   "nameZh": "草原防卫据点",
+   "age": 2,
+   "icon": "images/landmark_mongols/steppe-redoubt.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "khaganate-palace-3",
+   "baseId": "khaganate-palace",
+   "name": "Khaganate Palace",
+   "nameZh": "汗国宫殿",
+   "age": 3,
+   "icon": "images/landmark_mongols/khaganate-palace.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "prayer-tent-3",
+   "baseId": "prayer-tent",
+   "name": "Prayer Tent",
+   "nameZh": "祈祷帐篷",
+   "age": 3,
+   "icon": "images/building_mongols/prayer-tent.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "siege-workshop-3",
+   "baseId": "siege-workshop",
+   "name": "Siege Workshop",
+   "nameZh": "攻城武器厂",
+   "age": 3,
+   "icon": "images/building_military/siege-workshop.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "the-white-stupa-3",
+   "baseId": "the-white-stupa",
+   "name": "The White Stupa",
+   "nameZh": "白色浮屠佛塔",
+   "age": 3,
+   "icon": "images/landmark_mongols/the-white-stupa.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "monument-of-the-great-khan-4",
+   "baseId": "monument-of-the-great-khan",
+   "name": "Monument of the Great Khan",
+   "nameZh": "大汗纪念碑",
+   "age": 4,
+   "icon": "images/landmark_mongols/monument-of-the-great-khan.webp",
+   "tags": [
+    "unique",
+    "wonder"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  }
+ ],
+ "techs": [
+  {
+   "id": "forestry-1",
+   "baseId": "forestry",
+   "name": "Forestry",
+   "nameZh": "林业",
+   "age": 1,
+   "icon": "images/technology_economy/forestry.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "forestry-improved-1",
+   "baseId": "forestry-improved",
+   "name": "Forestry (Improved)",
+   "nameZh": "林业 (已强化)",
+   "age": 1,
+   "icon": "images/aoe4world/forestry-improved-1.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "superior-mobility-1",
+   "baseId": "superior-mobility",
+   "name": "Superior Mobility",
+   "nameZh": "卓越机动性",
+   "age": 1,
+   "icon": "images/technology_mongols/superior-mobility.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "survival-techniques-1",
+   "baseId": "survival-techniques",
+   "name": "Survival Techniques",
+   "nameZh": "生存技术",
+   "age": 1,
+   "icon": "images/technology_economy/survival-techniques.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "survival-techniques-improved-1",
+   "baseId": "survival-techniques-improved",
+   "name": "Survival Techniques (Improved)",
+   "nameZh": "生存技术 (已强化)",
+   "age": 1,
+   "icon": "images/aoe4world/survival-techniques-improved-1.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "wheelbarrow-1",
+   "baseId": "wheelbarrow",
+   "name": "Wheelbarrow",
+   "nameZh": "独轮推车",
+   "age": 1,
+   "icon": "images/technology_economy/wheelbarrow.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "wheelbarrow-improved-1",
+   "baseId": "wheelbarrow-improved",
+   "name": "Wheelbarrow (Improved)",
+   "nameZh": "独轮推车 (已强化)",
+   "age": 1,
+   "icon": "images/aoe4world/wheelbarrow-improved-1.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "whistling-arrows-1",
+   "baseId": "whistling-arrows",
+   "name": "Whistling Arrows",
+   "nameZh": "镝矢",
+   "age": 1,
+   "icon": "images/technology_mongols/whistling-arrows.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "arrowslits-2",
+   "baseId": "arrowslits",
+   "name": "Arrowslits",
+   "nameZh": "射箭槽",
+   "age": 2,
+   "icon": "images/technology_defensive/arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "bloomery-2",
+   "baseId": "bloomery",
+   "name": "Bloomery",
+   "nameZh": "熟铁块吹炼法",
+   "age": 2,
+   "icon": "images/technology_military/bloomery.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "double-broadax-2",
+   "baseId": "double-broadax",
+   "name": "Double Broadax",
+   "nameZh": "双阔斧",
+   "age": 2,
+   "icon": "images/technology_economy/double-broadaxe.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "double-broadax-improved-2",
+   "baseId": "double-broadax-improved",
+   "name": "Double Broadax (Improved)",
+   "nameZh": "双阔斧 (已强化)",
+   "age": 2,
+   "icon": "images/aoe4world/double-broadax-improved-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "extended-lines-2",
+   "baseId": "extended-lines",
+   "name": "Extended Lines",
+   "nameZh": "延绳钓",
+   "age": 2,
+   "icon": "images/technology_economy/extended-lines.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fitted-leatherwork-2",
+   "baseId": "fitted-leatherwork",
+   "name": "Fitted Leatherwork",
+   "nameZh": "合身皮具",
+   "age": 2,
+   "icon": "images/technology_military/fitted-leatherwork.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "horticulture-2",
+   "baseId": "horticulture",
+   "name": "Horticulture",
+   "nameZh": "园艺学",
+   "age": 2,
+   "icon": "images/technology_economy/horticulture.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "horticulture-improved-2",
+   "baseId": "horticulture-improved",
+   "name": "Horticulture (Improved)",
+   "nameZh": "园艺学 (已强化)",
+   "age": 2,
+   "icon": "images/aoe4world/horticulture-improved-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "iron-undermesh-2",
+   "baseId": "iron-undermesh",
+   "name": "Iron Undermesh",
+   "nameZh": "铁制底网",
+   "age": 2,
+   "icon": "images/technology_military/iron-undermesh.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "naval-arrowslits-2",
+   "baseId": "naval-arrowslits",
+   "name": "Naval Arrowslits",
+   "nameZh": "海军射箭槽",
+   "age": 2,
+   "icon": "images/technology_naval/naval-arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "piracy-2",
+   "baseId": "piracy",
+   "name": "Piracy",
+   "nameZh": "海盗行为",
+   "age": 2,
+   "icon": "images/technology_mongols/piracy.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "professional-scouts-2",
+   "baseId": "professional-scouts",
+   "name": "Professional Scouts",
+   "nameZh": "专业侦察兵",
+   "age": 2,
+   "icon": "images/technology_economy/professional-scouts.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "raid-bounty-2",
+   "baseId": "raid-bounty",
+   "name": "Raid Bounty",
+   "nameZh": "突袭赏金",
+   "age": 2,
+   "icon": "images/technology_mongols/raid-bounty.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "raid-bounty-improved-2",
+   "baseId": "raid-bounty-improved",
+   "name": "Raid Bounty (Improved)",
+   "nameZh": "突袭赏金 (已强化)",
+   "age": 2,
+   "icon": "images/aoe4world/raid-bounty-improved-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "siege-engineering-2",
+   "baseId": "siege-engineering",
+   "name": "Siege Engineering",
+   "nameZh": "攻城工程学",
+   "age": 2,
+   "icon": "images/technology_military/siege-engineering.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "siege-engineering-improved-2",
+   "baseId": "siege-engineering-improved",
+   "name": "Siege Engineering (Improved)",
+   "nameZh": "攻城工程学 (已强化)",
+   "age": 2,
+   "icon": "images/aoe4world/siege-engineering-improved-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "specialized-pick-2",
+   "baseId": "specialized-pick",
+   "name": "Specialized Pick",
+   "nameZh": "特制矿锄",
+   "age": 2,
+   "icon": "images/technology_economy/specialized-pick.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "specialized-pick-improved-2",
+   "baseId": "specialized-pick-improved",
+   "name": "Specialized Pick (Improved)",
+   "nameZh": "特制矿锄 (已强化)",
+   "age": 2,
+   "icon": "images/aoe4world/specialized-pick-improved-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "steeled-arrow-2",
+   "baseId": "steeled-arrow",
+   "name": "Steeled Arrow",
+   "nameZh": "钢制箭头",
+   "age": 2,
+   "icon": "images/technology_military/steeled-arrow.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "steppe-lancers-3",
+   "baseId": "steppe-lancers",
+   "name": "Steppe Lancers",
+   "nameZh": "草原长矛骑兵",
+   "age": 2,
+   "icon": "images/technology_mongols/steppe-lancers.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "superior-mobility-improved-2",
+   "baseId": "superior-mobility-improved",
+   "name": "Superior Mobility (Improved)",
+   "nameZh": "卓越机动性 (已强化)",
+   "age": 2,
+   "icon": "images/aoe4world/superior-mobility-improved-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "textiles-2",
+   "baseId": "textiles",
+   "name": "Textiles",
+   "nameZh": "纺织品",
+   "age": 2,
+   "icon": "images/technology_economy/textiles.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "whistling-arrows-improved-2",
+   "baseId": "whistling-arrows-improved",
+   "name": "Whistling Arrows (Improved)",
+   "nameZh": "镝矢 (已强化)",
+   "age": 2,
+   "icon": "images/aoe4world/whistling-arrows-improved-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "additional-torches-3",
+   "baseId": "additional-torches",
+   "name": "Additional Torches",
+   "nameZh": "更多火炬",
+   "age": 3,
+   "icon": "images/technology_mongols/additional-torches.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "additional-torches-improved-3",
+   "baseId": "additional-torches-improved",
+   "name": "Additional Torches (Improved)",
+   "nameZh": "更多火炬 (已强化)",
+   "age": 3,
+   "icon": "images/aoe4world/additional-torches-improved-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "armored-hull-3",
+   "baseId": "armored-hull",
+   "name": "Armored Hull",
+   "nameZh": "装甲船身",
+   "age": 3,
+   "icon": "images/technology_naval/armored-hull.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "balanced-projectiles-3",
+   "baseId": "balanced-projectiles",
+   "name": "Balanced Projectiles",
+   "nameZh": "平衡炮弹",
+   "age": 3,
+   "icon": "images/technology_military/balanced-projectiles.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "decarbonization-3",
+   "baseId": "decarbonization",
+   "name": "Decarbonization",
+   "nameZh": "脱碳",
+   "age": 3,
+   "icon": "images/technology_military/decarbonization.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "drift-nets-3",
+   "baseId": "drift-nets",
+   "name": "Drift Nets",
+   "nameZh": "流刺网",
+   "age": 3,
+   "icon": "images/technology_economy/drift-nets.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "extra-hammocks-3",
+   "baseId": "extra-hammocks",
+   "name": "Extra Hammocks",
+   "nameZh": "额外吊床",
+   "age": 3,
+   "icon": "images/technology_chinese/extra-hammocks.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fertilization-3",
+   "baseId": "fertilization",
+   "name": "Fertilization",
+   "nameZh": "施肥",
+   "age": 3,
+   "icon": "images/technology_economy/fertilization.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "greased-axles-3",
+   "baseId": "greased-axles",
+   "name": "Greased Axles",
+   "nameZh": "润滑轮轴",
+   "age": 3,
+   "icon": "images/technology_military/greased-axles.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "greased-axles-improved-3",
+   "baseId": "greased-axles-improved",
+   "name": "Greased Axles (Improved)",
+   "nameZh": "润滑轮轴 (已强化)",
+   "age": 3,
+   "icon": "images/aoe4world/greased-axles-improved-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "herbal-medicine-3",
+   "baseId": "herbal-medicine",
+   "name": "Herbal Medicine",
+   "nameZh": "草药",
+   "age": 3,
+   "icon": "images/technology_religious/herbal-medicine.webp",
+   "tags": [],
+   "producedBy": [
+    "prayer-tent"
+   ]
+  },
+  {
+   "id": "herbal-medicine-improved-3",
+   "baseId": "herbal-medicine-improved",
+   "name": "Herbal Medicine (Improved)",
+   "nameZh": "草药 (已强化)",
+   "age": 3,
+   "icon": "images/aoe4world/herbal-medicine-improved-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "prayer-tent"
+   ]
+  },
+  {
+   "id": "incendiaries-3",
+   "baseId": "incendiaries",
+   "name": "Incendiaries",
+   "nameZh": "燃烧弹",
+   "age": 3,
+   "icon": "images/technology_naval/incendiaries-3.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "insulated-helm-3",
+   "baseId": "insulated-helm",
+   "name": "Insulated Helm",
+   "nameZh": "绝缘头盔",
+   "age": 3,
+   "icon": "images/technology_military/insulated-helm.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "lumber-preservation-3",
+   "baseId": "lumber-preservation",
+   "name": "Lumber Preservation",
+   "nameZh": "木材保存",
+   "age": 3,
+   "icon": "images/technology_economy/lumber-preservation.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "military-academy-3",
+   "baseId": "military-academy",
+   "name": "Military Academy",
+   "nameZh": "军事学院",
+   "age": 3,
+   "icon": "images/technology_military/military-academy.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "military-academy-improved-3",
+   "baseId": "military-academy-improved",
+   "name": "Military Academy (Improved)",
+   "nameZh": "军事学院 (已强化)",
+   "age": 3,
+   "icon": "images/aoe4world/military-academy-improved-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "monastic-shrines-3",
+   "baseId": "monastic-shrines",
+   "name": "Monastic Shrines",
+   "nameZh": "僧侣祭坛",
+   "age": 3,
+   "icon": "images/technology_mongols/monastic-shrines.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "prayer-tent"
+   ]
+  },
+  {
+   "id": "shaft-mining-3",
+   "baseId": "shaft-mining",
+   "name": "Shaft Mining",
+   "nameZh": "竖井开采",
+   "age": 3,
+   "icon": "images/technology_economy/shaft-mining.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "springald-crews-3",
+   "baseId": "springald-crews",
+   "name": "Springald Crews",
+   "nameZh": "扭力弩炮队",
+   "age": 3,
+   "icon": "images/technology_naval/springald-crews-3.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "springald-emplacement-3",
+   "baseId": "springald-emplacement",
+   "name": "Springald Emplacement",
+   "nameZh": "扭力弩炮炮台",
+   "age": 3,
+   "icon": "images/technology_defensive/springald-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "textiles-improved-3",
+   "baseId": "textiles-improved",
+   "name": "Textiles (Improved)",
+   "nameZh": "纺织品 (已强化)",
+   "age": 3,
+   "icon": "images/aoe4world/textiles-improved-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "wedge-rivets-3",
+   "baseId": "wedge-rivets",
+   "name": "Wedge Rivets",
+   "nameZh": "楔形铆钉",
+   "age": 3,
+   "icon": "images/technology_military/wedge-rivets.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "yam-network-3",
+   "baseId": "yam-network",
+   "name": "Yam Network",
+   "nameZh": "驿站网络",
+   "age": 3,
+   "icon": "images/technology_mongols/yam-network.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "adjustable-crossbars-4",
+   "baseId": "adjustable-crossbars",
+   "name": "Adjustable Crossbars",
+   "nameZh": "可调式横杆",
+   "age": 4,
+   "icon": "images/technology_units/adjustable-crossbars.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "angled-surfaces-4",
+   "baseId": "angled-surfaces",
+   "name": "Angled Surfaces",
+   "nameZh": "斜面",
+   "age": 4,
+   "icon": "images/technology_military/angled-surfaces.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "biology-4",
+   "baseId": "biology",
+   "name": "Biology",
+   "nameZh": "生物学",
+   "age": 4,
+   "icon": "images/technology_military/biology.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "biology-improved-4",
+   "baseId": "biology-improved",
+   "name": "Biology (Improved)",
+   "nameZh": "生物学 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/biology-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "cannon-emplacement-4",
+   "baseId": "cannon-emplacement",
+   "name": "Cannon Emplacement",
+   "nameZh": "加农炮炮台",
+   "age": 4,
+   "icon": "images/technology_defensive/cannon-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "chemistry-4",
+   "baseId": "chemistry",
+   "name": "Chemistry",
+   "nameZh": "化学",
+   "age": 4,
+   "icon": "images/technology_military/chemistry.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "court-architects-4",
+   "baseId": "court-architects",
+   "name": "Court Architects",
+   "nameZh": "宫廷建筑师",
+   "age": 4,
+   "icon": "images/technology_defensive/court-architects.webp",
+   "tags": [],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "crosscut-saw-4",
+   "baseId": "crosscut-saw",
+   "name": "Crosscut Saw",
+   "nameZh": "横切锯",
+   "age": 4,
+   "icon": "images/technology_economy/crosscut-saw.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "cupellation-4",
+   "baseId": "cupellation",
+   "name": "Cupellation",
+   "nameZh": "灰吹法",
+   "age": 4,
+   "icon": "images/technology_economy/cupellation.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "damascus-steel-4",
+   "baseId": "damascus-steel",
+   "name": "Damascus Steel",
+   "nameZh": "大马士革钢",
+   "age": 4,
+   "icon": "images/technology_military/damascus-steel.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "elite-army-tactics-4",
+   "baseId": "elite-army-tactics",
+   "name": "Elite Army Tactics",
+   "nameZh": "精锐军队战术",
+   "age": 4,
+   "icon": "images/technology_military/elite-army-tactics.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "elite-army-tactics-improved-4",
+   "baseId": "elite-army-tactics-improved",
+   "name": "Elite Army Tactics (Improved)",
+   "nameZh": "精锐军队战术 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/elite-army-tactics-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "explosives-4",
+   "baseId": "explosives",
+   "name": "Explosives",
+   "nameZh": "炸药",
+   "age": 4,
+   "icon": "images/technology_japanese/explosives-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "geometry-4",
+   "baseId": "geometry",
+   "name": "Geometry",
+   "nameZh": "几何学",
+   "age": 4,
+   "icon": "images/technology_military/geometry.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "geometry-improved-4",
+   "baseId": "geometry-improved",
+   "name": "Geometry (Improved)",
+   "nameZh": "几何学 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/geometry-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "heated-shot-4",
+   "baseId": "heated-shot",
+   "name": "Heated Shot",
+   "nameZh": "加热射击",
+   "age": 4,
+   "icon": "images/technology_japanese/heated-shot-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "incendiary-arrows-4",
+   "baseId": "incendiary-arrows",
+   "name": "Incendiary Arrows",
+   "nameZh": "燃烧箭",
+   "age": 4,
+   "icon": "images/technology_military/incendiary-arrows.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "lightweight-beams-4",
+   "baseId": "lightweight-beams",
+   "name": "Lightweight Beams",
+   "nameZh": "轻质横梁",
+   "age": 4,
+   "icon": "images/technology_units/lightweight-beams-4.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "lightweight-beams-improved-4",
+   "baseId": "lightweight-beams-improved",
+   "name": "Lightweight Beams (Improved)",
+   "nameZh": "轻质横梁 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/lightweight-beams-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "master-smiths-4",
+   "baseId": "master-smiths",
+   "name": "Master Smiths",
+   "nameZh": "铁匠大师",
+   "age": 4,
+   "icon": "images/technology_military/master-smiths.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "pax-mongolica-4",
+   "baseId": "pax-mongolica",
+   "name": "Pax Mongolica",
+   "nameZh": "蒙古和平",
+   "age": 4,
+   "icon": "images/aoe4world/pax-mongolica-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "piety-4",
+   "baseId": "piety",
+   "name": "Piety",
+   "nameZh": "虔诚",
+   "age": 4,
+   "icon": "images/technology_religious/piety.webp",
+   "tags": [],
+   "producedBy": [
+    "prayer-tent"
+   ]
+  },
+  {
+   "id": "piety-improved-4",
+   "baseId": "piety-improved",
+   "name": "Piety (Improved)",
+   "nameZh": "虔诚 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/piety-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "prayer-tent"
+   ]
+  },
+  {
+   "id": "platecutter-point-4",
+   "baseId": "platecutter-point",
+   "name": "Platecutter Point",
+   "nameZh": "箭头穿孔板甲",
+   "age": 4,
+   "icon": "images/technology_military/platecutter-point.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "precision-cross-breeding-4",
+   "baseId": "precision-cross-breeding",
+   "name": "Precision Cross-Breeding",
+   "nameZh": "精准杂交育种",
+   "age": 4,
+   "icon": "images/technology_economy/precision-cross-breeding.webp",
+   "tags": [],
+   "producedBy": [
+    "ger",
+    "steppe-redoubt"
+   ]
+  },
+  {
+   "id": "roller-shutter-triggers-4",
+   "baseId": "roller-shutter-triggers",
+   "name": "Roller Shutter Triggers",
+   "nameZh": "卷帘式触发器",
+   "age": 4,
+   "icon": "images/technology_units/roller-shutter-triggers.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "roller-shutter-triggers-improved-4",
+   "baseId": "roller-shutter-triggers-improved",
+   "name": "Roller Shutter Triggers (Improved)",
+   "nameZh": "卷帘式触发器 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/roller-shutter-triggers-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "serpentine-powder-4",
+   "baseId": "serpentine-powder",
+   "name": "Serpentine Powder",
+   "nameZh": "蛇纹石粉末",
+   "age": 4,
+   "icon": "images/technology_military/serpentine-powder.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "shipwrights-4",
+   "baseId": "shipwrights",
+   "name": "Shipwrights",
+   "nameZh": "造船工",
+   "age": 4,
+   "icon": "images/technology_naval/shipwrights-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "siege-works-4",
+   "baseId": "siege-works",
+   "name": "Siege Works",
+   "nameZh": "攻城武器",
+   "age": 4,
+   "icon": "images/technology_military/siege-works.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "siege-works-improved-4",
+   "baseId": "siege-works-improved",
+   "name": "Siege Works (Improved)",
+   "nameZh": "攻城武器 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/siege-works-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "siha-bow-limbs-4",
+   "baseId": "siha-bow-limbs",
+   "name": "Siha Bow Limbs",
+   "nameZh": "西哈弓臂",
+   "age": 4,
+   "icon": "images/technology_mongols/siha-bow-limbs.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "siha-bow-limbs-improved-4",
+   "baseId": "siha-bow-limbs-improved",
+   "name": "Siha Bow Limbs (Improved)",
+   "nameZh": "西哈弓臂 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/siha-bow-limbs-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "silk-bowstrings-4",
+   "baseId": "silk-bowstrings",
+   "name": "Silk Bowstrings",
+   "nameZh": "蚕丝弓弦",
+   "age": 4,
+   "icon": "images/technology_military/silk-bowstrings.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "spyglass-4",
+   "baseId": "spyglass",
+   "name": "Spyglass",
+   "nameZh": "小型望远镜",
+   "age": 4,
+   "icon": "images/technology_units/spyglass-4.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "steppe-lancers-improved-4",
+   "baseId": "steppe-lancers-improved",
+   "name": "Steppe Lancers (Improved)",
+   "nameZh": "草原长矛骑兵 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/steppe-lancers-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "stone-bounty-4",
+   "baseId": "stone-bounty",
+   "name": "Stone Bounty",
+   "nameZh": "石料赏金",
+   "age": 4,
+   "icon": "images/technology_mongols/stone-bounty.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "stone-bounty-improved-4",
+   "baseId": "stone-bounty-improved",
+   "name": "Stone Bounty (Improved)",
+   "nameZh": "石料赏金 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/stone-bounty-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "ovoo",
+    "the-white-stupa"
+   ]
+  },
+  {
+   "id": "stone-commerce-4",
+   "baseId": "stone-commerce",
+   "name": "Stone Commerce",
+   "nameZh": "石料商业",
+   "age": 4,
+   "icon": "images/technology_mongols/stone-commerce.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "market",
+    "the-silver-tree"
+   ]
+  },
+  {
+   "id": "stone-commerce-improved-4",
+   "baseId": "stone-commerce-improved",
+   "name": "Stone Commerce (Improved)",
+   "nameZh": "石料商业 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/stone-commerce-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "market",
+    "the-silver-tree"
+   ]
+  },
+  {
+   "id": "swivel-cannon-4",
+   "baseId": "swivel-cannon",
+   "name": "Swivel Cannon",
+   "nameZh": "旋转加农炮",
+   "age": 4,
+   "icon": "images/technology_japanese/swivel-cannon-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "tithe-barns-4",
+   "baseId": "tithe-barns",
+   "name": "Tithe Barns",
+   "nameZh": "什一税仓库",
+   "age": 4,
+   "icon": "images/technology_religious/tithe-barns.webp",
+   "tags": [],
+   "producedBy": [
+    "prayer-tent"
+   ]
+  },
+  {
+   "id": "tithe-barns-improved-4",
+   "baseId": "tithe-barns-improved",
+   "name": "Tithe Barns (Improved)",
+   "nameZh": "什一税仓库 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/tithe-barns-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "prayer-tent"
+   ]
+  },
+  {
+   "id": "yam-network-improved-4",
+   "baseId": "yam-network-improved",
+   "name": "Yam Network (Improved)",
+   "nameZh": "驿站网络 (已强化)",
+   "age": 4,
+   "icon": "images/aoe4world/yam-network-improved-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "deer-stones",
+    "outpost"
+   ]
+  }
+ ]
+}

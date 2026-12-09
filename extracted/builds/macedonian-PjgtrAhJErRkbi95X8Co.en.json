@@ -1,0 +1,293 @@
+{
+  "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co",
+  "name": "Varangian Pro Scouts → Varangian Guard Flood Timing by Swaggy Professor",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Swaggy Professor",
+  "source": "https://aoe4guides.com/builds/PjgtrAhJErRkbi95X8Co",
+  "description": "Pro Scouts into Varangian Strongholds and nonstop Varangian Guard production. Massive mid-game timing with full melee defense upgrades and Hippodrome support units.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s1-n1",
+          "text": "Send **all villagers** to {{resources/sheep.webp}}\nFirst new villager builds {{images/building_economy/house.webp}} and returns to food\n{{images/unit_cavalry/scout.webp}} scouts around base for more {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s2-n1",
+          "text": "Next **3 villagers → {{resources/gold.webp}} **\nNext **2 villagers → {{resources/sheep.webp}} **\nFinal early distribution: **9 food / 3 gold**"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s3-n1",
+          "text": "Set TC {{general/rally.webp}} to straggler {{resources/wood.webp}}\nAge up with {{images/landmark_byzantines/imperial-hippodrome-1.webp}} using **3 food villagers**"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s4-n1",
+          "text": "During age-up: send 1 food villager → {{resources/gold.webp}} (now 4 total)\nAnother food villager builds {{images/building_economy/mill.webp}} near {{resources/berries.webp}} then returns to sheep"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s5-n1",
+          "text": "Move **1 wood villager → gold**, now **5 on gold total**"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s6-n1",
+          "text": "Research {{images/technology_economy/professional-scouts.webp}}\nProduce extra {{images/unit_cavalry/scout.webp}} from {{images/landmark_byzantines/imperial-hippodrome-1.webp}} (aim for **4 total**)\nThe 3 Hippodrome builders place {{images/building_economy/house.webp}} then return to food"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s7-n1",
+          "text": "Once you float **50 wood**, {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} and move all wood villagers there"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s8-n1",
+          "text": "Start **Pro Scouts** deer gathering\nEarly gold float → get eco upgrades in order:\n1) {{images/technology_economy/survival-techniques.webp}}\n2) {{images/technology_economy/double-broadaxe.webp}}\n3) {{images/technology_economy/wheelbarrow.webp}}\n4) {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s9-n1",
+          "text": "Once deer starts arriving → move villagers to {{resources/deer.webp}}\nWhen you reach **200 wood**, {{general/build.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s10",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s10-n1",
+          "text": "Once another **100 wood**, {{general/build.webp}} {{images/building_technology/blacksmith.webp}} **next to your {{images/building_economy/mining-camp.webp}} **\nStart upgrades immediately"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s11",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s11-n1",
+          "text": "If pressured: produce spears from {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s12",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s12-n1",
+          "text": "Once **10 on wood**, set TC {{general/rally.webp}} back to {{resources/food.webp}}\nBegin nonstop production of {{images/unit_byzantines/varangian-guard-3.webp}} from all {{images/building_military/barracks.webp}} buildings"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s13",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s13-n1",
+          "text": "Move your army across the map. You should have:\n- 3 Hippodrome unique units\n- Varangian Guards\n- Melee defense upgrades +2"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s14",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s14-n1",
+          "text": "If you cannot close the game → stop unit production and send villagers to {{resources/food.webp}} + {{resources/gold.webp}}\nAge up with {{images/landmark_byzantines/grand-winery-1.webp}} for massive food+gold boosts\nGet Relics, veteran upgrades and spam Riddari."
+        }
+      ]
+    }
+  ]
+}

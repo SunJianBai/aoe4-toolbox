@@ -1,0 +1,213 @@
+{
+  "id": "preset-mongols-T6HrQKmAli9qRXigaKGq",
+  "name": "快速封建曼古歹开局转快速帝王",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "L3v3n",
+  "source": "https://aoe4guides.com/builds/T6HrQKmAli9qRXigaKGq",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s1-n1",
+          "text": "{{images/technology_mongols/whistling-arrows.webp}} 由 {{images/unit_mongols/khan-1.webp}} 点\n5 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/wood.webp}}，1 个 {{images/unit_worker/villager-mongols.webp}} 去 {{general/build.webp}} {{images/building_mongols/ovoo.webp}}，建在 {{resources/stone.webp}} 上\n{{images/building_mongols/ger.webp}} 放到砍木村民所在的 {{resources/wood.webp}} 处\n{{images/building_economy/town-center.webp}} 贴着 {{resources/wood.webp}} 线\n把 {{resources/sheep.webp}} 送到 {{images/building_economy/town-center.webp}}\n{{general/rally.webp}} 到 {{resources/sheep.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s2-n1",
+          "text": "砍完 1 棵 {{resources/tree.webp}}（5 个 {{images/unit_worker/villager-mongols.webp}}）后，2 个去 {{resources/food.webp}}、3 个去 {{resources/wood.webp}}，凑够 150 {{resources/wood.webp}} 后让 3 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/food.webp}}\n{{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_mongols/pasture.webp}}（1 个 {{images/unit_worker/villager-mongols.webp}}）\n{{images/building_mongols/ger.webp}} 放到 {{resources/gold.webp}} 处"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s4",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s4-n1",
+          "text": "4 个 {{images/unit_worker/villager-mongols.webp}} 去 {{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}}，好出 {{images/unit_mongols/khans-hunter.webp}} 配 {{images/unit_mongols/mangudai.webp}}\n6 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/wood.webp}}，凑 150 {{resources/wood.webp}} 造 {{images/building_military/archery-range.webp}} 或 {{images/building_defensive/outpost.webp}}\n{{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s5-n1",
+          "text": "{{ages/age_2.webp}} 后派 4 个 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_military/archery-range.webp}}，建在 {{images/building_mongols/ovoo.webp}} 处；{{general/build.webp}} 只爆 {{images/unit_mongols/mangudai.webp}}（双倍）\n之后 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/food.webp}}\n点 {{images/technology_mongols/superior-mobility.webp}} 科技升级（{{images/building_mongols/ovoo.webp}} 内）"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s6",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s6-n1",
+          "text": "骚扰敌人，这时你该有 4 个 {{images/unit_mongols/mangudai.webp}} 和 1 个 {{images/unit_mongols/khans-hunter.webp}}\n把 {{images/landmark_mongols/deer-stones.webp}} 往前压\n一边骚扰一边慢慢升 {{ages/age_3.webp}}，同时派 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s7",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s8-n1",
+          "text": "{{general/build.webp}} {{images/unit_mongols/mangudai.webp}}（双倍）\n{{general/build.webp}} {{images/unit_mongols/khans-hunter.webp}}\n把 {{images/landmark_mongols/deer-stones.webp}} 往前移"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s9-n1",
+          "text": "骚扰敌人，这时你该有 4 个 {{images/unit_mongols/mangudai.webp}} 和 1 个 {{images/unit_mongols/khans-hunter.webp}}\n把 {{images/landmark_mongols/deer-stones.webp}} 往前压\n一边骚扰一边慢慢升 {{ages/age_3.webp}}，同时派 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s10",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-mongols-T6HrQKmAli9qRXigaKGq-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    }
+  ]
+}

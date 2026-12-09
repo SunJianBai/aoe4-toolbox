@@ -1,0 +1,251 @@
+{
+  "id": "preset-french-JZrP7KM0VDBiL7Wtno2j",
+  "name": "3:40 3 骑士 + 海量弓箭手",
+  "civilization": "french",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/JZrP7KM0VDBiL7Wtno2j",
+  "description": "快速骑士开局，逼对手出长矛，然后转海量弓箭手。对英格兰、拜占庭、奥斯曼这类步兵文明特别强",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s1-n1",
+          "text": "全部 {{images/unit_worker/villager.webp}} 去采 {{resources/sheep.webp}} （把 {{resources/sheep.webp}} 拉到城镇中心旁，并尽量把 1 只 {{resources/sheep.webp}} 赶回家，凑满 4 只）"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 18,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s2-n1",
+          "text": "第一个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/house.webp}} ，然后去采 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s3-n1",
+          "text": "3 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 92,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s4-n1",
+          "text": "集结点设在 {{resources/sheep.webp}} 上，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s5-n1",
+          "text": "交完所有 {{resources/food.webp}} 后，带 5 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s6-n1",
+          "text": "继续把集结点设在 {{resources/food.webp}} 上，直到 11 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s7-n1",
+          "text": "按住 Shift 把这 5 个 {{images/unit_worker/villager.webp}} 点到 {{resources/wood.webp}} 上，让他们在那里 {{general/build.webp}} {{images/building_economy/house.webp}} 和 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s8-n1",
+          "text": "总共排 3 个 {{images/unit_french/royal-knight-2.webp}} ，{{resources/wood.webp}} 到 150 时 {{general/build.webp}} 一个 {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s9-n1",
+          "text": "{{general/rally.webp}} 至 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s10-n1",
+          "text": "{{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s11-n1",
+          "text": "集结点设在 {{resources/gold.webp}} 上，直到 6 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s12",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-french-JZrP7KM0VDBiL7Wtno2j-s12-n1",
+          "text": "第 2 个 {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    }
+  ]
+}

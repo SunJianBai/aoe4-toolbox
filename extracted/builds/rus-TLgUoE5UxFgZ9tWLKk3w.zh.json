@@ -1,0 +1,209 @@
+{
+  "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w",
+  "name": "罗斯 2TC 马厩开局（2025 更新）",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/TLgUoE5UxFgZ9tWLKk3w",
+  "description": "这是经典的狩猎小屋起手配马厩开局。意味着你可以在黑暗时代决定：是走金门速城堡，还是克里姆林宫 2TC。当然要看对手和地图。\n我喜欢用这套 对付蒙古、马里这类文明。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s1-n1",
+          "text": "排队生产 {{images/unit_worker/villager.webp}}\n派 5 个 {{images/unit_worker/villager.webp}} 去采 50 {{resources/wood.webp}}（在 {{resources/tree.webp}} 处），然后去采 {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/building_economy/town-center.webp}} 到 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager.webp}} 在第一条木线上 {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}}，然后 {{images/building_economy/house.webp}}，之后去采 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s2-n1",
+          "text": "新出的 {{images/unit_worker/villager.webp}} 在对面的木线上建造第 2 座 {{images/building_rus/hunting-cabin.webp}}（或建在第一座 {{images/building_rus/hunting-cabin.webp}} 旁边、与它相对的一侧）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s3-n1",
+          "text": "{{images/landmark_rus/kremlin.webp}}：4 个 {{images/unit_worker/villager.webp}} 建造"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s4-n1",
+          "text": "重新调配，并 {{general/rally.webp}} 2 个 {{images/unit_worker/villager.webp}} 去采 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s5-n1",
+          "text": "{{general/rally.webp}} 3 个去采 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s6-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s7",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s7-n1",
+          "text": "升时代后，4 个升时代的村民先 {{general/build.webp}} {{images/building_military/stable.webp}}，再 {{images/building_economy/house.webp}}，然后 {{images/building_economy/mining-camp.webp}} 采 {{resources/stone.webp}}；{{resources/stone.webp}} 集结点，用 {{images/building_economy/town-center.webp}} 补到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s8-n1",
+          "text": "排队生产 {{images/unit_cavalry/knight-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s9",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s9-n1",
+          "text": "第 2 座 {{images/building_economy/town-center.webp}} 建在 {{resources/deer.webp}} 或 {{resources/gold.webp}} 处"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s10-n1",
+          "text": "现在决定是否上城堡。继续封建打法也行，只要保留木材村民，其余重新调配。克里姆林宫已经给你 20% 木材加成。"
+        }
+      ]
+    }
+  ]
+}

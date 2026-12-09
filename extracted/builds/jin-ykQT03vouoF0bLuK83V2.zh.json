@@ -1,0 +1,173 @@
+{
+  "id": "preset-jin-ykQT03vouoF0bLuK83V2",
+  "name": "Swaggy 的 8 分钟终结流 —— 为理解系列而抄的个人笔记",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/ykQT03vouoF0bLuK83V2",
+  "description": "抄自 Swaggy Professor 的视频，供我自己理解",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s1-n1",
+          "text": "2 个 {{images/unit_jin/mounted-villager.webp}} “rein {{resources/deer.webp}}”，1 个去 {{resources/gold.webp}} 建 {{images/building_economy/mining-camp.webp}}\n{{general/rally.webp}} 普通 {{images/unit_worker/villager-china.webp}} 去 {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s2-n1",
+          "text": "准备好强制卸货来升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s3-n1",
+          "text": "强制卸货 + 开始 {{ages/age_2.webp}} {{images/landmark_jin/great-pasture.webp}}，用 2 个 {{images/unit_jin/mounted-villager.webp}} 从 {{resources/food.webp}} 调回 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s4-n1",
+          "text": "造 {{images/building_economy/house.webp}}，用采 {{resources/gold.webp}} 的村民"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s5-n1",
+          "text": "现在 {{general/rally.webp}} 1 个去 {{resources/gold.webp}}，之后回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s6",
+      "age": 2,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 192,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s6-n1",
+          "text": "{{images/landmark_jin/great-pasture.webp}} 3:12 完成\n尽快出 {{images/unit_jin/iron-pagoda.webp}} + {{images/unit_jin/mohe-tribesman.webp}} 并压制"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s7",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s7-n1",
+          "text": "达到 10 {{resources/food.webp}} + 4 {{resources/gold.webp}} 后\n{{general/rally.webp}} {{resources/wood.webp}}，并从现在起持续出 {{images/unit_jin/mounted-villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s8",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s8-n1",
+          "text": "多出 {{images/unit_jin/mohe-tribesman.webp}} 保护你的 {{images/unit_jin/iron-pagoda.webp}} 骚扰，同时压制空档点位"
+        }
+      ]
+    }
+  ]
+}

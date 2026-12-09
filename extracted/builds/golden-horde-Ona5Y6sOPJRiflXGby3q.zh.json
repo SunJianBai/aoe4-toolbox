@@ -1,0 +1,149 @@
+{
+  "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q",
+  "name": "金帐汗国封建压制 2026 补丁后",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Ultrabars",
+  "source": "https://aoe4guides.com/builds/Ona5Y6sOPJRiflXGby3q",
+  "description": "Beasty 开局，但按补丁后做了修改。唯一区别是开局不造 Torguud，用来补偿城堡时代 1100 石料的科技升级。代价是封建压制性稍弱，换来更强的生存能力。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s1-n1",
+          "text": "4 名 {{images/unit_worker/villager-mongols.webp}} 采 {{resources/sheep.webp}}，1 名 {{images/unit_worker/villager-mongols.webp}} 造 {{images/building_mongols/ovoo.webp}} > {{images/building_mongols/ger.webp}} {{resources/gold.webp}} > {{images/landmark_golden_horde/golden_tent.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s2-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} 到 {{resources/sheep.webp}}，直到 {{resources/food.webp}} 上有 8 名 {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s3-n1",
+          "text": "接下来 2 名 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/gold.webp}}，然后 {{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s4-n1",
+          "text": "最后确认：400 食物、200 黄金。"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s5-n1",
+          "text": "用 {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} 在 {{images/landmark_golden_horde/golden_tent.webp}} 升时代\n派 5 名采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/tree.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} 到 {{images/building_mongols/ger.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s6-n1",
+          "text": "1 名采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 造第二个 {{images/building_mongols/ovoo.webp}}\n对非骑士文明出 {{images/building_military/stable.webp}} + {{images/building_military/archery-range.webp}}\n对骑士文明：{{images/building_military/stable.webp}} + {{images/building_military/barracks.webp}}，用那 2 个 {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}}\n{{images/unit_golden_horde/khan.webp}} 在 {{images/landmark_golden_horde/golden_tent.webp}} 出\n始终出 {{images/unit_mongols/keshik-2.webp}} 和 {{images/unit_infantry/archer-2.webp}}（或 {{images/unit_mongols/keshik-2.webp}} 和 {{images/unit_infantry/spearman-1.webp}}），并骚扰敌方资源点\n{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-golden-horde-Ona5Y6sOPJRiflXGby3q-s7-n1",
+          "text": "所有 {{resources/sheep.webp}} 采完后，要么造 {{images/building_golden_horde/stockyard.webp}}（如果对手打得凶）\n要么把 {{resources/sheep.webp}} 上的 {{images/unit_worker/villager-mongols.webp}} 派到 {{images/building_mongols/ger.webp}} 采 {{resources/deer.webp}}，配 {{images/building_golden_horde/fortified_outpost.webp}}（需要的话补前哨）\n研究 {{images/technology_economy/double-broadaxe.webp}} -> {{images/technology_economy/wheelbarrow.webp}}\n按需把 {{images/unit_worker/villager-mongols.webp}} 分配到各资源"
+        }
+      ]
+    }
+  ]
+}

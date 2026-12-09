@@ -1,0 +1,192 @@
+{
+  "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY",
+  "name": "Lancaster 9 manors",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/lbjGLMslltTLKUCT19dY",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s1-n1",
+          "text": "6 {{resources/sheep.webp}} , {{general/rally.webp}} {{resources/gold.webp}} , {{resources/gold.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 71,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s3-n1",
+          "text": "3 {{resources/gold.webp}} {{general/build.webp}} {{images/landmark_lancaster/lancaster_castle.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 3,
+        "builder": 3
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s4-n1",
+          "text": "3 {{resources/sheep.webp}} -> {{resources/stone.webp}} , 2 {{resources/sheep.webp}} -> {{resources/wood.webp}} , {{general/rally.webp}} {{resources/wood.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s5",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_lancaster/manor.webp}} , {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 9,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s6-n1",
+          "text": "at 2 {{images/building_lancaster/manor.webp}} , all {{resources/food.webp}} -> {{resources/gold.webp}} , at 10 {{resources/gold.webp}} {{general/rally.webp}} {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s7",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 12,
+        "gold": 10,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s7-n1",
+          "text": "at 8 {{resources/stone.webp}} , {{general/rally.webp}} {{resources/wood.webp}} until 12, then {{general/rally.webp}} {{resources/food.webp}} , if got enough {{resources/stone.webp}} , {{resources/stone.webp}} -> {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s8",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s8-n1",
+          "text": "At 9 {{images/building_lancaster/manor.webp}} pop {{images/ability_lancaster/call_to_arms.webp}} ,"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s9",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 550,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-lbjGLMslltTLKUCT19dY-s9-n1",
+          "text": "{{general/build.webp}} 2 {{images/building_military/archery-range.webp}} and 2 {{images/building_military/barracks.webp}} , {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "preset-malians-EXumyTzuiBNB0w5BUaOY",
+  "name": "奶牛发育 + 快速升城堡 [eng]",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Pilsen",
+  "source": "https://aoe4guides.com/builds/EXumyTzuiBNB0w5BUaOY",
+  "description": "顺序来自 Valdemar，由 jimmy 上传，我做了修改。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s1-n1",
+          "text": "1x {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} 和几间 {{images/building_economy/house.webp}} --> 然后去 {{resources/sheep.webp}}\n5x {{images/unit_worker/villager-malians.webp}} 去 {{resources/tree.webp}} 直到砍完。然后 ->\n把这 5x {{images/unit_worker/villager-malians.webp}} 转去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s2-n1",
+          "text": "{{general/rally.webp}} 至 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s3-n1",
+          "text": "升 {{ages/age_2.webp}}：5x {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/landmark_malians/mansa-quarry-2.webp}}\n另 5x {{images/unit_worker/villager-malians.webp}} 从 {{resources/sheep.webp}} 转去 {{resources/tree.webp}}\n能建时就 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s4-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}}，不断产 {{resources/cattle.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s5-n1",
+          "text": "{{general/rally.webp}} 至 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s6-n1",
+          "text": "到 {{ages/age_2.webp}} 后，5x {{images/unit_worker/villager-malians.webp}} 从 {{images/landmark_malians/mansa-quarry-2.webp}} 出来转去 {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/gold.webp}} 直到那里有 10 个村民。\n{{general/build.webp}} 一座 {{images/building_malians/cattle-ranch-2.webp}} 来圈养牛"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s7",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s7-n1",
+          "text": "再 {{general/build.webp}} 一座 {{images/building_economy/mill.webp}}，在那里也产 {{resources/cattle.webp}}\n造 {{images/building_malians/cattle-ranch-2.webp}} 和 {{resources/cattle.webp}}，直到最大数量。"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s8",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s8-n1",
+          "text": "当有 10x {{images/unit_worker/villager-malians.webp}} 采 {{resources/gold.webp}} -->\n{{general/rally.webp}} 至 {{resources/food.webp}}，直到那里有 8x 村民\n还有 {{resources/sheep.webp}} 就吃它，没有就吃 {{resources/cattle.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s9",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s9-n1",
+          "text": "可以的话，再 {{general/build.webp}} 一座 {{images/building_malians/pit-mine-1.webp}}（如果敌人没进攻）\n当有 8x {{images/unit_worker/villager-malians.webp}} 采 {{resources/food.webp}} -->\n{{general/rally.webp}} 至 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s10",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s10-n1",
+          "text": "升 {{ages/age_3.webp}}：{{images/landmark_malians/grand-fulani-corral-2.webp}} 由 {{images/unit_worker/villager-malians.webp}} 建造，这些村民从 {{resources/food.webp}} 调来\n建好后，这些 {{images/unit_worker/villager-malians.webp}}（建 {{images/landmark_malians/grand-fulani-corral-2.webp}} 的）转去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s11",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 525,
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}，研究 {{images/technology_malians/imported-armor-3.webp}}\n研究 {{images/technology_economy/wheelbarrow.webp}} + {{images/technology_economy/double-broadaxe.webp}} + {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s12",
+      "age": 1,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 24,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}}\n量产 {{images/unit_malians/sofa-2.webp}} 和 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s13",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s13-n1",
+          "text": "{{images/building_religious/mosque.webp}} 和 {{images/unit_religious/monk-3.webp}} 去拿 {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s14",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s14-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}} 并研究科技"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s15",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-EXumyTzuiBNB0w5BUaOY-s15-n1",
+          "text": "注意！这是一套理想化的 {{general/build.webp}}，前提是敌人\n在封建时代不进攻。\n如果他们在封建进攻，你就得被迫造\n建筑和军队来自保。"
+        }
+      ]
+    }
+  ]
+}

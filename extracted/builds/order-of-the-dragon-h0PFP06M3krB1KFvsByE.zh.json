@@ -1,0 +1,227 @@
+{
+  "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE",
+  "name": "OotD 封建压制前置兵营",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "psilocybee",
+  "source": "https://aoe4guides.com/builds/h0PFP06M3krB1KFvsByE",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s1-n1",
+          "text": "鹿近的话派 5 个去鹿，用 1 个村民 {{general/build.webp}} {{images/building_economy/mill.webp}} 并立刻研究 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s2-n1",
+          "text": "接下来 3 个村民去黄金，1 个去 {{general/build.webp}} 采矿场 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s3-n1",
+          "text": "2 个去木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s4-n1",
+          "text": "第 11 个村民穿过地图去 {{general/build.webp}} 前置兵营，再在旁边盖房屋或伐木场 {{general/rally.webp}} {{images/building_military/barracks.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s5-n1",
+          "text": "再 1 个去零星树"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s6-n1",
+          "text": "踩鹿就用 2 个采黄金的升时代。踩羊就 1 个食物、1 个黄金。"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s7",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s7-n1",
+          "text": "{{general/build.webp}} 前置兵营和房屋或伐木场，用前置村民，确保兵营在升时代完成前就位"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s8",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s8-n1",
+          "text": "2 个升时代。Shift 点黄金，然后在升时代期间 rally 到黄金，直到 3 个采黄金 {{images/landmark_hre/meinwerk-palace.webp}} {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s9",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s9-n1",
+          "text": "到这时，升时代前兵营刚好就位，黄金应该够出手推车和 1 个重装步兵 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s10",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s10-n1",
+          "text": "rally 到食物，资源应该够持续出村民和重装步兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-h0PFP06M3krB1KFvsByE-s11-n1",
+          "text": "2 个重装步兵造好就派去骚扰对方文明的弱点。比如法国就打黄金，奥斯曼就打石料或木材……食物 8 个、黄金 5 个、木材 4 个时 rally 到木材。要么起第二个兵营，要么点攻城工程。持续出重装步兵……rally 重装步兵去支援前两个。第二个兵营好后造 3 个攻城槌。研究黄金胸甲和对应科技。木材村民按需微调到食物。"
+        }
+      ]
+    }
+  ]
+}

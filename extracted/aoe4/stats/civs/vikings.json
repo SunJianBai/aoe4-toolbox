@@ -1,0 +1,1962 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-06T09:16:06.825Z",
+ "source": "public/aoe4/stats/{units,buildings,technologies,civ-zh}.json",
+ "id": "vikings",
+ "code": "vik",
+ "name": "Vikings",
+ "nameZh": "维京人",
+ "variantOf": null,
+ "tagline": "来自北方的掠袭者：强力近战步兵在敌境就地补给，长屋撑起人口与经济，萨迦激励战士无畏作战。",
+ "focus": [
+  "长屋",
+  "步兵",
+  "萨迦"
+ ],
+ "bonuses": [
+  "通过完成各种萨迦任务获得奖励。",
+  "村民会自动从城镇中心招募，直到达到村民上限，村民上限可通过建造长屋提升。",
+  "长屋可升级不同配件，并招募邦地。",
+  "维勒尔单位可提升长屋生产速度，或在圣物上建立神圣树林。",
+  "军事步兵可消耗目标食物采集点的食物来治疗自身。",
+  "维京人没有石料城墙；瓦尔德马尔城堡解锁丹麦长城科技，可强化木栅栏的火焰防护。"
+ ],
+ "features": [
+  {
+   "title": "长屋",
+   "text": "长屋可升级为四种不同配件之一。农庄可增加两块蔬菜田，其采集效率高于普通农田。蜂箱会被动产出黄金。织布机会自动提升军事单位的护甲。铁匠铺会自动提升军事单位的伤害。"
+  },
+  {
+   "title": "萨迦",
+   "text": "萨迦是一种任务，随时都可完成，并解锁永久奖励。"
+  },
+  {
+   "title": "北方迁移",
+   "text": "城镇中心会自动免费招募村民，直到达到村民上限。每建造一个长屋，村民上限增加 +10。"
+  },
+  {
+   "title": "维勒尔",
+   "text": "辅助单位，可在长屋间穿梭，一段时间内提升蜂箱和农庄的产量；也可牺牲以在圣物上建立神圣树林，被动招募狂战士，并为附近单位提供护甲光环。"
+  },
+  {
+   "title": "邦地",
+   "text": "独特的长矛兵，生命值和护甲更高。邦地彼此靠近时获得盾墙增益，暂时提升生命值。"
+  },
+  {
+   "title": "狂战士",
+   "text": "独特的轻甲单位，高伤害、移动快，装备双斧。生命值较低时触发狂战士暴怒，自动恢复生命并提升伤害。"
+  },
+  {
+   "title": "靠土地生活",
+   "text": "军事步兵可通过采集食物（如浆果丛、鹿或野猪等）自我治疗。"
+  },
+  {
+   "title": "维京长船与德拉卡尔",
+   "text": "维京长船是独特的弓箭船，也能运输，每装载一名非村民单位都会增加射箭数量并提升生命值。德拉卡尔取代扭力弩炮船，可向敌舰投网使其减速。"
+  },
+  {
+   "title": "影响力",
+   "text": "在码头影响范围内建造长屋，每座长屋使所有码头的船只成本降低 4%，最多降低 16%。"
+  }
+ ],
+ "counts": {
+  "units": 40,
+  "buildings": 30,
+  "techs": 74,
+  "uniqueUnits": 21,
+  "uniqueBuildings": 11,
+  "uniqueTechs": 19,
+  "landmarks": 6,
+  "wonders": 1
+ },
+ "units": [
+  {
+   "id": "berserker-1",
+   "baseId": "berserker",
+   "name": "Berserker",
+   "nameZh": "狂战士",
+   "age": 1,
+   "icon": "images/unit_vikings/berserker.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort",
+    "gullinn-temple",
+    "sacred-grove"
+   ]
+  },
+  {
+   "id": "bondi-1",
+   "baseId": "bondi",
+   "name": "Bondi",
+   "nameZh": "邦地",
+   "age": 1,
+   "icon": "images/unit_vikings/bondi.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort",
+    "longhouse"
+   ]
+  },
+  {
+   "id": "scout-1",
+   "baseId": "scout",
+   "name": "Scout",
+   "nameZh": "侦察兵",
+   "age": 1,
+   "icon": "images/unit_cavalry/scout.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "sk-ne-crossbowmen-1",
+   "baseId": "sk-ne-crossbowmen",
+   "name": "Skåne Crossbowmen",
+   "nameZh": "斯科讷弩手",
+   "age": 1,
+   "icon": "images/unit_vikings/sk-ne-crossbowmen.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "rikets-nyckel-castle"
+   ]
+  },
+  {
+   "id": "villager-1",
+   "baseId": "villager",
+   "name": "Villager",
+   "nameZh": "村民",
+   "age": 1,
+   "icon": "images/unit_worker/villager.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "archer-2",
+   "baseId": "archer",
+   "name": "Archer",
+   "nameZh": "步弓手",
+   "age": 2,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "battering-ram-2",
+   "baseId": "battering-ram",
+   "name": "Battering Ram",
+   "nameZh": "攻城锤",
+   "age": 2,
+   "icon": "images/unit_siege/battering-ram.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "demolition-ship-2",
+   "baseId": "demolition-ship",
+   "name": "Demolition Ship",
+   "nameZh": "爆破船",
+   "age": 2,
+   "icon": "images/unit_ship/explosive-dhow.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "drakkar-2",
+   "baseId": "drakkar",
+   "name": "Drakkar",
+   "nameZh": "德拉卡尔",
+   "age": 2,
+   "icon": "images/unit_vikings/drakkar.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "hirdman-2",
+   "baseId": "hirdman",
+   "name": "Early Hirdman",
+   "nameZh": "早期亲随战士",
+   "age": 2,
+   "icon": "images/unit_vikings/hirdman.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort"
+   ]
+  },
+  {
+   "id": "fishing-knarr-2",
+   "baseId": "fishing-knarr",
+   "name": "Fishing Knarr",
+   "nameZh": "捕鱼挪威商船",
+   "age": 2,
+   "icon": "images/unit_vikings/fishing-knarr.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "berserker-2",
+   "baseId": "berserker",
+   "name": "Hardened Berserker",
+   "nameZh": "强化狂战士",
+   "age": 2,
+   "icon": "images/unit_vikings/berserker.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort",
+    "gullinn-temple",
+    "sacred-grove"
+   ]
+  },
+  {
+   "id": "bondi-2",
+   "baseId": "bondi",
+   "name": "Hardened Bondi",
+   "nameZh": "强化邦地",
+   "age": 2,
+   "icon": "images/unit_vikings/bondi.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort",
+    "longhouse"
+   ]
+  },
+  {
+   "id": "horseman-2",
+   "baseId": "horseman",
+   "name": "Horseman",
+   "nameZh": "骑手",
+   "age": 2,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "longship-2",
+   "baseId": "longship",
+   "name": "Longship",
+   "nameZh": "维京长船",
+   "age": 2,
+   "icon": "images/unit_vikings/longship.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "shield-maiden-2",
+   "baseId": "shield-maiden",
+   "name": "Shield Maiden",
+   "nameZh": "持盾女战士",
+   "age": 2,
+   "icon": "images/unit_vikings/shield-maiden.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "konungr-hall"
+   ]
+  },
+  {
+   "id": "trade-ship-2",
+   "baseId": "trade-ship",
+   "name": "Trade Ship",
+   "nameZh": "商船",
+   "age": 2,
+   "icon": "images/unit_ship/trade-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "trader-2",
+   "baseId": "trader",
+   "name": "Trader",
+   "nameZh": "商人",
+   "age": 2,
+   "icon": "images/unit_worker/trader.webp",
+   "tags": [],
+   "producedBy": [
+    "market"
+   ]
+  },
+  {
+   "id": "volur-2",
+   "baseId": "volur",
+   "name": "Völur",
+   "nameZh": "维勒尔",
+   "age": 2,
+   "icon": "images/unit_vikings/volur.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "counterweight-trebuchet-3",
+   "baseId": "counterweight-trebuchet",
+   "name": "Counterweight Trebuchet",
+   "nameZh": "配重式巨型投石机",
+   "age": 3,
+   "icon": "images/unit_siege/trebuchet.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "hirdman-3",
+   "baseId": "hirdman",
+   "name": "Hirdman",
+   "nameZh": "亲随战士",
+   "age": 3,
+   "icon": "images/unit_vikings/hirdman.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort"
+   ]
+  },
+  {
+   "id": "jylland-knight-3",
+   "baseId": "jylland-knight",
+   "name": "Jylland Knight",
+   "nameZh": "日德兰骑士",
+   "age": 3,
+   "icon": "images/unit_vikings/jylland-knight.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "mangonel-3",
+   "baseId": "mangonel",
+   "name": "Mangonel",
+   "nameZh": "轻型投石车",
+   "age": 3,
+   "icon": "images/unit_siege/mangonel-3.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "monk-3",
+   "baseId": "monk",
+   "name": "Monk",
+   "nameZh": "僧侣",
+   "age": 3,
+   "icon": "images/unit_religious/monk-3.webp",
+   "tags": [],
+   "producedBy": [
+    "kongens-d-r-cathedral",
+    "monastery"
+   ]
+  },
+  {
+   "id": "sk-ne-crossbowmen-3",
+   "baseId": "sk-ne-crossbowmen",
+   "name": "Skåne Crossbowmen",
+   "nameZh": "斯科讷弩手",
+   "age": 3,
+   "icon": "images/unit_vikings/sk-ne-crossbowmen.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "springald-3",
+   "baseId": "springald",
+   "name": "Springald",
+   "nameZh": "扭力弩炮",
+   "age": 3,
+   "icon": "images/unit_siege/springald.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "archer-3",
+   "baseId": "archer",
+   "name": "Veteran Archer",
+   "nameZh": "老练步弓手",
+   "age": 3,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "berserker-3",
+   "baseId": "berserker",
+   "name": "Veteran Berserker",
+   "nameZh": "老练狂战士",
+   "age": 3,
+   "icon": "images/unit_vikings/berserker.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort",
+    "gullinn-temple",
+    "sacred-grove"
+   ]
+  },
+  {
+   "id": "bondi-3",
+   "baseId": "bondi",
+   "name": "Veteran Bondi",
+   "nameZh": "老练邦地",
+   "age": 3,
+   "icon": "images/unit_vikings/bondi.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort",
+    "longhouse"
+   ]
+  },
+  {
+   "id": "horseman-3",
+   "baseId": "horseman",
+   "name": "Veteran Horseman",
+   "nameZh": "老练骑手",
+   "age": 3,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "bombard-4",
+   "baseId": "bombard",
+   "name": "Bombard",
+   "nameZh": "手推炮",
+   "age": 4,
+   "icon": "images/unit_siege/bombard.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "archer-4",
+   "baseId": "archer",
+   "name": "Elite Archer",
+   "nameZh": "精锐步弓手",
+   "age": 4,
+   "icon": "images/unit_infantry/archer-2.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "berserker-4",
+   "baseId": "berserker",
+   "name": "Elite Berserker",
+   "nameZh": "精锐狂战士",
+   "age": 4,
+   "icon": "images/unit_vikings/berserker.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort",
+    "gullinn-temple",
+    "sacred-grove"
+   ]
+  },
+  {
+   "id": "bondi-4",
+   "baseId": "bondi",
+   "name": "Elite Bondi",
+   "nameZh": "精锐邦地",
+   "age": 4,
+   "icon": "images/unit_vikings/bondi.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort",
+    "longhouse"
+   ]
+  },
+  {
+   "id": "hirdman-4",
+   "baseId": "hirdman",
+   "name": "Elite Hirdman",
+   "nameZh": "精锐亲随战士",
+   "age": 4,
+   "icon": "images/unit_vikings/hirdman.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort"
+   ]
+  },
+  {
+   "id": "horseman-4",
+   "baseId": "horseman",
+   "name": "Elite Horseman",
+   "nameZh": "精锐骑手",
+   "age": 4,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "jylland-knight-4",
+   "baseId": "jylland-knight",
+   "name": "Elite Jylland Knight",
+   "nameZh": "精锐日德兰骑士",
+   "age": 4,
+   "icon": "images/unit_vikings/jylland-knight.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "sk-ne-crossbowmen-4",
+   "baseId": "sk-ne-crossbowmen",
+   "name": "Elite Skåne Crossbowmen",
+   "nameZh": "精锐斯科讷弩手",
+   "age": 4,
+   "icon": "images/unit_vikings/sk-ne-crossbowmen.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "handcannoneer-4",
+   "baseId": "handcannoneer",
+   "name": "Handcannoneer",
+   "nameZh": "火枪兵",
+   "age": 4,
+   "icon": "images/unit_infantry/handcannoneer-4.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "warship-4",
+   "baseId": "warship",
+   "name": "Warship",
+   "nameZh": "战舰",
+   "age": 4,
+   "icon": "images/aoe4world/warship-4.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "barracks-1",
+   "baseId": "barracks",
+   "name": "Barracks",
+   "nameZh": "兵营",
+   "age": 1,
+   "icon": "images/building_military/barracks.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "baugr-fort-1",
+   "baseId": "baugr-fort",
+   "name": "Baugr Fort",
+   "nameZh": "抱格尔堡垒",
+   "age": 1,
+   "icon": "images/landmark_vikings/baugr-fort.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "capital-town-center-1",
+   "baseId": "capital-town-center",
+   "name": "Capital Town Center",
+   "nameZh": "首都城镇中心",
+   "age": 1,
+   "icon": "images/aoe4world/capital-town-center.png",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "danevirke-1",
+   "baseId": "danevirke",
+   "name": "Danevirke",
+   "nameZh": "丹麦长城",
+   "age": 1,
+   "icon": "images/building_vikings/danevirke.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "danevirke-gate-1",
+   "baseId": "danevirke-gate",
+   "name": "Danevirke Gate",
+   "nameZh": "丹麦长城城门",
+   "age": 1,
+   "icon": "images/building_vikings/danevirke-gate.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "dock-1",
+   "baseId": "dock",
+   "name": "Dock",
+   "nameZh": "码头",
+   "age": 1,
+   "icon": "images/building_military/dock.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "farm-1",
+   "baseId": "farm",
+   "name": "Farm",
+   "nameZh": "农田",
+   "age": 1,
+   "icon": "images/building_economy/farm.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "konungr-hall-1",
+   "baseId": "konungr-hall",
+   "name": "Konungr Hall",
+   "nameZh": "康恩格礼堂",
+   "age": 1,
+   "icon": "images/landmark_vikings/konungr-hall.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "longhouse-1",
+   "baseId": "longhouse",
+   "name": "Longhouse",
+   "nameZh": "长屋",
+   "age": 1,
+   "icon": "images/building_vikings/longhouse.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "lumber-camp-1",
+   "baseId": "lumber-camp",
+   "name": "Lumber Camp",
+   "nameZh": "伐木场",
+   "age": 1,
+   "icon": "images/building_economy/lumber-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mill-1",
+   "baseId": "mill",
+   "name": "Mill",
+   "nameZh": "磨坊",
+   "age": 1,
+   "icon": "images/building_economy/mill.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mining-camp-1",
+   "baseId": "mining-camp",
+   "name": "Mining Camp",
+   "nameZh": "采矿场",
+   "age": 1,
+   "icon": "images/building_economy/mining-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "outpost-1",
+   "baseId": "outpost",
+   "name": "Outpost",
+   "nameZh": "哨站",
+   "age": 1,
+   "icon": "images/building_defensive/outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-1",
+   "baseId": "palisade",
+   "name": "Palisade",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-gate-1",
+   "baseId": "palisade-gate",
+   "name": "Palisade Gate",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "saga-pillars-1",
+   "baseId": "saga-pillars",
+   "name": "Saga Pillars",
+   "nameZh": "萨迦之柱",
+   "age": 1,
+   "icon": "images/building_vikings/saga-pillars.webp",
+   "tags": []
+  },
+  {
+   "id": "town-center-1",
+   "baseId": "town-center",
+   "name": "Town Center",
+   "nameZh": "城镇中心",
+   "age": 1,
+   "icon": "images/building_economy/town-center.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "archery-range-2",
+   "baseId": "archery-range",
+   "name": "Archery Range",
+   "nameZh": "靶场",
+   "age": 2,
+   "icon": "images/building_military/archery-range.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "gullinn-temple-2",
+   "baseId": "gullinn-temple",
+   "name": "Gullinn Temple",
+   "nameZh": "古林神庙",
+   "age": 2,
+   "icon": "images/landmark_vikings/gullinn-temple.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "market-2",
+   "baseId": "market",
+   "name": "Market",
+   "nameZh": "市场",
+   "age": 2,
+   "icon": "images/building_economy/market.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "sacred-grove-2",
+   "baseId": "sacred-grove",
+   "name": "Sacred Grove",
+   "nameZh": "神圣树林",
+   "age": 2,
+   "icon": "images/building_vikings/sacred-grove.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "volur"
+   ]
+  },
+  {
+   "id": "stable-2",
+   "baseId": "stable",
+   "name": "Stable",
+   "nameZh": "马厩",
+   "age": 2,
+   "icon": "images/building_military/stable.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "valdemar-castle-2",
+   "baseId": "valdemar-castle",
+   "name": "Valdemar Castle",
+   "nameZh": "瓦尔德马尔城堡",
+   "age": 2,
+   "icon": "images/landmark_vikings/valdemar-castle.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "keep-3",
+   "baseId": "keep",
+   "name": "Keep",
+   "nameZh": "城堡",
+   "age": 3,
+   "icon": "images/building_defensive/keep.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "kongens-d-r-cathedral-3",
+   "baseId": "kongens-d-r-cathedral",
+   "name": "Kongens Dør Cathedral",
+   "nameZh": "康京斯多尔大教堂",
+   "age": 3,
+   "icon": "images/landmark_vikings/kongens-d-r-cathedral.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "monastery-3",
+   "baseId": "monastery",
+   "name": "Monastery",
+   "nameZh": "修道院",
+   "age": 3,
+   "icon": "images/building_religious/monastery.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "rikets-nyckel-castle-3",
+   "baseId": "rikets-nyckel-castle",
+   "name": "Rikets Nyckel Castle",
+   "nameZh": "里凯茨尼克尔城堡",
+   "age": 3,
+   "icon": "images/landmark_vikings/rikets-nyckel-castle.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "siege-workshop-3",
+   "baseId": "siege-workshop",
+   "name": "Siege Workshop",
+   "nameZh": "攻城武器厂",
+   "age": 3,
+   "icon": "images/building_military/siege-workshop.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "dreki-stave-church-4",
+   "baseId": "dreki-stave-church",
+   "name": "Dreki Stave Church",
+   "nameZh": "德拉卡尔",
+   "age": 4,
+   "icon": "images/landmark_vikings/dreki-stave-church.webp",
+   "tags": [
+    "unique",
+    "wonder"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "university-4",
+   "baseId": "university",
+   "name": "University",
+   "nameZh": "大学",
+   "age": 4,
+   "icon": "images/building_technology/university.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  }
+ ],
+ "techs": [
+  {
+   "id": "bee-skeps-1",
+   "baseId": "bee-skeps",
+   "name": "Bee Skeps",
+   "nameZh": "蜂箱",
+   "age": 1,
+   "icon": "images/technology_vikings/bee-skeps.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "bjorn-saga-1",
+   "baseId": "bjorn-saga",
+   "name": "Björn Saga",
+   "nameZh": "比约恩萨迦",
+   "age": 1,
+   "icon": "images/technology_vikings/bjorn-saga.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "saga-pillars"
+   ]
+  },
+  {
+   "id": "dreki-saga-1",
+   "baseId": "dreki-saga",
+   "name": "Dreki Saga",
+   "nameZh": "龙船萨迦",
+   "age": 1,
+   "icon": "images/technology_vikings/dreki-saga.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "saga-pillars"
+   ]
+  },
+  {
+   "id": "falkr-saga-1",
+   "baseId": "falkr-saga",
+   "name": "Falkr Saga",
+   "nameZh": "法尔克萨迦",
+   "age": 1,
+   "icon": "images/technology_vikings/falkr-saga.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "saga-pillars"
+   ]
+  },
+  {
+   "id": "farmstead-1",
+   "baseId": "farmstead",
+   "name": "Farmstead",
+   "nameZh": "农庄",
+   "age": 1,
+   "icon": "images/technology_vikings/farmstead.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "folkekirken-1",
+   "baseId": "folkekirken",
+   "name": "Folkekirken",
+   "nameZh": "民众教会",
+   "age": 1,
+   "icon": "images/technology_vikings/folkekirken.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "kongens-d-r-cathedral"
+   ]
+  },
+  {
+   "id": "forestry-1",
+   "baseId": "forestry",
+   "name": "Forestry",
+   "nameZh": "林业",
+   "age": 1,
+   "icon": "images/technology_economy/forestry.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "hrafn-saga-1",
+   "baseId": "hrafn-saga",
+   "name": "Hrafn Saga",
+   "nameZh": "哈拉芬萨迦",
+   "age": 1,
+   "icon": "images/technology_vikings/hrafn-saga.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "saga-pillars"
+   ]
+  },
+  {
+   "id": "jofurr-saga-1",
+   "baseId": "jofurr-saga",
+   "name": "Jofurr Saga",
+   "nameZh": "约弗尔萨迦",
+   "age": 1,
+   "icon": "images/technology_vikings/jofurr-saga.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "saga-pillars"
+   ]
+  },
+  {
+   "id": "jormungandr-saga-1",
+   "baseId": "jormungandr-saga",
+   "name": "Jörmungandr Saga",
+   "nameZh": "巨蛇萨迦",
+   "age": 1,
+   "icon": "images/technology_vikings/jormungandr-saga.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "saga-pillars"
+   ]
+  },
+  {
+   "id": "survival-techniques-1",
+   "baseId": "survival-techniques",
+   "name": "Survival Techniques",
+   "nameZh": "生存技术",
+   "age": 1,
+   "icon": "images/technology_economy/survival-techniques.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "ulfr-saga-1",
+   "baseId": "ulfr-saga",
+   "name": "Ulfr Saga",
+   "nameZh": "乌尔弗萨迦",
+   "age": 1,
+   "icon": "images/technology_vikings/ulfr-saga.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "saga-pillars"
+   ]
+  },
+  {
+   "id": "wheelbarrow-1",
+   "baseId": "wheelbarrow",
+   "name": "Wheelbarrow",
+   "nameZh": "独轮推车",
+   "age": 1,
+   "icon": "images/technology_economy/wheelbarrow.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "arrowslits-2",
+   "baseId": "arrowslits",
+   "name": "Arrowslits",
+   "nameZh": "射箭槽",
+   "age": 2,
+   "icon": "images/technology_defensive/arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "bondi-forester-2",
+   "baseId": "bondi-forester",
+   "name": "Bondi Forester",
+   "nameZh": "邦地护林员",
+   "age": 2,
+   "icon": "images/technology_vikings/bondi-forester.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "double-broadax-2",
+   "baseId": "double-broadax",
+   "name": "Double Broadax",
+   "nameZh": "双阔斧",
+   "age": 2,
+   "icon": "images/technology_economy/double-broadaxe.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "extended-lines-2",
+   "baseId": "extended-lines",
+   "name": "Extended Lines",
+   "nameZh": "延绳钓",
+   "age": 2,
+   "icon": "images/technology_economy/extended-lines.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "extra-oars-2",
+   "baseId": "extra-oars",
+   "name": "Extra Oars",
+   "nameZh": "额外船桨",
+   "age": 2,
+   "icon": "images/technology_vikings/extra-oars.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "farmathr-2",
+   "baseId": "farmathr",
+   "name": "Farmathr",
+   "nameZh": "法马瑟尔",
+   "age": 2,
+   "icon": "images/technology_vikings/farmathr.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "market"
+   ]
+  },
+  {
+   "id": "forge-welding-2",
+   "baseId": "forge-welding",
+   "name": "Forge Welding",
+   "nameZh": "锻焊",
+   "age": 2,
+   "icon": "images/technology_vikings/forge-welding.webp",
+   "tags": [],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "fortify-outpost-2",
+   "baseId": "fortify-outpost",
+   "name": "Fortify Outpost",
+   "nameZh": "强化哨站",
+   "age": 2,
+   "icon": "images/technology_defensive/fortify-outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "hamrammr-2",
+   "baseId": "hamrammr",
+   "name": "Hamrammr",
+   "nameZh": "哈姆拉姆尔",
+   "age": 2,
+   "icon": "images/technology_vikings/hamrammr.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort"
+   ]
+  },
+  {
+   "id": "heavy-tunics-2",
+   "baseId": "heavy-tunics",
+   "name": "Heavy Tunics",
+   "nameZh": "重装紧身上衣",
+   "age": 2,
+   "icon": "images/technology_vikings/heavy-tunics.webp",
+   "tags": [],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "horticulture-2",
+   "baseId": "horticulture",
+   "name": "Horticulture",
+   "nameZh": "园艺学",
+   "age": 2,
+   "icon": "images/technology_economy/horticulture.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "naval-arrowslits-2",
+   "baseId": "naval-arrowslits",
+   "name": "Naval Arrowslits",
+   "nameZh": "海军射箭槽",
+   "age": 2,
+   "icon": "images/technology_naval/naval-arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "pasture-and-loom-2",
+   "baseId": "pasture-and-loom",
+   "name": "Pasture and Loom",
+   "nameZh": "牧场和织布机",
+   "age": 2,
+   "icon": "images/technology_vikings/pasture-and-loom.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "professional-scouts-2",
+   "baseId": "professional-scouts",
+   "name": "Professional Scouts",
+   "nameZh": "专业侦察兵",
+   "age": 2,
+   "icon": "images/technology_economy/professional-scouts.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "smithy-2",
+   "baseId": "smithy",
+   "name": "Smithy",
+   "nameZh": "铁匠铺",
+   "age": 2,
+   "icon": "images/technology_vikings/smithy.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "specialized-pick-2",
+   "baseId": "specialized-pick",
+   "name": "Specialized Pick",
+   "nameZh": "特制矿锄",
+   "age": 2,
+   "icon": "images/technology_economy/specialized-pick.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "sunstones-2",
+   "baseId": "sunstones",
+   "name": "Sunstones",
+   "nameZh": "日长石",
+   "age": 2,
+   "icon": "images/technology_vikings/sunstones.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "textiles-2",
+   "baseId": "textiles",
+   "name": "Textiles",
+   "nameZh": "纺织品",
+   "age": 2,
+   "icon": "images/technology_economy/textiles.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "turnshoes-2",
+   "baseId": "turnshoes",
+   "name": "Turnshoes",
+   "nameZh": "轻便鞋",
+   "age": 2,
+   "icon": "images/technology_vikings/turnshoes.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort"
+   ]
+  },
+  {
+   "id": "boiling-oil-3",
+   "baseId": "boiling-oil",
+   "name": "Boiling Oil",
+   "nameZh": "沸油",
+   "age": 3,
+   "icon": "images/technology_defensive/boiling-oil.webp",
+   "tags": [],
+   "producedBy": [
+    "keep",
+    "rikets-nyckel-castle",
+    "valdemar-castle"
+   ]
+  },
+  {
+   "id": "bone-ash-steel-3",
+   "baseId": "bone-ash-steel",
+   "name": "Bone Ash Steel",
+   "nameZh": "骨灰钢",
+   "age": 3,
+   "icon": "images/technology_vikings/bone-ash-steel.webp",
+   "tags": [],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "danevirke-3",
+   "baseId": "danevirke",
+   "name": "Danevirke",
+   "nameZh": "丹麦长城",
+   "age": 3,
+   "icon": "images/technology_vikings/danevirke.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "town-center",
+    "valdemar-castle"
+   ]
+  },
+  {
+   "id": "drift-nets-3",
+   "baseId": "drift-nets",
+   "name": "Drift Nets",
+   "nameZh": "流刺网",
+   "age": 3,
+   "icon": "images/technology_economy/drift-nets.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fertilization-3",
+   "baseId": "fertilization",
+   "name": "Fertilization",
+   "nameZh": "施肥",
+   "age": 3,
+   "icon": "images/technology_economy/fertilization.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "greased-axles-3",
+   "baseId": "greased-axles",
+   "name": "Greased Axles",
+   "nameZh": "润滑轮轴",
+   "age": 3,
+   "icon": "images/technology_military/greased-axles.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "hagl-brodda-3",
+   "baseId": "hagl-brodda",
+   "name": "Hagl Brodda",
+   "nameZh": "哈格尔·布罗达",
+   "age": 3,
+   "icon": "images/technology_vikings/hagl-brodda.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "herbal-medicine-3",
+   "baseId": "herbal-medicine",
+   "name": "Herbal Medicine",
+   "nameZh": "草药",
+   "age": 3,
+   "icon": "images/technology_religious/herbal-medicine.webp",
+   "tags": [],
+   "producedBy": [
+    "kongens-d-r-cathedral",
+    "monastery"
+   ]
+  },
+  {
+   "id": "incendiaries-3",
+   "baseId": "incendiaries",
+   "name": "Incendiaries",
+   "nameZh": "燃烧弹",
+   "age": 3,
+   "icon": "images/technology_naval/incendiaries-3.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "leding-3",
+   "baseId": "leding",
+   "name": "Leding",
+   "nameZh": "莱丁",
+   "age": 3,
+   "icon": "images/technology_vikings/leding.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "lumber-preservation-3",
+   "baseId": "lumber-preservation",
+   "name": "Lumber Preservation",
+   "nameZh": "木材保存",
+   "age": 3,
+   "icon": "images/technology_economy/lumber-preservation.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "mail-shirts-3",
+   "baseId": "mail-shirts",
+   "name": "Mail Shirts",
+   "nameZh": "锁子甲衫",
+   "age": 3,
+   "icon": "images/technology_vikings/mail-shirts.webp",
+   "tags": [],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "reinforced-keel-3",
+   "baseId": "reinforced-keel",
+   "name": "Reinforced Keel",
+   "nameZh": "加强龙骨",
+   "age": 3,
+   "icon": "images/technology_vikings/reinforced-keel.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "shaft-mining-3",
+   "baseId": "shaft-mining",
+   "name": "Shaft Mining",
+   "nameZh": "竖井开采",
+   "age": 3,
+   "icon": "images/technology_economy/shaft-mining.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "snaerisspjot-3",
+   "baseId": "snaerisspjot",
+   "name": "Snaerisspjot",
+   "nameZh": "斯内里斯普约特",
+   "age": 3,
+   "icon": "images/technology_vikings/snaerisspjot.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "springald-emplacement-3",
+   "baseId": "springald-emplacement",
+   "name": "Springald Emplacement",
+   "nameZh": "扭力弩炮炮台",
+   "age": 3,
+   "icon": "images/technology_defensive/springald-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "keep",
+    "rikets-nyckel-castle",
+    "valdemar-castle"
+   ]
+  },
+  {
+   "id": "ulfberht-swords-3",
+   "baseId": "ulfberht-swords",
+   "name": "Ulfberht Swords",
+   "nameZh": "乌尔夫贝特剑",
+   "age": 3,
+   "icon": "images/technology_vikings/ulfberht-swords.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks",
+    "baugr-fort"
+   ]
+  },
+  {
+   "id": "adjustable-crossbars-4",
+   "baseId": "adjustable-crossbars",
+   "name": "Adjustable Crossbars",
+   "nameZh": "可调式横杆",
+   "age": 4,
+   "icon": "images/technology_units/adjustable-crossbars.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "biology-4",
+   "baseId": "biology",
+   "name": "Biology",
+   "nameZh": "生物学",
+   "age": 4,
+   "icon": "images/technology_military/biology.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "cannon-emplacement-4",
+   "baseId": "cannon-emplacement",
+   "name": "Cannon Emplacement",
+   "nameZh": "加农炮炮台",
+   "age": 4,
+   "icon": "images/technology_defensive/cannon-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "keep",
+    "rikets-nyckel-castle",
+    "valdemar-castle"
+   ]
+  },
+  {
+   "id": "chemistry-4",
+   "baseId": "chemistry",
+   "name": "Chemistry",
+   "nameZh": "化学",
+   "age": 4,
+   "icon": "images/technology_military/chemistry.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "court-architects-4",
+   "baseId": "court-architects",
+   "name": "Court Architects",
+   "nameZh": "宫廷建筑师",
+   "age": 4,
+   "icon": "images/technology_defensive/court-architects.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "crosscut-saw-4",
+   "baseId": "crosscut-saw",
+   "name": "Crosscut Saw",
+   "nameZh": "横切锯",
+   "age": 4,
+   "icon": "images/technology_economy/crosscut-saw.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "crucible-steel-4",
+   "baseId": "crucible-steel",
+   "name": "Crucible Steel",
+   "nameZh": "坩埚钢",
+   "age": 4,
+   "icon": "images/technology_vikings/crucible-steel.webp",
+   "tags": [],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "cupellation-4",
+   "baseId": "cupellation",
+   "name": "Cupellation",
+   "nameZh": "灰吹法",
+   "age": 4,
+   "icon": "images/technology_economy/cupellation.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "explosives-4",
+   "baseId": "explosives",
+   "name": "Explosives",
+   "nameZh": "炸药",
+   "age": 4,
+   "icon": "images/technology_japanese/explosives-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "geometry-4",
+   "baseId": "geometry",
+   "name": "Geometry",
+   "nameZh": "几何学",
+   "age": 4,
+   "icon": "images/technology_military/geometry.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "heated-shot-4",
+   "baseId": "heated-shot",
+   "name": "Heated Shot",
+   "nameZh": "加热射击",
+   "age": 4,
+   "icon": "images/technology_japanese/heated-shot-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "incendiary-arrows-4",
+   "baseId": "incendiary-arrows",
+   "name": "Incendiary Arrows",
+   "nameZh": "燃烧箭",
+   "age": 4,
+   "icon": "images/technology_military/incendiary-arrows.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "lamellar-plating-4",
+   "baseId": "lamellar-plating",
+   "name": "Lamellar Plating",
+   "nameZh": "札甲金属板",
+   "age": 4,
+   "icon": "images/technology_vikings/lamellar-plating.webp",
+   "tags": [],
+   "producedBy": [
+    "longhouse"
+   ]
+  },
+  {
+   "id": "leikr-training-4",
+   "baseId": "leikr-training",
+   "name": "Leikr Training",
+   "nameZh": "莱克训练",
+   "age": 4,
+   "icon": "images/technology_vikings/leikr-training.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "lightweight-beams-4",
+   "baseId": "lightweight-beams",
+   "name": "Lightweight Beams",
+   "nameZh": "轻质横梁",
+   "age": 4,
+   "icon": "images/technology_units/lightweight-beams-4.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "piety-4",
+   "baseId": "piety",
+   "name": "Piety",
+   "nameZh": "虔诚",
+   "age": 4,
+   "icon": "images/technology_religious/piety.webp",
+   "tags": [],
+   "producedBy": [
+    "kongens-d-r-cathedral",
+    "monastery"
+   ]
+  },
+  {
+   "id": "precision-cross-breeding-4",
+   "baseId": "precision-cross-breeding",
+   "name": "Precision Cross-Breeding",
+   "nameZh": "精准杂交育种",
+   "age": 4,
+   "icon": "images/technology_economy/precision-cross-breeding.webp",
+   "tags": [],
+   "producedBy": [
+    "mill"
+   ]
+  },
+  {
+   "id": "roller-shutter-triggers-4",
+   "baseId": "roller-shutter-triggers",
+   "name": "Roller Shutter Triggers",
+   "nameZh": "卷帘式触发器",
+   "age": 4,
+   "icon": "images/technology_units/roller-shutter-triggers.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "serpentine-powder-4",
+   "baseId": "serpentine-powder",
+   "name": "Serpentine Powder",
+   "nameZh": "蛇纹石粉末",
+   "age": 4,
+   "icon": "images/technology_military/serpentine-powder.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "ship-barding-4",
+   "baseId": "ship-barding",
+   "name": "Ship Barding",
+   "nameZh": "船体甲板",
+   "age": 4,
+   "icon": "images/technology_vikings/ship-barding.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "shipwrights-4",
+   "baseId": "shipwrights",
+   "name": "Shipwrights",
+   "nameZh": "造船工",
+   "age": 4,
+   "icon": "images/technology_naval/shipwrights-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "siege-works-4",
+   "baseId": "siege-works",
+   "name": "Siege Works",
+   "nameZh": "攻城武器",
+   "age": 4,
+   "icon": "images/technology_military/siege-works.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "silk-bowstrings-4",
+   "baseId": "silk-bowstrings",
+   "name": "Silk Bowstrings",
+   "nameZh": "蚕丝弓弦",
+   "age": 4,
+   "icon": "images/technology_military/silk-bowstrings.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "spyglass-4",
+   "baseId": "spyglass",
+   "name": "Spyglass",
+   "nameZh": "小型望远镜",
+   "age": 4,
+   "icon": "images/technology_units/spyglass-4.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "tithe-barns-4",
+   "baseId": "tithe-barns",
+   "name": "Tithe Barns",
+   "nameZh": "什一税仓库",
+   "age": 4,
+   "icon": "images/technology_religious/tithe-barns.webp",
+   "tags": [],
+   "producedBy": [
+    "kongens-d-r-cathedral",
+    "monastery"
+   ]
+  }
+ ]
+}

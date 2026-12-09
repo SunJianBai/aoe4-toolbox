@@ -1,0 +1,336 @@
+{
+  "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo",
+  "name": "Byzantines Fast Aggression [Beasty]",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Sazed",
+  "source": "https://aoe4guides.com/builds/mNUBY06LqDhKHNZpT8Qo",
+  "description": "- Focus on getting horses out early to harass, then quickly switching to Cataphracts\n- Use Triumph when needed turning attacks\nShoutout to Beasty for his first Season 6 order!",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} builds {{images/building_economy/mill.webp}} at berries (for oil)\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} (near {{resources/gold.webp}} {{resources/berries.webp}} ) then {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s2-n1",
+          "text": "{{images/building_economy/town-center.webp}} -> 1 {{images/unit_worker/villager.webp}} to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s3-n1",
+          "text": "{{images/building_economy/town-center.webp}} -> 1 {{images/unit_worker/villager.webp}} builds {{images/building_economy/house.webp}} and {{images/building_economy/mining-camp.webp}} then {{resources/gold.webp}}\n{{images/building_economy/town-center.webp}} -> 2 {{images/unit_worker/villager.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s4-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/food.webp}} (until 10)\nOnce 200 {{resources/gold.webp}} -> 3 {{images/unit_worker/villager.webp}} straggler {{resources/wood.webp}}\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/wood.webp}} (until 5)"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s5-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} from {{resources/berries.webp}} builds {{images/landmark_byzantines/imperial-hippodrome-1.webp}} (in zone of {{images/building_byzantines/cistern-1.webp}} while boosting research)\n{{images/building_economy/town-center.webp}} -> 1 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s6-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} builds {{images/building_economy/lumber-camp.webp}}\n{{images/building_economy/town-center.webp}} -> 1 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}\n{{images/building_economy/town-center.webp}} -> 1 {{images/unit_worker/villager.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s7-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s8-n1",
+          "text": "Once 200 {{resources/wood.webp}} -> 3 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s9-n1",
+          "text": "{{images/landmark_byzantines/imperial-hippodrome-1.webp}} villagers -> {{resources/berries.webp}}\nProduce {{images/unit_cavalry/horseman-1.webp}} from {{images/landmark_byzantines/imperial-hippodrome-1.webp}} (until 5-6 to harass)\n3 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} builds {{images/building_byzantines/mercenary-house-2.webp}}\nResearch \"Western Mercenary Contract\" and Produce Longbows from {{images/building_byzantines/mercenary-house-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s10",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s10-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/food.webp}} (until 14)\n{{images/building_economy/town-center.webp}} -> 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} (for 6 total)\n{{general/build.webp}} {{images/building_economy/house.webp}} with {{resources/wood.webp}} {{images/unit_worker/villager.webp}}\nResearch {{images/technology_byzantines/expilatores-2.webp}} from {{images/landmark_byzantines/imperial-hippodrome-1.webp}}\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/food.webp}}\nResearch {{images/technology_economy/wheelbarrow.webp}} when possible"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s11",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 3,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s11-n1",
+          "text": "When 20 {{images/unit_worker/villager.webp}} on {{resources/food.webp}} move 5 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}\nContinue {{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s12",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s12-n1",
+          "text": "9 {{images/unit_worker/villager.webp}} from {{resources/food.webp}} builds {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}} on {{resources/deer.webp}} (extend influence)\n2 {{images/unit_worker/villager.webp}} from {{resources/gold.webp}} to help {{general/build.webp}} {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}}\n1 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} builds {{images/building_technology/blacksmith.webp}}\n4 {{images/unit_worker/villager.webp}} from {{resources/food.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s13",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s13-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} from {{resources/gold.webp}} {{general/build.webp}} {{images/building_byzantines/aqueduct-1.webp}} to connect {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}} to {{images/building_byzantines/cistern-1.webp}} then back to {{resources/gold.webp}}\n{{images/building_economy/town-center.webp}} -> 1 {{images/unit_worker/villager.webp}} to {{resources/food.webp}}\n{{images/building_economy/town-center.webp}} -> 1 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s14",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s14-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s15",
+      "age": 3,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s15-n1",
+          "text": "{{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}} villagers to {{resources/food.webp}} and {{resources/gold.webp}}\nStart producing {{images/unit_byzantines/cataphract-3.webp}}\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} on {{resources/deer.webp}} then {{images/building_military/stable.webp}} (boost production in the cistern near the blacksmith)\n- optional if enemy spears -\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} on {{resources/berries.webp}} and gather from that"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s16",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s16-n1",
+          "text": "{{general/build.webp}} next {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}} near {{resources/wood.webp}} {{resources/berries.webp}} or {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s17",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-mNUBY06LqDhKHNZpT8Qo-s17-n1",
+          "text": "Research {{images/technology_economy/horticulture.webp}} {{images/technology_economy/specialized-pick.webp}} {{images/technology_military/iron-undermesh.webp}}\nGo 2nd TCs or make more production - many options!!"
+        }
+      ]
+    }
+  ]
+}

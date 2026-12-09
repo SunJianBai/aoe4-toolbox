@@ -1,0 +1,318 @@
+{
+  "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi",
+  "name": "[Beastyqt] OOTD 快速帝王",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Jemor3357",
+  "source": "https://aoe4guides.com/builds/6xxYo6JwYa5QLWU2FRbi",
+  "description": "我稍微调了村民数量，让这套流程更好照着打。根据地图和对手，你可以走雷格尼茨大教堂或伯格格拉夫。\n目标是在快速帝王的同时稳住，用好用的施瓦本宫殿地标追平经济差距。在达成目标前，你要靠前哨站和紧急维修撑住。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}}，{{general/rally.webp}} 3 {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}（第一个村民造 {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s2-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/sheep.webp}}，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s3-n1",
+          "text": "派 1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/mill.webp}}，位置在 {{resources/berries.webp}} 旁；再派 1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 去采金。"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s4-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/wood.webp}}。如果金矿被骚扰，就把 {{general/rally.webp}} 改到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s5-n1",
+          "text": "把所有采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 派去 {{resources/tree.webp}}，前提是已经攒够 {{images/technology_economy/professional-scouts.webp}} 的黄金（300 黄金）"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s6",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s6-n1",
+          "text": "出 {{images/technology_economy/professional-scouts.webp}}。木材有 10 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} 后 -> {{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}、{{images/building_economy/house.webp}} 和 {{images/building_economy/lumber-camp.webp}}，用采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 来造；然后开始出 {{images/unit_cavalry/scout.webp}}，从 {{images/building_military/stable.webp}} 量产转职业侦察。"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s8-n1",
+          "text": "{{general/build.webp}}，用 2 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} -> {{images/building_military/barracks.webp}}，并出 x2-3 {{images/unit_dragon/gilded-spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s9-n1",
+          "text": "派 2 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}。{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s10-n1",
+          "text": "派 5 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}，并在旁边 {{general/build.webp}} {{images/building_defensive/outpost.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s11-n1",
+          "text": "{{general/build.webp}} 第二个 {{images/building_defensive/outpost.webp}}，放在 {{resources/gold.webp}} 旁。出 {{images/technology_economy/survival-techniques.webp}}、{{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s12-n1",
+          "text": "派 6 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s13",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 12,
+        "stone": 0,
+        "builder": 9
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s13-n1",
+          "text": "继续 {{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s14",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 3,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s14-n1",
+          "text": "出 -> {{images/technology_economy/wheelbarrow.webp}}、{{images/technology_economy/specialized-pick.webp}}、{{images/technology_military/wedge-rivets.webp}}；{{resources/relics.webp}} 要捡，前提是造了 {{images/landmark_hre/regnitz-cathedral.webp}}。继续 {{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s15",
+      "age": 3,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 0,
+        "stone": 9,
+        "builder": 22
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s15-n1",
+          "text": "派 9 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/stone.webp}}，出 {{images/technology_economy/textiles.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s16",
+      "age": 4,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 22,
+        "gold": 0,
+        "stone": 14,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-6xxYo6JwYa5QLWU2FRbi-s16-n1",
+          "text": "升级 {{images/building_defensive/outpost.webp}}，配 {{images/technology_defensive/cannon-emplacement.webp}} {{images/technology_defensive/fortify-outpost.webp}}，再 {{general/build.webp}} 更多 {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,735 @@
+{
+  "id": "preset-english-IZRppjnrT0v7yJ2OEEjq",
+  "name": "English | FI | Horsemen raids",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/IZRppjnrT0v7yJ2OEEjq",
+  "description": "Fast Imperial order with early horsemen to raid and have map presence.\nMy other English orders:\n- 2TC: https://aoe4guides.com/builds/8fA9dUMzbweN2q8HOOOl\n- Longbow rush: https://aoe4guides.com/builds/vC5Syppv9hKEMxO9EIeQ",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s1-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} -> {{resources/tree.webp}} and drop once (we only need 30 {{resources/wood.webp}} ) -> {{resources/sheep.webp}}\n2 {{images/unit_worker/villager.webp}} -> {{general/build.webp}} 2 {{images/building_economy/farm.webp}} & {{images/building_economy/mill.webp}}\n1 {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 5,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s2-n1",
+          "text": "{{general/rally.webp}} -> {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}} (2)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 26,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s3-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} on {{resources/tree.webp}} go to {{resources/sheep.webp}} , after dropping 30 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s4-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} (4 more; total of 10 on {{resources/food.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s5-n1",
+          "text": "{{general/rally.webp}} -> {{resources/tree.webp}} (3) Chop the {{resources/tree.webp}} you started earlier then go to main {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s6-n1",
+          "text": "2 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} & 2 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{ages/age_2.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s7-n1",
+          "text": "4 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s8-n1",
+          "text": "2 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/farm.webp}} (as soon as you get the 37 {{resources/wood.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s9-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} (14)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s10",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s11",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s11-n1",
+          "text": "4 {{general/build.webp}} {{ages/age_2.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s12",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s13-n1",
+          "text": "Make {{images/unit_cavalry/horseman-1.webp}} , up to 5."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s14-n1",
+          "text": "{{general/build.webp}} the remaining 4 {{images/building_economy/farm.webp}} with {{resources/wood.webp}} {{images/unit_worker/villager.webp}} around the {{images/building_economy/mill.webp}} for a total of 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s15",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s15-n1",
+          "text": "Start raiding with the {{images/unit_english/king-2.webp}} and {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s16",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s16-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}} (1 more; total of 5)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s17",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s17-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s18",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s18-n1",
+          "text": "Gradually {{general/build.webp}} more {{images/building_economy/farm.webp}} with {{resources/wood.webp}} {{images/unit_worker/villager.webp}} until you age up."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s19",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s19-n1",
+          "text": "14 {{resources/food.webp}} {{images/unit_worker/villager.webp}} (6 from {{resources/sheep.webp}} , 8 from {{images/building_economy/farm.webp}} ) -> {{general/build.webp}} {{ages/age_3.webp}}\nYou should keep 8 {{images/unit_worker/villager.webp}} on {{images/building_economy/farm.webp}} while aging up."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s20",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 525,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s20-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}} (10)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s21",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 545,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s21-n1",
+          "text": "{{general/build.webp}} 1 more {{images/building_military/stable.webp}} if you chose {{images/landmark_english/kings-palace.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s22",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 545,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s22-n1",
+          "text": "Research {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s23",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 560,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s23-n1",
+          "text": "8 {{general/build.webp}} {{ages/age_3.webp}} {{images/unit_worker/villager.webp}} -> {{images/building_economy/farm.webp}}\n6 {{general/build.webp}} {{ages/age_3.webp}} {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}}\nUpgrade {{images/unit_cavalry/horseman-1.webp}} ASAP and use them to raid and distract the opponent. If you have the {{images/unit_english/king-2.webp}} alive, move them together, if not, remake it."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s24",
+      "age": 3,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 585,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s24-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s25",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s25-n1",
+          "text": "Research {{images/technology_economy/wheelbarrow.webp}} -> {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s26",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s26-n1",
+          "text": "Make {{images/unit_cavalry/horseman-1.webp}} until you have 15. Keep using them to raid and to kill isolated units.\n{{general/build.webp}} {{images/building_military/barracks.webp}} and make infantry to defend your base while your cavalry raids.\n{{images/unit_infantry/man-at-arms-1.webp}} vs {{images/unit_infantry/spearman-1.webp}} ; {{images/unit_infantry/spearman-1.webp}} vs {{images/unit_cavalry/knight-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s27",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s27-n1",
+          "text": "Keep adding {{images/building_economy/farm.webp}} gradually until you have 5 full packs (total of 40)\nThen {{general/rally.webp}} -> {{resources/wood.webp}} and keep adding {{images/building_economy/farm.webp}} and production buildings."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s28",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s28-n1",
+          "text": "Production buildings:\n2 {{images/building_military/barracks.webp}} ; 2 {{images/building_military/stable.webp}}\n( {{images/landmark_english/the-white-tower.webp}} counts as 2 of any kind)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s29",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 870,
+      "notes": []
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s30",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s30-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/market.webp}} to sell {{resources/food.webp}} . The extra {{resources/gold.webp}} will come very handy to get upgrades quicker."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s31",
+      "age": 4,
+      "villagerCount": 62,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 40,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 930,
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s31-n1",
+          "text": "Immediately research {{images/technology_english/enclosures.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s32",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s32-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}} for military upgrades. Also research {{images/technology_economy/lumber-preservation.webp}} and {{images/technology_economy/fertilization.webp}}\nUpgrade {{images/unit_infantry/man-at-arms-1.webp}} and {{images/unit_cavalry/horseman-1.webp}} first, also research {{images/technology_english/armor-clad.webp}}\n{{images/building_technology/university.webp}} order: {{images/technology_military/elite-army-tactics.webp}} -> {{images/technology_military/incendiary-arrows.webp}} -> {{images/technology_military/silk-bowstrings.webp}} -> {{images/technology_military/siege-works.webp}} -> {{images/technology_english/network-of-citadels.webp}} -> {{images/technology_defensive/court-architects.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s33",
+      "age": 4,
+      "villagerCount": 114,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 64,
+        "wood": 30,
+        "gold": 15,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s33-n1",
+          "text": "<- Ideal economy balance should look like this:"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s34",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s34-n1",
+          "text": "Production balance:\n10 {{images/building_military/barracks.webp}} ; 5 {{images/building_military/archery-range.webp}} ; 5 {{images/building_military/stable.webp}} ; 3 {{images/building_military/siege-workshop.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s35",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s35-n1",
+          "text": "Push forward slowly while building {{images/building_defensive/outpost.webp}} and {{images/building_defensive/keep.webp}} , creeping closer to the enemy base so your army always benefits from the attack speed bonus.\nResearch {{images/technology_english/network-of-citadels.webp}} at a {{images/building_defensive/keep.webp}} , {{images/landmark_english/the-white-tower.webp}} or {{images/landmark_english/berkshire-palace.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s36",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s36-n1",
+          "text": "After researching {{images/technology_military/incendiary-arrows.webp}} and {{images/technology_military/silk-bowstrings.webp}} at {{images/building_technology/university.webp}} , {{images/unit_english/longbowman-2.webp}} / {{images/unit_english/wynguard-ranger-4.webp}} counter siege units, even {{images/unit_siege/mangonel-3.webp}} , and their high base damage makes them quite competent against cavalry and armored units as well.\nRemember to research {{images/technology_english/arrow-volley.webp}} at {{images/building_military/archery-range.webp}} too."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s37",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-IZRppjnrT0v7yJ2OEEjq-s37-n1",
+          "text": "Produce {{images/unit_siege/trebuchet.webp}} to destroy {{images/building_defensive/keep.webp}} and {{images/building_defensive/stone-wall.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "preset-hre-H5thJ3tB7loLiJUvAGSe",
+  "name": "HRE 城主宫殿 - 鹿群开局",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "SeekNDstroy",
+  "source": "https://aoe4guides.com/builds/H5thJ3tB7loLiJUvAGSe",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s1-n1",
+          "text": "鹿群较近（Hill and Dale、Sunken Lands、Atacama）：6 个 {{images/unit_worker/villager.webp}} + {{images/unit_hre/prelate.webp}} 全部去 {{resources/deer.webp}}\n{{images/unit_hre/prelate.webp}} 鼓舞 +35% 采集"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s2-n1",
+          "text": "前 4 个 {{images/unit_worker/villager.webp}} 从 {{images/building_economy/town-center.webp}} 去 {{resources/gold.webp}}；其中 1 个造 {{images/building_economy/house.webp}}\n之后 {{images/building_economy/town-center.webp}} {{general/rally.webp}} 挂 {{resources/deer.webp}}，一直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s3-n1",
+          "text": "{{ages/age_2.webp}} 用 {{images/landmark_hre/aachen-chapel.webp}} 升时代：2 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 出来，在伐木线旁边建\n所有 {{resources/sheep.webp}} 赶到 {{images/landmark_hre/aachen-chapel.webp}} 那侧的 {{images/building_economy/town-center.webp}} 旁边（在影响范围内）\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} 挂 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s4-n1",
+          "text": "{{resources/wood.webp}} 采到 200-300，都砍 {{resources/tree.webp}}\n用来造：2 个 {{images/building_economy/house.webp}} + 1-2 个 {{images/building_defensive/outpost.webp}}\n通常 1 个 {{images/building_defensive/outpost.webp}} 放 {{resources/gold.webp}} 处；如果 {{resources/gold.webp}} 完全敞开，或者对面是 {{flags/english.webp}}（{{images/unit_english/longbowman-2.webp}}），就造 2 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 4,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s5-n1",
+          "text": "{{ages/age_2.webp}} 前不久：3 个 {{images/unit_worker/villager.webp}} 采一轮 {{resources/stone.webp}}，用来装 {{images/technology_defensive/arrow-slits.webp}} 到 {{images/building_defensive/outpost.webp}} 上\n小地图，或对面是 {{images/unit_cavalry/knight-2.webp}} 文明：多采些 {{resources/stone.webp}} 出 Stone Fortifications（HRE 更便宜）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s6",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s6-n1",
+          "text": "{{ages/age_2.webp}} 5 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}}，先拍 {{images/building_defensive/outpost.webp}}（预计压力大就 6-8 个）\n造第 2 个 {{images/unit_hre/prelate.webp}}，让所有 {{images/unit_worker/villager.webp}} 都吃到灵感\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} 到 {{resources/food.webp}}，直到 {{ages/age_3.webp}} 指示\n一直在 {{resources/deer.webp}} 上待到对手派兵；做好侦查，尽量贪到极限"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s7-n1",
+          "text": "持续 {{general/rally.webp}} 到 {{resources/food.webp}}：先吃 {{resources/deer.webp}}，再吃 {{resources/sheep.webp}}，站进 {{images/landmark_hre/aachen-chapel.webp}} 影响力范围\n看到对方出兵：退回 {{resources/sheep.webp}}，收在你 {{images/building_economy/town-center.webp}} 旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s8-n1",
+          "text": "{{ages/age_3.webp}} 用 {{images/landmark_hre/burgrave-palace.webp}} 升时代：6 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 调来建造\n8 {{images/unit_worker/villager.webp}} 留在 {{resources/food.webp}}，其余去 {{resources/wood.webp}}\n升时代全程 {{images/building_economy/town-center.webp}} {{general/rally.webp}} 到 {{resources/wood.webp}}；建造者之后回 {{resources/food.webp}}\n{{images/landmark_hre/burgrave-palace.webp}} 建造期间侦查对手\n对快城堡 / 2 {{images/building_economy/town-center.webp}}：提前把 {{images/unit_hre/prelate.webp}} 派向 {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s9",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s9-n1",
+          "text": "{{ages/age_3.webp}} 直接拿 {{resources/relics.webp}}，用提前派出的 {{images/unit_hre/prelate.webp}}（放进 {{images/building_defensive/outpost.webp}} 或直接放地上）\n第一个建筑：{{images/building_religious/monastery.webp}} 拿 {{resources/relics.webp}}（对快城堡可先造 {{images/building_technology/blacksmith.webp}} 出远程护甲）\n之后在你基地周围造 {{images/building_defensive/palisade-wall.webp}} / {{images/building_defensive/stone-wall.webp}}，并出兵种克制"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s10",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s10-n1",
+          "text": "{{images/landmark_hre/burgrave-palace.webp}}（≈ 4 个 {{images/building_military/barracks.webp}}）：对封建 {{images/unit_cavalry/knight-2.webp}} 文明出 {{images/unit_infantry/spearman-1.webp}}，否则升 {{images/unit_infantry/man-at-arms-1.webp}} 并爆兵\n主动开战、强行冲阵；{{images/unit_infantry/man-at-arms-1.webp}} 有冲锋伤害：冲进去、打伤害、撤出来\n拿 {{resources/relics.webp}}（约 400 {{resources/gold.webp}}/分钟）和 {{resources/sacred_sites.webp}}（每处 100 {{resources/gold.webp}}/分钟）\n对大量 {{images/unit_infantry/crossbowman-3.webp}}：先用 {{images/unit_cavalry/horseman-1.webp}} 克制"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s11",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s11-n1",
+          "text": "对手龟家时去收地图上的 {{resources/deer.webp}}，之后才造 {{images/building_economy/farm.webp}}\n先研究 {{images/technology_hre/cistercian-churches.webp}}，在 {{images/building_religious/monastery.webp}} 里点，再造一个 {{images/building_religious/monastery.webp}}，让 {{images/unit_hre/prelate.webp}} 守在你资源点旁\n别忘了 {{images/technology_hre/inspired-warriors.webp}}：半格内单位 +10% 伤害、+1 护甲\n潜伏：把几个 {{images/unit_infantry/man-at-arms-1.webp}} 藏进对方基地，下次推进时打 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    }
+  ]
+}

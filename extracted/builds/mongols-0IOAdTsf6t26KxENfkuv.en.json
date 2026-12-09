@@ -1,0 +1,165 @@
+{
+  "id": "preset-mongols-0IOAdTsf6t26KxENfkuv",
+  "name": "Beastyqt mongol kashik",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Wanman",
+  "source": "https://aoe4guides.com/builds/0IOAdTsf6t26KxENfkuv",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s1-n1",
+          "text": "1 {{general/build.webp}} {{images/building_mongols/ovoo.webp}} , 5 to close {{resources/tree.webp}} until unpack"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s2-n1",
+          "text": "8 to {{resources/food.webp}} , then 3 to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s3-n1",
+          "text": "4 {{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s4-n1",
+          "text": "when 6 on {{resources/food.webp}} , {{general/rally.webp}} to {{resources/wood.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s5",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} on {{images/building_mongols/ovoo.webp}} and get {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/market.webp}} when stable ready\ngo to 8 on {{resources/wood.webp}} to preduce {{images/unit_worker/trader.webp}} and {{images/unit_infantry/archer-2.webp}}\n{{general/build.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s7-n1",
+          "text": "when 8 on {{resources/wood.webp}} get 6 on {{resources/gold.webp}} , after {{general/rally.webp}} to {{resources/food.webp}}\nstart producing {{images/unit_mongols/keshik-2.webp}} 4 with ovoo stone"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-0IOAdTsf6t26KxENfkuv-s8-n1",
+          "text": "strat producing {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    }
+  ]
+}

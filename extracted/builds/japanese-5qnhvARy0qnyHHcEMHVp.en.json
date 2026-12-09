@@ -1,0 +1,564 @@
+{
+  "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp",
+  "name": "Fast Castle (Mounted Samurai)",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "JesseBender",
+  "source": "https://aoe4guides.com/builds/5qnhvARy0qnyHHcEMHVp",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s1-n1",
+          "text": "2 {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} and 4 {{images/unit_worker/villager-japanese.webp}} to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s2-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager-japanese.webp}} to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s3-n1",
+          "text": "{{general/rally.webp}} 3 {{images/unit_worker/villager-japanese.webp}} to {{resources/gold.webp}} with {{images/building_japanese/forge-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s4-n1",
+          "text": "{{general/rally.webp}} 4 {{images/unit_worker/villager-japanese.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 175,
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s5-n1",
+          "text": "4 {{images/unit_worker/villager-japanese.webp}} from {{resources/sheep.webp}} to {{images/landmark_japanese/kura-storehouse-1.webp}} (close Wood)"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s6-n1",
+          "text": "{{general/rally.webp}} 5 {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s7-n1",
+          "text": "1 {{images/unit_worker/villager-japanese.webp}} from {{resources/berries.webp}} {{general/build.webp}} a {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s8",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s9-n1",
+          "text": "{{images/unit_worker/villager-japanese.webp}} from {{images/landmark_japanese/kura-storehouse-1.webp}} 2 to {{resources/gold.webp}} 1 to {{resources/sheep.webp}} 1 to {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s10-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/sheep.webp}} / {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s11-n1",
+          "text": "2 {{images/unit_worker/villager-japanese.webp}} from {{resources/gold.webp}} {{general/build.webp}} a {{images/building_defensive/outpost.webp}} {{images/technology_defensive/arrow-slits.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s12-n1",
+          "text": "each {{images/landmark_japanese/kura-storehouse-1.webp}} {{images/building_economy/farm.webp}} add a {{images/unit_worker/villager-japanese.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s13",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s13-n1",
+          "text": "empty {{resources/berries.webp}} {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} a {{images/building_japanese/farmhouse-1.webp}} and to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s14",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s14-n1",
+          "text": "second {{images/building_defensive/outpost.webp}} {{images/technology_defensive/arrow-slits.webp}} on {{resources/gold.webp}} (if you need)"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s15",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 462,
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s15-n1",
+          "text": "10 {{images/unit_worker/villager-japanese.webp}} from {{resources/food.webp}} to {{images/landmark_japanese/floating-gate-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s16",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 11
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s16-n1",
+          "text": "1 {{images/unit_worker/villager-japanese.webp}} from {{resources/wood.webp}} {{general/build.webp}} a {{images/building_military/stable.webp}} & {{images/building_japanese/farmhouse-1.webp}} -> {{images/unit_japanese/mounted-samurai-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s17",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 11
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s17-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s18",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 11
+      },
+      "timeSeconds": 524,
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s18-n1",
+          "text": "{{images/unit_worker/villager-japanese.webp}} from {{images/landmark_japanese/floating-gate-2.webp}} 5 to {{resources/gold.webp}} and 5 to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s19",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 4,
+        "gold": 10,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s19-n1",
+          "text": "{{general/rally.webp}} {{images/unit_japanese/mounted-samurai-3.webp}} to {{resources/relics.webp}} & {{images/unit_japanese/shinto-priest-3.webp}} yorishiro to {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s20",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s20-n1",
+          "text": "{{images/unit_japanese/shinto-priest-3.webp}} pick up {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s21",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s21-n1",
+          "text": "{{images/building_japanese/forge-1.webp}} research {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/fitted-leatherwork.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s22",
+      "age": 3,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 7,
+        "gold": 6,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s22-n1",
+          "text": "4 {{images/unit_worker/villager-japanese.webp}} from {{resources/gold.webp}} {{general/build.webp}} a {{images/building_japanese/shinto-shrine-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s23",
+      "age": 3,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 7,
+        "gold": 6,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s23-n1",
+          "text": "{{images/building_economy/town-center.webp}} to {{images/technology_japanese/daimyo-manor-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s24",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s24-n1",
+          "text": "2 {{images/unit_worker/villager-japanese.webp}} from {{resources/wood.webp}} {{general/build.webp}} a {{images/building_japanese/farmhouse-1.webp}} and 3 {{images/building_military/archery-range.webp}} -> {{images/unit_japanese/yumi-ashigaru-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s25",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s25-n1",
+          "text": "{{images/building_military/stable.webp}} {{images/building_military/archery-range.webp}} -> {{images/unit_japanese/mounted-samurai-3.webp}} {{images/unit_japanese/yumi-ashigaru-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s26",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s26-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}} & {{resources/food.webp}} {{general/build.webp}} {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s27",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s27-n1",
+          "text": "{{images/building_japanese/forge-1.webp}} research {{images/technology_japanese/tatara-1.webp}} {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/siege-engineering.webp}} & {{images/building_military/stable.webp}} -> {{images/unit_japanese/uma-bannerman-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s28",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s28-n1",
+          "text": "{{images/unit_japanese/shinto-priest-3.webp}} yorishiro to {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s29",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-5qnhvARy0qnyHHcEMHVp-s29-n1",
+          "text": "{{images/unit_japanese/shinto-priest-3.webp}} yorishiro to {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    }
+  ]
+}

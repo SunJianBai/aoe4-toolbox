@@ -1,0 +1,353 @@
+{
+  "id": "preset-french-vxATWKUMaqURCTW5ERJW",
+  "name": "MacroMindGG - 法兰西骑士压制（封建皇家骑士）",
+  "civilization": "french",
+  "matchup": "",
+  "author": "MicroMindGG",
+  "source": "https://aoe4guides.com/builds/vxATWKUMaqURCTW5ERJW",
+  "description": "用骑兵学校出封建皇家骑士压制，然后行会大厅升城堡。6 个采羊，3 个采金，14 村民时升时代。改编自 Swaggy Professor 的视频（JampiX 的 WTb8ufQnXZH0jJTjGJ04），重新对了时间，并把马厩 / 靶场和采鹿的步骤写了出来。为 AoE4 Helper 悬浮窗制作。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager.webp}} 全去采 {{resources/sheep.webp}} 。{{images/unit_cavalry/scout.webp}} ：带 2 只 {{resources/sheep.webp}} 回 {{images/building_economy/town-center.webp}} ，然后去敌方基地找落单的 {{images/unit_worker/villager.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 17,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s2-n1",
+          "text": "第 7 个 {{images/unit_worker/villager.webp}} 去采 {{resources/sheep.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 33,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s3-n1",
+          "text": "第 8 个 {{images/unit_worker/villager.webp}} 先建一座 {{images/building_economy/house.webp}} ，然后建 {{images/building_economy/mining-camp.webp}} 放在 {{resources/gold.webp}} 处，接着采 {{resources/gold.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 66,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s4-n1",
+          "text": "第 9-10 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}} ：共 3 个采 {{resources/gold.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 133,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s5-n1",
+          "text": "第 11-14 个 {{images/unit_worker/villager.webp}} 去采 {{resources/sheep.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s6-n1",
+          "text": "14 {{images/unit_worker/villager.webp}}（15 人口）时：5 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}} 骑兵学校（400 {{resources/food.webp}}，200 {{resources/gold.webp}}）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s7-n1",
+          "text": "继续出 {{images/unit_worker/villager.webp}}：15-18 个去 {{resources/sheep.webp}}（第 18 个正好在封建时代前后出来）。用 {{images/unit_cavalry/scout.webp}} 侦察敌方 {{resources/gold.webp}}，为首个 {{images/unit_french/royal-knight-2.webp}} 做准备。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s8-n1",
+          "text": "{{ages/age_2.webp}} 封建时代。{{images/unit_french/royal-knight-2.webp}} 从 {{images/landmark_french/school-of-cavalry.webp}} 骑兵学校不停出（140 {{resources/food.webp}}，100 {{resources/gold.webp}}）；派去敌方 {{resources/gold.webp}} 骚扰 {{images/unit_worker/villager.webp}}。\n5 个建造者：2 个去 {{resources/gold.webp}}，3 个 {{general/build.webp}} {{images/building_economy/house.webp}} + {{images/building_economy/lumber-camp.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s9-n1",
+          "text": "3 个建造者砍 {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 266,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s10-n1",
+          "text": "{{images/unit_worker/villager.webp}} 19-20 个去 {{resources/sheep.webp}}：其中 12 个采 {{resources/food.webp}}。\n当第一个 {{images/unit_french/royal-knight-2.webp}} 排上队：8 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} 在 {{resources/deer.webp}} 处并打猎。需要的话派 1 个 {{images/unit_french/royal-knight-2.webp}} 守住 {{resources/deer.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s11-n1",
+          "text": "经济科技按此顺序，但 {{images/unit_french/royal-knight-2.webp}} 优先：{{images/technology_economy/survival-techniques.webp}} 生存技术（{{images/building_economy/mill.webp}}）、{{images/technology_economy/specialized-pick.webp}} 专业镐（{{images/building_economy/mining-camp.webp}}）、{{images/technology_economy/wheelbarrow.webp}} 手推车（{{images/building_economy/mill.webp}}）、{{images/technology_economy/double-broadaxe.webp}} 双刃阔斧（{{images/building_economy/lumber-camp.webp}}）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s12",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 342,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s12-n1",
+          "text": "{{images/unit_worker/villager.webp}} 21-24 个去 {{resources/wood.webp}}。约 5:30 让一个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 造 {{images/building_economy/house.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 399,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s13-n1",
+          "text": "{{images/unit_worker/villager.webp}} 25-27 个去 {{resources/gold.webp}}。\n{{general/build.webp}} {{images/building_military/stable.webp}}，然后 {{images/building_military/archery-range.webp}}（对方长矛兵多就先靶场）。不停出 {{images/unit_french/royal-knight-2.webp}} + {{images/unit_infantry/archer-2.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s14",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 7,
+        "gold": 16,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s14-n1",
+          "text": "{{images/unit_worker/villager.webp}} 28-39 个：{{resources/gold.webp}}、{{resources/gold.webp}}、{{resources/food.webp}}，循环。每 10 人口补一个 {{images/building_economy/house.webp}}。持续用 {{images/unit_french/royal-knight-2.webp}} + {{images/unit_infantry/archer-2.webp}} 进攻。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s15",
+      "age": 2,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 4,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s15-n1",
+          "text": "{{images/unit_worker/villager.webp}} 40-42 个去 {{resources/gold.webp}}。抽 3 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 离开 {{resources/wood.webp}}（2 个去 {{resources/food.webp}}，1 个去 {{resources/gold.webp}}）：18 {{resources/food.webp}}、4 {{resources/wood.webp}}、20 {{resources/gold.webp}}，用于升城堡时代（1200 {{resources/food.webp}}，600 {{resources/gold.webp}}）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s16",
+      "age": 2,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 12
+      },
+      "timeSeconds": 790,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s16-n1",
+          "text": "12 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_french/guild-hall.webp}} 行会大厅（改 {{images/landmark_french/royal-institute.webp}} 皇家学院，若已有成型的 {{images/unit_french/royal-knight-2.webp}} 大军）。{{general/build.webp}} {{images/building_technology/blacksmith.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s17",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 6,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 830,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s17-n1",
+          "text": "{{ages/age_3.webp}} 城堡时代。建造者回去工作：26 {{resources/food.webp}}，6 {{resources/wood.webp}}，13 {{resources/gold.webp}}。立刻升级 {{images/unit_french/royal-knight-2.webp}} 和 {{images/unit_infantry/archer-2.webp}}，开始 {{images/building_technology/blacksmith.webp}} 科技升级。"
+        }
+      ]
+    }
+  ]
+}

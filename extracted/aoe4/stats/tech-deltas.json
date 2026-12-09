@@ -1,0 +1,42 @@
+{
+ "military-academy": [
+  {
+   "prop": "训练时间",
+   "from": 15.79,
+   "to": 21.0
+  }
+ ],
+ "bloomery": [
+  {
+   "prop": "斧攻击",
+   "from": 3.0,
+   "to": 2.0
+  },
+  {
+   "prop": "斧对攻城",
+   "from": 13.0,
+   "to": 12.0
+  }
+ ],
+ "fitted-leatherwork": [
+  {
+   "prop": "近甲",
+   "from": 0.0,
+   "to": 2.0
+  }
+ ],
+ "iron-undermesh": [
+  {
+   "prop": "远甲",
+   "from": 2.0,
+   "to": 1.0
+  }
+ ],
+ "royal-bloodlines": [
+  {
+   "prop": "生命",
+   "from": 149.0,
+   "to": 110.0
+  }
+ ]
+}

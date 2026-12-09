@@ -1,0 +1,241 @@
+{
+  "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS",
+  "name": "Vortix Macedonian All-in for dummies",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "St1ngard",
+  "source": "https://aoe4guides.com/builds/Yninh0pPlfzVwrsUthWS",
+  "description": "Very Easy Low - Medium ELO for Macedonians",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} {{resources/food.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s2-n1",
+          "text": "Next {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} [When Villager 75% Completion Move 1 {{images/unit_worker/villager.webp}} from {{resources/food.webp}} and {{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}} [try to {{general/build.webp}} it close to TC)"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s3-n1",
+          "text": "Rally to {{resources/food.webp}} and move {{images/unit_worker/villager.webp}} who built {{images/building_macedonian/varangian_warcamp.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s4-n1",
+          "text": "Age up {{ages/age_2.webp}} with 4 {{resources/food.webp}} {{images/unit_worker/villager.webp}} with {{images/landmark_byzantines/imperial-hippodrome-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s5-n1",
+          "text": "Move 2 {{images/unit_worker/villager.webp}} from {{resources/food.webp}} to {{resources/wood.webp}} | {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} and keep {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s6-n1",
+          "text": "Once 5 {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} {{general/rally.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s7-n1",
+          "text": "Produce {{images/unit_macedonian/hippodrome_horseman.webp}} and move 5 {{images/landmark_byzantines/imperial-hippodrome-1.webp}} {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} | Use 1 to {{general/build.webp}} {{images/building_economy/mill.webp}} and 1 to {{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}} | Use 1 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} to {{general/build.webp}} {{images/building_economy/house.webp}} (Keep {{general/rally.webp}} to {{resources/food.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s8",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s8-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} as soon as you can and harass with {{images/unit_macedonian/hippodrome_horseman.webp}} and {{images/unit_macedonian/hippodrome_scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s9",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/market.webp}} with {{resources/wood.webp}} {{images/unit_worker/villager.webp}} and use excess {{resources/gold.webp}} to buy {{resources/wood.webp}} for production buildings | Move 2 {{resources/food.webp}} to {{resources/gold.webp}} (Keep producing {{images/unit_macedonian/hippodrome_horseman.webp}} and keep {{general/rally.webp}} to {{resources/food.webp}} until 10 then {{general/rally.webp}} to {{resources/wood.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s10",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s10-n1",
+          "text": "Once you buy {{resources/wood.webp}} {{general/build.webp}} {{images/building_macedonian/varangian_stronghold.webp}} with {{resources/wood.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s11",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s11-n1",
+          "text": "Research {{images/technology_macedonian/scale-barding-2.webp}} on {{images/building_macedonian/varangian_arsenal.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s12",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s12-n1",
+          "text": "Produce units based on what you are against and use {{images/building_economy/market.webp}} to buy more {{resources/wood.webp}} and {{general/build.webp}} another {{images/building_macedonian/varangian_stronghold.webp}} to keep producing units faster | Research {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    }
+  ]
+}

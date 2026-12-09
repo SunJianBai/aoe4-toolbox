@@ -1,0 +1,70 @@
+{
+  "id": "preset-chinese-cSGpXHncgixld05yoo4L",
+  "name": "如何打「超模」中国战术",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Nabs96",
+  "source": "https://aoe4guides.com/builds/cSGpXHncgixld05yoo4L",
+  "description": "这套 很老，但依然好用",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-cSGpXHncgixld05yoo4L-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-cSGpXHncgixld05yoo4L-s1-n1",
+          "text": "{{images/building_economy/town-center.webp}} 排 1 个 {{images/unit_chinese/imperial-official.webp}}，派 6 个 {{images/unit_worker/villager-china.webp}} 去最近的 {{resources/tree.webp}}，{{general/build.webp}} 一个 {{images/building_economy/mill.webp}} 在 {{images/building_economy/town-center.webp}} 旁，让 {{images/unit_chinese/imperial-official.webp}} 监督它，然后让 {{images/unit_worker/villager-china.webp}} 把木材交到 {{images/building_economy/mill.webp}}，把所有 {{resources/sheep.webp}} 送到 {{images/building_economy/mill.webp}}。{{general/rally.webp}} 1 个 {{images/unit_worker/villager-china.webp}} 从 {{images/building_economy/town-center.webp}} 出，{{general/build.webp}} {{images/building_chinese/village.webp}} 在 {{resources/berries.webp}} 旁。{{general/rally.webp}} 1 个 {{images/unit_worker/villager-china.webp}} 去 {{resources/tree.webp}} 采 {{resources/wood.webp}} 凑够 50，再 {{general/rally.webp}} 设回 {{resources/sheep.webp}}。\n5 个 {{images/unit_worker/villager-china.webp}} 从 {{resources/sheep.webp}} 拉去采 {{resources/wood.webp}}，也就是 {{resources/tree.webp}} 那条线（木材别交到 {{images/building_economy/town-center.webp}}），再让她们去 {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}。\n再调 1 个 {{images/unit_worker/villager-china.webp}} 从 {{resources/sheep.webp}} 去 {{general/build.webp}} {{images/landmark_chinese/imperial-academy.webp}}（尽量找个靠近 {{resources/wood.webp}} 和 {{resources/gold.webp}}，或者 {{resources/food.webp}} {{resources/berries.webp}} 的位置"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-cSGpXHncgixld05yoo4L-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-cSGpXHncgixld05yoo4L-s2-n1",
+          "text": "{{general/rally.webp}} 设回 {{resources/sheep.webp}}（这个阶段你应该有 10 个 {{images/unit_worker/villager-china.webp}} 采 {{resources/sheep.webp}}、5 个采 {{resources/gold.webp}}）。然后 {{general/rally.webp}} 1 个 {{images/unit_worker/villager-china.webp}} 去木材线 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}。\n把 5 个 {{images/unit_worker/villager-china.webp}} 从 {{resources/gold.webp}} 全拉去 {{general/build.webp}} {{images/landmark_chinese/barbican-of-the-sun.webp}} 保护 {{resources/gold.webp}}。然后把所有 {{images/unit_worker/villager-china.webp}} 从 {{resources/sheep.webp}} 调去采 {{resources/wood.webp}}，这边的 {{images/building_economy/lumber-camp.webp}} 交给 {{images/unit_chinese/imperial-official.webp}}（从 {{images/building_economy/mill.webp}} 调）监督，然后 {{general/rally.webp}} 设回 {{resources/sheep.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-cSGpXHncgixld05yoo4L-s3",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-cSGpXHncgixld05yoo4L-s3-n1",
+          "text": "排 1 个 {{images/unit_chinese/imperial-official.webp}} 从 {{images/landmark_chinese/imperial-academy.webp}}，派 3 个 {{images/unit_worker/villager-china.webp}} 从 {{resources/wood.webp}} 去 {{resources/sheep.webp}}，然后 {{general/rally.webp}} 到 {{resources/sheep.webp}}\n宋朝，留 8 个 {{images/unit_worker/villager-china.webp}} 在 {{resources/wood.webp}}。\n派 1 个去 {{general/build.webp}} {{images/building_military/archery-range.webp}}，再把 {{images/unit_chinese/imperial-official.webp}} 从 {{images/building_economy/lumber-camp.webp}} 调回 {{images/building_economy/mill.webp}}。派第 2 个 {{images/unit_chinese/imperial-official.webp}} 去监督 {{images/building_military/archery-range.webp}} 并出 {{images/unit_chinese/zhuge-nu-2.webp}}。派 1 个 {{images/unit_worker/villager-china.webp}} 去 {{general/build.webp}} {{images/building_technology/blacksmith.webp}}。\n当有 12 个 {{images/unit_worker/villager-china.webp}} 在 {{resources/food.webp}} 上时，{{general/rally.webp}} 到 {{resources/wood.webp}}。（继续出 {{images/unit_chinese/imperial-official.webp}}）。开始升级 {{images/technology_economy/double-broadaxe.webp}} {{images/technology_military/balanced-projectiles.webp}} {{images/technology_economy/forestry.webp}} {{images/technology_military/iron-undermesh.webp}}。\n派 1 个 {{images/unit_worker/villager-china.webp}} 去 {{general/build.webp}} {{images/building_military/barracks.webp}} 并出 {{images/unit_infantry/spearman-1.webp}}。升级 {{images/technology_military/siege-engineering.webp}} {{images/technology_chinese/imperial-examination.webp}} 长矛兵升级，\n派 1 个 {{images/unit_worker/villager-china.webp}} 去 {{general/build.webp}} 第 2 个 {{images/building_military/archery-range.webp}}，然后是第 3 个 {{images/building_military/archery-range.webp}}。（此时你应该有 12 个 {{images/unit_worker/villager-china.webp}} 在 {{resources/food.webp}}、22 个在 {{resources/wood.webp}}、5 个在 {{resources/gold.webp}}）。\n升级 {{images/technology_economy/horticulture.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_military/fitted-leatherwork.webp}}，{{general/rally.webp}} 一直放 {{resources/wood.webp}} 到 25 个，再放 {{resources/food.webp}} 到 20 个，然后放 {{resources/gold.webp}}。"
+        }
+      ]
+    }
+  ]
+}

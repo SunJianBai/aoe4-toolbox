@@ -1,0 +1,247 @@
+{
+  "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F",
+  "name": "Delhi Fast Ghazi into Age 3 (2026)",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "The Prophet",
+  "source": "https://aoe4guides.com/builds/QnLeANs4VNDNo3bo5v7F",
+  "description": "See video link for more tips",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s1-n1",
+          "text": "5 starting {{images/unit_worker/villager-delhi.webp}} to {{resources/tree.webp}} to chop 50 {{resources/wood.webp}} then {{general/build.webp}} {{images/building_economy/mill.webp}} on {{resources/berries.webp}}\n1 {{images/unit_worker/villager-delhi.webp}} builds {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s2-n1",
+          "text": "new {{images/unit_worker/villager-delhi.webp}} builds {{images/building_economy/house.webp}} then {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s3-n1",
+          "text": "1 new {{images/unit_worker/villager-delhi.webp}} to {{resources/food.webp}} (8 total)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s4-n1",
+          "text": "3 new {{images/unit_worker/villager-delhi.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s5-n1",
+          "text": "2 new {{images/unit_worker/villager-delhi.webp}} to chopped {{resources/tree.webp}} , then 1 new {{images/unit_worker/villager-delhi.webp}} to {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} at woodline (pull the 2 {{images/unit_worker/villager-delhi.webp}} from straggler when 50 {{resources/wood.webp}} )\nKeep rallying to {{resources/wood.webp}} until 5"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s6",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s6-n1",
+          "text": "{{images/landmark_delhi/dome-of-the-faith.webp}} on {{resources/berries.webp}} with 4 {{resources/berries.webp}} {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s7-n1",
+          "text": "{{images/building_economy/mill.webp}} : {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/professional-scouts.webp}} {{images/technology_economy/survival-techniques.webp}} {{images/technology_economy/horticulture.webp}}\n{{images/building_religious/mosque.webp}} : {{images/technology_delhi/efficient-production.webp}} {{images/technology_religious/piety.webp}} (cancel {{images/technology_religious/piety.webp}} for instant research of {{images/technology_delhi/sanctity.webp}} on feudal age up) {{images/technology_delhi/sanctity.webp}} {{images/technology_delhi/all-seeing-eye.webp}}\n{{images/building_economy/lumber-camp.webp}} : {{images/technology_economy/forestry.webp}} {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s8-n1",
+          "text": "when 5 on {{resources/wood.webp}} you {{general/rally.webp}} back to {{resources/sheep.webp}} until 12. Then {{resources/wood.webp}} again until 12"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s9-n1",
+          "text": "Queue all feudal upgrades\n2 {{images/unit_worker/villager-delhi.webp}} from {{resources/wood.webp}} {{general/build.webp}} {{images/building_military/stable.webp}} ( put {{images/unit_delhi/scholar.webp}} inside {{images/building_military/stable.webp}} and pump {{images/unit_delhi/ghazi-raider-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s10-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}} in whatever order makes sense (usually go production buildings first and add 2x blacksmiths later around 8-10 mins)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s11-n1",
+          "text": "Only go age 3 when you have secured 2 deer packs with {{images/technology_economy/professional-scouts.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s12",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-QnLeANs4VNDNo3bo5v7F-s12-n1",
+          "text": "In age 3 immediately queue {{images/unit_delhi/war-elephant.webp}} and add 2 more {{images/building_military/archery-range.webp}} for {{images/unit_infantry/archer-2.webp}} + {{images/unit_infantry/crossbowman-3.webp}}\nAlso Start {{resources/stone.webp}} for {{images/building_defensive/keep.webp}} & {{images/technology_delhi/village-fortresses.webp}}"
+        }
+      ]
+    }
+  ]
+}

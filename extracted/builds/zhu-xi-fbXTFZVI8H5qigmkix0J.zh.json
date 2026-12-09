@@ -1,0 +1,109 @@
+{
+  "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J",
+  "name": "朱熹封建一波",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "Gissa777",
+  "source": "https://aoe4guides.com/builds/fbXTFZVI8H5qigmkix0J",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s1-n1",
+          "text": "5 {{images/building_economy/mill.webp}} {{resources/food.webp}} {{resources/berries.webp}} {{general/rally.webp}} {{resources/gold.webp}} 2 {{images/building_economy/mining-camp.webp}} {{images/building_chinese/village.webp}} {{general/rally.webp}} {{resources/food.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s2",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s2-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} {{images/building_economy/lumber-camp.webp}} {{general/rally.webp}} {{resources/wood.webp}} #6 -> {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s3",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s3-n1",
+          "text": "{{images/building_military/stable.webp}} {{images/technology_economy/professional-scouts.webp}} +4 {{images/unit_cavalry/scout.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}} {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s4",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 13,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s4-n1",
+          "text": "{{images/building_military/archery-range.webp}} {{images/building_technology/blacksmith.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/survival-techniques.webp}} {{images/unit_chinese/imperial-official.webp}} {{images/unit_chinese/imperial-official.webp}} {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s5",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-fbXTFZVI8H5qigmkix0J-s5-n1",
+          "text": "{{images/technology_military/iron-undermesh.webp}} {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/siege-engineering.webp}}"
+        }
+      ]
+    }
+  ]
+}

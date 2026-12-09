@@ -1,0 +1,23 @@
+{
+  "communityVersion": 1,
+  "updatedAt": "2026-11-27T04:13:18.555Z",
+  "builds": [
+    {
+      "slug": "chinese-0jwoeyq",
+      "civ": "chinese",
+      "nameZh": "中国命官开直宋朝诸葛弩流程",
+      "blurbZh": "宋朝加速生产农民+翰林院税金翻倍经济越打越富，单一兵种适合新手学习快速爆兵。",
+      "author": "阿缘AhhYuan",
+      "matchup": "通用（对抗英格兰除外）",
+      "steps": 5,
+      "ageTimings": {
+        "feudal": 0
+      },
+      "publishedAt": 1795752798553,
+      "files": {
+        "zh": "chinese-0jwoeyq.zh.json"
+      },
+      "sha256": "ffb6c4b7f577af4058dd2341261969e7cb3a45f26c7f1a89b51d0019c97a2d50"
+    }
+  ]
+}

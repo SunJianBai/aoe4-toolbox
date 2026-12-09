@@ -1,0 +1,222 @@
+{
+  "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On",
+  "name": "蒙古突骑与可汗猎手建序",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Tomioka2003",
+  "source": "https://aoe4guides.com/builds/eST9JVKSuIFQuz6iJ5On",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-mongols.webp}} 去采 {{resources/sheep.webp}}，{{general/rally.webp}} 设到 {{resources/sheep.webp}} 直到 7 个 {{images/unit_worker/villager-mongols.webp}}\n1 个 {{general/build.webp}} {{images/building_mongols/ovoo.webp}} 建在 {{resources/stone.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s2-n1",
+          "text": "7 个 {{images/unit_worker/villager-mongols.webp}} 采 {{resources/sheep.webp}} 后，{{general/rally.webp}} 设到 {{resources/gold.webp}} 直到 3 个 {{images/unit_worker/villager-mongols.webp}}\n{{general/rally.webp}} 设回 {{resources/sheep.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s3-n1",
+          "text": "{{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}}，用 4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 来建，{{general/rally.webp}} 设到 {{resources/food.webp}} 直到 5 个 {{images/unit_worker/villager-mongols.webp}}\n把 3 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 调去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s4-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s5-n1",
+          "text": "{{images/landmark_mongols/deer-stones.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 回去采 {{resources/sheep.webp}}\n1 或 2 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} 一个 {{images/building_military/archery-range.webp}} 建在 {{images/building_mongols/ovoo.webp}} 上\n{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} 去 {{resources/gold.webp}} 直到 5 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s6-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} 造完 {{images/building_military/archery-range.webp}} 后回去采 {{resources/wood.webp}}\n立刻排队 2 个 {{images/unit_mongols/mangudai.webp}}（从 {{images/building_military/archery-range.webp}} 出）并骚扰，另外找时间出 {{images/unit_mongols/khans-hunter.webp}}\n注意 - 不要出 {{images/unit_mongols/mangudai.webp}} 来对抗 {{flags/english.webp}}\n研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s7-n1",
+          "text": "生产 {{images/unit_worker/villager-mongols.webp}} 去采 {{resources/food.webp}}\n{{general/build.webp}} 一个 {{images/building_economy/market.webp}} 并开始贸易（如果对手直城，可以出两个 {{images/building_economy/market.webp}}，一边骚扰对手一边贪经济）"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 11,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s8-n1",
+          "text": "把 4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 调去 {{resources/wood.webp}}，攒木材出 {{images/unit_worker/trader.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s9",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s9-n1",
+          "text": "{{general/rally.webp}} 几个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/gold.webp}}\n研究 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s10",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s10-n1",
+          "text": "{{general/rally.webp}} 继续留在 {{resources/food.webp}}（可以根据最缺的资源，把采 {{resources/food.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 调去其他资源，比如 {{resources/wood.webp}} 或 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s11",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 16,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s11-n1",
+          "text": "造 {{images/building_technology/blacksmith.webp}} 并研究 {{images/technology_military/steeled-arrow.webp}} 或 {{images/technology_military/iron-undermesh.webp}}\n继续爆 {{images/unit_mongols/mangudai.webp}} 并骚扰，如果对手用弓箭手反击，就出 {{images/unit_mongols/keshik-2.webp}} 或 {{images/unit_infantry/archer-2.webp}}，因为你有 {{images/unit_mongols/khan-1.webp}} 和 {{images/unit_mongols/khans-hunter.webp}} 的加成"
+        }
+      ]
+    }
+  ]
+}

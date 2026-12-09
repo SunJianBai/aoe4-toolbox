@@ -1,0 +1,193 @@
+{
+  "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G",
+  "name": "蒙古怯薛贸易 Beasty",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Youmaycallme_V",
+  "source": "https://aoe4guides.com/builds/zP9qR0JChvmrVZXaKR6G",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s1-n1",
+          "text": "{{images/building_economy/town-center.webp}} 点 {{resources/wood.webp}} ，1 个 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}} 后去 {{resources/food.webp}} 。5 个去 {{resources/wood.webp}} 凑 50，然后 5 个去 {{resources/food.webp}} ，{{images/building_mongols/ger.webp}} 放 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s2-n1",
+          "text": "8 个采 {{resources/food.webp}} ，然后 3 个采 {{resources/gold.webp}} ，之后集结点转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s3-n1",
+          "text": "4 个 {{images/unit_worker/villager-mongols.webp}} 采 {{resources/food.webp}} ，{{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}} ，集结点先派 2 个去 {{resources/food.webp}} ，然后回 {{resources/wood.webp}} 到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s4",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s4-n1",
+          "text": "1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 去敖包上 {{general/build.webp}} 马厩，购买 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s5",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s5-n1",
+          "text": "2 个 {{images/unit_mongols/keshik-2.webp}} ，{{general/build.webp}} 市场"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s6",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s6-n1",
+          "text": "2 个 {{images/unit_mongols/keshik-2.webp}} 用掉最后的石料，之后石料只用于弓箭手和塔"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s7",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s7-n1",
+          "text": "{{general/build.webp}} 敖包靶场，用采 {{resources/food.webp}} 的 {{images/unit_worker/villager-mongols.webp}} ，造 {{images/unit_worker/trader.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s8",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s8-n1",
+          "text": "2 个 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s9-n1",
+          "text": "升 {{ages/age_3.webp}} 选 {{images/landmark_mongols/kurultai.webp}}"
+        }
+      ]
+    }
+  ]
+}

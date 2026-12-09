@@ -1,0 +1,263 @@
+{
+  "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy",
+  "name": "Fast Castle (2026)",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/Osr0kBDqupiejJsGQcFy",
+  "description": "See linked video for the guide",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 23,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s3-n1",
+          "text": "When deer is found, take 4-5 vills to the deer pack and get {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 69,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s4-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} until 8 on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": []
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 175,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s6-n1",
+          "text": "Start aging up with 3 {{images/unit_worker/villager.webp}} on {{images/landmark_hre/aachen-chapel.webp}} on woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} again"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s8",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s8-n1",
+          "text": "Make a {{images/building_military/stable.webp}} and a {{images/unit_dragon/gilded-horseman-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s9-n1",
+          "text": "Now start macroing for additional towers or units if needed. Otherwise 2:1 split between {{resources/food.webp}} & {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s10-n1",
+          "text": "See guide for additional steps"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 415,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s11-n1",
+          "text": "{{images/landmark_hre/regnitz-cathedral.webp}} with 6 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s12-n1",
+          "text": "macro {{resources/wood.webp}} for more production ( {{images/building_military/archery-range.webp}} + {{images/building_military/stable.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s13",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-Osr0kBDqupiejJsGQcFy-s13-n1",
+          "text": "When in castle spam monks for {{resources/relics.webp}} and healing. Make {{images/unit_dragon/gilded-knight-3.webp}} & {{images/unit_dragon/gilded-archer-2.webp}} and play heavy castle age. Start farming around chapel and secure gold on map."
+        }
+      ]
+    }
+  ]
+}

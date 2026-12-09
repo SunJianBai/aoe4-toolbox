@@ -1,0 +1,373 @@
+{
+  "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc",
+  "name": "Fast 2 TC Econ Power House",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "andymiky",
+  "source": "https://aoe4guides.com/builds/kWILI29NZS4tprhdcHKc",
+  "description": "First time making a guide and I couldn't find any for 2 TC and I like econ. Hope this gets refined by others especially into the wood transition. There is a bit of a delay between when you get 350 stone and the 400 wood. About 10-20 sec depending, but I guess thats a good time to move the stone vills to where you need the 2nd TC made. You can generally start making archers from 6:45 when the archery range gets built but you are still quite vulnerable to pre 2nd TC built rush. Idea is, the second you age up to 2, you should be able to put down your second TC.\nIf you are good with sheep, 4 vills on food, and rest and rally to wood should be fine. If you are severely lacking sheep, you should get the 5th vill to make mill and go to berries. Will slow you down by 50 wood though.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s1-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} Sheep under TC {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s2-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} x2 rally to {{resources/gold.webp}} , {{general/build.webp}} {{images/building_economy/mining-camp.webp}} , w/ second {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 50,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s3-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} rally 1 to Sheep {{resources/sheep.webp}} , x2 to {{resources/stone.webp}} , {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 2,
+        "builder": 1
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s4-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} x1 go and age up {{general/build.webp}} , {{images/unit_worker/villager.webp}} x2 on {{resources/wood.webp}} , rally 6 on wood, {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} and {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 2,
+        "stone": 2,
+        "builder": 1
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s5-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} x1 new vill - {{general/build.webp}} Mill {{images/building_economy/mill.webp}} and leave them there {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 2,
+        "stone": 2,
+        "builder": 1
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s6-n1",
+          "text": "rally to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 2,
+        "stone": 2,
+        "builder": 1
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s8",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s8-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} , with the 2 villagers that were on stone, get {{images/technology_economy/wheelbarrow.webp}} asap and {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s9-n1",
+          "text": "{{general/build.webp}} An Archery Range {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s10",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s10-n1",
+          "text": "Continue {{images/unit_worker/villager-abbasid.webp}} rally to Sheep {{resources/sheep.webp}}\nThink about going to {{resources/deer.webp}} or {{resources/boar.webp}} or {{images/unit_ship/fishing-boat.webp}}\n{{images/technology_military/steeled-arrow.webp}} Research"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s11-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} rally 1 TC to Food {{resources/berries.webp}} / {{resources/deer.webp}} and 1 TC to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s12",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 15,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s12-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} Split Evenly"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s13-n1",
+          "text": "{{images/building_military/barracks.webp}} for Spears and UPGRADE SPEARMEN"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s14",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 20,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 645,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s14-n1",
+          "text": "Spearman {{images/unit_dragon/gilded-spearman-1.webp}} x3 and Archer {{images/unit_dragon/gilded-archer-2.webp}} x6"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s15",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 20,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 685,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s15-n1",
+          "text": "Spearman {{images/unit_dragon/gilded-spearman-1.webp}} x4 and Archer {{images/unit_dragon/gilded-archer-2.webp}} x8 , 1st TC to {{resources/gold.webp}} , 2nd TC to {{resources/food.webp}} , get {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s16",
+      "age": 2,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 20,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s16-n1",
+          "text": "Switch to {{resources/deer.webp}} , think about {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s17",
+      "age": 2,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 20,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 810,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s17-n1",
+          "text": "{{images/unit_worker/villager.webp}} x5 to {{general/build.webp}} Burgrave palace"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s18",
+      "age": 2,
+      "villagerCount": 46,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 20,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 830,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-kWILI29NZS4tprhdcHKc-s18-n1",
+          "text": "Keep building {{images/building_economy/farm.webp}} and rallying to 1st TC {{resources/gold.webp}} and 2nd TC {{resources/food.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1",
+  "name": "阿拔斯单城镇中心行政翼开局",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "THYONE",
+  "source": "https://aoe4guides.com/builds/KaCPgHKWlTdW0iRrOxH1",
+  "description": "视频链接里的第一局\n个人自用，所以有些标注可能不准确，因为我是新手。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 16,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s1-n1",
+          "text": "把所有 {{images/unit_worker/villager-abbasid.webp}} 派去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 21,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s2-n1",
+          "text": "第一个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}} 建造 {{images/landmark_abbasid/house-of-wisdom.webp}}，第二个 {{images/unit_worker/villager-abbasid.webp}} 建造 {{images/building_economy/mining-camp.webp}} 然后排去采金"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s3-n1",
+          "text": "{{general/rally.webp}} 至 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s4-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_abbasid/trade-wing.webp}}（现在是行政翼）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 142,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s5-n1",
+          "text": "4/5 个 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/sheep.webp}} 去城镇中心周围的 {{resources/wood.webp}}，{{general/rally.webp}} 设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s6-n1",
+          "text": "第 6 个 {{images/unit_worker/villager-abbasid.webp}} 在林线建造 {{images/building_economy/lumber-camp.webp}}，{{general/rally.webp}} 设到林线的 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s7-n1",
+          "text": "城镇中心排出的 {{images/unit_worker/villager-abbasid.webp}} 全去林线，拿 1 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{general/build.webp}} {{images/building_economy/house.webp}}，然后去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s8",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s8-n1",
+          "text": "在 {{images/building_economy/mill.webp}} 升级 {{images/technology_abbasid/fresh-foodstuffs.webp}}，在 {{images/building_economy/lumber-camp.webp}} 升级 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 252,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s9-n1",
+          "text": "{{general/rally.webp}} 拉回 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s10",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s10-n1",
+          "text": "1 个 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/wood.webp}} 去 {{general/build.webp}} {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}} / {{images/building_military/barracks.webp}}，视情况而定"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s11",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s11-n1",
+          "text": "在 {{images/building_economy/mill.webp}} 升级 {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s12",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s12-n1",
+          "text": "用 {{resources/wood.webp}} 上的 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} 第二军事生产建筑（通常用 {{images/building_military/archery-range.webp}} 补足）+ {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s13",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s13-n1",
+          "text": "用 1 个 {{resources/berries.webp}} 上的 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} 2 个 {{images/building_economy/house.webp}} + 排 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s14",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s14-n1",
+          "text": "根据所用兵种升级 {{images/technology_military/steeled-arrow.webp}} / {{images/technology_military/bloomery.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s15",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-abbasid-KaCPgHKWlTdW0iRrOxH1-s15-n1",
+          "text": "升级 {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    }
+  ]
+}

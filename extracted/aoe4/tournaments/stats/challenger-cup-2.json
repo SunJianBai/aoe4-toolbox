@@ -1,0 +1,188 @@
+{
+ "tournamentId": 950,
+ "name": "Challenger Cup 2",
+ "startDate": "2026-11-21",
+ "endDate": "2026-12-06",
+ "participants": 39,
+ "generatedAt": "2026-12-01T02:26:59.799Z",
+ "source": "aoe4world games + Liquipedia participants",
+ "games": 102,
+ "civCount": 25,
+ "civs": [
+  {
+   "civ": "japanese",
+   "games": 4,
+   "wins": 4,
+   "winRate": 100,
+   "shrunkWinRate": 64.28571428571429
+  },
+  {
+   "civ": "vikings",
+   "games": 94,
+   "wins": 60,
+   "winRate": 63.829787234042556,
+   "shrunkWinRate": 62.5
+  },
+  {
+   "civ": "house_of_lancaster",
+   "games": 12,
+   "wins": 8,
+   "winRate": 66.66666666666666,
+   "shrunkWinRate": 59.09090909090909
+  },
+  {
+   "civ": "abbasid_dynasty",
+   "games": 12,
+   "wins": 8,
+   "winRate": 66.66666666666666,
+   "shrunkWinRate": 59.09090909090909
+  },
+  {
+   "civ": "tughlaq_dynasty",
+   "games": 12,
+   "wins": 8,
+   "winRate": 66.66666666666666,
+   "shrunkWinRate": 59.09090909090909
+  },
+  {
+   "civ": "zhu_xis_legacy",
+   "games": 2,
+   "wins": 2,
+   "winRate": 100,
+   "shrunkWinRate": 58.333333333333336
+  },
+  {
+   "civ": "order_of_the_dragon",
+   "games": 2,
+   "wins": 2,
+   "winRate": 100,
+   "shrunkWinRate": 58.333333333333336
+  },
+  {
+   "civ": "ottomans",
+   "games": 6,
+   "wins": 4,
+   "winRate": 66.66666666666666,
+   "shrunkWinRate": 56.25
+  },
+  {
+   "civ": "byzantines",
+   "games": 10,
+   "wins": 6,
+   "winRate": 60,
+   "shrunkWinRate": 55.00000000000001
+  },
+  {
+   "civ": "rus",
+   "games": 10,
+   "wins": 6,
+   "winRate": 60,
+   "shrunkWinRate": 55.00000000000001
+  },
+  {
+   "civ": "delhi_sultanate",
+   "games": 10,
+   "wins": 6,
+   "winRate": 60,
+   "shrunkWinRate": 55.00000000000001
+  },
+  {
+   "civ": "macedonian_dynasty",
+   "games": 16,
+   "wins": 8,
+   "winRate": 50,
+   "shrunkWinRate": 50
+  },
+  {
+   "civ": "ayyubids",
+   "games": 8,
+   "wins": 4,
+   "winRate": 50,
+   "shrunkWinRate": 50
+  },
+  {
+   "civ": "french",
+   "games": 44,
+   "wins": 22,
+   "winRate": 50,
+   "shrunkWinRate": 50
+  },
+  {
+   "civ": "holy_roman_empire",
+   "games": 8,
+   "wins": 4,
+   "winRate": 50,
+   "shrunkWinRate": 50
+  },
+  {
+   "civ": "mongols",
+   "games": 12,
+   "wins": 6,
+   "winRate": 50,
+   "shrunkWinRate": 50
+  },
+  {
+   "civ": "jin_dynasty",
+   "games": 18,
+   "wins": 8,
+   "winRate": 44.44444444444444,
+   "shrunkWinRate": 46.42857142857143
+  },
+  {
+   "civ": "golden_horde",
+   "games": 14,
+   "wins": 6,
+   "winRate": 42.857142857142854,
+   "shrunkWinRate": 45.83333333333333
+  },
+  {
+   "civ": "jeanne_darc",
+   "games": 6,
+   "wins": 2,
+   "winRate": 33.33333333333333,
+   "shrunkWinRate": 43.75
+  },
+  {
+   "civ": "sengoku_daimyo",
+   "games": 6,
+   "wins": 2,
+   "winRate": 33.33333333333333,
+   "shrunkWinRate": 43.75
+  },
+  {
+   "civ": "malians",
+   "games": 6,
+   "wins": 2,
+   "winRate": 33.33333333333333,
+   "shrunkWinRate": 43.75
+  },
+  {
+   "civ": "scots",
+   "games": 38,
+   "wins": 14,
+   "winRate": 36.84210526315789,
+   "shrunkWinRate": 39.58333333333333
+  },
+  {
+   "civ": "chinese",
+   "games": 10,
+   "wins": 2,
+   "winRate": 20,
+   "shrunkWinRate": 35
+  },
+  {
+   "civ": "english",
+   "games": 24,
+   "wins": 6,
+   "winRate": 25,
+   "shrunkWinRate": 32.35294117647059
+  },
+  {
+   "civ": "knights_templar",
+   "games": 24,
+   "wins": 4,
+   "winRate": 16.666666666666664,
+   "shrunkWinRate": 26.47058823529412
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+  "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc",
+  "name": "Beasty 2 TC Mass Onna-Samurai (inspired by DeMu and VortiX?) [detailed]",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "",
+  "source": "https://aoe4guides.com/builds/CfSrtJ6x7wiU5YQ9EOpc",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s1-n1",
+          "text": "3 on {{resources/stone.webp}} and builds {{images/building_japanese/forge-1.webp}} , 3 on {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s2-n1",
+          "text": "first villager builds {{images/building_japanese/farmhouse-1.webp}} on {{resources/berries.webp}} and stays there, {{general/rally.webp}} to {{resources/stone.webp}} until 5 (goal is to mine 650 total)"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s3-n1",
+          "text": "after 5 on {{resources/stone.webp}} , {{general/rally.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 142,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s4-n1",
+          "text": "research {{images/technology_japanese/daimyo-manor-1.webp}} at 300 {{resources/stone.webp}} , make sure it's right after the villager that is currently being made, also make sure NOT to queue up another villager before it finishes, as it will delay the free villager you get from the upgrade"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "timeSeconds": 204,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s5-n1",
+          "text": "4 {{resources/sheep.webp}} villagers {{general/build.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}} (preferably 2 tiles away from {{images/building_economy/town-center.webp}} ), make sure not to destroy any {{resources/tree.webp}} with it as you will need all 3 of them"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "timeSeconds": 213,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s6-n1",
+          "text": "all other {{resources/sheep.webp}} villagers (except 2) go to {{resources/tree.webp}} , rally to {{resources/tree.webp}} , {{resources/berries.webp}} villager will {{general/build.webp}} the next house, also next to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s7",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 254,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s7-n1",
+          "text": "at 350 {{resources/stone.webp}} send {{resources/stone.webp}} villagers to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s8",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 12
+      },
+      "timeSeconds": 313,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s8-n1",
+          "text": "at 450 {{resources/wood.webp}} (after all {{resources/tree.webp}} are chopped) 8 villagers {{general/build.webp}} second {{images/building_economy/town-center.webp}} on nearest {{resources/gold.webp}} , 6 go to {{resources/wood.webp}} and {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} , age up should happen around the same time"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s9",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 314,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s9-n1",
+          "text": "send 2 age up villagers to {{resources/wood.webp}} to get 8 total, others to food (1 on the first kura farm). {{general/rally.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 7,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 365,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s10-n1",
+          "text": "after {{images/building_economy/town-center.webp}} is done, send those 8 villagers to the {{resources/gold.webp}} , research {{images/technology_japanese/towara-1.webp}} , {{general/rally.webp}} both {{images/building_economy/town-center.webp}} to {{resources/food.webp}} , {{general/build.webp}} 2 {{images/building_military/barracks.webp}} with one {{resources/gold.webp}} villager, start producing {{images/unit_japanese/onna-bugeisha-2.webp}} and at least one {{images/unit_japanese/katana-bannerman-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s11",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 442,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s11-n1",
+          "text": "research {{images/technology_japanese/takezaiku-2.webp}} and {{images/technology_economy/double-broadaxe.webp}} , and {{images/technology_japanese/tatara-1.webp}} next, {{general/build.webp}} walls as needed"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s12",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 506,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s12-n1",
+          "text": "get economy upgrades and military ones that you need, you can harass, you can all in, or you can progress towards {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s13",
+      "age": 2,
+      "villagerCount": 46,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s13-n1",
+          "text": "use extra {{resources/wood.webp}} to {{general/build.webp}} farms around your fist {{images/building_economy/town-center.webp}} , add some {{images/building_military/barracks.webp}} as needed, around 11-12 minutes you can rally some villagers to {{resources/stone.webp}} to get {{images/technology_japanese/daimyo-palace-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s14",
+      "age": 2,
+      "villagerCount": 52,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 9,
+        "gold": 11,
+        "stone": 3,
+        "builder": 13
+      },
+      "timeSeconds": 663,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s14-n1",
+          "text": "13 villagers {{general/build.webp}} {{images/landmark_japanese/floating-gate-2.webp}} , also {{general/build.webp}} 2 {{images/building_japanese/forge-1.webp}} next to it"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s15",
+      "age": 3,
+      "villagerCount": 55,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 29,
+        "wood": 9,
+        "gold": 9,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 714,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s15-n1",
+          "text": "If you need quick army production then put your {{images/landmark_japanese/floating-gate-2.webp}} relics in military buildings, otherwise put them in {{images/building_japanese/forge-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s16",
+      "age": 3,
+      "villagerCount": 65,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 24,
+        "gold": 14,
+        "stone": 11,
+        "builder": 0
+      },
+      "timeSeconds": 790,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s16-n1",
+          "text": "Get relics, get more {{resources/wood.webp}} so you can transition from {{resources/berries.webp}} {{resources/sheep.webp}} to {{images/building_economy/farm.webp}} around your first tc (you should aim for like 30), {{general/build.webp}} more {{images/building_military/barracks.webp}} as needed, get {{images/technology_japanese/daimyo-palace-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s17",
+      "age": 3,
+      "villagerCount": 65,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 23,
+        "gold": 10,
+        "stone": 11,
+        "builder": 0
+      },
+      "timeSeconds": 900,
+      "notes": [
+        {
+          "id": "preset-japanese-CfSrtJ6x7wiU5YQ9EOpc-s17-n1",
+          "text": "make sure to get {{images/technology_japanese/yaki-ire-4.webp}} and other important upgrades, get {{images/technology_japanese/shogunate-castle-3.webp}} when you can"
+        }
+      ]
+    }
+  ]
+}

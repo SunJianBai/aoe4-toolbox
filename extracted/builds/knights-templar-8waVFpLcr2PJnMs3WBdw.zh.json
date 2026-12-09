@@ -1,0 +1,313 @@
+{
+  "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw",
+  "name": "治疗流建序",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/8waVFpLcr2PJnMs3WBdw",
+  "description": "用医院骑士升时代，拿到强力治疗前排。医院骑士在城堡和帝王时代血量提升巨大，成长性强，因此这套 也适合当作城堡时代的 来打。\n我们在 4:20 升封建，带 4 块农田，让更多村民采资源，而不是追求最快升时代。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}，1 {{images/unit_worker/villager.webp}} 去 {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 10,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s2-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 1,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} 直到 5 个 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 87,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s4-n1",
+          "text": "开始建 {{images/building_economy/farm.webp}}，用 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}}，建到 4 块"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s5-n1",
+          "text": "用 {{images/civilization_flag/hos.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 11,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s6-n1",
+          "text": "重新调配 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s7-n1",
+          "text": "{{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s8-n1",
+          "text": "第 2 个 {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s9",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s9-n1",
+          "text": "再次调配，{{general/rally.webp}} 点到 {{resources/food.webp}}。开始出 {{images/unit_templar/hospitaller_knight_age_2.webp}}，出自你的 {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s10",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s10-n1",
+          "text": "研发 {{images/technology_templar/safepassage.webp}} 并把朝圣目的地设到 {{resources/sacred_sites.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s11-n1",
+          "text": "朝圣者开始到达 {{resources/sacred_sites.webp}} 后，抽几个 {{images/unit_worker/villager.webp}} 从 {{resources/gold.webp}} 撤下来"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s12",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s12-n1",
+          "text": "调配资源转第二兵种。我喜欢加 {{images/unit_infantry/archer-2.webp}}，但要看对手打法调整。"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s13",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s13-n1",
+          "text": "这时大约有 15 个 {{images/unit_templar/hospitaller_knight_age_2.webp}}，第二兵种也在补。"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s14-n1",
+          "text": "加一个 {{images/building_technology/blacksmith.webp}} 出 {{images/technology_military/iron-undermesh.webp}}。也别忘了拿 {{images/technology_military/bloomery.webp}} 和 {{images/technology_military/fitted-leatherwork.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-knights-templar-8waVFpLcr2PJnMs3WBdw-s15-n1",
+          "text": "持续出兵，然后选择断资源、攻城锤推进或城堡 timing。"
+        }
+      ]
+    }
+  ]
+}

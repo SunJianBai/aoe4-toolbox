@@ -1,0 +1,241 @@
+{
+  "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS",
+  "name": "Vortix 马其顿全压（傻瓜版）",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "St1ngard",
+  "source": "https://aoe4guides.com/builds/Yninh0pPlfzVwrsUthWS",
+  "description": "非常简单、适合低-中 ELO 的马其顿",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s2-n1",
+          "text": "下一个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}} [村民到 75% 时，移 1 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 来 {{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}} [尽量 {{general/build.webp}} 得靠近 TC）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s3-n1",
+          "text": "{{resources/food.webp}} 设集结点，再把 {{images/unit_worker/villager.webp}} 从造完的 {{images/building_macedonian/varangian_warcamp.webp}} 调去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s4-n1",
+          "text": "{{ages/age_2.webp}} ：用 4 个 {{resources/food.webp}} {{images/unit_worker/villager.webp}} ，地标 {{images/landmark_byzantines/imperial-hippodrome-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s5-n1",
+          "text": "把 2 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 调到 {{resources/wood.webp}} ｜ {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} ，{{general/rally.webp}} 继续放 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s6-n1",
+          "text": "{{images/unit_worker/villager.webp}} 在 {{resources/wood.webp}} 到 5 个后，{{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s7-n1",
+          "text": "生产 {{images/unit_macedonian/hippodrome_horseman.webp}}，并把 5 个 {{images/landmark_byzantines/imperial-hippodrome-1.webp}} {{images/unit_worker/villager.webp}} 派往 {{resources/gold.webp}} | 用 1 个去 {{general/build.webp}} {{images/building_economy/mill.webp}}，用 1 个去 {{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}} | 用 1 个 {{images/unit_worker/villager.webp}}（从 {{resources/wood.webp}}）去 {{general/build.webp}} {{images/building_economy/house.webp}}（{{general/rally.webp}} 一直设在 {{resources/food.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s8",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s8-n1",
+          "text": "能点 {{images/technology_economy/wheelbarrow.webp}} 就立刻点，并用 {{images/unit_macedonian/hippodrome_horseman.webp}} 和 {{images/unit_macedonian/hippodrome_scout.webp}} 骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s9",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/market.webp}}，用 {{resources/wood.webp}} {{images/unit_worker/villager.webp}}，多余的 {{resources/gold.webp}} 用来买 {{resources/wood.webp}} 造生产建筑 | 从 {{resources/food.webp}} 调 2 个到 {{resources/gold.webp}}（持续生产 {{images/unit_macedonian/hippodrome_horseman.webp}}，{{general/rally.webp}} 一直设在 {{resources/food.webp}} 到 10 个，然后 {{general/rally.webp}} 改到 {{resources/wood.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s10",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s10-n1",
+          "text": "{{resources/wood.webp}} 买够后 {{general/build.webp}} {{images/building_macedonian/varangian_stronghold.webp}}（用 {{resources/wood.webp}} {{images/unit_worker/villager.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s11",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s11-n1",
+          "text": "研究 {{images/technology_macedonian/scale-barding-2.webp}}（在 {{images/building_macedonian/varangian_arsenal.webp}} 上）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s12",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-Yninh0pPlfzVwrsUthWS-s12-n1",
+          "text": "根据对手兵种生产单位，用 {{images/building_economy/market.webp}} 买更多 {{resources/wood.webp}}，再 {{general/build.webp}} 一座 {{images/building_macedonian/varangian_stronghold.webp}} 以更快地持续出兵 | 研究 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    }
+  ]
+}

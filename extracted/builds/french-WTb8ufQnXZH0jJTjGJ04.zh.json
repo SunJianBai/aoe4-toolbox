@@ -1,0 +1,151 @@
+{
+  "id": "preset-french-WTb8ufQnXZH0jJTjGJ04",
+  "name": "法兰西封建快攻",
+  "civilization": "french",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/WTb8ufQnXZH0jJTjGJ04",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s1-n1",
+          "text": "把所有 {{images/unit_worker/villager.webp}} 派去 {{resources/sheep.webp}}\n接下来 3 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}} ，放在 {{resources/gold.webp}} 旁\n找到至少 2 只 {{resources/sheep.webp}} ，用 {{images/unit_cavalry/scout.webp}} 赶回 {{images/building_economy/town-center.webp}}\n集结点改回 {{resources/sheep.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s2-n1",
+          "text": "总人口 15 时（14 个 {{images/unit_worker/villager.webp}} ）就升 {{ages/age_2.webp}} ，留 5 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}}\n{{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}} 在以后方便放 {{images/building_defensive/keep.webp}} 的位置——两侧各放 4 个生产建筑\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 继续采 {{resources/sheep.webp}} ，直到采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 满 12 个\n记得侦查敌方基地，找落单的 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s3",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s3-n1",
+          "text": "造 {{images/landmark_french/school-of-cavalry.webp}} 的 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}\n3 个 {{images/landmark_french/school-of-cavalry.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} ，然后去 {{resources/tree.webp}}\n一直在出 {{images/unit_french/royal-knight-2.webp}} ，{{images/landmark_french/school-of-cavalry.webp}} 不停产，派去骚扰敌方 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s4",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s4-n1",
+          "text": "出第一个 {{images/unit_french/royal-knight-2.webp}} 后，把 8 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{images/building_economy/mill.webp}} 采 {{resources/deer.webp}}\n需要的话用 1 个 {{images/unit_french/royal-knight-2.webp}} 保护 {{resources/deer.webp}}\n采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 满 12 个后，{{images/unit_worker/villager.webp}} 集结点改到 {{resources/tree.webp}} （需要时也采 {{resources/gold.webp}} ）\n依次研究 {{images/technology_economy/survival-techniques.webp}} -> {{images/technology_economy/specialized-pick.webp}} -> {{images/technology_economy/wheelbarrow.webp}} -> {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s5",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s5-n1",
+          "text": "对手 {{images/unit_infantry/spearman-1.webp}} 多的话，{{general/build.webp}} {{images/building_military/archery-range.webp}} 出 {{images/unit_infantry/archer-2.webp}}\n否则先 {{general/build.webp}} {{images/building_military/stable.webp}} ，再 {{general/build.webp}} {{images/building_military/archery-range.webp}}\n然后持续出 {{images/unit_french/royal-knight-2.webp}} 和 {{images/unit_infantry/archer-2.webp}} 进攻对手\n准备升时代时，把所有采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 转去 {{resources/food.webp}} 和 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s6",
+      "age": 2,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 4,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s6-n1",
+          "text": "12 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_french/guild-hall.webp}} 或 {{images/landmark_french/royal-institute.webp}}\n{{general/build.webp}} 一个 {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s7",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 6,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 830,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s7-n1",
+          "text": "立刻升级 {{images/unit_french/royal-knight-2.webp}} 和 {{images/unit_infantry/archer-2.webp}}\n派约 10 个 {{images/unit_worker/villager.webp}} 去 {{images/building_economy/mining-camp.webp}} 采 {{resources/stone.webp}}\n{{resources/stone.webp}} 到 900 后，所有采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} 在军事建筑周围 {{general/build.webp}} {{images/building_defensive/keep.webp}}"
+        }
+      ]
+    }
+  ]
+}

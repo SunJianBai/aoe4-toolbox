@@ -1,0 +1,367 @@
+{
+  "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9",
+  "name": "Jeanne D'arc Feudal | Wheelbarrow feudal aggro",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/ToCSprhm5w0YD5GF4VO9",
+  "description": "Standard order with wheelbarrow during age up to not slow down the timing on the first knight.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}}\n{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} -> {{general/build.webp}} {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}}\n{{general/rally.webp}} -> {{resources/sheep.webp}} (8)"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s2-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}} (2 more; total of 3 with {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s3-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} (1 more)"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s4-n1",
+          "text": "{{general/rally.webp}} -> {{resources/tree.webp}} (3)"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s5-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} + 1 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s6-n1",
+          "text": "1 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/mill.webp}} on {{resources/berries.webp}} / {{resources/deer.webp}}\n2 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{resources/gold.webp}}\n1 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s7-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} (12)"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s8-n1",
+          "text": "{{images/building_economy/mill.webp}} -> {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s9",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s9-n1",
+          "text": "1 {{resources/tree.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s10",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s10-n1",
+          "text": "{{images/landmark_french/school-of-cavalry.webp}} produce {{images/unit_french/royal-knight-2.webp}} nonstop\n{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} -> {{general/build.webp}} {{images/building_economy/house.webp}} -> {{resources/gold.webp}} until level 2\nThe other {{images/unit_worker/villager.webp}} on {{images/landmark_french/school-of-cavalry.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s11-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} (5)"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s12-n1",
+          "text": "Level 2 Jeanne:\n{{images/unit_jeanne/jeanne-darc-hunter-2.webp}} is better if you have good micro in all matchups except {{flags/malians.webp}} , {{flags/byzantines.webp}} , {{flags/english.webp}} and {{flags/house-of-lancaster.webp}}\n{{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} if you want an easier time controlling her alongside the rest of the army. Harder to kill but also harder to take advantage of her skill {{images/ability_jeanne/ability-holy-wrath-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s13-n1",
+          "text": "First {{images/ability_jeanne/ability-consecrate-1.webp}} on {{images/landmark_french/school-of-cavalry.webp}} , second one on {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s14",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s14-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}} (8)"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s15-n1",
+          "text": "Research economic upgrades with excess {{resources/gold.webp}} :\n{{images/technology_economy/specialized-pick.webp}} -> {{images/technology_economy/survival-techniques.webp}} -> {{images/technology_economy/horticulture.webp}} -> {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s16",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s16-n1",
+          "text": "{{general/rally.webp}} -> {{resources/food.webp}} (until {{ages/age_3.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s17",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s17-n1",
+          "text": "With excess {{resources/wood.webp}} {{general/build.webp}} either {{images/building_military/barracks.webp}} or {{images/building_military/archery-range.webp}} depending on the enemy units.\nIf they are playing greedy (for example, trying to go Fast Castle with just an {{images/building_defensive/outpost.webp}} ), {{general/build.webp}} {{images/building_technology/blacksmith.webp}} first and research {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s18",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-ToCSprhm5w0YD5GF4VO9-s18-n1",
+          "text": "{{images/landmark_french/royal-institute.webp}} : Since you want to level up Jeanne as fast as possible, the upgrades on this landmark are super important to win fights and get more experience.\n{{images/landmark_french/guild-hall.webp}} : Is better for a faster {{ages/age_4.webp}} or {{images/building_economy/farm.webp}} transition. But neither is good with this civilization."
+        }
+      ]
+    }
+  ]
+}

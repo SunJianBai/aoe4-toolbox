@@ -1,0 +1,253 @@
+{
+  "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf",
+  "name": "The Chinese Feudal Tax All-In",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/AZKk4EEKB2llBxA1uqwf",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s1-n1",
+          "text": "Send 6 starting {{images/unit_worker/villager-china.webp}} to {{resources/tree.webp}} & queue {{images/unit_chinese/imperial-official.webp}} from {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s2-n1",
+          "text": "When {{images/unit_chinese/imperial-official.webp}} pops out & the {{images/unit_worker/villager-china.webp}} start going back to {{images/building_economy/town-center.webp}} don't let them drop off & instead take them and {{general/build.webp}} a {{images/building_economy/mill.webp}} on {{resources/berries.webp}} with {{images/ability_chinese/supervise.webp}} from {{images/unit_chinese/imperial-official.webp}} . Without shiftclicking the vills to food, they should now drop off 72 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 53,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s3-n1",
+          "text": "New {{images/unit_worker/villager-china.webp}} {{general/build.webp}} a {{images/building_chinese/village.webp}} opposite of Woodline & gathers 3 {{resources/wood.webp}} from previous {{resources/tree.webp}} then send to {{resources/gold.webp}}\n3 {{images/unit_worker/villager-china.webp}} in total to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 95,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until age-up"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s5-n1",
+          "text": "Age up with 3 {{images/unit_worker/villager-china.webp}} on {{images/landmark_chinese/imperial-academy.webp}} covering both the woodline and {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 192,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s6-n1",
+          "text": "Remember to remacro (chop {{resources/wood.webp}} from {{resources/tree.webp}} until {{images/building_economy/lumber-camp.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s7-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s8-n1",
+          "text": "{{ages/age_2.webp}} : Queue {{images/unit_chinese/imperial-official.webp}} until 3 + {{general/build.webp}} {{images/building_military/archery-range.webp}} and {{images/building_military/barracks.webp}} (start production of"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s9-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}} +"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s10-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} and get your 4th {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s11",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s11-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} and add more production ( {{images/building_military/stable.webp}} or {{images/building_military/archery-range.webp}} depending on opponent's comp)"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s12",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 20,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-chinese-AZKk4EEKB2llBxA1uqwf-s12-n1",
+          "text": "{{images/landmark_chinese/barbican-of-the-sun.webp}} on your opponents most important production or resources when you push. It puts your opponent in the worst situation possible without you needing rams quick."
+        }
+      ]
+    }
+  ]
+}

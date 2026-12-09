@@ -1,0 +1,273 @@
+{
+  "id": "preset-japanese-5b5bZMerON443zmrx9nz",
+  "name": "日本真速城堡 —— 供我理解流程的副本",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/5b5bZMerON443zmrx9nz",
+  "description": "来自 Swaggy Professor",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s1-n1",
+          "text": "全部去 {{resources/sheep.webp}}，留 1 个 {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} 在 {{resources/berries.webp}} 上，尽快研究 {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s2-n1",
+          "text": "再派 1 个去 {{resources/sheep.webp}}，然后 {{general/rally.webp}} {{resources/gold.webp}} 采到 4 个，并建造 {{images/building_japanese/forge-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s3-n1",
+          "text": "把所有采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 派去 {{resources/berries.webp}}，{{images/technology_japanese/towara-1.webp}} 完成后走得更快"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s4-n1",
+          "text": "现在 {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s5-n1",
+          "text": "开始建 {{ages/age_2.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}}，用 4 个采 {{resources/food.webp}} 的，建完回 {{resources/food.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} 到 3 个，再 {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s6-n1",
+          "text": "{{images/landmark_japanese/kura-storehouse-1.webp}} 4:25 完成，集结点设 {{resources/sheep.webp}}\n{{images/unit_worker/villager-japanese.webp}} 派去每块新 {{images/building_economy/farm.webp}}（每 50 秒一块）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s7-n1",
+          "text": "第一棵 {{resources/tree.webp}} 砍完后，1 个回 {{resources/sheep.webp}}，其余去 {{images/landmark_japanese/kura-storehouse-1.webp}} 旁的木线"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s8-n1",
+          "text": "考虑 {{images/building_defensive/outpost.webp}} 建在 {{resources/gold.webp}} 上（可以配 {{images/technology_defensive/arrow-slits.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s9",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s9-n1",
+          "text": "开始升 {{ages/age_3.webp}} {{images/landmark_japanese/floating-gate-2.webp}}，用 8 个采 {{resources/food.webp}} 的，排回 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s10",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}，派 4 个采 {{resources/food.webp}} 的去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s11",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s11-n1",
+          "text": "尽快做 {{images/technology_japanese/daimyo-manor-1.webp}}（{{resources/stone.webp}} 到 175 时）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s12",
+      "age": 3,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 6,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s12-n1",
+          "text": "{{images/landmark_japanese/floating-gate-2.webp}} 7:45 完成，第 1 个 Yorishiro 放 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-5b5bZMerON443zmrx9nz-s13",
+      "age": 3,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 6,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 640,
+      "notes": [
+        {
+          "id": "preset-japanese-5b5bZMerON443zmrx9nz-s13-n1",
+          "text": "出 {{images/unit_japanese/mounted-samurai-3.webp}} 和 {{images/unit_japanese/uma-bannerman-2.webp}}\n{{images/unit_japanese/shinto-priest-3.webp}} 去 {{resources/relics.webp}}，跟着 {{images/unit_japanese/mounted-samurai-3.webp}} 一起，同时 {{general/build.webp}} {{images/building_japanese/shinto-shrine-3.webp}}\n研究 {{images/technology_japanese/tatara-1.webp}}、{{images/technology_military/iron-undermesh.webp}}、{{images/technology_japanese/takezaiku-2.webp}}、{{images/technology_economy/double-broadaxe.webp}}、{{images/technology_military/steeled-arrow.webp}} 等等\n要持续出带 Yorishiro 的 {{images/unit_japanese/mounted-samurai-3.webp}} 加村民，需要 20 {{resources/food.webp}} +10 {{resources/gold.webp}}\n之后造 2 个 {{images/building_military/archery-range.webp}}、10 个 {{images/unit_japanese/yumi-ashigaru-2.webp}}（10:45 时）和 {{images/building_economy/farm.webp}}，并调整运营\n另外研究单位科技升级\n对骑士文明可以改出 {{images/unit_japanese/onna-musha-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

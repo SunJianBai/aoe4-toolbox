@@ -1,0 +1,241 @@
+{
+  "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm",
+  "name": "最强的阿拔斯建序",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "MakerOfMagic",
+  "source": "https://aoe4guides.com/builds/DhPYrRM8NWmtU70s7SCm",
+  "description": "取自 Beastyqt 的 YouTube 教学",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s1-n1",
+          "text": "4 个去 {{resources/berries.webp}}，2 个 {{general/build.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s2-n1",
+          "text": "下一个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s3-n1",
+          "text": "接下来 4 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}}，{{general/build.webp}} {{images/building_economy/mining-camp.webp}} {{images/landmark_abbasid/house-of-wisdom.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s4-n1",
+          "text": "点完升时代后重新分配，75 {{resources/gold.webp}} 时转去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s5-n1",
+          "text": "{{images/landmark_abbasid/military-wing.webp}} 军事翼 - 用免费单位骚扰，或对抗强势文明时占住第二个 TC 的位置\n{{images/landmark_abbasid/culture-wing.webp}} 文化翼 对抗 {{flags/english.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s6-n1",
+          "text": "集结点设到 {{resources/stone.webp}}，研究 {{images/technology_abbasid/fresh-foodstuffs.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s7",
+      "age": 2,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s7-n1",
+          "text": "集结点设到 {{resources/wood.webp}}，资源够时 {{general/build.webp}} {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s8-n1",
+          "text": "重新分配，冲黄金时代 1 级"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s9",
+      "age": 2,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s9-n1",
+          "text": "没被压制就升 {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s10-n1",
+          "text": "如果被压制，就爆 {{images/unit_infantry/archer-2.webp}}，争取升 {{ages/age_3.webp}} 出 {{images/technology_abbasid/composite-bows.webp}} 和老练弓箭手升级"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s11-n1",
+          "text": "{{images/landmark_abbasid/culture-wing.webp}} 文化翼 - 如果被压在家里\n{{images/landmark_abbasid/economic-wing.webp}} 经济翼 - 如果安全\n{{images/landmark_abbasid/military-wing.webp}} 军事翼 - 如果封建时代选的文化翼"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s12",
+      "age": 3,
+      "villagerCount": 75,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 33,
+        "wood": 28,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-DhPYrRM8NWmtU70s7SCm-s12-n1",
+          "text": "理想部队 {{images/unit_abbasid/ghulam-3.webp}} {{images/unit_infantry/crossbowman-3.webp}}，但要按场上部队出克制\n研究 {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/horticulture.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W",
+  "name": "专业侦察兵",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "Dayko",
+  "source": "https://aoe4guides.com/builds/X1YD7YqnT09zZk9MAF5W",
+  "description": "ML 的快速专业侦察兵 顺序",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-china.webp}} 采 {{resources/wood.webp}} 自 {{resources/tree.webp}}，{{general/build.webp}} {{images/building_economy/mill.webp}}，由 {{images/unit_chinese/imperial-official.webp}} 监督"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s2-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/food.webp}} 直到 7 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_chinese/village.webp}} 于 {{images/building_economy/mill.webp}} 旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s4-n1",
+          "text": "2 个 {{images/unit_worker/villager-china.webp}} 去 {{resources/gold.webp}}。{{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s5-n1",
+          "text": "1 个 {{images/unit_worker/villager-china.webp}} 去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s6-n1",
+          "text": "1 个 {{images/unit_worker/villager-china.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s8",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s8-n1",
+          "text": "3 个 {{images/unit_worker/villager-china.webp}} 从 {{resources/food.webp}} 去 {{general/build.webp}} {{images/landmark_zhuxi/meditation-gardens-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s9",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s9-n1",
+          "text": "重新分配，{{general/rally.webp}} 设到 {{resources/wood.webp}} 直到 9 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s10",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s10-n1",
+          "text": "尽快建 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s11",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s11-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} 监督 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s12-n1",
+          "text": "研究 {{images/technology_economy/professional-scouts.webp}} + 由 {{images/unit_chinese/imperial-official.webp}} 监督"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s13",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s13-n1",
+          "text": "5 个 {{images/unit_worker/villager-china.webp}} 从 {{resources/gold.webp}} 转 {{resources/food.webp}}（采够 75 黄金研究 {{images/technology_economy/survival-techniques.webp}} 后）"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s14",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s14-n1",
+          "text": "研究 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s15",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s15-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s16",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s16-n1",
+          "text": "生产 {{images/unit_cavalry/scout.webp}}，靠 {{images/building_military/stable.webp}} 加速，由 {{images/unit_chinese/imperial-official.webp}} 监督（4-6 个侦察兵）"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s17",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s17-n1",
+          "text": "生产 1 个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s18",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s18-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s19",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s19-n1",
+          "text": "4 {{images/unit_worker/villager-china.webp}} 采 {{resources/wood.webp}}，转 {{resources/gold.webp}} 并 {{general/build.webp}} {{images/building_defensive/outpost.webp}} + {{images/technology_chinese/handcannon-slits.webp}}（能的话）"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s20",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s20-n1",
+          "text": "研究 {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s21",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s21-n1",
+          "text": "训练第 3 个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s22",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s22-n1",
+          "text": "准备直城，{{general/rally.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s23",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s23-n1",
+          "text": "1 个 {{images/unit_chinese/imperial-official.webp}} 监督 {{resources/gold.webp}}，1 个 {{images/unit_chinese/imperial-official.webp}} 监督 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s24",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s24-n1",
+          "text": "7-8 {{images/unit_worker/villager-china.webp}} 采 {{resources/food.webp}}，{{general/build.webp}} {{images/landmark_zhuxi/mount-lu-academy-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s25",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 11,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s25-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}} 和 {{images/building_chinese/village.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s26",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s26-n1",
+          "text": "{{general/build.webp}} {{images/building_religious/monastery.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s27",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s27-n1",
+          "text": "研究区域巡查 + {{images/technology_zhuxi/dali-horses.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s28",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s28-n1",
+          "text": "训练第 4 个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s29",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s29-n1",
+          "text": "训练 {{images/unit_cavalry/lancer-3.webp}} {{images/unit_chinese/zhuge-nu-2.webp}}，必要时监督"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s30",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s30-n1",
+          "text": "拾取 {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s31",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-X1YD7YqnT09zZk9MAF5W-s31-n1",
+          "text": "研究 {{images/technology_economy/horticulture.webp}} {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    }
+  ]
+}

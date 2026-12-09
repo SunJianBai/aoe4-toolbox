@@ -1,0 +1,313 @@
+{
+  "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9",
+  "name": "Beginner Friendly Vortix Spear + Fast Castle",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "taktaktab",
+  "source": "https://aoe4guides.com/builds/U5G4mEQHLzUfXBQp7dB9",
+  "description": "This order inspired by Vortix's Rush+Fast Castle Order but it has been changed to make it easier for beginners (therfore it is easier to follow but most likely worse than the original ).\nThe main difference is that we go on barry as soon as Tawara upgrade is done, we do this to preserve sheep for a safe food source vs raiding civs.\nHeads up: The timings might be off in the game based on walking distances of the Vills (Villagers) to the resources and etc.\nP.S: The original Video of Vortix's order has been added to this page as requested. Please keep in mind that the order in the video will be different than the order on this page.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s1-n1",
+          "text": "1 Vill builds {{images/building_military/barracks.webp}} , 2 Vills to {{resources/sheep.webp}} , 2 Vills to {{resources/wood.webp}}\n{{general/rally.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 44,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s2-n1",
+          "text": "Builld a {{images/building_japanese/farmhouse-1.webp}} next to the {{resources/berries.webp}} with the {{images/building_military/barracks.webp}} Builder vill once {{images/building_military/barracks.webp}} is done.\nProduce 2 {{images/unit_infantry/spearman-1.webp}} from {{images/building_military/barracks.webp}} (could go for 3 {{images/unit_infantry/spearman-1.webp}} if needed*)"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 98,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s3-n1",
+          "text": "once we have 75 {{resources/wood.webp}} we get {{images/technology_japanese/towara-1.webp}} and move one {{resources/wood.webp}} vill to {{general/build.webp}} {{images/building_japanese/forge-1.webp}} by the {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 118,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s4-n1",
+          "text": "once {{images/building_japanese/forge-1.webp}} is done send the builder Vill to {{resources/gold.webp}} and move 2 vills from {{resources/sheep.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 128,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s5-n1",
+          "text": "once {{images/technology_japanese/towara-1.webp}} is done send all all sheep vills to {{resources/berries.webp}}\nKeep {{general/rally.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 181,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s6-n1",
+          "text": "Once we have 50 move {{resources/wood.webp}} move the {{resources/wood.webp}} Vill to {{general/build.webp}} another {{images/building_japanese/farmhouse-1.webp}} next to {{resources/berries.webp}}\nafter finishiing the {{images/building_japanese/farmhouse-1.webp}} the vill will go onto {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s7-n1",
+          "text": "Use 2 {{resources/sheep.webp}} Vills to age up with {{images/landmark_japanese/kura-storehouse-1.webp}} on the woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s8",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s8-n1",
+          "text": "Movev 2 {{resources/sheep.webp}} Vills to {{resources/gold.webp}} for a totall of 5\nNote: Try to save your 2-3 {{images/unit_infantry/spearman-1.webp}} to defend vs any cav that tries to harras your {{resources/gold.webp}} . if this is not possible then invest 1-2 {{resources/gold.webp}} Vills into {{resources/wood.webp}} to make either a {{images/building_defensive/outpost.webp}} or more {{images/unit_infantry/spearman-1.webp}} based on what the opponent is building.\n(The rest of this guide assumes that we did not need to move any Vills to {{resources/wood.webp}} )*"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s9-n1",
+          "text": "Once {{resources/berries.webp}} is done, move the {{resources/berries.webp}} Vills to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s10-n1",
+          "text": "Once {{images/landmark_japanese/kura-storehouse-1.webp}} is done, move the 2 builder Vills to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s11-n1",
+          "text": "Age up with 8 {{resources/sheep.webp}} Vills and {{general/build.webp}} {{images/landmark_japanese/floating-gate-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s12",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 13
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s12-n1",
+          "text": "Move 5 {{resources/sheep.webp}} Vills to {{resources/tree.webp}}\n(We Need 200 {{resources/wood.webp}} for a {{images/building_japanese/farmhouse-1.webp}} and then a {{images/building_military/stable.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s13",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 425,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s13-n1",
+          "text": "1 {{resources/sheep.webp}} Vill Builds {{images/building_japanese/farmhouse-1.webp}} asap\nQueue up {{images/technology_japanese/daimyo-manor-1.webp}} in {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s14",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 490,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s14-n1",
+          "text": "Once aged up, 5 {{images/landmark_japanese/floating-gate-2.webp}} builder vills builld {{images/building_military/stable.webp}} and then they go to {{resources/gold.webp}} .\nMove the remaining 3 {{images/landmark_japanese/floating-gate-2.webp}} builder vills to {{images/landmark_japanese/kura-storehouse-1.webp}} {{images/building_economy/farm.webp}} .\nNote: Continue to move {{resources/sheep.webp}} Vills to {{images/landmark_japanese/kura-storehouse-1.webp}} {{images/building_economy/farm.webp}} when they become available"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s15",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s15-n1",
+          "text": "Once {{images/building_military/stable.webp}} is done, put {{images/ability_japanese/ability-place-yorishiro.webp}} in {{images/building_military/stable.webp}} and make {{images/unit_japanese/uma-bannerman-2.webp}} / {{images/unit_japanese/mounted-samurai-3.webp}}\nGrab {{resources/relics.webp}} and if opponent is passive (you have map controll) get {{images/technology_military/iron-undermesh.webp}} and raid with {{images/unit_japanese/uma-bannerman-2.webp}} / {{images/unit_japanese/mounted-samurai-3.webp}}\nContinue the rest of the game and make sure to macro based on your needs:\n(eg: for {{images/unit_japanese/yumi-ashigaru-2.webp}} go more on wood)"
+        }
+      ]
+    }
+  ]
+}

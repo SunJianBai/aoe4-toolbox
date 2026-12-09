@@ -1,0 +1,173 @@
+{
+  "id": "preset-english-udD6mr1SGt1In4ougZhK",
+  "name": "Swaggy Professor 英格兰直城",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Darkspark",
+  "source": "https://aoe4guides.com/builds/udD6mr1SGt1In4ougZhK",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s1-n1",
+          "text": "6 村民采羊。侦察你半场的地图。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s2-n1",
+          "text": "第一个出的村民造房屋，然后去采羊。记得把房屋 {{general/build.webp}} 在远离树林边缘的地方，且不要放在城镇中心和黄金之间。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s3-n1",
+          "text": "接下来 3 个村民采黄金，然后把集结点拉回羊。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s4-n1",
+          "text": "用 2 个采羊村民 {{general/build.webp}} 王者修道院。{{images/landmark_english/abbey-of-kings.webp}} 4 个采羊村民转木材。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s5-n1",
+          "text": "用伐木村民 {{general/build.webp}} 磨坊并在周围种田，磨坊要靠近黄金。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s6",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s6-n1",
+          "text": "2 个伐木村民去采黄金，集结点设到羊。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s7",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s7-n1",
+          "text": "用采食物的村民 {{general/build.webp}} 白塔。{{images/landmark_english/the-white-tower.webp}} 位置要能覆盖黄金、农田和城镇中心，可能的话也覆盖伐木线。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-udD6mr1SGt1In4ougZhK-s8",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-english-udD6mr1SGt1In4ougZhK-s8-n1",
+          "text": "8 村民种田，2 采羊，8 采黄金，其余集结点拉去木材。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN",
+  "name": "zhu xi no pro scouts all in",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "mrpinstripesuit",
+  "source": "https://aoe4guides.com/builds/3IsD9WKQYqBQflWkSyZN",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s1-n1",
+          "text": "all {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} behind {{images/building_economy/town-center.webp}} , {{images/unit_chinese/imperial-official.webp}} {{images/ability_chinese/supervise.webp}} -> {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager-china.webp}} on {{resources/gold.webp}} , {{general/build.webp}} {{images/building_chinese/village.webp}} + {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s3-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}} till {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s4-n1",
+          "text": "1 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s5-n1",
+          "text": "leave 4 on {{resources/food.webp}} , rest go to {{resources/wood.webp}} , {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} ASAP and {{images/ability_chinese/supervise.webp}} , {{general/rally.webp}} to {{resources/wood.webp}} till 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s6-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}} and 1 more {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-3IsD9WKQYqBQflWkSyZN-s7-n1",
+          "text": "{{images/landmark_zhuxi/jiangnan-tower-2.webp}} vill {{general/build.webp}} {{images/building_military/archery-range.webp}} and {{images/building_military/stable.webp}} (or {{images/building_military/barracks.webp}} if knight civ)\n50/50 split on {{resources/wood.webp}} and {{resources/food.webp}} , 2 on {{resources/gold.webp}}\nget {{images/technology_economy/wheelbarrow.webp}} ,3rd {{images/unit_chinese/imperial-official.webp}} for taxes, {{images/building_technology/blacksmith.webp}} -> {{images/technology_military/steeled-arrow.webp}} and mass {{images/unit_chinese/zhuge-nu-2.webp}} and {{images/unit_cavalry/horseman-1.webp}}\n{{general/build.webp}} more {{images/building_military/archery-range.webp}} if floating {{resources/wood.webp}}\ntry to take advantageous trade and kill {{images/unit_worker/villager-china.webp}}\nif you want to kill {{images/technology_military/siege-engineering.webp}} -> {{images/unit_siege/battering-ram.webp}}\notherwise go {{ages/age_3.webp}}"
+        }
+      ]
+    }
+  ]
+}

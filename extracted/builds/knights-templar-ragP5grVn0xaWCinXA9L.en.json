@@ -1,0 +1,133 @@
+{
+  "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L",
+  "name": "(2026) Templar 2TC",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/ragP5grVn0xaWCinXA9L",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s1-n1",
+          "text": "Start 6 {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}} with 1 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s3-n1",
+          "text": "{{general/rally.webp}} back to {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s4-n1",
+          "text": "Age up with {{images/civilization_flag/hos.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 6,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s5-n1",
+          "text": "1 on {{resources/food.webp}} . Now macro 6 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} and 6 to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s6",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 6,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ragP5grVn0xaWCinXA9L-s6-n1",
+          "text": "Pull {{resources/stone.webp}} {{images/unit_worker/villager.webp}} when deposit is 850/1200 and {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    }
+  ]
+}

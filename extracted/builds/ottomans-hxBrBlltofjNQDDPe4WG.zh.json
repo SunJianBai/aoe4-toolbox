@@ -1,0 +1,291 @@
+{
+  "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG",
+  "name": "beastyqtSC2 奥斯曼 2TC 简单版",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Kye",
+  "source": "https://aoe4guides.com/builds/hxBrBlltofjNQDDPe4WG",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s1",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s1-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} 直到 9\n1 个 {{images/unit_worker/villager-ottomans.webp}} 去 {{resources/sheep.webp}}\n5 个 {{images/unit_worker/villager-ottomans.webp}} 去 {{resources/stone.webp}} 采 1 趟\n5 个 {{images/unit_worker/villager-ottomans.webp}} 去 {{resources/wood.webp}} 采 1 趟\n2 个 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} {{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}\n{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} 直到 3\n1 个 {{images/unit_worker/villager-ottomans.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} 直到 {{ages/age_2.webp}}\n当 {{resources/gold.webp}} 200 时，把 3 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-ottomans.webp}} 调到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s4-n1",
+          "text": "{{general/build.webp}} {{images/landmark_ottomans/twin-minaret-medrese-1.webp}}，用 4 个 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}}\n把 3 个 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} 调到 {{resources/wood.webp}}\n{{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s5-n1",
+          "text": "1 个 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}\n1 个 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} {{images/unit_worker/villager-ottomans.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s6-n1",
+          "text": "把 4 个 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} 调去 {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 采 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/stone.webp}}\n把 4 个 {{general/build.webp}} {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} {{images/unit_worker/villager-ottomans.webp}} + 1 个 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} 放到 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} 的 {{resources/berries.webp}}\n把所有 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} 放到 {{resources/wood.webp}}\n把 {{images/building_ottomans/military-school-1.webp}} 切换成 {{images/unit_ottomans/sipahi-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 8,
+        "builder": 8
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}}，用 8 个 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s9",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s9-n1",
+          "text": "{{general/rally.webp}} 1 {{images/building_economy/town-center.webp}} {{resources/gold.webp}}\n{{general/rally.webp}} 1 {{images/building_economy/town-center.webp}} {{resources/sheep.webp}}\n维齐尔点数 {{images/technology_ottomans/anatolian-hills-1.webp}}\n把 8 个 {{general/build.webp}} {{images/building_economy/town-center.webp}} {{images/unit_worker/villager-ottomans.webp}} 派去采 {{resources/gold.webp}}\n{{resources/stone.webp}} 到 300 时重新分配 {{images/unit_worker/villager-ottomans.webp}} 采 {{resources/stone.webp}}\n{{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s10",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s10-n1",
+          "text": "研究 {{images/technology_economy/specialized-pick.webp}} {{images/technology_economy/horticulture.webp}} {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s11",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s11-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/forestry.webp}} {{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s12",
+      "age": 2,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 15,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s12-n1",
+          "text": "{{general/build.webp}} {{images/landmark_ottomans/mehmed-imperial-armory-2.webp}}，带 8 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}}\n研究 {{images/technology_military/iron-undermesh.webp}} {{images/technology_economy/textiles.webp}} {{images/technology_military/bloomery.webp}} {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s13",
+      "age": 3,
+      "villagerCount": 48,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 15,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s13-n1",
+          "text": "维齐尔点数 {{images/technology_ottomans/military-campus-1.webp}}\n{{general/build.webp}} 2 个 {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s14",
+      "age": 3,
+      "villagerCount": 51,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 18,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s14-n1",
+          "text": "赢得游戏。"
+        }
+      ]
+    }
+  ]
+}

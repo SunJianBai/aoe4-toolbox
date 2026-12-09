@@ -1,0 +1,330 @@
+{
+  "id": "preset-rus-dk68SNafsqonwR8f59Q2",
+  "name": "RUS Fast Castle Horse Archers Guide (legacy)",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/dk68SNafsqonwR8f59Q2",
+  "description": "This is a pro scout \nGood against Cavalry civs and FC civs like OOTD, HRE, Ayyubid\nTiming is when opponent runs out of food (thats when u push)\nGo either 2TC in castle if opp went 2TC\nIf opp is doing 1 TC FC as well go 1TC all in",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s1-n1",
+          "text": "Queue up {{images/unit_worker/villager.webp}}\nSend 5 {{images/unit_worker/villager.webp}} to gather 50 {{resources/wood.webp}} from a {{resources/tree.webp}} then go to {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/building_economy/town-center.webp}} to {{resources/sheep.webp}}\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} on first woodline then {{images/building_economy/house.webp}} then goes to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s2-n1",
+          "text": "New {{images/unit_worker/villager.webp}} builds 2nd {{images/building_rus/hunting-cabin.webp}} on opposite woodline ( or to the side of the first one opposite the first {{images/building_rus/hunting-cabin.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s3-n1",
+          "text": "When first {{images/building_rus/hunting-cabin.webp}} is finished you queue up a {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s4-n1",
+          "text": "{{images/landmark_rus/the-golden-gate.webp}} with 3 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s5-n1",
+          "text": "Remacro 4 {{images/unit_worker/villager.webp}} onto {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s6-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s7-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s8",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s8-n1",
+          "text": "Queue up a {{images/unit_cavalry/scout.webp}} and sell for 150 {{resources/gold.webp}} in the {{images/landmark_rus/the-golden-gate.webp}} to afford {{images/technology_economy/professional-scouts.webp}} from Hunting Cabins. You start collecting enemy deer for castle."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s9",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s9-n1",
+          "text": "{{images/building_rus/wooden-fortress.webp}} on woodline (or earlier if enemy is aggro)"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s10-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s11-n1",
+          "text": "{{images/landmark_rus/abbey-of-the-trinity.webp}} with 10 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s12-n1",
+          "text": "Remacro. Sell 100 wood in {{images/landmark_rus/the-golden-gate.webp}} for {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s13",
+      "age": 3,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s13-n1",
+          "text": "Remacro. Queue {{images/unit_rus/warrior-monk.webp}}\n{{images/building_military/archery-range.webp}} x2 + {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s14",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 13,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s14-n1",
+          "text": "full produce {{images/unit_rus/horse-archer-3.webp}} and wait for enemy reaction until adding units to composition.\n{{images/technology_economy/wheelbarrow.webp}} -> {{images/technology_economy/survival-techniques.webp}} -> {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s15-n1",
+          "text": "If enemy is 2TC into FC, you can now think about going 2TC yourself. Buy stone or gather it."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s16",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s16-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} -> 2x {{images/building_military/stable.webp}} if enemy is going {{images/building_military/stable.webp}} / {{images/unit_infantry/archer-2.webp}} (prioritise ranged upgrades)\nIf enemy goes {{images/unit_infantry/archer-2.webp}} you go {{images/unit_cavalry/horseman-1.webp}} .\nIf enemy goes {{images/unit_cavalry/horseman-1.webp}} you go {{images/unit_cavalry/knight-2.webp}} ."
+        }
+      ]
+    }
+  ]
+}

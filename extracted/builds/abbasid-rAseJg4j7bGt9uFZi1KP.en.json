@@ -1,0 +1,349 @@
+{
+  "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP",
+  "name": "ABBs-ACID Archer Spam \"Fast Castle\"",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "ßlàçk",
+  "source": "https://aoe4guides.com/builds/rAseJg4j7bGt9uFZi1KP",
+  "description": "We are not Really Rushing Castle but the goal is to get \"Composite Bows\" before we attack. Still Good for Season 8",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 5,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s1-n1",
+          "text": "6: {{images/unit_worker/villager-abbasid.webp}} ->{{general/build.webp}} {{images/building_economy/mill.webp}} On {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s2-n1",
+          "text": "{{general/rally.webp}} ->{{general/build.webp}} {{images/landmark_abbasid/house-of-wisdom.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s3-n1",
+          "text": "{{general/rally.webp}} -> {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s4-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s5-n1",
+          "text": "{{general/rally.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s6-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s7-n1",
+          "text": "{{general/rally.webp}} -> {{resources/tree.webp}} Up to 12"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s8-n1",
+          "text": "Age Up wtih {{images/landmark_abbasid/culture-wing.webp}} Culture Wing for {{images/technology_abbasid/preservation-of-knowledge.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s9-n1",
+          "text": "Move 4: {{images/unit_worker/villager-abbasid.webp}} From {{resources/food.webp}} -> {{resources/wood.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s10",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} -> {{resources/wood.webp}} Up to 12"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s11",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s11-n1",
+          "text": "Get Upgrade in that Order\n{{images/technology_abbasid/preservation-of-knowledge.webp}} -> {{images/technology_abbasid/fresh-foodstuffs.webp}} -> {{images/technology_economy/wheelbarrow.webp}} -> {{images/technology_economy/double-broadaxe.webp}} -> {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s12",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s12-n1",
+          "text": "{{general/build.webp}} in that Order {{images/building_military/archery-range.webp}} -> {{images/building_military/barracks.webp}} -> {{images/building_military/archery-range.webp}} -> {{images/building_technology/blacksmith.webp}}\nMake {{images/unit_infantry/archer-2.webp}} + {{images/unit_infantry/spearman-1.webp}} When {{images/technology_abbasid/fresh-foodstuffs.webp}} is finished\nGet {{images/technology_military/steeled-arrow.webp}}\nTry to Unlock Goldenagetier1 For extra +15% Gathering"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s13",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s13-n1",
+          "text": "{{general/rally.webp}} -> {{resources/food.webp}} Up to 18"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s14",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s14-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}} Up to 6"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s15",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s15-n1",
+          "text": "{{general/rally.webp}} -> {{resources/food.webp}} In case we want to go into {{images/unit_abbasid/ghulam-3.webp}} when we Go {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s16",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 12,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s16-n1",
+          "text": "Age Up with {{images/landmark_abbasid/military-wing.webp}} Military Wing"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s17",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 12,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s17-n1",
+          "text": "Get {{images/technology_abbasid/composite-bows.webp}} -> {{images/technology_abbasid/boot-camp.webp}} -> {{images/technology_military/balanced-projectiles.webp}}\nMake {{images/unit_siege/mangonel-3.webp}} + {{images/unit_siege/battering-ram.webp}} + {{images/unit_siege/springald.webp}} with Infentry"
+        }
+      ]
+    }
+  ]
+}

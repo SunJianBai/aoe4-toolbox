@@ -1,0 +1,229 @@
+{
+  "id": "preset-mongols-JTP01adgLWNkZSKTXGyy",
+  "name": "4:25 封建一波",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/JTP01adgLWNkZSKTXGyy",
+  "description": "封建一波，用于激进打法，针对不能塔压的文明，比如罗斯、阿尤布、英格兰等\n靠商队拼发育取胜。别硬冲，只断资源、保护商人。在商路上补塔，提供保护和加速。然后在 12-14 分钟之间上城堡（如果当下局势合适",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s1-n1",
+          "text": "点出“机动箭矢”，\n5 个 {{images/unit_worker/villager-mongols.webp}} 采 {{resources/food.webp}}，并把 {{images/building_mongols/ger.webp}} 放在 {{resources/gold.webp}} 上。\n1 个 {{images/unit_worker/villager-mongols.webp}} 去 {{general/build.webp}} {{images/building_mongols/ovoo.webp}}，建在 {{resources/stone.webp}} 上，然后去 {{resources/food.webp}}\n{{images/building_economy/town-center.webp}} 在 {{resources/wood.webp}} 处展开（{{general/rally.webp}} 初始 {{resources/sheep.webp}} 到 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s2-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/gold.webp}}，2 个 {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s3-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s4-n1",
+          "text": "{{general/build.webp}} {{images/landmark_mongols/the-silver-tree.webp}}，用 3 {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s5-n1",
+          "text": "重新调配，{{general/rally.webp}} 设 {{resources/wood.webp}} 直到 5 个。然后 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s6-n1",
+          "text": "{{images/building_military/stable.webp}}：再次调配（撤掉所有伐木村民、转去食物）后，木材到 150 {{resources/wood.webp}} 时下。{{images/building_military/stable.webp}} 在 {{images/building_mongols/ovoo.webp}} 处展开"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s7-n1",
+          "text": "{{general/rally.webp}} 设 {{resources/wood.webp}}，等 {{resources/food.webp}} 上 11 个时"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s8-n1",
+          "text": "升时代的 3 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/gold.webp}}，开始出 {{images/unit_mongols/keshik-2.webp}}（别双倍产，石头留给弓箭手）"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s9-n1",
+          "text": "把 {{images/landmark_mongols/the-silver-tree.webp}} 派到与贸易站相对的角落。"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s10-n1",
+          "text": "下 {{images/building_military/archery-range.webp}}，然后双倍不停产 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-mongols-JTP01adgLWNkZSKTXGyy-s11-n1",
+          "text": "该开始跑商了。{{general/build.webp}} {{images/unit_worker/trader.webp}}"
+        }
+      ]
+    }
+  ]
+}

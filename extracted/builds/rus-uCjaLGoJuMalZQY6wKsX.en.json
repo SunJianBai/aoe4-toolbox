@@ -1,0 +1,291 @@
+{
+  "id": "preset-rus-uCjaLGoJuMalZQY6wKsX",
+  "name": "RUS 1TC Aggro Archer Mass (updated 2025)",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/uCjaLGoJuMalZQY6wKsX",
+  "description": "Aggressive strat using golden gate to balance economy. Early selling for gold for upgrades and later balancing food and wood through buying res with gold. This is a very strong archer ball strat.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s1-n1",
+          "text": "Queue up {{images/unit_worker/villager.webp}}\nSend 5 {{images/unit_worker/villager.webp}} to gather 50 {{resources/wood.webp}} from a {{resources/tree.webp}} then go to {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/building_economy/town-center.webp}} to {{resources/sheep.webp}}\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} on first woodline then {{images/building_economy/house.webp}} then goes to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s2-n1",
+          "text": "New {{images/unit_worker/villager.webp}} builds 2nd {{images/building_rus/hunting-cabin.webp}} on opposite woodline ( or to the side of the first one opposite the first {{images/building_rus/hunting-cabin.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s3-n1",
+          "text": "{{images/landmark_rus/the-golden-gate.webp}} with 4 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s4-n1",
+          "text": "Remacro to {{resources/tree.webp}} & {{general/rally.webp}} {{resources/wood.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 192,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s5-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s6-n1",
+          "text": "Age-up vills {{general/build.webp}} {{images/building_military/stable.webp}} -> {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s7-n1",
+          "text": "{{images/unit_cavalry/knight-2.webp}} ({{general/build.webp}} 3 in total)"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s8-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until 11"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s9-n1",
+          "text": "{{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s10",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s10-n1",
+          "text": "Sell 100 {{resources/food.webp}} and get {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s11-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} and add 3 ranges in total."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s12-n1",
+          "text": "By min 8 you should have 3 {{images/building_military/archery-range.webp}} and a {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s13-n1",
+          "text": "Get {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/siege-engineering.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s14",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 20,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s14-n1",
+          "text": "{{images/building_military/barracks.webp}} for a few spears."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6",
+  "name": "New Player Guide to Golden Horde",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Shaada",
+  "source": "https://aoe4guides.com/builds/fSAsykoTohMnfzKx5nR6",
+  "description": "As basic as possible (it looks scarier than it is!) Golden Horde order for new players. Video below!\nThe goal is to be aggressive in the Feudal Age with Torguud, Archer & Spear/Kharash while slowly going to the Castle Age. This can be played on any land map against any* civilisation allowing you to get a foothold in any game and then diverge from there. Also works in team games!\nOnce you get Castle, you can look to end the game early with the help of Muscovy Yasak +2 ranged armour on your Torguud, MAA, and Rus Tributes, or you can save stone and later go for Barracks Reinforcements which is a huge power-spike where the Golden Horde really becomes a horde.\n*Against feudal knight civs like French, you will want to alter this and go Spearmen + Torguud in Feudal instead of massing Archers, even adding in Keshik if they mass their own Archers. Check out Pt2 of the below video for more info.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s1",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s1-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} makes {{images/building_mongols/ovoo.webp}} > {{images/landmark_golden_horde/golden_tent.webp}} > {{images/building_mongols/ger.webp}} {{resources/gold.webp}} . Rally on {{resources/sheep.webp}} until 8, then 2 to {{resources/gold.webp}} for 3 total."
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s2-n1",
+          "text": "Rallying back to {{resources/food.webp}} , age up with Golden Tent Khan Age2 when you can"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s3-n1",
+          "text": "Rally to {{resources/wood.webp}} until 10 total, then back to {{resources/food.webp}} to 12. Get {{images/technology_economy/wheelbarrow.webp}} when you can."
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s4",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s4-n1",
+          "text": "Immediately get 2nd {{images/building_mongols/ovoo.webp}} and queue up {{images/unit_golden_horde/khan.webp}} + {{images/unit_golden_horde/torguud.webp}} (you'll make {{images/unit_golden_horde/torguud.webp}} non-stop in Feudal)"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s5",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s5-n1",
+          "text": "{{general/build.webp}} a {{images/building_golden_horde/fortified_outpost.webp}} near {{resources/gold.webp}} , queue up {{images/technology_economy/double-broadaxe.webp}} when you can, {{general/build.webp}} {{images/building_military/archery-range.webp}} by {{images/building_golden_horde/fortified_outpost.webp}} and train {{images/unit_infantry/archer-2.webp}} non-stop"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s6",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s6-n1",
+          "text": "Take 5 {{images/unit_worker/villager-mongols.webp}} and go to {{resources/deer.webp}} with {{images/building_golden_horde/fortified_outpost.webp}} + {{images/building_mongols/ger.webp}} . Get {{images/technology_economy/survival-techniques.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s7",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s7-n1",
+          "text": "As {{resources/wood.webp}} begins to float, {{general/build.webp}} {{images/building_military/barracks.webp}} by {{images/building_golden_horde/fortified_outpost.webp}} and train {{images/unit_infantry/spearman-1.webp}} (as needed) and at least 2 {{images/unit_golden_horde/kharash.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s8-n1",
+          "text": "As {{resources/wood.webp}} floats even more, can slowly add {{images/building_golden_horde/stockyard.webp}} and/or get {{images/building_technology/blacksmith.webp}} + {{images/technology_military/steeled-arrow.webp}} / {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s9-n1",
+          "text": "Once feeling safe to age up, reassign {{images/unit_worker/villager-mongols.webp}} to {{resources/food.webp}} / {{resources/gold.webp}} (based on feel) and age up with {{images/technology_golden_horde/golden_tent_lumber_shields_age3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s10-n1",
+          "text": "While waiting for the age up, get {{images/building_technology/blacksmith.webp}} (if not already), {{images/technology_golden_horde/rotation_grazing.webp}} , and add more {{images/building_military/barracks.webp}} + {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s11",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s11-n1",
+          "text": "Immediately get 3rd {{images/building_mongols/ovoo.webp}} , upgrade {{images/unit_infantry/archer-2.webp}} , train {{images/unit_infantry/man-at-arms-1.webp}} + {{images/unit_infantry/archer-2.webp}} / {{images/unit_infantry/crossbowman-3.webp}} + {{images/unit_golden_horde/torguud.webp}} (+ {{images/unit_golden_horde/kharash.webp}} if need), get {{images/technology_military/balanced-projectiles.webp}} / {{images/technology_military/wedge-rivets.webp}} , and be aggressive!"
+        }
+      ]
+    }
+  ]
+}

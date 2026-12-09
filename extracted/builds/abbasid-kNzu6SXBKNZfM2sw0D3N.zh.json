@@ -1,0 +1,232 @@
+{
+  "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N",
+  "name": "阿拔斯 1TC 封建时代压制",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/kNzu6SXBKNZfM2sw0D3N",
+  "description": "阿拔斯爆兵的一个简单路子。村民便宜，加上 5 分钟内进黄金时代，前期经济加成明显，能推出更多单位。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/berries.webp}} （{{general/build.webp}} {{images/building_economy/mill.webp}} + {{images/building_economy/house.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s2-n1",
+          "text": "加 1 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/sheep.webp}} （用这名村民造 {{images/landmark_abbasid/house-of-wisdom.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s3-n1",
+          "text": "加 3 个新 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}} （{{general/build.webp}} {{images/building_economy/mining-camp.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s4-n1",
+          "text": "新 {{images/unit_worker/villager-abbasid.webp}} 都加到 {{resources/sheep.webp}} ，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s5-n1",
+          "text": "点 {{images/landmark_abbasid/military-wing.webp}} 升时代，然后重新分配"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s6-n1",
+          "text": "村民全留在 {{resources/berries.webp}} 。其余在 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 转去 {{resources/tree.webp}} ，然后去伐木线。\n从 {{resources/gold.webp}} 拉 1 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/wood.webp}}\n{{general/rally.webp}} 到 {{resources/wood.webp}} ，直到 11 {{images/unit_worker/villager-abbasid.webp}} 都在 {{resources/wood.webp}} 上（之后集结点改食物）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s7-n1",
+          "text": "先 {{images/building_economy/house.webp}} 再 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s8",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s8-n1",
+          "text": "把部队派出去压制。{{general/build.webp}} {{images/building_military/stable.webp}} ，补 {{images/building_economy/house.webp}} 直到黄金时代1阶\n拿 {{images/technology_abbasid/fresh-foodstuffs.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s9-n1",
+          "text": "开始出 {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s10-n1",
+          "text": "{{images/building_military/barracks.webp}} 然后 {{images/building_military/archery-range.webp}} 然后 {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s11-n1",
+          "text": "参照标准是 10:30-11 分钟时 50 个单位\nglhf"
+        }
+      ]
+    }
+  ]
+}

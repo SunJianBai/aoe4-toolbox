@@ -1,0 +1,247 @@
+{
+  "id": "preset-rus-peviqiLgfvdVjnwVslTW",
+  "name": "Rus 2TC FC",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Munchy",
+  "source": "https://aoe4guides.com/builds/peviqiLgfvdVjnwVslTW",
+  "description": "VS 2TC or for team games ONLY",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s1-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}}\n2 {{images/building_rus/hunting-cabin.webp}} , {{images/building_economy/house.webp}}\nMake 2nd {{images/unit_cavalry/scout.webp}} from {{images/building_rus/hunting-cabin.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s2-n1",
+          "text": "4 {{images/landmark_rus/kremlin.webp}} cover {{resources/stone.webp}} {{resources/gold.webp}} {{resources/food.webp}}\nleave 4 on {{resources/sheep.webp}} rest go {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 1,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s3-n1",
+          "text": "{{general/rally.webp}} 4 {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}} , {{images/building_economy/house.webp}}\nThen {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s4",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s4-n1",
+          "text": "4 {{images/landmark_rus/kremlin.webp}} {{general/rally.webp}} {{resources/deer.webp}}\n2 {{resources/sheep.webp}} go {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s5",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s5-n1",
+          "text": "At 300 {{resources/stone.webp}} {{images/unit_worker/villager.webp}} go {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s6",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s6-n1",
+          "text": "ALL {{resources/wood.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s7-n1",
+          "text": "{{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 2,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s8-n1",
+          "text": "{{images/building_economy/town-center.webp}} FINISHES -> HALF go {{resources/sheep.webp}} HALF go {{resources/gold.webp}}\n{{general/rally.webp}} both {{images/building_economy/town-center.webp}} {{resources/gold.webp}} (stop after 12)"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s9",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 1,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s9-n1",
+          "text": "1 {{images/building_economy/town-center.webp}} {{resources/food.webp}} other {{images/building_economy/town-center.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s10",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 12,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 515,
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s10-n1",
+          "text": "9 {{resources/sheep.webp}} {{general/build.webp}} {{images/landmark_rus/abbey-of-the-trinity.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s11-n1",
+          "text": "Get ECO {{images/technology_economy/specialized-pick.webp}} {{images/technology_economy/horticulture.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/forestry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-peviqiLgfvdVjnwVslTW-s12",
+      "age": 2,
+      "villagerCount": 52,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 20,
+        "gold": 9,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-peviqiLgfvdVjnwVslTW-s12-n1",
+          "text": "Farm transition 20/20/9/3 {{images/unit_worker/villager.webp}} distribution\n{{general/rally.webp}} {{resources/food.webp}} and {{resources/wood.webp}}\n{{images/building_technology/blacksmith.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}} {{images/building_military/stable.webp}} time"
+        }
+      ]
+    }
+  ]
+}

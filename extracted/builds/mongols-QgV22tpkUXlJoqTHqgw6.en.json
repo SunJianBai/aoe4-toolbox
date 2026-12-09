@@ -1,0 +1,228 @@
+{
+  "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6",
+  "name": "Mongol Tower Rush FULL GUIDE",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/QgV22tpkUXlJoqTHqgw6",
+  "description": "Fast mongol rax into trush.\nVideo linked",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s1-n1",
+          "text": "Pop \"\"Maneuver Arrow\",\n5 {{images/unit_worker/villager-mongols.webp}} on {{resources/tree.webp}} and place {{images/building_mongols/ger.webp}} beside {{resources/tree.webp}} for drop-off\n1 {{images/unit_worker/villager-mongols.webp}} to {{general/build.webp}} {{images/building_mongols/ovoo.webp}} on {{resources/stone.webp}}\n{{images/building_economy/town-center.webp}} unpacked at {{resources/wood.webp}} ( {{general/rally.webp}} starting {{resources/sheep.webp}} to {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 18,
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s2-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 58,
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s3-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} builds {{images/building_military/barracks.webp}}\n3 {{resources/tree.webp}} {{images/unit_worker/villager-mongols.webp}} go to {{resources/wood.webp}}\n2 {{resources/tree.webp}} {{images/unit_worker/villager-mongols.webp}} go to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 97,
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s4-n1",
+          "text": "Queue {{images/unit_infantry/spearman-1.webp}} x2"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s5-n1",
+          "text": "Pull the 3 {{resources/wood.webp}} {{images/unit_worker/villager-mongols.webp}} (enough for 2nd {{images/unit_infantry/spearman-1.webp}} x2 + {{images/building_defensive/outpost.webp}} ) & send them to {{resources/gold.webp}} with starting {{images/building_mongols/ger.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s6-n1",
+          "text": "Queue {{images/unit_infantry/spearman-1.webp}} x2 & send 1 {{images/unit_worker/villager-mongols.webp}} to {{general/build.webp}} {{images/building_defensive/outpost.webp}} on {{resources/gold.webp}} / {{resources/wood.webp}} (dependent on matchup)"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s7-n1",
+          "text": "When {{resources/gold.webp}} is 3900/4000 pull 3 {{resources/gold.webp}} {{images/unit_worker/villager-mongols.webp}} & 2 {{resources/sheep.webp}} {{images/unit_worker/villager-mongols.webp}} and {{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}} / {{images/landmark_mongols/the-silver-tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s8",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 243,
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s8-n1",
+          "text": "Remacro and {{general/rally.webp}} {{resources/sheep.webp}} until 11 (Your desired macro is 11f / 7w / 5g then rest to wood)"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s9-n1",
+          "text": "{{ages/age_2.webp}} : {{general/build.webp}} {{images/building_military/archery-range.webp}} + {{images/building_military/stable.webp}} with age-up {{images/unit_worker/villager-mongols.webp}} then to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s10-n1",
+          "text": "Start full-producing {{images/unit_mongols/keshik-2.webp}} {{images/unit_infantry/archer-2.webp}} and raid/look for good fights.\nIf opponent is very defensive (i.e. defensive landmark or other...) then {{general/build.webp}} 1-2 {{images/building_economy/market.webp}} if on {{images/landmark_mongols/deer-stones.webp}}\nIf you got your {{images/building_economy/town-center.webp}} on {{images/building_mongols/ovoo.webp}} then x2 produce {{images/unit_worker/villager-mongols.webp}}\nRemember {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-QgV22tpkUXlJoqTHqgw6-s11-n1",
+          "text": "Remember {{images/building_technology/blacksmith.webp}} for {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/steeled-arrow.webp}}\nIf up against {{flags/malians.webp}} or other raidable civs: go for mass feudal and get improved {{images/technology_mongols/raid-bounty.webp}} + {{images/technology_mongols/stone-bounty.webp}} for 150res per house.\nIf against {{flags/rus.webp}} {{flags/english.webp}} focus on your trade boom instead of raiding. Try to contain your opponent and read into what strat is used from them (boom = outboom them, Aggro = play aggro too and take a good fight, FC = FC yourself with a few traders)\nIf against {{flags/ottomans.webp}} focus on making spears in dark age to deal with them early and prevent feudal age-up.\nYour victory condition in the long run is to setup trade and outscale."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY",
+  "name": "Macedonian - Team Games",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "LaMclong",
+  "source": "https://aoe4guides.com/builds/p3cTARbuTUKgAzsYqEKY",
+  "description": "Early Map Control + Unit Mass",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s1-n1",
+          "text": "6 On Food - Scout Map collect sheep & look for deer spots + Queue Villagers"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s2-n1",
+          "text": "3 Rally to Gold + 1 of them {{general/build.webp}} house + mining camp (not warcamp)"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s3-n1",
+          "text": "Rally to food (sheep - important) until age up + research survival tactics for deer (aim for 15 total for age up) {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s4-n1",
+          "text": "3 from Sheep to {{general/build.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}} Hippodrome near base, rally remaining to wood straggler trees to prepare military buildings"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s5",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s5-n1",
+          "text": "{{ages/age_2.webp}} Age up and move builders to gold, wood to food, in favour of food.\n(If being pressured, {{general/build.webp}} Varangian Stronghold {{images/building_macedonian/varangian_stronghold.webp}} and upgrade + horsemen from hippodrome + Champions)"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s6",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s6-n1",
+          "text": "{{images/landmark_byzantines/golden-horn-tower-2.webp}} Begin Age up with villagers from sheep/deer (8) and put age up either on a forward resource/sacred site in mid map OR if under pressure in defensive spot that protects future resources"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s7",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 9,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s7-n1",
+          "text": "Rally new villagers to wood to prepare to create Varangian Strongholds around age up\nBegin building blacksmith to research defensive upgrades / sword /"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s8",
+      "age": 1,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s8-n1",
+          "text": "{{ages/age_3.webp}} Age up with tower and begin hunting resources around. Assigned more villagers to wood to get steady flow of wood to {{general/build.webp}} production buildings. Begin queueing military to create protection."
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s9-n1",
+          "text": "Amass army from the stronghold leaning in favour of what is required, prioritise MAA / Riddari / Archer composition and mix spearmen. Utilise free crossbows from tower to buff army as relevant."
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s10",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 900,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s10-n1",
+          "text": "{{ages/age_4.webp}} Consider ageing up and leaning into the Cataphracts and associated updates to try end game with raids and siege if required. {{images/unit_byzantines/cataphract-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

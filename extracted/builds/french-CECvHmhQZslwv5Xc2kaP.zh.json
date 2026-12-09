@@ -1,0 +1,287 @@
+{
+  "id": "preset-french-CECvHmhQZslwv5Xc2kaP",
+  "name": "FRE | 2TC | 封建压制 | 骑兵学校",
+  "civilization": "french",
+  "matchup": "",
+  "author": "exe",
+  "source": "https://aoe4guides.com/builds/CECvHmhQZslwv5Xc2kaP",
+  "description": "基于 Beasty 的攻略。\n在封建时代打。\n生产建筑之间留出空位，方便后期补主楼。\n让村民在地图上安全发育，扩大领先。\n每种资源 5 个村民一组。\n资源旁 前哨站。\n说明：\n村民数指走完该条全部步骤后的目标值。\n时间为每步的起始触发点，可当作参考基准。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s1-n1",
+          "text": "对 {{flags/english.webp}}：{{images/unit_cavalry/horseman-1.webp}} {{images/unit_infantry/archer-2.webp}}\n对 {{flags/french.webp}} {{flags/rus.webp}}：{{images/building_military/barracks.webp}} {{images/unit_infantry/spearman-1.webp}} {{images/unit_french/royal-knight-2.webp}}\n{{ages/age_3.webp}} {{images/landmark_french/royal-institute.webp}} {{images/technology_french/royal-bloodlines.webp}} 直接终结比赛，或 {{images/landmark_french/guild-hall.webp}} 备战后期\n{{ages/age_4.webp}} {{images/landmark_french/red-palace.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s2-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} > {{resources/sheep.webp}}（到 7 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mining-camp.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} > {{resources/gold.webp}}（到 4 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s4-n1",
+          "text": "可选：\n早期 {{images/building_economy/mill.webp}} > {{resources/deer.webp}}（对 {{flags/english.webp}} {{flags/mongols.webp}} {{flags/ottomans.webp}} 除外）\n研究 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s5-n1",
+          "text": "{{images/unit_worker/villager.webp}} > {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} > {{resources/wood.webp}}（到 4 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s6-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_french/school-of-cavalry.webp}}，用 4 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}}\n{{general/build.webp}} {{images/building_economy/mill.webp}} 紧挨 {{images/building_economy/town-center.webp}}\n研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s7",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s7-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} > {{resources/food.webp}}\n留 {{images/unit_worker/villager.webp}} > {{resources/gold.webp}}（采到 200 {{resources/gold.webp}}，出 2 个 {{images/unit_french/royal-knight-2.webp}}）\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} > {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s8-n1",
+          "text": "训练 2 个 {{images/unit_french/royal-knight-2.webp}}\n{{general/build.webp}} {{images/unit_worker/villager.webp}} > {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}\n研究 {{images/technology_economy/forestry.webp}} {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s9-n1",
+          "text": "把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{resources/stone.webp}}（够出 {{images/building_economy/town-center.webp}} 为止）"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s10-n1",
+          "text": "立刻把 {{images/unit_french/royal-knight-2.webp}} 派过地图\n看对方的 {{resources/gold.webp}} 和 {{resources/stone.webp}}，那里更好打\n{{general/build.webp}} {{images/building_military/archery-range.webp}} 克制长矛兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s11",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s11-n1",
+          "text": "用采 {{resources/stone.webp}} 和 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/town-center.webp}}\n把采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s12",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 16,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s12-n1",
+          "text": "训练 {{images/unit_french/royal-knight-2.webp}} {{images/unit_infantry/archer-2.webp}}，压制换取对方闲置时间\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}} {{images/building_military/stable.webp}}\n研究 {{images/technology_military/bloomery.webp}} {{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s13",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 16,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s13-n1",
+          "text": "研究 {{images/technology_french/chivalry.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s14",
+      "age": 2,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 20,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-french-CECvHmhQZslwv5Xc2kaP-s14-n1",
+          "text": "研究 {{images/technology_military/iron-undermesh.webp}} {{images/technology_economy/horticulture.webp}}\n准备进攻，让 {{images/unit_infantry/archer-2.webp}} 使用线列阵型"
+        }
+      ]
+    }
+  ]
+}

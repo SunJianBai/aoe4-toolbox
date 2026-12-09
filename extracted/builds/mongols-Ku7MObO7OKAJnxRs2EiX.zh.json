@@ -1,0 +1,279 @@
+{
+  "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX",
+  "name": "蒙古怯薛 + 封建压制",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Richarddurodo",
+  "source": "https://aoe4guides.com/builds/Ku7MObO7OKAJnxRs2EiX",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s1-n1",
+          "text": "放 {{images/building_economy/town-center.webp}} 守住 {{resources/wood.webp}} {{resources/stone.webp}}，用来做 {{images/building_military/stable.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}}，造在 {{images/building_mongols/ovoo.webp}} 旁 = 有加成"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s2-n1",
+          "text": "5 个村民的 {{general/rally.webp}} 设到 {{resources/tree.webp}}，1 个 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}}，{{general/rally.webp}} 设到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s3-n1",
+          "text": "采够 150 {{resources/wood.webp}} 后，微操 3 个 {{images/unit_worker/villager-mongols.webp}}，{{general/rally.webp}} 设到 {{resources/sheep.webp}}，2 个 {{images/unit_worker/villager-mongols.webp}} 建 {{images/building_mongols/ger.webp}}，{{general/rally.webp}} 设到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s4-n1",
+          "text": "1 个 {{images/unit_worker/villager-mongols.webp}} 从 {{resources/gold.webp}} 去 {{general/build.webp}} {{images/building_military/stable.webp}} 或 {{images/building_military/archery-range.webp}} 或 {{images/building_military/barracks.webp}}，放在 {{images/building_mongols/ovoo.webp}} 影响范围内，{{general/rally.webp}} 设到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s5-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} 出 {{images/building_economy/town-center.webp}}，{{general/rally.webp}} 设到 {{resources/sheep.webp}}，直到升时代出 {{images/landmark_mongols/deer-stones.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 188,
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s6-n1",
+          "text": "4 个 {{images/unit_worker/villager-mongols.webp}} 从 {{resources/sheep.webp}} 去 {{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}}，2 个 {{images/unit_worker/villager-mongols.webp}} {{general/rally.webp}} 设到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s7-n1",
+          "text": "1 个 {{images/unit_worker/villager-mongols.webp}} 从 {{resources/sheep.webp}} 去 {{general/build.webp}} {{images/building_military/stable.webp}}，建在 {{images/building_mongols/ovoo.webp}} 影响范围内，{{general/rally.webp}} 设到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s8-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} 出 {{images/building_economy/town-center.webp}}，{{general/rally.webp}} 设到 {{resources/wood.webp}}，直到 {{resources/wood.webp}} 上有 10 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s9-n1",
+          "text": "1 个 {{images/unit_worker/villager-mongols.webp}} 从 {{resources/wood.webp}} 去 {{general/build.webp}} {{images/building_mongols/pasture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s10-n1",
+          "text": "伐木凑够 10 {{images/unit_worker/villager-mongols.webp}} 后\n{{images/unit_worker/villager-mongols.webp}} 从 {{images/building_economy/town-center.webp}} {{general/rally.webp}} 到 {{resources/gold.webp}}，升时代选 {{images/landmark_mongols/steppe-redoubt.webp}}，凑够 100 {{resources/gold.webp}} 就买 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s11",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": []
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s12-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} 从 {{resources/wood.webp}} {{general/build.webp}} {{images/building_mongols/pasture.webp}}，然后继续 {{general/build.webp}} {{images/building_mongols/pasture.webp}}，直到 5 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s13-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} 从 {{resources/wood.webp}} {{general/build.webp}} {{images/building_technology/blacksmith.webp}}，并升级 {{images/technology_military/iron-undermesh.webp}} 或 {{images/technology_military/fitted-leatherwork.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s14-n1",
+          "text": "10 {{images/unit_worker/villager-mongols.webp}} 从 {{resources/gold.webp}} {{general/build.webp}} {{images/landmark_mongols/steppe-redoubt.webp}}，{{general/rally.webp}} 到第二处 {{resources/gold.webp}}，然后 2x {{images/building_defensive/outpost.webp}} 并升级 {{images/technology_delhi/lookout-towers.webp}}，其余 {{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

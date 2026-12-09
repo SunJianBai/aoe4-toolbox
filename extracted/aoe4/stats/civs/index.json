@@ -1,0 +1,432 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-06T09:16:06.837Z",
+ "source": "public/aoe4/stats",
+ "civs": [
+  {
+   "id": "english",
+   "code": "en",
+   "nameZh": "英格兰",
+   "variantOf": null,
+   "counts": {
+    "units": 41,
+    "buildings": 30,
+    "techs": 69,
+    "uniqueUnits": 5,
+    "uniqueBuildings": 7,
+    "uniqueTechs": 6,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/english.json"
+  },
+  {
+   "id": "french",
+   "code": "fr",
+   "nameZh": "法兰西",
+   "variantOf": null,
+   "counts": {
+    "units": 38,
+    "buildings": 30,
+    "techs": 72,
+    "uniqueUnits": 10,
+    "uniqueBuildings": 7,
+    "uniqueTechs": 12,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/french.json"
+  },
+  {
+   "id": "hre",
+   "code": "hr",
+   "nameZh": "神圣罗马帝国",
+   "variantOf": null,
+   "counts": {
+    "units": 38,
+    "buildings": 30,
+    "techs": 73,
+    "uniqueUnits": 4,
+    "uniqueBuildings": 7,
+    "uniqueTechs": 12,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/hre.json"
+  },
+  {
+   "id": "mongols",
+   "code": "mo",
+   "nameZh": "蒙古",
+   "variantOf": null,
+   "counts": {
+    "units": 53,
+    "buildings": 21,
+    "techs": 99,
+    "uniqueUnits": 13,
+    "uniqueBuildings": 10,
+    "uniqueTechs": 40,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/mongols.json"
+  },
+  {
+   "id": "rus",
+   "code": "ru",
+   "nameZh": "罗斯",
+   "variantOf": null,
+   "counts": {
+    "units": 36,
+    "buildings": 30,
+    "techs": 76,
+    "uniqueUnits": 10,
+    "uniqueBuildings": 11,
+    "uniqueTechs": 13,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/rus.json"
+  },
+  {
+   "id": "chinese",
+   "code": "ch",
+   "nameZh": "中国人",
+   "variantOf": null,
+   "counts": {
+    "units": 46,
+    "buildings": 33,
+    "techs": 68,
+    "uniqueUnits": 11,
+    "uniqueBuildings": 10,
+    "uniqueTechs": 9,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/chinese.json"
+  },
+  {
+   "id": "delhi",
+   "code": "de",
+   "nameZh": "德里苏丹国",
+   "variantOf": null,
+   "counts": {
+    "units": 37,
+    "buildings": 30,
+    "techs": 80,
+    "uniqueUnits": 8,
+    "uniqueBuildings": 8,
+    "uniqueTechs": 18,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/delhi.json"
+  },
+  {
+   "id": "abbasid",
+   "code": "ab",
+   "nameZh": "黑衣大食王朝",
+   "variantOf": null,
+   "counts": {
+    "units": 38,
+    "buildings": 25,
+    "techs": 97,
+    "uniqueUnits": 8,
+    "uniqueBuildings": 2,
+    "uniqueTechs": 21,
+    "landmarks": 1,
+    "wonders": 1
+   },
+   "file": "civs/abbasid.json"
+  },
+  {
+   "id": "ottomans",
+   "code": "ot",
+   "nameZh": "奥斯曼",
+   "variantOf": null,
+   "counts": {
+    "units": 40,
+    "buildings": 31,
+    "techs": 69,
+    "uniqueUnits": 11,
+    "uniqueBuildings": 8,
+    "uniqueTechs": 10,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/ottomans.json"
+  },
+  {
+   "id": "malians",
+   "code": "ma",
+   "nameZh": "马里",
+   "variantOf": null,
+   "counts": {
+    "units": 44,
+    "buildings": 32,
+    "techs": 69,
+    "uniqueUnits": 26,
+    "uniqueBuildings": 10,
+    "uniqueTechs": 7,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/malians.json"
+  },
+  {
+   "id": "byzantines",
+   "code": "by",
+   "nameZh": "拜占庭",
+   "variantOf": null,
+   "counts": {
+    "units": 81,
+    "buildings": 33,
+    "techs": 71,
+    "uniqueUnits": 10,
+    "uniqueBuildings": 11,
+    "uniqueTechs": 13,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/byzantines.json"
+  },
+  {
+   "id": "japanese",
+   "code": "ja",
+   "nameZh": "日本",
+   "variantOf": null,
+   "counts": {
+    "units": 45,
+    "buildings": 29,
+    "techs": 74,
+    "uniqueUnits": 22,
+    "uniqueBuildings": 12,
+    "uniqueTechs": 22,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/japanese.json"
+  },
+  {
+   "id": "vikings",
+   "code": "vik",
+   "nameZh": "维京人",
+   "variantOf": null,
+   "counts": {
+    "units": 40,
+    "buildings": 30,
+    "techs": 74,
+    "uniqueUnits": 21,
+    "uniqueBuildings": 11,
+    "uniqueTechs": 19,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/vikings.json"
+  },
+  {
+   "id": "scots",
+   "code": "sco",
+   "nameZh": "苏格兰人",
+   "variantOf": null,
+   "counts": {
+    "units": 43,
+    "buildings": 32,
+    "techs": 81,
+    "uniqueUnits": 16,
+    "uniqueBuildings": 9,
+    "uniqueTechs": 22,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/scots.json"
+  },
+  {
+   "id": "ayyubids",
+   "code": "ay",
+   "nameZh": "阿尤布王朝",
+   "variantOf": "abbasid",
+   "counts": {
+    "units": 38,
+    "buildings": 25,
+    "techs": 96,
+    "uniqueUnits": 12,
+    "uniqueBuildings": 2,
+    "uniqueTechs": 5,
+    "landmarks": 1,
+    "wonders": 1
+   },
+   "file": "civs/ayyubids.json"
+  },
+  {
+   "id": "zhu-xi",
+   "code": "zx",
+   "nameZh": "朱熹的遗产",
+   "variantOf": "chinese",
+   "counts": {
+    "units": 44,
+    "buildings": 33,
+    "techs": 72,
+    "uniqueUnits": 17,
+    "uniqueBuildings": 10,
+    "uniqueTechs": 15,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/zhu-xi.json"
+  },
+  {
+   "id": "jeanne-darc",
+   "code": "je",
+   "nameZh": "圣女贞德",
+   "variantOf": "french",
+   "counts": {
+    "units": 49,
+    "buildings": 30,
+    "techs": 78,
+    "uniqueUnits": 20,
+    "uniqueBuildings": 7,
+    "uniqueTechs": 12,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/jeanne-darc.json"
+  },
+  {
+   "id": "order-of-the-dragon",
+   "code": "od",
+   "nameZh": "龙之骑士团",
+   "variantOf": "hre",
+   "counts": {
+    "units": 37,
+    "buildings": 30,
+    "techs": 71,
+    "uniqueUnits": 22,
+    "uniqueBuildings": 7,
+    "uniqueTechs": 10,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/order-of-the-dragon.json"
+  },
+  {
+   "id": "knights-templar",
+   "code": "kt",
+   "nameZh": "圣殿骑士团",
+   "variantOf": "french",
+   "counts": {
+    "units": 49,
+    "buildings": 24,
+    "techs": 74,
+    "uniqueUnits": 22,
+    "uniqueBuildings": 4,
+    "uniqueTechs": 13,
+    "landmarks": 1,
+    "wonders": 1
+   },
+   "file": "civs/knights-templar.json"
+  },
+  {
+   "id": "house-of-lancaster",
+   "code": "hl",
+   "nameZh": "兰开斯特王朝",
+   "variantOf": "english",
+   "counts": {
+    "units": 43,
+    "buildings": 31,
+    "techs": 78,
+    "uniqueUnits": 13,
+    "uniqueBuildings": 8,
+    "uniqueTechs": 17,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/house-of-lancaster.json"
+  },
+  {
+   "id": "golden-horde",
+   "code": "gol",
+   "nameZh": "金帐汗国",
+   "variantOf": "mongols",
+   "counts": {
+    "units": 47,
+    "buildings": 19,
+    "techs": 81,
+    "uniqueUnits": 13,
+    "uniqueBuildings": 7,
+    "uniqueTechs": 21,
+    "landmarks": 1,
+    "wonders": 1
+   },
+   "file": "civs/golden-horde.json"
+  },
+  {
+   "id": "macedonian",
+   "code": "mac",
+   "nameZh": "马其顿王朝",
+   "variantOf": "byzantines",
+   "counts": {
+    "units": 43,
+    "buildings": 31,
+    "techs": 95,
+    "uniqueUnits": 18,
+    "uniqueBuildings": 10,
+    "uniqueTechs": 58,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/macedonian.json"
+  },
+  {
+   "id": "sengoku-daimyo",
+   "code": "sen",
+   "nameZh": "战国大名",
+   "variantOf": "japanese",
+   "counts": {
+    "units": 48,
+    "buildings": 31,
+    "techs": 73,
+    "uniqueUnits": 19,
+    "uniqueBuildings": 14,
+    "uniqueTechs": 22,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/sengoku-daimyo.json"
+  },
+  {
+   "id": "tughluqid",
+   "code": "tug",
+   "nameZh": "图格鲁克王朝",
+   "variantOf": "delhi",
+   "counts": {
+    "units": 40,
+    "buildings": 28,
+    "techs": 56,
+    "uniqueUnits": 11,
+    "uniqueBuildings": 10,
+    "uniqueTechs": 10,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/tughluqid.json"
+  },
+  {
+   "id": "jin",
+   "code": "jin",
+   "nameZh": "金朝",
+   "variantOf": "chinese",
+   "counts": {
+    "units": 41,
+    "buildings": 30,
+    "techs": 69,
+    "uniqueUnits": 15,
+    "uniqueBuildings": 10,
+    "uniqueTechs": 20,
+    "landmarks": 6,
+    "wonders": 1
+   },
+   "file": "civs/jin.json"
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D",
+  "name": "Fast Pro Scouts (2026)",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/yvmeKhb6Fy8CprVxwx3D",
+  "description": "See video link for guide",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s1-n1",
+          "text": "6 {{images/unit_worker/villager-china.webp}} to {{resources/food.webp}} & {{general/build.webp}} {{images/building_economy/mill.webp}} on {{resources/berries.webp}} . {{general/rally.webp}} 2 {{images/unit_worker/villager-china.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s2-n1",
+          "text": "2 {{images/unit_worker/villager-china.webp}} to {{resources/gold.webp}} . {{general/build.webp}} a {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s3-n1",
+          "text": "{{general/rally.webp}} back to {{resources/food.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s4-n1",
+          "text": "{{images/landmark_chinese/imperial-academy.webp}} with 5 {{images/unit_worker/villager-china.webp}} from {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until 7"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s6",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 192,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s6-n1",
+          "text": "{{ages/age_2.webp}} : Queue 1 {{images/unit_chinese/imperial-official.webp}} & gather 150 {{resources/wood.webp}} from stragglers with your age-up {{images/unit_worker/villager-china.webp}} . Make sure you {{general/build.webp}} a {{images/building_chinese/village.webp}} and then {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s7",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s7-n1",
+          "text": "2nd {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s8",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s8-n1",
+          "text": "{{images/building_chinese/village.webp}} & {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 246,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s9-n1",
+          "text": "queue 3rd {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s10-n1",
+          "text": "-> {{images/building_military/stable.webp}} . Supervise for 3-5 scouts."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s11-n1",
+          "text": "{{images/technology_economy/professional-scouts.webp}} & production buildings for units."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-yvmeKhb6Fy8CprVxwx3D-s12-n1",
+          "text": "Play out with units and contest deer. Then get castle and take relics. Decide on song if long feudal or add song after relic collection."
+        }
+      ]
+    }
+  ]
+}

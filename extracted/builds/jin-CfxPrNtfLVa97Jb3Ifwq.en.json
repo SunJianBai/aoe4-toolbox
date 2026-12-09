@@ -1,0 +1,152 @@
+{
+  "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq",
+  "name": "[Jin Dynasty] Knight Opener - Valdemar",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/CfxPrNtfLVa97Jb3Ifwq",
+  "description": "[Jin Dynasty] Late Game by Valdemar.\nWarning: Based on the previous games with this Civ, it seems to be fairly weak early game, but very strong late game Civ. It may also be a bit of a advanced civilization to learn and master.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s1-n1",
+          "text": "1 {{images/unit_jin/mounted-villager.webp}} to Elk {{resources/deer.webp}}\n2 {{images/unit_jin/mounted-villager.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\nRally 4 {{images/unit_jin/mounted-villager.webp}} to Elk {{resources/deer.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s2-n1",
+          "text": "1 {{images/unit_jin/mounted-villager.webp}} from {{resources/sheep.webp}} builds {{images/landmark_jin/great-pasture.webp}} between {{resources/gold.webp}} and {{images/building_economy/town-center.webp}}\nSend 2 {{images/unit_jin/mounted-villager.webp}} from {{resources/sheep.webp}} to {{images/building_economy/lumber-camp.webp}} {{resources/wood.webp}} and {{general/build.webp}} {{images/building_economy/house.webp}}\nRally 1 {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}} , then rally to {{resources/sheep.webp}}\nIf safe, Send 3 {{images/unit_jin/mounted-villager.webp}} from {{resources/sheep.webp}} to {{images/building_economy/mill.webp}} {{resources/deer.webp}} (and {{general/build.webp}} {{images/building_defensive/outpost.webp}} )\nWhen {{resources/sheep.webp}} run out, send {{images/unit_jin/mounted-villager.webp}} to other {{resources/food.webp}} sources (and {{general/build.webp}} {{images/building_defensive/outpost.webp}} there too)"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s3",
+      "age": 2,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s3-n1",
+          "text": "Get {{images/technology_jin/mohe-ancestry.webp}} upgrade at {{images/building_economy/mill.webp}}\nUse your {{images/landmark_jin/great-pasture.webp}} to make ~ 6-8 {{images/unit_jin/iron-pagoda.webp}}\n{{general/build.webp}} {{images/building_jin/grassland.webp}} near the {{images/landmark_jin/great-pasture.webp}}\nWhen 4 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} , Rally 2 {{images/unit_jin/mounted-villager.webp}} to {{resources/wood.webp}} and 2 to {{resources/gold.webp}}\n{{general/build.webp}} {{images/building_military/stable.webp}} near {{images/building_jin/grassland.webp}} and make {{images/unit_jin/iron-pagoda.webp}} from there as well\nUse your Cavalry to either attack opponent's {{images/unit_worker/villager-china.webp}} or defend your own"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s4",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s4-n1",
+          "text": "Rally 1 {{images/unit_jin/mounted-villager.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}}\nThen {{general/rally.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/food.webp}}\nIf opponent makes {{images/unit_infantry/spearman-1.webp}} , train ~ 10 {{images/unit_jin/mohe-tribesman.webp}} at {{images/landmark_jin/great-pasture.webp}} + {{images/building_military/stable.webp}}\nUse {{resources/stone.webp}} to get {{images/technology_chinese/handcannon-slits.webp}} + {{images/building_defensive/stone-wall-tower.webp}} at {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s5",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s5-n1",
+          "text": "[When you feel safe to Age-Up]\nAfter a good fight, send all {{images/unit_worker/villager-china.webp}} at {{resources/wood.webp}} to {{resources/food.webp}} and {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s6",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 0,
+        "gold": 11,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s6-n1",
+          "text": "6 Mounted and 2 Regular {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_jin/dragon-pavilion.webp}} near forward {{resources/gold.webp}} vein"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s7",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 7,
+        "stone": 1,
+        "builder": 8
+      },
+      "timeSeconds": 860,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s7-n1",
+          "text": "All {{images/landmark_jin/dragon-pavilion.webp}} {{images/unit_worker/villager-china.webp}} go to nearby {{resources/gold.webp}}\nSend {{images/unit_jin/emissary.webp}} from {{images/landmark_jin/dragon-pavilion.webp}} to Neutral Trade Posts\nUpgrade your Units and {{general/build.webp}} {{images/building_technology/blacksmith.webp}}\nGet {{images/technology_economy/wheelbarrow.webp}}\nTry to maintain {{resources/food.webp}} | {{resources/wood.webp}} | {{resources/gold.webp}} ratio of 2 | 3 | 1"
+        }
+      ]
+    }
+  ]
+}

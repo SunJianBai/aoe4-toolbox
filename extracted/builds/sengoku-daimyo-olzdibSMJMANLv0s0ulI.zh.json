@@ -1,0 +1,253 @@
+{
+  "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI",
+  "name": "封建压制（来自 Beasty）— 抄录版，方便我理解这套流程",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/olzdibSMJMANLv0s0ulI",
+  "description": "来自 Beasty 的视频，我转录下来以便更好理解",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s1-n1",
+          "text": "4 个 {{resources/gold.webp}} 2 个 {{resources/wood.webp}}，{{general/rally.webp}} 设 {{resources/food.webp}}\n1 个 {{general/build.webp}} {{images/building_sengoku/matsuri.webp}}，落在 {{resources/gold.webp}}（或 {{resources/wood.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s2-n1",
+          "text": "买 100 {{resources/wood.webp}} 造第 1 个 {{images/unit_sengoku/yatai.webp}}\n{{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} 在 {{resources/berries.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s3-n1",
+          "text": "再买 100 {{resources/wood.webp}} 造第 2 个 {{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s4-n1",
+          "text": "到 75-80 {{resources/wood.webp}} 时，那 2 个转去 {{resources/gold.webp}}\n再买 100 {{resources/wood.webp}} 出第 3 个 {{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s5-n1",
+          "text": "开局 {{ages/age_2.webp}} 用 {{images/landmark_japanese/koka-township-1.webp}}，从 {{resources/gold.webp}} 拉 3 个 +1 个 {{resources/food.webp}}，之后回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s6-n1",
+          "text": "8 个 {{resources/food.webp}} 转 {{resources/wood.webp}}，配 {{images/building_economy/lumber-camp.webp}}\n{{general/rally.webp}} 设 {{resources/wood.webp}} 直到 10-13 人（{{resources/berries.webp}} 只留 1 个，其余去 {{general/build.webp}} 更多 {{images/building_japanese/farmhouse-1.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s7-n1",
+          "text": "研究 {{images/technology_japanese/towara-1.webp}}，{{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s8-n1",
+          "text": "{{ages/age_2.webp}} 在 5:00 完成\n出 {{images/building_military/stable.webp}} + {{images/building_military/archery-range.webp}}\n研究 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s9-n1",
+          "text": "研究 {{images/technology_japanese/takezaiku-2.webp}}，一有机会就出第 4 个 {{images/unit_sengoku/yatai.webp}}\n{{general/rally.webp}} 设 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s10-n1",
+          "text": "出 {{images/unit_japanese/yumi-ashigaru-2.webp}} + {{images/unit_sengoku/yari-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s11-n1",
+          "text": "到 125 {{resources/wood.webp}} 和 {{resources/stone.webp}} 时，尽快 {{general/build.webp}} {{images/technology_sengoku/oda_daimyo_1.webp}} 或 {{images/technology_sengoku/takeda_daimyo_1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s12",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-olzdibSMJMANLv0s0ulI-s12-n1",
+          "text": "庄园一完成就立刻出 {{images/unit_sengoku/daimyo.webp}}\n造 {{images/building_japanese/forge-1.webp}} 出 {{images/technology_military/iron-undermesh.webp}} / {{images/technology_military/steeled-arrow.webp}}，然后 {{images/technology_japanese/tatara-1.webp}}"
+        }
+      ]
+    }
+  ]
+}

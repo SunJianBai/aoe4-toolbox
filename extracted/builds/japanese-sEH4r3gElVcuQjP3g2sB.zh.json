@@ -1,0 +1,453 @@
+{
+  "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB",
+  "name": "日本快速城堡（Vortix）",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "dinotreehouse",
+  "source": "https://aoe4guides.com/builds/sEH4r3gElVcuQjP3g2sB",
+  "description": "Aussie Drongo 讲解 Vortix 的日本快速城堡",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s1-n1",
+          "text": "集结点设到浆果，2 {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}}，4 人采 {{resources/berries.webp}}，房屋建好后研究 {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s2-n1",
+          "text": "集结点设到黄金，第 1 个村民建锻造坊"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s3-n1",
+          "text": "3 人采黄金后，城镇中心集结点设到羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s4-n1",
+          "text": "4 个村民采羊，准备升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 175,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s5-n1",
+          "text": "把采羊的村民拉去木线 {{general/build.webp}} 仓房，城镇中心集结点设到木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s6-n1",
+          "text": "1 个采浆果的村民建第 2 个 {{images/building_japanese/farmhouse-1.webp}}，位置在 {{resources/berries.webp}} 旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s7",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s7-n1",
+          "text": "从仓房调 2 个村民去黄金，另 2 个去羊，城镇中心集结点设在羊，农田一好就把采羊的村民转去种田"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s8-n1",
+          "text": "5 个采黄金的村民 {{general/build.webp}} 前哨站护金"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s9-n1",
+          "text": "前哨站建好，研究 {{images/technology_defensive/arrow-slits.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s10",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s10-n1",
+          "text": "从食物上撤 5 个村民，{{general/build.webp}} 第 2 个前哨站到黄金附近，然后转去黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s11",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s11-n1",
+          "text": "用采木材或食物的村民 {{general/build.webp}} 另一栋房屋"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s12",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 485,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s12-n1",
+          "text": "从食物上撤 9-10 个村民，在城镇中心附近 {{general/build.webp}} 浮门"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s13",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 10,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 495,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s13-n1",
+          "text": "拉 1 个采木材的村民在浮门旁 {{general/build.webp}} 马厩"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s14",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s14-n1",
+          "text": "第 1 个依代给马厩，出骑马武士，拿 {{images/technology_japanese/takezaiku-2.webp}}，第 2 个依代给城镇中心"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s15",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 6,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 550,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s15-n1",
+          "text": "用僧侣拿圣物，从黄金撤 4 个村民 {{general/build.webp}} 神社。用骑马武士保护僧侣"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s16",
+      "age": 3,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s16-n1",
+          "text": "研究 {{images/technology_japanese/tatara-1.webp}}、{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s17",
+      "age": 3,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 9,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s17-n1",
+          "text": "研究 {{images/technology_military/fitted-leatherwork.webp}} 或 {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s18",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s18-n1",
+          "text": "检查村民分配"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s19",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 650,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s19-n1",
+          "text": "{{general/build.webp}} 2-3 个靶场或兵营反制"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s20",
+      "age": 3,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 695,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s20-n1",
+          "text": "研究弓箭手或步兵科技升级，走弓箭手就研究 {{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s21",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 27,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 790,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s21-n1",
+          "text": "研究 {{images/technology_military/balanced-projectiles.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s22",
+      "age": 3,
+      "villagerCount": 46,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 870,
+      "notes": [
+        {
+          "id": "preset-japanese-sEH4r3gElVcuQjP3g2sB-s22-n1",
+          "text": "检查村民分配"
+        }
+      ]
+    }
+  ]
+}

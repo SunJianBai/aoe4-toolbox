@@ -1,0 +1,241 @@
+{
+  "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe",
+  "name": "全新拜占庭 100% 胜率建序指南（AOE4）！",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Zagorath",
+  "source": "https://aoe4guides.com/builds/TUl77gWBVBqtsY8yNuMe",
+  "description": "BeastyQT 拜占庭 的详细说明",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s1-n1",
+          "text": "4 个采 {{resources/sheep.webp}}\n1 个在 {{resources/tree.webp}} 采 10 木材 -> 然后去采 {{resources/sheep.webp}}\n1 个 {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} 在 {{resources/gold.webp}} + {{resources/sheep.webp}} 旁 -> 然后去采 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s2-n1",
+          "text": "1 个造 {{images/building_byzantines/olive-grove-1.webp}}\n{{images/building_economy/house.webp}} -> 然后去采 {{resources/gold.webp}}\n{{images/technology_byzantines/border-settlements-2.webp}} 研究边境定居点"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s3-n1",
+          "text": "4 个从食物转去 {{images/landmark_byzantines/grand-winery-1.webp}} 大酒庄 -> 采 {{resources/berries.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} {{resources/tree.webp}}，集结点设在木材直到 10 个，先采散树\n可选：开始建造 {{images/building_defensive/palisade-wall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s4-n1",
+          "text": "{{images/building_byzantines/cistern-1.webp}} 建在酒庄旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s5-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/double-broadaxe.webp}}\n{{general/rally.webp}} {{images/building_byzantines/olive-grove-1.webp}}，一有空就 {{general/build.webp}} 农田"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s6-n1",
+          "text": "{{images/building_military/stable.webp}} {{images/unit_cavalry/horseman-1.webp}}\n{{images/building_byzantines/mercenary-house-2.webp}} 选 {{images/technology_byzantines/western-mercenary-contract-1.webp}} 出长弓，除非对面是弓箭手，那就选 {{images/technology_byzantines/silk-road-mercenary-contract-1.webp}} 出标枪兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s7-n1",
+          "text": "铁匠铺科技升级"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s8",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s8-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}}，为升时代做准备"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s9",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s9-n1",
+          "text": "由采木材的村民建造 {{images/landmark_byzantines/golden-horn-tower-2.webp}} 金角塔"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s10-n1",
+          "text": "{{images/building_military/barracks.webp}} {{images/building_military/barracks.webp}} {{images/building_military/barracks.webp}} {{general/build.webp}} 兵营，为瓦兰吉卫队做准备"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s11",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s11-n1",
+          "text": "{{images/unit_byzantines/varangian-guard-3.webp}} {{images/unit_byzantines/varangian-guard-3.webp}} {{images/unit_byzantines/varangian-guard-3.webp}}\n骑兵超过 10 个就升科技"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s12",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-TUl77gWBVBqtsY8yNuMe-s12-n1",
+          "text": "对面出重装步兵就出 {{images/unit_infantry/crossbowman-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

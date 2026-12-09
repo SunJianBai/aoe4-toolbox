@@ -1,0 +1,271 @@
+{
+  "id": "preset-malians-0DSW4iLRlv22BXBjlirM",
+  "name": "快速矿坑转牛（2026）",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/0DSW4iLRlv22BXBjlirM",
+  "description": "视频教学见链接",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s1-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} 去 {{resources/tree.webp}} 砍 150 {{resources/wood.webp}}，然后去 {{resources/food.webp}}。1 {{images/unit_worker/villager-malians.webp}} 去 {{images/building_malians/pit-mine-1.webp}}，并 {{general/build.webp}} 7 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s2-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager-malians.webp}} 去第 2 处 {{resources/tree.webp}}，再砍 25 {{resources/wood.webp}}。然后 {{general/rally.webp}} 去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s3-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} 去 {{general/build.webp}} {{images/landmark_malians/mansa-quarry-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s4-n1",
+          "text": "采 50 {{resources/wood.webp}}，采完 {{resources/tree.webp}} 后转 {{images/building_economy/lumber-camp.webp}}。{{general/rally.webp}} 直到 {{resources/wood.webp}} 上 10 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 251,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s5-n1",
+          "text": "升时代时出的村民去 {{resources/sheep.webp}}。排队 {{images/technology_economy/wheelbarrow.webp}} 和 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s6-n1",
+          "text": "{{images/building_military/barracks.webp}} 并产 {{images/unit_malians/donso-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}，当 {{resources/wood.webp}} 上到 10 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s8-n1",
+          "text": "{{images/building_military/archery-range.webp}} 并产 {{images/unit_malians/javelin-thrower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s9-n1",
+          "text": "有 2 个 donso 和 2 个 jav 后，去 {{general/build.webp}} 第 2 个 {{images/building_malians/pit-mine-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s10-n1",
+          "text": "排队 {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s11-n1",
+          "text": "把 5 个在 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-malians.webp}} 调去打 {{resources/deer.webp}}，并 {{general/build.webp}} {{images/building_malians/toll-outpost-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s12-n1",
+          "text": "现在开始养牛发育，同时继续出兵。升 3 本前至少 12 头牛。对手上城堡就大胆压上去。"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s13",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 30,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 735,
+      "notes": [
+        {
+          "id": "preset-malians-0DSW4iLRlv22BXBjlirM-s13-n1",
+          "text": "全出 {{images/unit_infantry/archer-2.webp}} {{images/unit_malians/sofa-2.webp}}。拿 {{resources/relics.webp}}，靠大量骚扰和扩张把这一局打完。"
+        }
+      ]
+    }
+  ]
+}

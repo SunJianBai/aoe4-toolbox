@@ -1,0 +1,152 @@
+{
+  "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys",
+  "name": "兰开斯特 1 庄园封建爆兵",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "LMB",
+  "source": "https://aoe4guides.com/builds/NmPzlDan1yiWJmGz1Dys",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s1-n1",
+          "text": "集结点拉 3 {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}；在 TC 范围里 {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s2-n1",
+          "text": "下一个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 1,
+        "builder": 5
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s3-n1",
+          "text": "200 {{resources/gold.webp}} -> 3 {{resources/gold.webp}} 2 {{resources/sheep.webp}} -> {{images/landmark_english/abbey-of-kings.webp}}\n1 {{resources/sheep.webp}} -> {{resources/wood.webp}}\n{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} 到 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 2,
+        "builder": 5
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s4-n1",
+          "text": "{{general/rally.webp}} 6 个村民 {{images/unit_worker/villager.webp}} 去伐木 {{resources/tree.webp}}\n3 个 {{general/build.webp}} 去采黄金 {{resources/gold.webp}}\n2 个 {{general/build.webp}} 去采木材 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s5-n1",
+          "text": "{{general/rally.webp}} 羊 {{resources/sheep.webp}}\n100 {{resources/stone.webp}} -> 2 个村民 {{images/unit_worker/villager.webp}} 去采羊 {{resources/sheep.webp}}\n6 个村民 {{images/unit_worker/villager.webp}} 从伐木 {{resources/tree.webp}} 调出，再加 2 个村民 {{images/unit_worker/villager.webp}} {{images/landmark_english/abbey-of-kings.webp}} -> {{general/build.webp}} 庄园 {{images/building_lancaster/manor.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s6-n1",
+          "text": "{{general/rally.webp}} 羊 {{resources/sheep.webp}} - {{general/build.webp}} {{images/unit_lancaster/lord_lancaster.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s7",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-NmPzlDan1yiWJmGz1Dys-s7-n1",
+          "text": "{{general/build.webp}} 2 个马厩 {{images/building_military/stable.webp}} / 靶场 {{images/building_military/archery-range.webp}} / 兵营 {{images/building_military/barracks.webp}}，然后铁匠铺 {{images/building_technology/blacksmith.webp}}\n爆 {{images/unit_lancaster/hobelar_age2.webp}} / {{images/unit_lancaster/yeoman_age2.webp}} / {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    }
+  ]
+}

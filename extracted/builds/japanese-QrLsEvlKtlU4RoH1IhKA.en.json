@@ -1,0 +1,184 @@
+{
+  "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA",
+  "name": "Japan Fast Aggression",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "bignut64",
+  "source": "https://aoe4guides.com/builds/QrLsEvlKtlU4RoH1IhKA",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s1-n1",
+          "text": "7 {{images/unit_worker/villager-japanese.webp}} to {{resources/berries.webp}} and get {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s2-n1",
+          "text": "4 {{images/unit_worker/villager-japanese.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s3-n1",
+          "text": "3 {{images/unit_worker/villager-japanese.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s4-n1",
+          "text": "3 {{images/unit_worker/villager-japanese.webp}} from {{resources/berries.webp}} Age-Up {{images/landmark_japanese/kura-storehouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s5-n1",
+          "text": "3 {{images/unit_worker/villager-japanese.webp}} from {{resources/sheep.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s6-n1",
+          "text": "4 {{images/unit_worker/villager-japanese.webp}} from {{resources/gold.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s7-n1",
+          "text": "rally {{images/unit_worker/villager-japanese.webp}} to {{resources/sheep.webp}} , {{general/build.webp}} {{images/building_military/barracks.webp}} every 150 {{resources/wood.webp}} until 4 or 5"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s8-n1",
+          "text": "After 300 {{resources/stone.webp}} upgrade {{images/technology_japanese/daimyo-manor-1.webp}} and send 5 {{images/unit_worker/villager-japanese.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s9",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s9-n1",
+          "text": "Go up to 8 {{images/unit_worker/villager-japanese.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    }
+  ]
+}

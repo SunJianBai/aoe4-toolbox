@@ -1,0 +1,232 @@
+{
+  "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8",
+  "name": "圣殿骑士团 | 简单水上开局",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/ByfEgDfjtAZuICeLd7g8",
+  "description": "简单 流程，在水域/混合地图强势开局。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s2-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}}（1）\n第 1 个 {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}}\n第 2 个 {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_templar/harbor.webp}}\n第 3 个 {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s3-n1",
+          "text": "{{general/rally.webp}} 第 2 个 {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_templar/harbor.webp}} -> {{resources/fish.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 75,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s4-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}}（再来 5 个；共 6 个采 {{resources/sheep.webp}}，1 个采 {{resources/fish.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s5-n1",
+          "text": "2 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s6-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}}（6）\n1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/mining-camp.webp}}，放在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s7-n1",
+          "text": "1 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s8",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s8-n1",
+          "text": "{{general/rally.webp}} 升 {{ages/age_2.webp}} 前最后一个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s9-n1",
+          "text": "指挥部完全不影响水上单位，但要考虑中后期转陆战时的价值。\n{{images/civilization_flag/kof.webp}} 显然是最佳选择，解锁 {{images/unit_templar/chevalier_confrere_age_2.webp}} 去骚扰敌方 {{resources/wood.webp}} {{images/unit_worker/villager.webp}}。它们比 {{images/unit_templar/templar_brother_age_3.webp}} 便宜得多，用作牵制一样好用。额外的生产速度也很棒，能更快转出陆军。\n{{images/civilization_flag/ant.webp}} 解锁 {{images/unit_templar/serjeant_age_2.webp}}，中期能快速堆量打出强力 all-in。配合 {{images/unit_infantry/spearman-1.webp}} 也能有效克制 {{ages/age_2.webp}} 的 {{images/unit_cavalry/knight-2.webp}}，还能当肉盾保护 {{images/unit_infantry/archer-2.webp}} 不被骑兵包抄。\n{{images/civilization_flag/hos.webp}}：{{images/unit_templar/hospitaller_knight_age_2.webp}} 只在低兵力交战时靠治疗能力占优。水域/混合地图基本跳过前期，它们的价值就全没了。"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s10",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s10-n1",
+          "text": "所有采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 转去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s11",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 13,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-knights-templar-ByfEgDfjtAZuICeLd7g8-s11-n1",
+          "text": "木材有富余时 {{general/build.webp}} 第 2 个 {{images/building_military/dock.webp}}\n若对手是 {{flags/french.webp}}、{{flags/jeanne-darc.webp}}、{{flags/jin.webp}} 或 {{flags/golden-horde.webp}}：{{general/build.webp}} {{images/building_military/barracks.webp}}，造几个 {{images/unit_infantry/spearman-1.webp}} 防他们的骑兵骚扰。\n{{flags/jin.webp}} 能在地标产出 {{images/unit_jin/mohe-tribesman.webp}}，这需要你用 {{images/unit_infantry/archer-2.webp}}。\n先侦察他们先出的兵种，但升时代后立刻 {{general/build.webp}} {{images/building_military/archery-range.webp}}。为此得停造 {{images/unit_ship/fishing-boat.webp}} 一段时间。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ",
+  "name": "Beastyqt Abbasid Military Wing",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "TheDJAB",
+  "source": "https://aoe4guides.com/builds/ccuQlrZY6Wj1Ywsu0MoJ",
+  "description": "Beastys Vid outlines what Wing to pick depending on your situation and matchup.\nGo trade wing if there is a trade post in the back of your base, easily reach- and defendable. Hard against cavalery based civ like French, Dehli, Jean D'arc and Rus.\nGo culture cing against English to advance easier into Castle Age. You can usually defend against early rush, but English becomes dangerous with a critical mass in long Feudal. Culture Wing let's you keep producing units and age up at the same time. Another scenario are maps with fishing, which allows you to age up faster with culture wing.\nGo military wing against strong early aggression like against Ottomans or English. Your goal is to go 2nd TC after military wing.\nGo eco wing against no early aggression like China. You want to go eco wing into 3 or more TCs.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s1-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} with 1 {{images/unit_worker/villager-abbasid.webp}} and {{general/build.webp}} {{images/building_economy/mill.webp}} on {{resources/berries.webp}} with the rest. You do this to safe {{resources/sheep.webp}} for when harass starts. If the opponent is not aggressive, safe {{resources/berries.webp}} and take {{resources/sheep.webp}} first."
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s2-n1",
+          "text": "Next {{images/unit_worker/villager-abbasid.webp}} builds {{images/landmark_abbasid/house-of-wisdom.webp}} . Send that {{images/unit_worker/villager-abbasid.webp}} to {{resources/gold.webp}} when finished. Rally the next 3 {{images/unit_worker/villager-abbasid.webp}} onto {{resources/gold.webp}} until you got 4. The first one builds {{images/building_economy/mining-camp.webp}} . Then rally on {{resources/sheep.webp}} until age up. Choose {{images/landmark_abbasid/military-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s3",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s3-n1",
+          "text": "When age up starts, keep 4 {{images/unit_worker/villager-abbasid.webp}} on {{resources/food.webp}} and send the rest to {{resources/wood.webp}} to gather for {{images/building_economy/town-center.webp}} . Against {{flags/french.webp}} or {{flags/rus.webp}} , keep 5 {{images/unit_worker/villager-abbasid.webp}} on {{resources/food.webp}} for spearmen. Rally onto {{resources/wood.webp}} until you got 9 or 10 {{images/unit_worker/villager-abbasid.webp}} there, then go {{resources/stone.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s4",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s4-n1",
+          "text": "Once you get your units from {{images/landmark_abbasid/military-wing.webp}} , use them to harass your opponent for as long as possible. This is bad against {{flags/english.webp}} because of longbow and {{flags/rus.webp}} because of Kremlin."
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s5-n1",
+          "text": "Get {{images/technology_economy/wheelbarrow.webp}} asap then {{images/technology_economy/double-broadaxe.webp}} . Once you got enough gold for that, transfer {{images/unit_worker/villager-abbasid.webp}} from {{resources/gold.webp}} to {{resources/stone.webp}} . While you do that, unlock Golden Age Tier 1 by connecting your buildings with {{images/building_economy/house.webp}} even if not population capped and {{images/building_military/barracks.webp}} . Research hardened spearmen. After that, if you got 8 on stone, rally onto wood."
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s6-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} on {{resources/deer.webp}} to secure {{resources/food.webp}} . Try to defend other ressources with placement. While building 2nd {{images/building_economy/town-center.webp}} , research {{images/technology_abbasid/fresh-foodstuffs.webp}} . The {{general/build.webp}} 2 {{images/building_military/archery-range.webp}} . Put {{images/unit_worker/villager-abbasid.webp}} building 2nd {{images/building_economy/town-center.webp}} on {{resources/deer.webp}} when finished."
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s7-n1",
+          "text": "Put 3 to 5 on gold {{images/unit_worker/villager-abbasid.webp}} onto {{resources/gold.webp}} for upgrades like {{images/technology_economy/survival-techniques.webp}} if you get at least 2 {{resources/deer.webp}} pack, {{images/technology_economy/horticulture.webp}} , {{images/technology_abbasid/boot-camp.webp}} , {{images/technology_military/steeled-arrow.webp}} , {{images/technology_economy/forestry.webp}} . Then rally 1 {{images/building_economy/town-center.webp}} onto {{resources/food.webp}} , the other onto {{resources/wood.webp}} . Start producing units, depending on what opponent does and add military buildings. Add a few {{images/unit_abbasid/camel-archer-2.webp}} if the opponent goes for cavalry."
+        }
+      ]
+    }
+  ]
+}

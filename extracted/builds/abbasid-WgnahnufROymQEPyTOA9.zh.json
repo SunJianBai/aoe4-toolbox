@@ -1,0 +1,253 @@
+{
+  "id": "preset-abbasid-WgnahnufROymQEPyTOA9",
+  "name": "经济翼 3TC（2026）- PopEye",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "BravoPopeye",
+  "source": "https://aoe4guides.com/builds/WgnahnufROymQEPyTOA9",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s2-n1",
+          "text": "第 1 个村民 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/house.webp}} 和 {{images/landmark_abbasid/house-of-wisdom.webp}}，然后去 {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s3-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/gold.webp}} 直到 3 个（升时代后攒到 150 才动）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s4-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/sheep.webp}}，直到 {{images/landmark_abbasid/economic-wing.webp}} 完成"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s5-n1",
+          "text": "{{images/landmark_abbasid/economic-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s6-n1",
+          "text": "把 {{resources/sheep.webp}} 的所有村民和 {{resources/berries.webp}} 的 2 个拉到 {{resources/tree.webp}}，{{general/rally.webp}} 设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 3,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s7-n1",
+          "text": "{{resources/stone.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/mining-camp.webp}}。{{general/rally.webp}} 设到 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s8-n1",
+          "text": "{{resources/gold.webp}} 的所有村民转 {{resources/stone.webp}}，1 个村民建 {{images/building_economy/house.webp}}，{{general/rally.webp}} 设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s9-n1",
+          "text": "排队 {{images/technology_abbasid/fertile-crescent-2.webp}} 和 {{images/technology_abbasid/fresh-foodstuffs.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 6,
+        "builder": 10
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s10-n1",
+          "text": "用 {{resources/wood.webp}} 的村民 {{general/build.webp}} 2 城 {{images/building_economy/town-center.webp}}，位置在 {{resources/stone.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s11-n1",
+          "text": "把 {{resources/stone.webp}} 的村民拉去 {{resources/wood.webp}}，{{general/rally.webp}} 设到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s12",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s12-n1",
+          "text": "{{general/build.webp}} 3 城 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    }
+  ]
+}

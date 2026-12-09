@@ -1,0 +1,185 @@
+{
+  "id": "preset-malians-UnF0ykGVfJELFIFZzOH7",
+  "name": "Malians Basic BO - ChillyEmpire",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Skill",
+  "source": "https://aoe4guides.com/builds/UnF0ykGVfJELFIFZzOH7",
+  "description": "Simple malian order made by ChillyEmpire. Modified for season 9 changes.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s1-n1",
+          "text": "Queue up {{images/unit_worker/villager-malians.webp}} , {{general/rally.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s2-n1",
+          "text": "5x {{images/unit_worker/villager-malians.webp}} to {{resources/tree.webp}} , then shift-click to {{resources/sheep.webp}}\n1x {{images/unit_worker/villager-malians.webp}} to {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} and 6x {{images/building_economy/house.webp}} around it"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s3-n1",
+          "text": "{{images/unit_worker/villager-malians.webp}} that built {{images/building_economy/house.webp}} , goes to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s4-n1",
+          "text": "Aim for 10 {{images/unit_worker/villager-malians.webp}} on {{resources/sheep.webp}} , then rally to another {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s5-n1",
+          "text": "4 {{images/unit_worker/villager-malians.webp}} from {{resources/sheep.webp}} {{general/build.webp}} the {{images/landmark_malians/mansa-quarry-2.webp}} to age up."
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s6-n1",
+          "text": "All {{images/unit_worker/villager-malians.webp}} but 4 from {{resources/sheep.webp}} , go to {{images/building_economy/lumber-camp.webp}} {{resources/wood.webp}} (or {{resources/tree.webp}} if not enough wood, then {{images/building_economy/lumber-camp.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s7-n1",
+          "text": "{{general/build.webp}} 2 {{images/building_economy/mill.webp}} (1 next to TC, one next to berries) and 6 {{images/building_malians/cattle-ranch-2.webp}} around a blank 4x4 area.\nConstantly produce {{resources/cattle.webp}} , until you fill all the {{images/building_malians/cattle-ranch-2.webp}} (18 in total).\n{{general/rally.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}} if required."
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s8-n1",
+          "text": "Send 10-12 {{images/unit_worker/villager-malians.webp}} to age up with {{images/landmark_malians/grand-fulani-corral-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s9",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s9-n1",
+          "text": "Mass produce {{images/unit_malians/sofa-2.webp}} and {{images/unit_infantry/archer-2.webp}} . {{general/build.webp}} a {{images/building_religious/mosque.webp}} , and start getting {{resources/relics.webp}}\nYou should also {{general/build.webp}} another {{images/building_malians/pit-mine-1.webp}} at this point."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "preset-hre-j74nqeOybtFLJTbkRHfq",
+  "name": "HRE for noobs",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Nawakrel",
+  "source": "https://aoe4guides.com/builds/j74nqeOybtFLJTbkRHfq",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s1-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} {{resources/sheep.webp}}\n3 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} + {{general/build.webp}} {{images/building_economy/mining-camp.webp}} + {{resources/gold.webp}}\n{{images/unit_cavalry/scout.webp}} bring {{resources/sheep.webp}} constantly\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s2-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_hre/aachen-chapel.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s3-n1",
+          "text": "{{general/rally.webp}} up to 3 {{images/unit_worker/villager.webp}} to {{resources/tree.webp}} then {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s4-n1",
+          "text": "{{general/rally.webp}} up to 5 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}\n{{general/build.webp}} {{images/building_defensive/outpost.webp}} to defend {{resources/gold.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s5",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s5-n1",
+          "text": "Move {{images/unit_worker/villager.webp}} on {{images/landmark_hre/aachen-chapel.webp}} to {{resources/sheep.webp}}\nMove {{images/unit_hre/prelate.webp}} to {{images/landmark_hre/aachen-chapel.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s6-n1",
+          "text": "Move {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}} to {{resources/berries.webp}} when no more sheep"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s7",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s7-n1",
+          "text": "8 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_hre/regnitz-cathedral.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s9",
+      "age": 3,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 14,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s9-n1",
+          "text": "Send {{general/build.webp}} {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}\nMove {{images/unit_worker/villager.webp}} on {{images/building_economy/farm.webp}} around {{images/landmark_hre/aachen-chapel.webp}} when no more berries\nCreate {{images/unit_cavalry/knight-2.webp}}\nCreate {{images/unit_hre/prelate.webp}}\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s10",
+      "age": 3,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 14,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s10-n1",
+          "text": "{{general/rally.webp}} groups of 1 {{images/unit_hre/prelate.webp}} +1 {{images/unit_cavalry/knight-2.webp}} to grab {{resources/relics.webp}}"
+        }
+      ]
+    }
+  ]
+}

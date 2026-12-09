@@ -1,0 +1,213 @@
+{
+  "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru",
+  "name": "Simple Jeanne D'arc Feudal Aggression",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/wT9Oo9t8OGNbkqcgtzru",
+  "description": "A heavy feudal focused to gain experience for Jeanne. You want her to hit lvl 3 for Holy Wrath to do effective dmg.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s1-n1",
+          "text": "All {{images/unit_worker/villager.webp}} to food, {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} builds {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}} and gathers {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s2-n1",
+          "text": "{{general/rally.webp}} new {{images/unit_worker/villager.webp}} to {{resources/food.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s3-n1",
+          "text": "{{general/rally.webp}} 2 new {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} then {{general/rally.webp}} to food again"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 133,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s4-n1",
+          "text": "when {{resources/gold.webp}} -vein is 3900/4000 drop off all {{resources/food.webp}} / {{resources/gold.webp}} and {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}} with {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} +1 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s5-n1",
+          "text": "<- Remacro according to tab. {{general/rally.webp}} to {{resources/tree.webp}} until 5 then {{general/rally.webp}} back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s6-n1",
+          "text": "1 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} builds a {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 254,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s7-n1",
+          "text": "<- Remacro according to tab. Queue 1 {{images/unit_french/royal-knight-2.webp}} . {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} builds {{images/building_military/archery-range.webp}} then levels up with {{images/ability_jeanne/ability-path-of-the-warrior-1.webp}} . {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s8-n1",
+          "text": "Queue 1 {{images/unit_french/royal-knight-2.webp}} and {{images/unit_infantry/archer-2.webp}} . Keep queueing these until win and get eco upgrades after."
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s9-n1",
+          "text": "{{images/ability_jeanne/ability-path-of-the-warrior-1.webp}} -> {{resources/boar.webp}} (x2) then fight enemy to gain exp."
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} + {{images/building_economy/lumber-camp.webp}} and keep making army.\nTip: When pushing with a timing attack in feudal, make sure Jeanne is lvl 3 for {{images/ability_jeanne/ability-holy-wrath-1.webp}} to do effective dmg. Jeanne will then have a very high value as a unit, and she can carry against masses of units effectively 3 shotting (with galvanize) enemy units."
+        }
+      ]
+    }
+  ]
+}

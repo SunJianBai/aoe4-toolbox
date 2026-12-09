@@ -1,0 +1,279 @@
+{
+  "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX",
+  "name": "Mongols Keshik + Pressão Feudal",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Richarddurodo",
+  "source": "https://aoe4guides.com/builds/Ku7MObO7OKAJnxRs2EiX",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s1-n1",
+          "text": "Drop {{images/building_economy/town-center.webp}} Defendendo {{resources/wood.webp}} {{resources/stone.webp}} Para fazer o {{images/building_military/stable.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}} no {{images/building_mongols/ovoo.webp}} = Bônus"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s2-n1",
+          "text": "5 {{general/rally.webp}} {{resources/tree.webp}} 1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}} {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s3-n1",
+          "text": "Após completarem 150 de {{resources/wood.webp}} Micre 3 {{images/unit_worker/villager-mongols.webp}} {{general/rally.webp}} {{resources/sheep.webp}} 2 {{images/unit_worker/villager-mongols.webp}} {{images/building_mongols/ger.webp}} {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s4-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} do {{resources/gold.webp}} para {{general/build.webp}} {{images/building_military/stable.webp}} ou {{images/building_military/archery-range.webp}} ou {{images/building_military/barracks.webp}} no {{images/building_mongols/ovoo.webp}} {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s5-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} {{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/sheep.webp}} até o up {{images/landmark_mongols/deer-stones.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 188,
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s6-n1",
+          "text": "4 {{images/unit_worker/villager-mongols.webp}} da {{resources/sheep.webp}} {{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}} 2 {{images/unit_worker/villager-mongols.webp}} {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s7-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} da {{resources/sheep.webp}} {{general/build.webp}} {{images/building_military/stable.webp}} sobre influencia do {{images/building_mongols/ovoo.webp}} {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s8-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} {{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/wood.webp}} até 10 na {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s9-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} da {{resources/wood.webp}} {{general/build.webp}} {{images/building_mongols/pasture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s10-n1",
+          "text": "após completar 10 {{images/unit_worker/villager-mongols.webp}} na {{resources/wood.webp}}\n{{images/unit_worker/villager-mongols.webp}} {{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/gold.webp}} até o UP {{images/landmark_mongols/steppe-redoubt.webp}} assim q completar 100 de {{resources/gold.webp}} compre {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s11",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": []
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s12-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} da {{resources/wood.webp}} {{general/build.webp}} {{images/building_mongols/pasture.webp}} e vai {{general/build.webp}} {{images/building_mongols/pasture.webp}} até completar 5"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s13-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} da {{resources/wood.webp}} {{general/build.webp}} {{images/building_technology/blacksmith.webp}} e aprimore {{images/technology_military/iron-undermesh.webp}} ou {{images/technology_military/fitted-leatherwork.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-Ku7MObO7OKAJnxRs2EiX-s14-n1",
+          "text": "10 {{images/unit_worker/villager-mongols.webp}} do {{resources/gold.webp}} {{general/build.webp}} {{images/landmark_mongols/steppe-redoubt.webp}} {{general/rally.webp}} no 2° {{resources/gold.webp}} e depois 2x {{images/building_defensive/outpost.webp}} e aprimore {{images/technology_delhi/lookout-towers.webp}} o restante {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

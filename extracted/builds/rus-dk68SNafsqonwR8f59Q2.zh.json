@@ -1,0 +1,330 @@
+{
+  "id": "preset-rus-dk68SNafsqonwR8f59Q2",
+  "name": "罗斯快速城堡骑射手攻略（旧版）",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/dk68SNafsqonwR8f59Q2",
+  "description": "这是职业侦察 \n克制骑兵文明和 OOTD、HRE、阿尤布这类快速城堡文明\n时机是对手食物耗尽时（那时候就压上去）\n如果对手上了 2TC，你就在城堡时代开 2TC\n如果对手也是 1TC 快速城堡，就 1TC 全力一波",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s1-n1",
+          "text": "排队生产 {{images/unit_worker/villager.webp}}\n派 5 个 {{images/unit_worker/villager.webp}} 去采 50 {{resources/wood.webp}}（在 {{resources/tree.webp}} 处），然后去采 {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/building_economy/town-center.webp}} 到 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager.webp}} 在第一条木线上 {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}}，然后 {{images/building_economy/house.webp}}，之后去采 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s2-n1",
+          "text": "新出的 {{images/unit_worker/villager.webp}} 在对面的木线上建造第 2 座 {{images/building_rus/hunting-cabin.webp}}（或建在第一座 {{images/building_rus/hunting-cabin.webp}} 旁边、与它相对的一侧）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s3-n1",
+          "text": "第一个 {{images/building_rus/hunting-cabin.webp}} 建好后，排一个 {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s4-n1",
+          "text": "{{images/landmark_rus/the-golden-gate.webp}} 用 3 个 {{images/unit_worker/villager.webp}} 建"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s5-n1",
+          "text": "重新分配 4 个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s6-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s7-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s8",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s8-n1",
+          "text": "排一个 {{images/unit_cavalry/scout.webp}} ，拿 150 {{resources/gold.webp}} 在 {{images/landmark_rus/the-golden-gate.webp}} 卖掉，用来从狩猎小屋出 {{images/technology_economy/professional-scouts.webp}} 。开始收集敌方鹿区为城堡时代做准备。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s9",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s9-n1",
+          "text": "{{images/building_rus/wooden-fortress.webp}} 建在木线旁（敌方进攻就提前）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s10-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s11-n1",
+          "text": "{{images/landmark_rus/abbey-of-the-trinity.webp}} 用 10 个 {{images/unit_worker/villager.webp}} 建"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s12-n1",
+          "text": "重新分配。在 {{images/landmark_rus/the-golden-gate.webp}} 卖 100 木材换 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s13",
+      "age": 3,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s13-n1",
+          "text": "重新分配。排 {{images/unit_rus/warrior-monk.webp}}\n{{images/building_military/archery-range.webp}} x2 + {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s14",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 13,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s14-n1",
+          "text": "全力出 {{images/unit_rus/horse-archer-3.webp}}，先看敌方反应再往阵容里加兵种。\n{{images/technology_economy/wheelbarrow.webp}} -> {{images/technology_economy/survival-techniques.webp}} -> {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s15-n1",
+          "text": "如果敌方 2TC 接快速城堡，你现在也可以考虑自己开 2TC。买石料或自己采。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-dk68SNafsqonwR8f59Q2-s16",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-rus-dk68SNafsqonwR8f59Q2-s16-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} -> 2x {{images/building_military/stable.webp}}，如果敌方走 {{images/building_military/stable.webp}} / {{images/unit_infantry/archer-2.webp}}（优先远程科技升级）\n敌方走 {{images/unit_infantry/archer-2.webp}}，你就走 {{images/unit_cavalry/horseman-1.webp}} 。\n敌方走 {{images/unit_cavalry/horseman-1.webp}}，你就走 {{images/unit_cavalry/knight-2.webp}} 。"
+        }
+      ]
+    }
+  ]
+}

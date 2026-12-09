@@ -1,0 +1,93 @@
+{
+  "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J",
+  "name": "Simple Tughlaq Dynasty - Beasty",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/aVKcjOpqkMc5wYn4Yc2J",
+  "description": "Simple Tughlaq Dynasty Order by Beasty",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s1-n1",
+          "text": "[If desired] Immediately make 2 {{images/unit_tughluq/worker_elephant.webp}} from {{images/building_economy/town-center.webp}} to collect {{resources/sheep.webp}}\n1 {{images/unit_tughluq/worker_elephant.webp}} scouts behind your base, then goes to {{resources/gold.webp}}\n5 {{images/unit_worker/villager-delhi.webp}} go to {{resources/sheep.webp}}\n1 {{images/unit_worker/villager-delhi.webp}} builds {{images/building_economy/house.webp}} -> {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-delhi.webp}} to {{resources/sheep.webp}} until 8 {{resources/sheep.webp}} {{images/unit_worker/villager-delhi.webp}}\nRally 4-5 {{images/unit_worker/villager-delhi.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s2-n1",
+          "text": "4 {{resources/sheep.webp}} {{images/unit_worker/villager-delhi.webp}} {{general/build.webp}} {{images/landmark_delhi/dome-of-the-faith.webp}} -> {{resources/tree.webp}}\nRally 2 {{images/unit_worker/villager-delhi.webp}} to {{resources/sheep.webp}}\nRally {{images/unit_worker/villager-delhi.webp}} to {{resources/tree.webp}} and Right-click 1 {{images/unit_tughluq/worker_elephant.webp}} to the same {{resources/tree.webp}}\nWhen 3rd {{images/unit_tughluq/worker_elephant.webp}} returns, Right-click on {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s3",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s3-n1",
+          "text": "Send 4 {{images/landmark_delhi/dome-of-the-faith.webp}} {{images/unit_worker/villager-delhi.webp}} to {{resources/tree.webp}}\nImmediately and Always make {{images/unit_tughluq/healer_elephant.webp}} at {{images/landmark_delhi/dome-of-the-faith.webp}} to harass enemy {{resources/gold.webp}}\nRespond to opponent army composition\n[If they make {{images/building_military/barracks.webp}} , then make {{images/building_military/archery-range.webp}} ]\n[If they make {{images/building_military/archery-range.webp}} , then make {{images/building_military/stable.webp}} ]\n[If they make {{images/building_military/stable.webp}} , then make {{images/building_military/barracks.webp}} or {{images/building_military/stable.webp}} ]"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s4",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s4-n1",
+          "text": "When 8 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} , Rally {{images/unit_worker/villager-delhi.webp}} to {{resources/sheep.webp}}\nGet Elephant Economics 1 at a {{images/unit_tughluq/worker_elephant.webp}}"
+        }
+      ]
+    }
+  ]
+}

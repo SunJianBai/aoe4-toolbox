@@ -1,0 +1,347 @@
+{
+  "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl",
+  "name": "Feudal Timing Attack (w/ upgrade notation)",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/sQlWCoeHkXtn2O4g3tCl",
+  "description": "Feudal all-in guide\nThe upgrades are noted in priority\nVideo linked.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s1-n1",
+          "text": "5 starting {{images/unit_worker/villager-delhi.webp}} to {{resources/tree.webp}} to chop 50 {{resources/wood.webp}}\n1 {{images/unit_worker/villager-delhi.webp}} builds {{images/building_economy/mill.webp}} on {{resources/berries.webp}} then {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s2-n1",
+          "text": "new {{images/unit_worker/villager-delhi.webp}} builds {{images/building_economy/house.webp}} then {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s3-n1",
+          "text": "1 new {{images/unit_worker/villager-delhi.webp}} to {{resources/food.webp}} (8)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s4-n1",
+          "text": "3 new {{images/unit_worker/villager-delhi.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s5-n1",
+          "text": "2 new {{images/unit_worker/villager-delhi.webp}} to chopped {{resources/tree.webp}} , then 1 new {{images/unit_worker/villager-delhi.webp}} to {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} at woodline (pull the 2 {{images/unit_worker/villager-delhi.webp}} from straggler when 50 {{resources/wood.webp}} )\nKeep rallying to {{resources/wood.webp}} until 12"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s6-n1",
+          "text": "{{images/landmark_delhi/tower-of-victory.webp}} with 4 {{resources/food.webp}} {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s7-n1",
+          "text": "Pull 3 {{resources/gold.webp}} {{images/unit_worker/villager-delhi.webp}} (when 3770G in Gold Vein) to {{resources/wood.webp}}\nQueue {{images/unit_delhi/scholar.webp}} in {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s8-n1",
+          "text": "Pull 3 {{resources/gold.webp}} {{images/unit_worker/villager-delhi.webp}} (when 3770G in Gold Vein) to {{resources/wood.webp}}\nQueue {{images/unit_delhi/scholar.webp}} in {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s9-n1",
+          "text": "Queue all feudal upgrades\n{{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} {{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s10-n1",
+          "text": "{{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s11-n1",
+          "text": "{{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} {{general/build.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s12-n1",
+          "text": "When 12 {{images/unit_worker/villager-delhi.webp}} on {{resources/wood.webp}} start rallying to {{resources/food.webp}} (balance eco around your unit comp. More ghazi = more on food and vice versa with archers.)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s13-n1",
+          "text": "Send both {{images/unit_delhi/scholar.webp}} to {{resources/sacred_sites.webp}} at 7 mins. Only wall {{resources/sacred_sites.webp}} that are furthest away (and therefore toughest to defend)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s14-n1",
+          "text": "2nd {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s15-n1",
+          "text": "{{images/technology_military/steeled-arrow.webp}} finishes"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s16",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s16-n1",
+          "text": "{{images/technology_military/iron-undermesh.webp}} finishes and you should have an upgrade advantage"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s17",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-sQlWCoeHkXtn2O4g3tCl-s17-n1",
+          "text": "You should try to have around 12 ghazi + 12 archers at min 10. Macroing with delhi just involves taking pocket resources and balancing around production. Then when you have sacred sites, you produce 5 scholars in total and then spend all your gold income in the market to boost your economy."
+        }
+      ]
+    }
+  ]
+}

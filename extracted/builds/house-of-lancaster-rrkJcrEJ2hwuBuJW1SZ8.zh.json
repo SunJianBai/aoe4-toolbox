@@ -1,0 +1,290 @@
+{
+  "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8",
+  "name": "6 个庄园 - S11",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "Hkeu",
+  "source": "https://aoe4guides.com/builds/rrkJcrEJ2hwuBuJW1SZ8",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s1-n1",
+          "text": "全部去吃羊，接下来的 3 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 64,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s2-n1",
+          "text": "把接下来的 {{images/unit_worker/villager.webp}} 集结点设到 {{resources/sheep.webp}} 直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 129,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s3-n1",
+          "text": "用 3 个 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} 升时代\n把 3 个村民从食物/羊转到 {{resources/stone.webp}} 和 {{resources/wood.webp}} 。记得造 {{images/building_economy/mining-camp.webp}} {{images/building_economy/lumber-camp.webp}}\n集结点设到 {{resources/wood.webp}} 直到 9 个！"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 4,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 159,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s4-n1",
+          "text": "经济建筑造完后应该是这样。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s5",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 1,
+        "stone": 3,
+        "builder": 2
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s5-n1",
+          "text": "用建地标的那两个村民，{{general/build.webp}} 第一个 {{images/building_lancaster/manor.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 9,
+        "gold": 1,
+        "stone": 3,
+        "builder": 2
+      },
+      "timeSeconds": 243,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s6-n1",
+          "text": "集结点设到 {{resources/gold.webp}} 直到 10 个。因为我们要拿 {{images/technology_lancaster/condensed_land_practices.webp}} 来凑 6 个庄园。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s7",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 8,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s7-n1",
+          "text": "第二个庄园建到一半时，把 {{resources/food.webp}} 上的村民全部派去 {{resources/gold.webp}} 。\n集结点设到 {{resources/food.webp}} ，等 {{resources/gold.webp}} 上有 10 个（包括在建庄园的）时。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 9,
+        "gold": 9,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 352,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s8-n1",
+          "text": "拿 {{images/technology_lancaster/condensed_land_practices.webp}} 来 {{general/build.webp}} 最后 3 个 {{images/building_lancaster/manor.webp}} 。之后能造就再 {{general/build.webp}} 2 个 {{images/building_lancaster/manor.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s9-n1",
+          "text": "当 {{resources/wood.webp}} 够 {{general/build.webp}} 最后一个庄园（200）时，把采 {{resources/wood.webp}} 的村民转到 {{resources/food.webp}} 。\n当 {{resources/stone.webp}} 够 {{general/build.webp}} 最后一个庄园（100）时，把他们转到 {{resources/gold.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 477,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s10-n1",
+          "text": "尽量卡准出 8 个 {{images/unit_lancaster/demilancer.webp}} 的时机。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s11",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 12
+      },
+      "timeSeconds": 548,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s11-n1",
+          "text": "用 12 个采 {{resources/food.webp}} 的村民去 {{general/build.webp}} {{images/landmark_english/the-white-tower.webp}} ，护住黄金。"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s12",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 548,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s12-n1",
+          "text": "{{general/build.webp}} 2 个 {{images/building_military/stable.webp}} ，用采 {{resources/food.webp}} 的村民。\n派 5 个采 {{resources/food.webp}} 的村民去 {{resources/wood.webp}} 。\n然后一直把集结点设在 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s13",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 1,
+        "gold": 20,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s13-n1",
+          "text": "集结点设到 {{resources/wood.webp}}\n升科技 {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/steeled-arrow.webp}} {{images/technology_economy/specialized-pick.webp}}\n造 {{images/building_religious/monastery.webp}} 去抢圣物。\n爆 {{images/unit_lancaster/hobelar_age2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s14",
+      "age": 3,
+      "villagerCount": 57,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 20,
+        "stone": 7,
+        "builder": 12
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s14-n1",
+          "text": "{{images/technology_lancaster/open_field_system.webp}} + 3 座庄园\n{{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_military/bloomery.webp}}"
+        }
+      ]
+    }
+  ]
+}

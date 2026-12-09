@@ -1,0 +1,192 @@
+{
+  "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0",
+  "name": "1TC 治疗象压制（2026）",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/GKdD2xU1gY5TCchyPzK0",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/berries.webp}}，带 {{images/unit_tughluq/worker_elephant.webp}}。再出一头 {{images/unit_tughluq/worker_elephant.webp}} 收基地周围的羊，然后去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s2-n1",
+          "text": "1 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s3-n1",
+          "text": "{{general/rally.webp}} 3 个新 {{images/unit_worker/villager-delhi.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s4-n1",
+          "text": "{{general/rally.webp}} 收回 {{resources/sheep.webp}}，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s5-n1",
+          "text": "用 3 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 在 {{images/landmark_delhi/dome-of-the-faith.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} 到 8 个 + 第三头 {{images/unit_tughluq/worker_elephant.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s7-n1",
+          "text": "排 {{images/unit_tughluq/healer_elephant.webp}}，正确调配村民并 {{general/rally.webp}} {{resources/food.webp}}（村民分配见这份 {{general/build.webp}} 顺序左侧）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s8-n1",
+          "text": "现在下第一批产能建筑。先侦察再出兵种克制。没有可克的兵就默认 {{images/unit_infantry/spearman-1.webp}} + {{images/unit_infantry/archer-2.webp}} + {{images/unit_tughluq/healer_elephant.webp}} 爆兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-GKdD2xU1gY5TCchyPzK0-s9-n1",
+          "text": "第一批兵出来后就开始很凶地打对手，同时升铁匠铺科技推进。可以在封建找伤害直接赢，也可以打城堡早期的 timing 进攻。"
+        }
+      ]
+    }
+  ]
+}

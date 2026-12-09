@@ -1,0 +1,204 @@
+{
+  "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ",
+  "name": "Lancaster 2 TC boom - Swaggy Professor",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/rXGNCeikXFWoOQtpWThQ",
+  "description": "Two town center House of Lancaster . Age up with Lancaster Castle covering gold and wood, add a Manor over gold and sheep, then a second TC off stone. From there either fast castle with the White Tower or stay in feudal and fight off the strongest early economy in the game.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} -> closest {{resources/sheep.webp}} , push them to {{images/building_economy/town-center.webp}} ; {{images/unit_cavalry/scout.webp}} collects {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s2-n1",
+          "text": "Next 3 {{images/unit_worker/villager.webp}} -> {{resources/gold.webp}} ; {{general/build.webp}} {{images/building_economy/mining-camp.webp}} then {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s3-n1",
+          "text": "At 3 {{resources/gold.webp}} {{general/rally.webp}} {{resources/sheep.webp}} ; at 400 {{resources/food.webp}} 200 {{resources/gold.webp}} go {{ages/age_2.webp}} {{images/landmark_lancaster/lancaster_castle.webp}} covering {{resources/gold.webp}} + {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 4,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s4-n1",
+          "text": "3 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_lancaster/lancaster_castle.webp}} ; 4 {{resources/sheep.webp}} -> {{resources/stone.webp}} , keep 3 {{resources/sheep.webp}} ; rest {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s5",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s5-n1",
+          "text": "{{images/landmark_lancaster/lancaster_castle.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_lancaster/manor.webp}} covering {{resources/gold.webp}} + {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 14,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s6-n1",
+          "text": "At 8 {{resources/wood.webp}} {{general/rally.webp}} {{resources/tree.webp}} next to {{images/building_lancaster/manor.webp}} ; mine to 800 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s7",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 9
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s7-n1",
+          "text": "9 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/town-center.webp}} ; 8 -> {{resources/gold.webp}} ; {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s8",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s8-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}} ; both {{general/rally.webp}} {{resources/sheep.webp}}\nOr stay {{ages/age_2.webp}} : more {{resources/stone.webp}} for a 2nd {{images/building_lancaster/manor.webp}} and {{resources/wood.webp}} for {{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s9",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 6,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s9-n1",
+          "text": "{{ages/age_3.webp}} {{images/landmark_english/the-white-tower.webp}} on the {{resources/wood.webp}} , or greedy over {{resources/stone.webp}} {{resources/gold.webp}} {{resources/deer.webp}}\nVs a passive opponent: {{images/ability_lancaster/call_to_arms.webp}} -> 5 {{images/unit_lancaster/demilancer.webp}} to harass first"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s10",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 6,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rXGNCeikXFWoOQtpWThQ-s10-n1",
+          "text": "{{ages/age_3.webp}} with 2 {{images/building_economy/town-center.webp}} + {{images/building_lancaster/manor.webp}} ; {{general/build.webp}} {{images/building_military/stable.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    }
+  ]
+}

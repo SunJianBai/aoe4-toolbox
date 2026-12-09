@@ -1,0 +1,393 @@
+{
+  "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg",
+  "name": "快速帝王 14:05 完成 —— 抄下来方便我理解",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/zrtvfVrR5CLkGXjEqxlg",
+  "description": "Copied from 特列-苏菲 and make timings a little better\nUPDATE: Changed timings in par with 4.12.2025",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s1-n1",
+          "text": "3 个去 {{resources/sheep.webp}}，{{general/rally.webp}} 设在 {{resources/sheep.webp}} 直到 23\n1 个 {{general/build.webp}} {{images/building_mongols/ger.webp}} 在 {{resources/gold.webp}}\n1 个 {{general/build.webp}} {{images/building_mongols/ovoo.webp}} + {{images/landmark_golden_horde/golden_tent.webp}}，然后去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s2-n1",
+          "text": "{{ages/age_2.webp}}，走黄金帐篷可汗 2 本\n8 个 {{resources/food.webp}} 转 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s3",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_mongols/ger.webp}} 在 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s4",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s4-n1",
+          "text": "{{general/build.webp}} {{images/building_golden_horde/fortified_outpost.webp}} 在 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s5",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s5-n1",
+          "text": "{{ages/age_2.webp}} 4:50 完成\n4 个 {{resources/food.webp}} 转 {{resources/gold.webp}}\n{{images/landmark_golden_horde/golden_tent.webp}} 训练 {{images/unit_golden_horde/khan.webp}} {{images/unit_golden_horde/torguud.webp}}\n研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s7",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_golden_horde/stockyard.webp}}，每攒够 250 {{resources/wood.webp}} 就补一个，直到 4 个 {{images/building_golden_horde/stockyard.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s8",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 530,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s8-n1",
+          "text": "{{ages/age_3.webp}} 用 {{images/technology_golden_horde/golden_tent_relic_ovoos_age3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s9",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 595,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s9-n1",
+          "text": "{{general/rally.webp}} 设在 {{resources/gold.webp}} 直到 20"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s10",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 0,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 620,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s10-n1",
+          "text": "有 350 {{resources/wood.webp}} 时，所有 {{resources/wood.webp}} 转 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s11",
+      "age": 3,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 0,
+        "gold": 16,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 640,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s11-n1",
+          "text": "{{ages/age_3.webp}} 10:40 完成\n{{general/build.webp}} {{images/building_mongols/prayer-tent.webp}} + 第 3 个 {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s12",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 0,
+        "gold": 18,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s12-n1",
+          "text": "造 {{images/unit_mongols/shaman.webp}} 来 {{general/build.webp}} 更多 {{images/building_mongols/ovoo.webp}}，靠 {{resources/relics.webp}} 支撑"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s13",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 0,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 710,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s13-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s14",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 2,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 735,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s14-n1",
+          "text": "{{ages/age_4.webp}} 用 {{images/technology_golden_horde/golden_tent_stone_armies_age4.webp}} 升"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s15",
+      "age": 3,
+      "villagerCount": 49,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 6,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 830,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s15-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s16",
+      "age": 3,
+      "villagerCount": 51,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 8,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 860,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s16-n1",
+          "text": "研究 {{images/technology_golden_horde/stables-reinforcements-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s17",
+      "age": 4,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 7,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 845,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s17-n1",
+          "text": "{{ages/age_4.webp}} 14:05 完成\n研究 {{images/technology_golden_horde/ovoo-tithe-4.webp}}，{{general/build.webp}} 第 4 个 {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s18",
+      "age": 4,
+      "villagerCount": 53,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 10,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 900,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s18-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}\n持续出 {{images/unit_golden_horde/torguud.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s19",
+      "age": 4,
+      "villagerCount": 53,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 10,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 920,
+      "notes": [
+        {
+          "id": "preset-golden-horde-zrtvfVrR5CLkGXjEqxlg-s19-n1",
+          "text": "研究 {{images/technology_military/biology.webp}} {{images/technology_military/bloomery.webp}} {{images/technology_military/fitted-leatherwork.webp}} {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/decarbonization.webp}} {{images/technology_military/insulated-helm.webp}} {{images/technology_military/wedge-rivets.webp}} {{images/technology_military/damascus-steel.webp}} {{images/technology_military/master-smiths.webp}} {{images/technology_military/angled-surfaces.webp}} {{images/technology_golden_horde/padded_armor.webp}}"
+        }
+      ]
+    }
+  ]
+}

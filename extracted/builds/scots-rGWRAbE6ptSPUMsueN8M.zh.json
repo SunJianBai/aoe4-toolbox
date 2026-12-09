@@ -1,0 +1,133 @@
+{
+  "id": "preset-scots-rGWRAbE6ptSPUMsueN8M",
+  "name": "冲征服者只需这套苏格兰建序 - Swaggy Professor",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/rGWRAbE6ptSPUMsueN8M",
+  "description": "冲征服者只需这套苏格兰 ，作者 Swaggy Professor。\n注：我把这版 做得尽量贴合视频里的原版，所以一开始可能不太好上手。\n想要更简单的版本，可以看 murtuk 的这版：https://aoe4guides.com/builds/csMtOxSj34hz7RldJzBs\n祝好运！",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}\n把 {{images/unit_scots/highland-cattle.webp}} 高地牛派去 {{resources/berries.webp}}\n先在家附近侦察找 {{resources/sheep.webp}}\n{{resources/food.webp}} 到 100 时，派 3 个去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 10,
+      "notes": [
+        {
+          "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s2-n1",
+          "text": "第 1 个新 {{images/unit_worker/villager.webp}} 建 {{images/building_scots/tower-house.webp}}，位置在 {{resources/gold.webp}} 旁\n接下来 2 个 {{images/unit_worker/villager.webp}} 的集结点设 {{images/building_scots/tower-house.webp}}，之后再转 {{resources/gold.webp}}\n{{resources/wood.webp}} 到 50 时，把 {{resources/wood.webp}} 上的 3 个调回 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s3-n1",
+          "text": "新 {{images/unit_worker/villager.webp}} 的集结点设 {{resources/sheep.webp}}\n5 头 {{images/unit_scots/highland-cattle.webp}} 在 {{images/building_scots/tower-house.webp}} 出，派去 {{resources/berries.webp}}\n记得侦察对手家，看他们是否准备动手"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s4",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s4-n1",
+          "text": "5 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_scots/stone-of-destiny.webp}}，位置在 {{images/building_economy/town-center.webp}} 角落\n其余采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 全部派去 {{resources/tree.webp}}\n新 {{images/unit_worker/villager.webp}} 的集结点设 {{resources/wood.webp}}（顺便 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}）\n{{resources/wood.webp}} 到 150 时，1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 建 {{images/building_military/barracks.webp}}，位置在 {{images/landmark_scots/stone-of-destiny.webp}} 附近"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s5",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s5-n1",
+          "text": "4 个从 {{images/landmark_scots/stone-of-destiny.webp}} 出来的 {{images/unit_worker/villager.webp}} 回去采 {{resources/sheep.webp}}\n1 个从 {{images/landmark_scots/stone-of-destiny.webp}} 出来的 {{images/unit_worker/villager.webp}} 在地标旁建 {{images/building_military/archery-range.webp}}\n出 1 个 {{images/unit_scots/kirkman.webp}}（用 {{images/landmark_scots/stone-of-destiny.webp}}）\n{{resources/wood.webp}} 上到 11 个 {{images/unit_worker/villager.webp}} 时，新 {{images/unit_worker/villager.webp}} 的集结点设 {{resources/sheep.webp}}\n出 {{images/unit_scots/pikeman.webp}} 如果对面出 {{images/unit_cavalry/knight-2.webp}}；想骚扰就出 {{images/unit_scots/cateran.webp}}\n开始出 {{images/unit_scots/highland-archer.webp}}\n{{images/unit_scots/kirkman.webp}} 建 {{images/building_scots/fishpond.webp}}，放在 {{images/building_economy/town-center.webp}} 靠 {{resources/wood.webp}} 的一侧"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s6",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-scots-rGWRAbE6ptSPUMsueN8M-s6-n1",
+          "text": "派 2 个采 {{resources/gold.webp}} 和 1 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_scots/tower-house.webp}}，位置在 {{resources/deer.webp}} 旁\n继续出兵防守\n出第 2 个 {{images/unit_scots/kirkman.webp}}，并 {{general/build.webp}} {{images/building_scots/fishpond.webp}}，放在第 2 座 {{images/building_scots/tower-house.webp}} 旁\n1 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 建 {{images/building_scots/mustering-hall.webp}}，位置靠 {{images/landmark_scots/stone-of-destiny.webp}}\n有资源就补 {{general/build.webp}} {{images/building_military/barracks.webp}} 和 {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    }
+  ]
+}

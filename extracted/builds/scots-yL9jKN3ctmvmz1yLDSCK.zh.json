@@ -1,0 +1,243 @@
+{
+  "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK",
+  "name": "BeastyQT 苏格兰建序",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "Jitterbug",
+  "source": "https://aoe4guides.com/builds/yL9jKN3ctmvmz1yLDSCK",
+  "description": "和其他建序一样，食物和黄金按 A+B 列出（牛 / kirkmen）。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager.webp}} 在 {{resources/sheep.webp}} --> {{images/unit_scots/highland-cattle.webp}} 采 {{resources/berries.webp}}\n1 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_scots/tower-house.webp}} 在 {{resources/berries.webp}} 背侧\n{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s2-n1",
+          "text": "{{resources/cattle.webp}} 立刻去空着的 {{resources/berries.webp}}\n攒够 50 {{resources/wood.webp}} 建 {{images/building_economy/mining-camp.webp}} 后 --> 采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 转 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s3-n1",
+          "text": "{{images/building_scots/tower-house.webp}} 之后 --> {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}\n出 {{images/unit_scots/highland-cattle.webp}} 直到 6 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s4-n1",
+          "text": "4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_scots/stone-of-destiny.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 201,
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}，配 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s6-n1",
+          "text": "采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 到 10 个后 --> {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s7",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s7-n1",
+          "text": "{{images/building_scots/tower-house.webp}} 建在下一处 {{resources/berries.webp}}，或者建 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s8-n1",
+          "text": "升 {{ages/age_2.webp}} 后 {{images/unit_worker/villager.webp}} 回 {{resources/food.webp}}\n立刻出 {{images/unit_scots/kirkman.webp}} --> {{images/building_scots/fishpond.webp}}，让光环覆盖 {{resources/food.webp}} 和 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s9-n1",
+          "text": "{{images/building_military/stable.webp}} + {{images/building_military/archery-range.webp}}，出 {{images/unit_cavalry/horseman-1.webp}} + {{images/unit_scots/highland-archer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s10-n1",
+          "text": "有 10 个 {{images/unit_worker/villager.webp}} 分别在 {{resources/food.webp}} 和 {{resources/wood.webp}} 后 --> {{general/rally.webp}} {{resources/wood.webp}}，{{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s11-n1",
+          "text": "再补一个 {{images/unit_scots/kirkman.webp}} 用于 {{images/building_scots/fishpond.webp}}，位置在 {{resources/gold.webp}} 附近\n多补 {{images/building_military/stable.webp}} / {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-yL9jKN3ctmvmz1yLDSCK-s12-n1",
+          "text": "{{images/landmark_scots/snowdoun-gate.webp}} 让 Lowland 升级更便宜"
+        }
+      ]
+    }
+  ]
+}

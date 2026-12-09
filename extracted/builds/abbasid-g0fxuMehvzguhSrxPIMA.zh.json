@@ -1,0 +1,310 @@
+{
+  "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA",
+  "name": "阿拔斯 5:15 2TC 军事翼",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/g0fxuMehvzguhSrxPIMA",
+  "description": "压制 + 发育 + 时机？这套 全都有\n视频攻略链接",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/berries.webp}}\n2 个 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} 建在 {{resources/berries.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s2-n1",
+          "text": "+1 {{images/unit_worker/villager-abbasid.webp}} 去建 {{images/building_economy/house.webp}} ，然后去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s3-n1",
+          "text": "{{general/rally.webp}} 4 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}} 。第 1 个 {{images/unit_worker/villager-abbasid.webp}} 造 {{images/building_economy/mining-camp.webp}} 。第 2 个 {{images/unit_worker/villager-abbasid.webp}} 造 {{images/landmark_abbasid/house-of-wisdom.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 122,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s4-n1",
+          "text": "+1 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s5-n1",
+          "text": "点升时代！{{ages/age_2.webp}} （ {{images/landmark_abbasid/military-wing.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s6-n1",
+          "text": "马上把 4 个采 {{resources/berries.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 调去 {{resources/tree.webp}} ，{{general/rally.webp}} 新出的 {{images/unit_worker/villager-abbasid.webp}} 到 {{resources/wood.webp}} 直到 2 号 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 143,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s7-n1",
+          "text": "+1 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s8",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 161,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s8-n1",
+          "text": "金矿剩 3825/4000（{{resources/gold.webp}} 够点 {{images/technology_abbasid/fresh-foodstuffs.webp}} ）时，把 4 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 调去 {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 放在 {{resources/stone.webp}} 处"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s9-n1",
+          "text": "{{images/building_economy/house.webp}} + {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s10-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s11",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 237,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s11-n1",
+          "text": "派出 {{images/landmark_abbasid/military-wing.webp}} ：2x {{images/unit_infantry/spearman-1.webp}}、2x {{images/unit_infantry/archer-2.webp}} 前往敌方基地骚扰；但如果敌方正在压制你，就把他们留在你的第 2 个 {{images/building_economy/town-center.webp}} 处防守"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s12-n1",
+          "text": "{{images/building_economy/house.webp}} + {{images/building_economy/house.webp}} = 黄金时代 1 级（4:22）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s13",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 14
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s13-n1",
+          "text": "研究 {{images/technology_abbasid/fresh-foodstuffs.webp}}\n10-14 个左右村民 {{general/build.webp}} {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s14",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s14-n1",
+          "text": "{{images/building_economy/town-center.webp}} 城镇中心起来了，现在转向出兵运营。随机应变。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-g0fxuMehvzguhSrxPIMA-s15-n1",
+          "text": "这套 {{general/build.webp}} 打不过 {{flags/english.webp}} 的长弓压制\n用 50f/50w 运营打更长的封建时代，并尽量留 2-3 个村民采黄金来点科技升级。\n在城堡时代经济侧翼 {{images/technology_abbasid/fertile-crescent-2.webp}} 之前不要造农田。\n城堡时代还会解锁 {{images/technology_abbasid/composite-bows.webp}} （在 {{images/landmark_abbasid/military-wing.webp}} 里），非常强。"
+        }
+      ]
+    }
+  ]
+}

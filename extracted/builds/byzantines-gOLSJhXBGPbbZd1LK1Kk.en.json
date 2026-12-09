@@ -1,0 +1,336 @@
+{
+  "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk",
+  "name": "Byzantines 1 TC Aggression (Beasty)",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Sabrosito",
+  "source": "https://aoe4guides.com/builds/gOLSJhXBGPbbZd1LK1Kk",
+  "description": "Play when against aggro civs. If against passive, play the 2 TC one. Some pointers:\n1. Remember to cisterns ASAP when you get 120 stone.\n2. Important to scout enemy and produce the counters in Feudal.\na. If enemy is pro scouts, get spears + longbow and deny deer packs.\nb. If enemy is archers, get horsemen + longbow.\n3. Expend all Gaia food before adding farms, especially berries.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s1-n1",
+          "text": "{{images/building_economy/house.webp}} {{images/building_economy/mining-camp.webp}} on {{resources/stone.webp}} , {{images/building_economy/mining-camp.webp}} at gold {{resources/gold.webp}} . {{general/rally.webp}} {{resources/sheep.webp}} . Stone vils stay there until 5 {{images/building_byzantines/cistern-1.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 1,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s2-n1",
+          "text": "At 4 {{resources/food.webp}} , {{general/rally.webp}} 1 to {{resources/stone.webp}} then {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s3-n1",
+          "text": "1st {{images/building_byzantines/cistern-1.webp}} ideally on {{resources/stone.webp}} {{resources/food.webp}} {{resources/gold.webp}} , but {{resources/stone.webp}} {{resources/food.webp}} is good."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s4-n1",
+          "text": "At 8 {{resources/food.webp}} , move 1 {{resources/stone.webp}} to {{resources/gold.webp}} until 2."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s5-n1",
+          "text": "2nd {{images/building_byzantines/cistern-1.webp}} on home {{resources/berries.webp}} , where your {{images/landmark_byzantines/grand-winery-1.webp}} will be. Set it to increase research."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 2,
+        "stone": 2,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s6-n1",
+          "text": "{{ages/age_2.webp}} with 3 {{resources/food.webp}} {{images/unit_worker/villager.webp}} , {{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}} on {{resources/berries.webp}} . All others to {{resources/wood.webp}} , leave 4 on {{resources/food.webp}} . {{general/rally.webp}} {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s7-n1",
+          "text": "Remember to add {{images/building_byzantines/cistern-1.webp}} whenever you have 120 {{resources/stone.webp}} . Prio {{resources/berries.webp}} but get as many res as you can, but be safe."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s8-n1",
+          "text": "Keep {{general/rally.webp}} {{resources/wood.webp}} . 8 to sustain units, 10 so you can slowly add {{images/building_economy/farm.webp}} , 9 is a decent middle ground."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s9-n1",
+          "text": "All 4 {{resources/food.webp}} {{images/unit_worker/villager.webp}} and all 3 {{general/build.webp}} {{images/unit_worker/villager.webp}} to {{resources/berries.webp}} for 7 total. {{general/rally.webp}} {{resources/berries.webp}} for mercs."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s10-n1",
+          "text": "Get {{images/technology_economy/wheelbarrow.webp}} {{images/building_byzantines/mercenary-house-2.webp}} and another military building depending on what you scout on the enemy ASAP."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s11-n1",
+          "text": "Remember the others {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/horticulture.webp}} {{images/technology_economy/specialized-pick.webp}} , and important {{images/building_technology/blacksmith.webp}} techs."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s12-n1",
+          "text": "Make some units, harass. Figure out if the enemy wants to continue fighting or not. If not, aim for {{ages/age_3.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s13",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s13-n1",
+          "text": "Rebalance eco to prep for {{ages/age_3.webp}} . Pull ~5 {{resources/wood.webp}} to extra {{resources/berries.webp}} with {{images/building_defensive/outpost.webp}} . Pull the {{resources/stone.webp}} {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} . Get {{images/unit_worker/villager.webp}} on {{resources/food.webp}} and {{resources/gold.webp}} or {{general/rally.webp}} to them."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s14",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s14-n1",
+          "text": "~10-14 {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{ages/age_3.webp}} with {{images/landmark_byzantines/golden-horn-tower-2.webp}} {{images/landmark_byzantines/golden-horn-tower-2.webp}} . {{images/landmark_byzantines/golden-horn-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s15",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s15-n1",
+          "text": "Get {{images/building_technology/blacksmith.webp}} techs."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s16",
+      "age": 3,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 9,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s16-n1",
+          "text": "Rebalance eco. Get 9-10 {{resources/wood.webp}} so you can slowly add {{images/building_economy/farm.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s17",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s17-n1",
+          "text": "At this point you can all in. Don't forget {{resources/relics.webp}} . Keep producing and putting on pressure."
+        }
+      ]
+    }
+  ]
+}

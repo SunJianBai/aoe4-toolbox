@@ -1,0 +1,89 @@
+{
+  "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW",
+  "name": "OOTD - 2TC BOOM",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Moght",
+  "source": "https://aoe4guides.com/builds/NmYkl3acnNjPdZU4uCzW",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s1",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s1-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} then {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s2-n1",
+          "text": "at 200 -> {{resources/gold.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s3-n1",
+          "text": "from {{resources/food.webp}}\n2 to {{ages/age_2.webp}} {{images/landmark_hre/aachen-chapel.webp}} AACHEN CHAPEL\n4 to {{resources/stone.webp}}\n{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s4-n1",
+          "text": "WHEN LANDMARK HALF DONE TAKE 1 AGE UP VILL TO {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps",
+  "name": "Abbasid 2 TC ECONOMY WING GUIDE Camel Archer Spam FARMS (Corvinus1)",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "SoulJar",
+  "source": "https://aoe4guides.com/builds/FCM3nOyGfv2LHNdO5nps",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s1-n1",
+          "text": "{{resources/berries.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s2",
+      "age": 1,
+      "villagerCount": 2,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s2-n1",
+          "text": "{{resources/gold.webp}} {{images/building_economy/mining-camp.webp}} --> {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s3-n1",
+          "text": "{{general/build.webp}} {{images/landmark_abbasid/house-of-wisdom.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": []
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s6",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s6-n1",
+          "text": "Move from {{resources/gold.webp}} to {{resources/stone.webp}} (have 150 gold in bank) Gather 250 stone for {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s7-n1",
+          "text": "Age up with {{images/landmark_abbasid/economic-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s8",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s8-n1",
+          "text": "Move from {{resources/gold.webp}} to {{resources/stone.webp}} (have 150 gold in bank) Gather 250 stone for {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s9-n1",
+          "text": "Research {{images/technology_abbasid/fresh-foodstuffs.webp}} and {{images/technology_abbasid/fertile-crescent-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s10-n1",
+          "text": "{{general/build.webp}} second {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s11",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s11-n1",
+          "text": "Second {{images/building_economy/town-center.webp}} on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s12",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s12-n1",
+          "text": "{{general/build.webp}} 2 {{images/building_military/archery-range.webp}} then later {{images/building_military/stable.webp}} ({{general/build.webp}} {{images/building_military/barracks.webp}} if against knights) Produce {{images/unit_abbasid/camel-archer-2.webp}} and {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s13",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s13-n1",
+          "text": "Transition to {{images/building_economy/farm.webp}} around TC"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s14",
+      "age": 2,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 20,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s14-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_military/stable.webp}} continue to produce {{images/unit_abbasid/camel-archer-2.webp}} and {{images/unit_cavalry/horseman-1.webp}} {{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s15",
+      "age": 2,
+      "villagerCount": 57,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 22,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s15-n1",
+          "text": "Research {{images/technology_economy/horticulture.webp}} and {{images/technology_economy/wheelbarrow.webp}} and {{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s16",
+      "age": 2,
+      "villagerCount": 58,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 39,
+        "wood": 13,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 840,
+      "notes": [
+        {
+          "id": "preset-abbasid-FCM3nOyGfv2LHNdO5nps-s16-n1",
+          "text": "Research {{images/technology_military/iron-undermesh.webp}} and {{images/technology_military/bloomery.webp}} and {{images/technology_economy/double-broadaxe.webp}} and {{images/technology_economy/specialized-pick.webp}} and {{images/technology_military/fitted-leatherwork.webp}}"
+        }
+      ]
+    }
+  ]
+}

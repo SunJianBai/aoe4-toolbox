@@ -1,0 +1,308 @@
+{
+  "id": "preset-rus-6OeLNF7uPNmYQXfaac9j",
+  "name": "Vortix 的克里姆林 2TC 罗斯——我复刻用来理解系列的版本",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/6OeLNF7uPNmYQXfaac9j",
+  "description": "Vortix 的克里姆林 2TC 防守发育开局",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s1-n1",
+          "text": "4 去 {{resources/food.webp}}，2 {{general/build.webp}} 2 {{images/building_rus/hunting-cabin.webp}} +1 {{images/building_economy/house.webp}}，然后回 {{resources/food.webp}}\n{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": []
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s3-n1",
+          "text": "开始 {{ages/age_2.webp}} {{images/landmark_rus/kremlin.webp}}，从 {{resources/food.webp}} 抽 3 人，之后回 {{resources/wood.webp}}\n6 {{resources/food.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s4-n1",
+          "text": "4 {{resources/food.webp}} 去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s6-n1",
+          "text": "{{general/build.webp}} 第二个 {{images/building_economy/house.webp}}，{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 11,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s7-n1",
+          "text": "{{images/landmark_rus/kremlin.webp}} 在 4:25 建好，建造者去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s8-n1",
+          "text": "{{general/build.webp}} 第二个 {{images/building_economy/town-center.webp}}（放 {{resources/gold.webp}}），用 8 个从 {{resources/wood.webp}} 回来的人，之后回 {{resources/gold.webp}}\n去 {{resources/deer.webp}}，带（4 个采 {{resources/stone.webp}} +2 个采 {{resources/wood.webp}}），研究 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s9-n1",
+          "text": "现在 {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s10",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s10-n1",
+          "text": "第二个 {{images/building_economy/town-center.webp}} 建好后，建造者去 {{resources/gold.webp}}，那边 {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s11",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s11-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} + {{resources/gold.webp}}，有机会就研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s12",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s12-n1",
+          "text": "开始 {{ages/age_3.webp}} {{images/landmark_rus/abbey-of-the-trinity.webp}}，用 10 个从 {{resources/gold.webp}} 抽调的人，之后回 3 个 {{resources/gold.webp}} +7 个 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s13",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s13-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}，7 {{resources/food.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s14",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 530,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s14-n1",
+          "text": "{{general/build.webp}} 3x {{images/building_military/archery-range.webp}}，研究 {{images/technology_economy/double-broadaxe.webp}}\n有机会就 {{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s15",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 22,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 560,
+      "notes": [
+        {
+          "id": "preset-rus-6OeLNF7uPNmYQXfaac9j-s15-n1",
+          "text": "{{images/landmark_rus/abbey-of-the-trinity.webp}} 9:20 完成\n造 {{images/unit_rus/horse-archer-3.webp}} + 不停出 {{images/unit_rus/warrior-monk.webp}}\n有多余 {{resources/wood.webp}} 就造 {{images/building_economy/farm.webp}}"
+        }
+      ]
+    }
+  ]
+}

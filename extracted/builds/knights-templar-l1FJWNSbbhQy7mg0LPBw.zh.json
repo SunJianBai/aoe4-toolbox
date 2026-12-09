@@ -1,0 +1,273 @@
+{
+  "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw",
+  "name": "骑士+长矛 塔爆转弓箭手/轻骑兵压制 - 作者 Swaggy Professor",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Swaggy Professor",
+  "source": "https://aoe4guides.com/builds/l1FJWNSbbhQy7mg0LPBw",
+  "description": "早期长矛塔爆转弓箭手与藏轻骑兵转型",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s1-n1",
+          "text": "4 个 {{images/unit_worker/villager.webp}} 去零散 {{resources/wood.webp}} ，2 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}\n侦察兵立刻前往敌方基地，寻找 {{resources/gold.webp}} 或暴露的资源"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s2-n1",
+          "text": "{{resources/wood.webp}} 到 150 时，派 1 个采食物的村民 {{general/build.webp}} {{images/building_military/barracks.webp}}\n木材总量到 200 时，派 1 个采木材的村民 {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s3",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s3-n1",
+          "text": "立刻开始训练 3 个 {{images/unit_infantry/spearman-1.webp}} ，中间不要有空闲；必要时强制交食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s4-n1",
+          "text": "第 2 个 {{images/unit_infantry/spearman-1.webp}} 出来后，派 1 个 {{images/unit_worker/villager.webp}} 跟他去 {{general/build.webp}} {{images/building_defensive/outpost.webp}} ，位置选在敌方 {{resources/gold.webp}} 或 {{resources/berries.webp}} 附近，具体看对手文明"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s5-n1",
+          "text": "食物上到 7 人后，把城镇中心 {{general/rally.webp}} 设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s6-n1",
+          "text": "木材约 70–80 时，派 5 个 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 去 {{general/build.webp}} {{images/building_economy/mining-camp.webp}} ，就建在 {{resources/gold.webp}} 上\n留 1 个木材村民在 {{resources/wood.webp}} 继续造房屋"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s7-n1",
+          "text": "约 4:00 时，用 {{images/civilization_flag/hos.webp}} 升时代\n食物只留 3 个 {{images/unit_worker/villager.webp}} 在 {{resources/food.webp}} ，其余全派去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s8-n1",
+          "text": "1 个 {{images/unit_infantry/spearman-1.webp}} 驻守前线塔，另外 2 个去骚扰\n黄金到 170 时，把 5 个 {{images/unit_worker/villager.webp}} 从 {{resources/gold.webp}} 调回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s9-n1",
+          "text": "升到封建后，把采黄金的村民派去最近的 {{resources/boar.webp}} 或 {{resources/deer.webp}}\n前线村民建造 2 个 {{images/building_military/archery-range.webp}}\n排 1 个 {{images/unit_templar/hospitaller_knight_age_2.webp}} 并升级 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s10",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s10-n1",
+          "text": "磨坊完成后研究 {{images/technology_economy/survival-techniques.webp}}\n不停出 {{images/unit_infantry/archer-2.webp}} ，从前线 {{images/building_military/archery-range.webp}} 补兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s11",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s11-n1",
+          "text": "在家 {{general/build.webp}} {{images/building_military/stable.webp}}\n木材保持 13–15 个 {{images/unit_worker/villager.webp}} ，需要时按 5 人一组转去新的食物来源"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s12",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s12-n1",
+          "text": "用家里的马厩出 {{images/unit_cavalry/horseman-1.webp}} ，打对手一个措手不及，他们通常只防长矛/弓箭手\n如果敌方骑兵来骚扰，就出 {{images/unit_infantry/spearman-1.webp}} ，用家里的 {{images/building_military/barracks.webp}} 防守"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s13",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-knights-templar-l1FJWNSbbhQy7mg0LPBw-s13-n1",
+          "text": "不停出兵，并 {{general/build.webp}} {{images/building_technology/blacksmith.webp}} 做科技升级\n资源允许后再研究 {{images/technology_templar/safepassage.webp}} ，但要优先保证出兵节奏"
+        }
+      ]
+    }
+  ]
+}

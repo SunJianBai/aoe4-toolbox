@@ -1,0 +1,293 @@
+{
+  "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co",
+  "name": "瓦兰吉专业侦察 → Swaggy Professor 的瓦兰吉卫队爆兵时机",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Swaggy Professor",
+  "source": "https://aoe4guides.com/builds/PjgtrAhJErRkbi95X8Co",
+  "description": "专业侦察转瓦兰吉要塞，之后不停出瓦兰吉卫队。中期一大波，满近战防御科技，配竞技场辅助部队。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s1-n1",
+          "text": "把**所有村民**派去 {{resources/sheep.webp}}\n新出的第一个村民建 {{images/building_economy/house.webp}} ，然后回去采食物\n{{images/unit_cavalry/scout.webp}} 在基地周围探更多 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s2-n1",
+          "text": "接着 **3 个村民 → {{resources/gold.webp}} **\n再 **2 个村民 → {{resources/sheep.webp}} **\n开局最终分配：**9 食物 / 3 黄金**"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s3-n1",
+          "text": "城镇中心 {{general/rally.webp}} 点到零散 {{resources/wood.webp}}\n用 **3 个采食物的村民**升时代，地标 {{images/landmark_byzantines/imperial-hippodrome-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s4-n1",
+          "text": "升时代期间：1 个采食物的村民 → {{resources/gold.webp}} （现在共 4 个）\n另一个采食物的村民去建 {{images/building_economy/mill.webp}} ，就落在 {{resources/berries.webp}} 旁，然后回去采羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s5-n1",
+          "text": "**1 个采木材的村民 → 黄金**，现在**共 5 个采黄金**"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s6-n1",
+          "text": "研究 {{images/technology_economy/professional-scouts.webp}}\n多出 {{images/unit_cavalry/scout.webp}} ，从 {{images/landmark_byzantines/imperial-hippodrome-1.webp}} 里出（目标**共 4 个**）\n建竞技场的 3 个村民放下 {{images/building_economy/house.webp}} ，然后回去采食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s7-n1",
+          "text": "木材攒到 **50** 时， {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} ，把采木材的村民都调过去"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s8-n1",
+          "text": "开始**专业侦察**采鹿\n前期黄金有余 → 按顺序点经济科技：\n1） {{images/technology_economy/survival-techniques.webp}}\n2） {{images/technology_economy/double-broadaxe.webp}}\n3） {{images/technology_economy/wheelbarrow.webp}}\n4） {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s9-n1",
+          "text": "鹿开始到位后 → 把村民调去 {{resources/deer.webp}}\n木材到 **200** 时， {{general/build.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s10",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s10-n1",
+          "text": "再有 **100 木材**时， {{general/build.webp}} {{images/building_technology/blacksmith.webp}} ，**放在你的 {{images/building_economy/mining-camp.webp}} 旁边**\n马上开始点升级"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s11",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s11-n1",
+          "text": "被压制的话：用 {{images/building_military/barracks.webp}} 出长矛兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s12",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s12-n1",
+          "text": "当**木材上有 10 人**后，把城镇中心 {{general/rally.webp}} 切回 {{resources/food.webp}}\n开始不停生产 {{images/unit_byzantines/varangian-guard-3.webp}}（所有 {{images/building_military/barracks.webp}} 一起出）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s13",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s13-n1",
+          "text": "把军队开过地图。此时你应该有：\n- 3 个竞技场特色单位\n- 瓦兰吉卫队\n- 近战防御科技 +2"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s14",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-macedonian-PjgtrAhJErRkbi95X8Co-s14-n1",
+          "text": "如果无法结束对局 → 停止出兵，把村民调去 {{resources/food.webp}} + {{resources/gold.webp}}\n用 {{images/landmark_byzantines/grand-winery-1.webp}} 升时代，拿大量食物+黄金加成\n拿圣物、精锐升级，然后爆里达里骑兵。"
+        }
+      ]
+    }
+  ]
+}

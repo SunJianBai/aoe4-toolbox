@@ -1,0 +1,173 @@
+{
+  "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL",
+  "name": "2 TC Sengoku Daimyo - Yakov",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "yakov",
+  "source": "https://aoe4guides.com/builds/du1lemBkPGElQYJ1t1tL",
+  "description": "Best 2 TC For Sengoku - Into Mass of Mouted Samurai / Spear or Yuumi.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s1-n1",
+          "text": "1 {{images/unit_worker/villager-japanese.webp}} Builds {{images/building_sengoku/matsuri.webp}} at {{resources/gold.webp}}\n2 {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}}\n3 {{images/unit_worker/villager-japanese.webp}} to {{resources/gold.webp}}\nWhen the 3 {{images/unit_worker/villager-japanese.webp}} have gathered the {{resources/gold.webp}} and are returning to the {{images/building_economy/town-center.webp}} , have them finish the {{images/building_sengoku/matsuri.webp}} and drop off the {{resources/gold.webp}} , then buy the {{resources/wood.webp}} and buy 1 {{images/unit_sengoku/yatai.webp}} .\n{{general/rally.webp}} {{resources/sheep.webp}} Until Age II"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 56,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s2-n1",
+          "text": "The {{images/unit_sengoku/yatai.webp}} leaves around 56 seconds, send the 1 to {{resources/boar.webp}} or {{resources/deer.webp}} with {{resources/berries.webp}} (Only if {{resources/deer.webp}} is with {{resources/berries.webp}} )\nThe second {{resources/sheep.webp}} {{images/unit_worker/villager-japanese.webp}} builds {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s3-n1",
+          "text": "After {{images/building_japanese/farmhouse-1.webp}} , send 2 {{images/unit_worker/villager-japanese.webp}} {{resources/wood.webp}} 1 to {{resources/sheep.webp}} and other to {{resources/gold.webp}}\nFor every 130 {{resources/gold.webp}} , go to the {{images/building_sengoku/matsuri.webp}} and buy {{resources/wood.webp}} , then produce another {{images/unit_sengoku/yatai.webp}} , up to a total of 3 Yatai.\n2 {{images/unit_sengoku/yatai.webp}} go outside de map 1 for {{resources/boar.webp}} , 1 more safe (close to base) and the 3 {{images/unit_sengoku/yatai.webp}} goes into your base, getting {{resources/sheep.webp}} AND {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 157,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s4-n1",
+          "text": "After 200 {{resources/gold.webp}} move all {{resources/gold.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s5-n1",
+          "text": "Take 2 {{images/unit_worker/villager-japanese.webp}} from {{resources/sheep.webp}} and {{ages/age_2.webp}} with {{images/landmark_sengoku/ryokan.webp}} side with {{images/building_economy/town-center.webp}}\nAlso 5 {{images/unit_worker/villager-japanese.webp}} from {{resources/sheep.webp}} to {{resources/stone.webp}} , Builds {{images/building_japanese/forge-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 8,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s6-n1",
+          "text": "Let only 1 {{images/unit_worker/villager-japanese.webp}} in {{resources/sheep.webp}} send all the rest to {{resources/wood.webp}}\n{{general/rally.webp}} 1x {{images/unit_worker/villager-japanese.webp}} to {{resources/stone.webp}} until 6 on {{resources/stone.webp}} and them {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s7",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 17,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s7-n1",
+          "text": "When 300 {{resources/stone.webp}} move all {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}} until second {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s8",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s8-n1",
+          "text": "Take 9 {{images/unit_worker/villager-japanese.webp}} {{resources/wood.webp}} and builds the second {{images/building_economy/town-center.webp}} , {{ages/age_2.webp}} {{images/unit_worker/villager-japanese.webp}} go to {{resources/food.webp}} , at this mark you are feudal with 2TC"
+        }
+      ]
+    }
+  ]
+}

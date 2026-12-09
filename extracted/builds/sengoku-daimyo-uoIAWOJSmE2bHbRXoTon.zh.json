@@ -1,0 +1,891 @@
+{
+  "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon",
+  "name": "战国 | 团队战攻略",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/uoIAWOJSmE2bHbRXoTon",
+  "description": "团队战标准开局，以及一些后期配兵和运营的建议。\n看看我其他的战国攻略：\n- 直城：https://aoe4guides.com/builds/nkm6A61EXQMSG1GnwJ4t",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s1-n1",
+          "text": "5 {{images/unit_worker/villager-japanese.webp}} -> {{resources/tree.webp}}（砍完 2 整片树）\n1 {{images/unit_worker/villager-japanese.webp}} -> {{general/build.webp}} {{images/building_sengoku/matsuri.webp}} 在 {{resources/wood.webp}} 上\n尽量让它也能覆盖 {{resources/gold.webp}}，并把 {{resources/sheep.webp}} 移进范围内。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 5,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s2-n1",
+          "text": "第一个 {{images/unit_worker/villager-japanese.webp}} -> {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} 在 {{resources/berries.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s3-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} (9)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s4-n1",
+          "text": "{{images/building_japanese/farmhouse-1.webp}} -> {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s5-n1",
+          "text": "{{images/building_sengoku/matsuri.webp}} -> {{images/unit_sengoku/yatai.webp}} 去 {{resources/boar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s6-n1",
+          "text": "{{images/building_sengoku/matsuri.webp}} -> {{images/unit_sengoku/yatai.webp}} 去另一只 {{resources/boar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s7",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s7-n1",
+          "text": "1 个 {{resources/tree.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{resources/sheep.webp}}\n4 个 {{resources/tree.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{general/build.webp}} {{images/building_japanese/forge-1.webp}} 在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s8-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} (12)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s9-n1",
+          "text": "4 个 {{resources/sheep.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s10",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s10-n1",
+          "text": "{{images/landmark_japanese/koka-township-1.webp}}：如果你操作好。主动技能提供视野，{{images/unit_japanese/shinobi-2.webp}} 只要用得好，整局都非常有用。\n{{images/landmark_sengoku/ryokan.webp}}：省下 6 个 {{images/building_japanese/farmhouse-1.webp}} 的 {{resources/wood.webp}} 和建造时间，节奏优势不错。治疗很弱，但总比没有好。如果你对自己用 {{images/landmark_japanese/koka-township-1.webp}} 主动技能没信心，就选这个。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s11",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s11-n1",
+          "text": "3 个 {{resources/sheep.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{resources/wood.webp}}\n1 个 {{resources/gold.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s12",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s12-n1",
+          "text": "第 3 个 {{images/unit_sengoku/yatai.webp}} 放在最近的 {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s13",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s13-n1",
+          "text": "{{resources/berries.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s14",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 9,
+        "gold": 0,
+        "stone": 3,
+        "builder": 4
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s14-n1",
+          "text": "{{images/building_japanese/forge-1.webp}} 采 {{resources/stone.webp}}，用 3 个 {{resources/gold.webp}} {{images/unit_worker/villager-japanese.webp}}\n（就算还没有 {{resources/wood.webp}}，也先把 {{images/unit_worker/villager-japanese.webp}} 往 {{resources/stone.webp}} 那边走）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s15",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 10,
+        "gold": 0,
+        "stone": 3,
+        "builder": 4
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s15-n1",
+          "text": "{{resources/berries.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{general/build.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s16",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 12,
+        "gold": 0,
+        "stone": 3,
+        "builder": 4
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s16-n1",
+          "text": "{{general/rally.webp}} -> {{resources/berries.webp}} (15)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s17",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 12,
+        "gold": 0,
+        "stone": 3,
+        "builder": 4
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s17-n1",
+          "text": "{{images/building_military/barracks.webp}} 出 {{images/unit_infantry/spearman-1.webp}}，防守 {{images/unit_sengoku/yatai.webp}}、防早期骑兵。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s18",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s18-n1",
+          "text": "{{images/building_japanese/farmhouse-1.webp}}：{{images/technology_japanese/takezaiku-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s19",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s19-n1",
+          "text": "第 4 个 {{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s20",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 5,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s20-n1",
+          "text": "5 个 {{resources/wood.webp}} {{images/unit_worker/villager-japanese.webp}} 转 {{resources/gold.webp}}\n2 个 {{resources/wood.webp}} {{images/unit_worker/villager-japanese.webp}} 转 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s21",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s21-n1",
+          "text": "3 个 {{resources/stone.webp}} {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/technology_sengoku/takeda_daimyo_1.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s22",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s22-n1",
+          "text": "升级 {{images/unit_infantry/spearman-1.webp}} 前先出 {{images/technology_sengoku/takeda_daimyo_1.webp}} {{images/unit_sengoku/daimyo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s23",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s23-n1",
+          "text": "{{images/building_japanese/forge-1.webp}} 研究 {{images/technology_economy/specialized-pick.webp}}\n{{general/build.webp}} {{images/building_defensive/outpost.webp}} 在 {{resources/gold.webp}} 上，多余的 {{resources/wood.webp}} 造 {{images/building_defensive/palisade-wall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s24",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s24-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}}（10）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s25",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s25-n1",
+          "text": "有了足够的 {{images/unit_infantry/spearman-1.webp}} 后，盯住对方骑兵，提前把他们摆好位置，保护你的 {{images/unit_sengoku/yatai.webp}} 和队友的经济。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s26",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 485,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s26-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} (X)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s27",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s27-n1",
+          "text": "如果升 {{ages/age_3.webp}} 缺 {{resources/food.webp}}，就在 {{images/building_sengoku/matsuri.webp}} 买，或者做 {{images/building_japanese/forge-1.webp}} 的升级。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s28",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s28-n1",
+          "text": "10 个 {{resources/food.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s29",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s29-n1",
+          "text": "{{images/landmark_sengoku/sake_brewery.webp}}：提供安全的无限 {{resources/gold.webp}} 来源。最稳的选择，经济提升巨大。\n{{general/build.webp}} 它的位置要让产出物落在 {{images/building_sengoku/matsuri.webp}} 光环内。\n{{images/landmark_japanese/temple-of-equality-2.webp}}：可以很早就捡 {{resources/relics.webp}}，并在 {{ages/age_4.webp}} 解锁 2 个非常强的 {{images/unit_sengoku/ikko_ikki.webp}} 升级。\n长期价值很高，但在 {{ages/age_3.webp}} 差得多。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s30",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s30-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s31",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s31-n1",
+          "text": "1 个 {{resources/wood.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s32",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s32-n1",
+          "text": "{{images/building_military/barracks.webp}} 持续出 {{images/unit_infantry/spearman-1.webp}}，但始终留至少 190 {{resources/food.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s33",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s33-n1",
+          "text": "{{images/technology_sengoku/takeda_daimyo_1.webp}} -> {{images/technology_sengoku/horse_training.webp}}\n{{images/building_japanese/forge-1.webp}} -> {{images/technology_japanese/tatara-1.webp}} 和 {{images/technology_japanese/hizukuri-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s34",
+      "age": 3,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s34-n1",
+          "text": "如果选 {{images/landmark_sengoku/sake_brewery.webp}}，把 5 个 {{resources/gold.webp}} {{images/unit_worker/villager-japanese.webp}} 转去 {{resources/food.webp}}，留下 5 个建造者采 {{images/landmark_sengoku/sake_brewery.webp}} 的产出物（另外 5 个去 {{resources/food.webp}}）。\n如果选 {{images/landmark_japanese/temple-of-equality-2.webp}}，10 个全部转 {{resources/food.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s35",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s35-n1",
+          "text": "{{images/building_military/stable.webp}} 开始不停出 {{images/unit_japanese/mounted-samurai-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s36",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s36-n1",
+          "text": "3 个 {{resources/wood.webp}} {{images/unit_worker/villager-japanese.webp}} 转去 {{resources/stone.webp}}\n{{general/build.webp}}，顺序：武田大名 2 -> 武田大名 3 -> {{images/building_economy/town-center.webp}} -> {{images/technology_sengoku/hojo_daimyo_1.webp}} -> 北条大名 2\n武田大名 3 完成后研究 {{images/technology_japanese/odachi-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s37",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s37-n1",
+          "text": "多余的 {{resources/wood.webp}} 拿来 {{general/build.webp}} 更多 {{images/building_military/stable.webp}} 和 {{images/building_military/barracks.webp}}\n之后开始在 {{images/building_sengoku/matsuri.webp}} 周围造 {{images/building_economy/farm.webp}}\n如果第一个 {{images/building_sengoku/matsuri.webp}} 在基地前方，就在后方再 {{general/build.webp}} 一个专门给 {{images/building_economy/farm.webp}}。建好后点「重定向屋台」，让 {{images/unit_sengoku/yatai.webp}} 开始给它上增益。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s38",
+      "age": 3,
+      "villagerCount": 65,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 20,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s38-n1",
+          "text": "<- 经济思路"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s39",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s39-n1",
+          "text": "产兵建筑：\n4 {{images/building_military/stable.webp}}；2 {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s40",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s40-n1",
+          "text": "我们的 {{resources/gold.webp}} 收入足够支撑 3 个 {{images/building_military/stable.webp}} 持续出 {{images/unit_japanese/mounted-samurai-3.webp}}，而且后面补上 {{images/building_economy/farm.webp}} 后，{{resources/food.webp}} 最终会过剩，可以拿来出 {{images/unit_sengoku/yari-2.webp}} 克制 {{images/unit_infantry/crossbowman-3.webp}}，或者出 {{images/unit_japanese/samurai-1.webp}} 克制 {{images/unit_infantry/spearman-1.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s41",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s41-n1",
+          "text": "{{images/landmark_sengoku/sword_hunt_statue.webp}}：{{images/unit_sengoku/daimyo.webp}} 攻速光环的提升让 {{flags/sengoku-daimyo.webp}} 部队强得离谱。目前最好的选择。\n{{images/landmark_japanese/castle-of-the-crow-4.webp}}：在有关键隘口的封闭地图上不错。团队战整体偏弱。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s42",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s42-n1",
+          "text": "研究 {{images/technology_sengoku/yatai_farm_gathering.webp}}，把 2 个 {{images/unit_sengoku/yatai.webp}} 放在你的 {{images/building_economy/farm.webp}} 之间（注意别重叠）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s43",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s43-n1",
+          "text": "研究 {{images/unit_japanese/mounted-samurai-3.webp}} 的精锐（{{ages/age_4.webp}}）升级\n之后 {{general/build.webp}} {{images/building_technology/university.webp}} 并研究 {{images/technology_military/biology.webp}}\n然后可以考虑给 {{images/unit_sengoku/yari-2.webp}}、{{images/unit_japanese/samurai-1.webp}} 和 {{images/unit_sengoku/tanegashima_ashigaru-3.webp}} 研究精锐升级"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s44",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s44-n1",
+          "text": "{{images/unit_sengoku/tanegashima_ashigaru-3.webp}} 是军队里很好的补充，因为是远程单位，能从 {{images/unit_sengoku/daimyo.webp}} 的攻速加成中大量受益\n{{images/unit_sengoku/ikko_ikki.webp}} 也是前排的绝佳补充，每次攻击都能治疗全军，而且靠科技升级可以变得相当肉，同时不吃 {{images/unit_infantry/archer-2.webp}} 或 {{images/unit_infantry/crossbowman-3.webp}} 的额外伤害。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s45",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-uoIAWOJSmE2bHbRXoTon-s45-n1",
+          "text": "最后同样重要的是，研究 {{images/technology_japanese/oda-tactics-4.webp}} 和 {{images/technology_military/serpentine-powder.webp}}，以及 {{images/technology_sengoku/samurai_yumi.webp}} 和 {{images/building_japanese/buddhist-temple-3.webp}} 的科技升级。"
+        }
+      ]
+    }
+  ]
+}

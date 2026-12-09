@@ -1,0 +1,206 @@
+{
+  "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF",
+  "name": "Beasty 图格拉克标准建序",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "ferg40",
+  "source": "https://aoe4guides.com/builds/1LNid2NxvrK0bQA2Q0QF",
+  "description": "1 TC 转食物主楼",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s1",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s1-n1",
+          "text": "6 {{images/unit_worker/villager-delhi.webp}} 吃 {{resources/sheep.webp}}，1 {{images/unit_tughluq/worker_elephant.webp}} 去 {{resources/gold.webp}}，1 {{images/unit_tughluq/worker_elephant.webp}} 探图找羊/资源。{{general/rally.webp}} 2 到 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s2",
+      "age": 1,
+      "villagerCount": 2,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s2-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}}，直到 {{ages/age_2.webp}}。{{general/build.webp}} 2 个 {{images/building_economy/house.webp}}，给 {{images/building_tughluq/tughluqabad_fort.webp}}，放在 {{resources/gold.webp}} 边。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s3-n1",
+          "text": "黄金到 200 {{resources/gold.webp}} 时，把 2 {{images/unit_worker/villager-delhi.webp}} 和 {{images/unit_tughluq/worker_elephant.webp}} 调去 {{resources/stone.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s4",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s4-n1",
+          "text": "{{images/landmark_delhi/dome-of-the-faith.webp}} 用 3 个 {{resources/food.webp}} 上的 {{images/unit_worker/villager-delhi.webp}}。重新调配，让 7 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/stone.webp}}。{{ages/age_2.webp}} 完成后把那 3 {{images/unit_worker/villager-delhi.webp}} 也调去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 6,
+        "stone": 7,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s5-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/gold.webp}}，直到 6 个，再用探图回来的 {{images/unit_tughluq/worker_elephant.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 4,
+        "stone": 10,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s6-n1",
+          "text": "把 {{images/landmark_delhi/dome-of-the-faith.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 调去 {{resources/stone.webp}}，{{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}}，用 {{resources/gold.webp}} 上的 {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s7-n1",
+          "text": "采 {{resources/stone.webp}} 到剩 320，这样够把 {{images/building_tughluq/tughluqabad_fort.webp}} 巴克完全升级。然后转 {{resources/wood.webp}}，{{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s8-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}}，并拿手推车 / 大象经济 1"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s9-n1",
+          "text": "看对手兵种选 {{general/build.webp}} {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}}。持续出 {{images/unit_tughluq/healer_elephant.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-1LNid2NxvrK0bQA2Q0QF-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}，把多余的 {{resources/gold.webp}} 花掉"
+        }
+      ]
+    }
+  ]
+}

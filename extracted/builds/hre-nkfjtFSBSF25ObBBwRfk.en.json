@@ -1,0 +1,566 @@
+{
+  "id": "preset-hre-nkfjtFSBSF25ObBBwRfk",
+  "name": "Beasty S6 Fast Castle",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "MagicTravelAgent",
+  "source": "https://aoe4guides.com/builds/nkfjtFSBSF25ObBBwRfk",
+  "description": "Beasty's season 6 fast castle",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s1-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} {{resources/food.webp}} 2 {{images/unit_worker/villager.webp}} {{resources/gold.webp}} 1 {{images/unit_worker/villager.webp}} {{images/building_economy/house.webp}} --> {{resources/gold.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s3-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_hre/aachen-chapel.webp}} with 4 {{resources/food.webp}} transfer 1 {{images/unit_worker/villager.webp}} from {{resources/food.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s4",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} until 6"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s5",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s5-n1",
+          "text": "{{resources/wood.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until 19"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s7-n1",
+          "text": "{{resources/gold.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s8",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 4,
+        "stone": 4,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s8-n1",
+          "text": "4 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} ONE {{resources/stone.webp}} trip for {{images/technology_naval/naval-arrow-slits.webp}} then {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 4,
+        "stone": 4,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s9-n1",
+          "text": "{{ages/age_2.webp}} complete 2 {{images/unit_worker/villager.webp}} to {{resources/food.webp}} and 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s10-n1",
+          "text": "{{resources/wood.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_military/stable.webp}} / {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s11",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s11-n1",
+          "text": "{{images/building_military/stable.webp}} {{general/build.webp}} {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s12",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s12-n1",
+          "text": "{{resources/wood.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s13-n1",
+          "text": "8 {{resources/food.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{ages/age_3.webp}} {{images/landmark_hre/regnitz-cathedral.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s14",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s14-n1",
+          "text": "while aging get {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/specialized-pick.webp}} {{images/technology_economy/forestry.webp}} (eco upgrades)"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s15",
+      "age": 3,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s15-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} until 9"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s16",
+      "age": 3,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s16-n1",
+          "text": "{{ages/age_3.webp}} {{images/landmark_hre/regnitz-cathedral.webp}} finish 5 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} and 3 {{images/unit_worker/villager.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s17",
+      "age": 3,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s17-n1",
+          "text": "{{images/landmark_hre/regnitz-cathedral.webp}} {{general/build.webp}} {{images/unit_hre/prelate.webp}} for {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s18",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s18-n1",
+          "text": "{{images/building_military/stable.webp}} {{general/build.webp}} {{images/unit_cavalry/knight-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s19",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s19-n1",
+          "text": "2 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} 2 {{images/building_military/barracks.webp}} then back to {{resources/wood.webp}} keep {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s20",
+      "age": 3,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 1,
+        "gold": 10,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s20-n1",
+          "text": "after 2 {{images/building_military/barracks.webp}} transfer 6 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s21",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 4,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s21-n1",
+          "text": "{{images/technology_economy/horticulture.webp}} then {{images/technology_economy/fertilization.webp}} for {{images/building_economy/farm.webp}} transition"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s22",
+      "age": 3,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s22-n1",
+          "text": "get {{resources/food.webp}} for {{ages/age_4.webp}} {{images/landmark_hre/palace-of-swabia.webp}} and {{resources/wood.webp}} for {{images/building_economy/farm.webp}} rest to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s23",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 15,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s23-n1",
+          "text": "8 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s24",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 14,
+        "stone": 8,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s24-n1",
+          "text": "{{general/build.webp}} 3 {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s25",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 14,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s25-n1",
+          "text": "make {{images/building_economy/farm.webp}} with {{resources/wood.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s26",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s26-n1",
+          "text": "Keep aggression with knights, get defensive units"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s27",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 8,
+        "builder": 24
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s27-n1",
+          "text": "{{ages/age_4.webp}} {{images/landmark_hre/palace-of-swabia.webp}} with 24 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s28",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s28-n1",
+          "text": "{{images/technology_defensive/fortify-outpost.webp}} and {{images/technology_defensive/cannon-emplacement.webp}} with {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s29",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-nkfjtFSBSF25ObBBwRfk-s29-n1",
+          "text": "make army win game :)"
+        }
+      ]
+    }
+  ]
+}

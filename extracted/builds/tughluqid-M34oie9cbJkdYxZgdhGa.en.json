@@ -1,0 +1,213 @@
+{
+  "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa",
+  "name": "Feudal Aggro with Raider and Healer Elephants",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Eldritch",
+  "source": "https://aoe4guides.com/builds/M34oie9cbJkdYxZgdhGa",
+  "description": "Feudal Aggro with Raider Elephants supported by a Healer Elephant. Super fast aggro that bullies the opponent into idling vills lest you trample them. Follow with Archers to deal with Spearmen.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s1-n1",
+          "text": "Queue {{images/unit_worker/villager-delhi.webp}} an send all {{images/unit_worker/villager-delhi.webp}} and the {{images/unit_tughluq/worker_elephant.webp}} on {{resources/berries.webp}}\nSend the first new {{images/unit_worker/villager-delhi.webp}} on {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s2-n1",
+          "text": "{{general/rally.webp}} the second new {{images/unit_worker/villager-delhi.webp}} to {{resources/gold.webp}} and {{general/build.webp}} {{images/building_economy/house.webp}} first\nCreate {{images/unit_tughluq/worker_elephant.webp}} and send to {{resources/gold.webp}}\n{{general/rally.webp}} until 3 on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s3-n1",
+          "text": "{{general/rally.webp}} 1 more {{images/unit_worker/villager-delhi.webp}} to {{resources/berries.webp}} then {{general/rally.webp}} to {{resources/sheep.webp}} until age-up"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s4-n1",
+          "text": "Age-up with {{images/landmark_delhi/dome-of-the-faith.webp}} with 4 {{resources/berries.webp}} {{images/unit_worker/villager-delhi.webp}}\nMove {{resources/sheep.webp}} {{images/unit_worker/villager-delhi.webp}} and 1 {{resources/gold.webp}} {{images/unit_worker/villager-delhi.webp}} to {{resources/tree.webp}} and {{general/rally.webp}} there until 4"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s5-n1",
+          "text": "{{general/rally.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 1,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} with 1 {{resources/gold.webp}} {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} with the 4 age-up {{images/unit_worker/villager-delhi.webp}} then go back to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s8-n1",
+          "text": "Produce 2 {{images/unit_tughluq/elephant_raider_age2.webp}} and {{general/rally.webp}} to enemy base to deny resources"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s9-n1",
+          "text": "Produce 1 {{images/unit_tughluq/healer_elephant.webp}} and send to assist your 2 {{images/unit_tughluq/elephant_raider_age2.webp}}\n{{general/build.webp}} {{images/building_economy/house.webp}} with a {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}}\nOnce at 16 {{images/unit_worker/villager-delhi.webp}} on {{resources/food.webp}} {{general/rally.webp}} to {{resources/wood.webp}} and produce a {{images/unit_tughluq/worker_elephant.webp}} if necessary\nOnce you have 2 {{images/unit_tughluq/elephant_raider_age2.webp}} and 1 {{images/unit_tughluq/healer_elephant.webp}} produce 2 more {{images/unit_tughluq/elephant_raider_age2.webp}} an 1 more {{images/unit_tughluq/healer_elephant.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s10",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-tughluqid-M34oie9cbJkdYxZgdhGa-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} if opponent goes {{images/unit_infantry/spearman-1.webp}} and produce {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    }
+  ]
+}

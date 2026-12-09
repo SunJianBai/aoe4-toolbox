@@ -1,0 +1,250 @@
+{
+  "id": "preset-french-338-feudal-allin",
+  "name": "法兰西 3:38 封建一波",
+  "civilization": "french",
+  "author": "Valdemar1902",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/nU6qkr2Nm5AVL0yIZUsH",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "4d7a83f0-d615-4422-83a7-8036216f4f12",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "188ec672-745a-4bc5-84fc-6b134426e982",
+          "text": "所有{{images/unit_worker/villager.webp}}去采{{resources/sheep.webp}}（把{{resources/sheep.webp}}拉到城镇中心附近，尽量再赶 1 只{{resources/sheep.webp}}回家，凑够 4 只）"
+        }
+      ]
+    },
+    {
+      "id": "71e0f13b-1cb3-4e5f-9be8-6153bd742849",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 18,
+      "notes": [
+        {
+          "id": "e89fd23d-7833-4237-87cb-7344663f9c4c",
+          "text": "第 1 个{{images/unit_worker/villager.webp}}去建造{{images/building_economy/house.webp}}，然后去采{{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "8283be95-642a-45f0-b46a-2437929d845e",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 36,
+      "notes": [
+        {
+          "id": "42a358ab-a412-4f98-932c-abd3784bed6e",
+          "text": "3 个{{images/unit_worker/villager.webp}}去建{{images/building_economy/mining-camp.webp}}采{{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "bf7e7e3e-3982-4ae1-b16d-15156457d994",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 92,
+      "notes": [
+        {
+          "id": "9b3f1a3f-e582-44be-8e93-d9aea3cb4783",
+          "text": "集结点设在{{resources/sheep.webp}}，直到升{{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "8c0ba63b-4274-43c2-8eaa-aae96f577078",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "51184e7c-2646-4afe-a99a-5c2a6cfc8f9f",
+          "text": "把{{resources/food.webp}}全部交回，带 5 个{{images/unit_worker/villager.webp}}去建造{{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "cf4a50c8-2cda-4261-b3d9-b945687d33c6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "a77548b2-a599-4539-ad8d-93aae1ff9c81",
+          "text": "按住 Shift 把这 5 个{{images/unit_worker/villager.webp}}派到{{resources/wood.webp}}，在那里建造{{images/building_economy/house.webp}}和{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "6d3c93da-3464-4299-bd18-acd347122188",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "01eaeb76-de46-4a76-bf45-01c33285bca7",
+          "text": "继续把集结点设在{{resources/food.webp}}，直到有 11 只{{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "325616fc-fe2b-4e69-a3bd-2428aa0ebf67",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "b76fe902-a215-4703-87a7-204154ff64f1",
+          "text": "不停出{{images/unit_french/royal-knight-2.webp}}，{{resources/wood.webp}}到 150 时建造{{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "f980595e-89be-46c4-9940-41089a7119a2",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "6d8aabc4-8d67-4eea-9747-74eed873484b",
+          "text": "把 3 个新{{images/unit_worker/villager.webp}}派去{{resources/gold.webp}}，之后再调回{{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "a2bf0163-566f-4f68-b17a-c0b5c3324aba",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "cec34f45-9441-41f1-875b-7152721a18c6",
+          "text": "建{{images/building_technology/blacksmith.webp}}，研究 +1 {{images/technology_military/iron-undermesh.webp}} 去骚扰村民。研究{{images/technology_military/siege-engineering.webp}}，用 2 辆{{images/unit_siege/battering-ram.webp}}拆掉对方第二个城镇中心（通常够用）"
+        }
+      ]
+    },
+    {
+      "id": "02383c08-1d54-4509-b9bd-d23f13e1c69c",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "c803dd85-3962-4210-8265-c18f5c6e4201",
+          "text": "如果对手打封建强攻、而你打赢了一波或者干脆全力一波，就升城堡；\n如果对手开第二个{{images/building_economy/town-center.webp}}，就出撞城车；\n如果对手速升{{ages/age_3.webp}}，就用部队卡他的城堡时间点"
+        }
+      ]
+    },
+    {
+      "id": "dfa58f04-4f1f-4037-be03-eb80de8c963b",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "efc03c75-a719-4ea0-a305-aa22502c440e",
+          "text": "这套打法对大多数文明有效，但对{{flags/rus.webp}}和{{flags/chinese.webp}}难度大很多，那种情况更适合改打双城镇中心"
+        }
+      ]
+    }
+  ]
+}

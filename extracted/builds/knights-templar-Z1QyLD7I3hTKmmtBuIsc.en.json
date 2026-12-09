@@ -1,0 +1,195 @@
+{
+  "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc",
+  "name": "Fast Feudal, 2TC",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Ginngerninja07",
+  "source": "https://aoe4guides.com/builds/Z1QyLD7I3hTKmmtBuIsc",
+  "description": "Hit feudal age at 3:20 roughly, ready to go into 2TC. Inspired by Corvinus but tweaked for mere mortals.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s1-n1",
+          "text": "{{images/unit_worker/villager.webp}} x6 straight on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s2-n1",
+          "text": "{{images/building_economy/house.webp}} then {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}} x2"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s5-n1",
+          "text": "{{resources/gold.webp}} to {{resources/wood.webp}} when at 200"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s6-n1",
+          "text": "{{ages/age_2.webp}} , {{resources/wood.webp}} {{resources/food.webp}} x4 to"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 10,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s7-n1",
+          "text": "Probably not the most efficient from here, tweak later."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s8-n1",
+          "text": "{{resources/stone.webp}} {{images/unit_worker/villager.webp}} x10 {{general/build.webp}} {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s9",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s9-n1",
+          "text": "Back on {{resources/stone.webp}} , old {{images/building_economy/town-center.webp}} set on food"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s10",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 3,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-Z1QyLD7I3hTKmmtBuIsc-s10-n1",
+          "text": "New {{images/building_economy/town-center.webp}} set on {{resources/gold.webp}} , old {{images/building_economy/town-center.webp}} set on {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

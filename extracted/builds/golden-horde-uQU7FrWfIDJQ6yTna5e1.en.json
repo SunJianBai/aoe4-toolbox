@@ -1,0 +1,413 @@
+{
+  "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1",
+  "name": "Golden Horde Team Match Fast Imperial",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "特列-苏菲",
+  "source": "https://aoe4guides.com/builds/uQU7FrWfIDJQ6yTna5e1",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s1-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}\n1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}} and {{general/build.webp}} {{images/building_mongols/ger.webp}} at {{resources/gold.webp}}\n1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/landmark_golden_horde/golden_tent.webp}} and {{general/build.webp}} {{images/building_mongols/ger.webp}} at {{resources/gold.webp}}\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/sheep.webp}} until 23 {{images/unit_worker/villager-mongols.webp}} on {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s2",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s2-n1",
+          "text": "{{ages/age_2.webp}} with Golden Tent Khan Age2\n8 {{resources/sheep.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s3",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s3-n1",
+          "text": "6 {{resources/tree.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/wood.webp}}\n2 {{resources/tree.webp}} {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ger.webp}} at {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s4",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s4-n1",
+          "text": "2 {{resources/gold.webp}} {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_golden_horde/fortified_outpost.webp}} at {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s5",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s5-n1",
+          "text": "4 {{resources/sheep.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/gold.webp}}\n{{images/landmark_golden_horde/golden_tent.webp}} trains {{images/unit_golden_horde/khan.webp}} {{images/unit_golden_horde/torguud.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s6-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s7",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s7-n1",
+          "text": "Research {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s8-n1",
+          "text": "4 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_golden_horde/stockyard.webp}} whenever there is 250 {{resources/wood.webp}} until 4 {{images/building_golden_horde/stockyard.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s9",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 530,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s9-n1",
+          "text": "{{ages/age_3.webp}} with {{images/technology_golden_horde/golden_tent_relic_ovoos_age3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s10",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s10-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/gold.webp}} until 20 {{images/unit_worker/villager-mongols.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s11",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 0,
+        "gold": 16,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 650,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s11-n1",
+          "text": "After 350 spare {{resources/wood.webp}} , 8 {{resources/wood.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s12",
+      "age": 3,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 0,
+        "gold": 16,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s12-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/prayer-tent.webp}}\n1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s13",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 0,
+        "gold": 18,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s13-n1",
+          "text": "{{images/building_mongols/prayer-tent.webp}} trains {{images/unit_mongols/shaman.webp}} for {{resources/relics.webp}} and {{general/build.webp}} {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s14",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 0,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 710,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s14-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s15",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 2,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 740,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s15-n1",
+          "text": "{{ages/age_4.webp}} with {{images/technology_golden_horde/golden_tent_stone_armies_age4.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s16",
+      "age": 3,
+      "villagerCount": 49,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 6,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 830,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s16-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s17",
+      "age": 3,
+      "villagerCount": 51,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 8,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 860,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s17-n1",
+          "text": "Research {{images/technology_golden_horde/stables-reinforcements-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s18",
+      "age": 4,
+      "villagerCount": 51,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 8,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 880,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s18-n1",
+          "text": "Research {{images/technology_golden_horde/ovoo-tithe-4.webp}}\n1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s19",
+      "age": 4,
+      "villagerCount": 53,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 10,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 900,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s19-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_technology/blacksmith.webp}}\n{{images/landmark_golden_horde/golden_tent.webp}} trains {{images/unit_golden_horde/torguud.webp}} no stop"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s20",
+      "age": 4,
+      "villagerCount": 53,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 10,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 920,
+      "notes": [
+        {
+          "id": "preset-golden-horde-uQU7FrWfIDJQ6yTna5e1-s20-n1",
+          "text": "Research {{images/technology_military/biology.webp}} {{images/technology_military/bloomery.webp}} {{images/technology_military/fitted-leatherwork.webp}} {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/decarbonization.webp}} {{images/technology_military/insulated-helm.webp}} {{images/technology_military/wedge-rivets.webp}} {{images/technology_military/damascus-steel.webp}} {{images/technology_military/master-smiths.webp}} {{images/technology_military/angled-surfaces.webp}} {{images/technology_golden_horde/padded_armor.webp}}"
+        }
+      ]
+    }
+  ]
+}

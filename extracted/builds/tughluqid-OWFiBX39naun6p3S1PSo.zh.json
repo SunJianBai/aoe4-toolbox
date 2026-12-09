@@ -1,0 +1,222 @@
+{
+  "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo",
+  "name": "Beasty 图格鲁克王朝建序",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Estem",
+  "source": "https://aoe4guides.com/builds/OWFiBX39naun6p3S1PSo",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s1-n1",
+          "text": "{{general/rally.webp}} 黄金 {{resources/gold.webp}} + {{images/unit_tughluq/worker_elephant.webp}} 采黄金 {{resources/gold.webp}} + 用大象侦查\n第一个采金的工人 {{general/build.webp}} 2 个房屋 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s2-n1",
+          "text": "{{general/rally.webp}} 羊 {{resources/sheep.webp}}，同时升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s3-n1",
+          "text": "把 {{images/unit_worker/villager-delhi.webp}} 和 {{images/unit_tughluq/worker_elephant.webp}} 从黄金 {{resources/gold.webp}} 调到石料 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s4-n1",
+          "text": "用 {{images/landmark_delhi/dome-of-the-faith.webp}} 升时代，3 个村民 {{images/unit_worker/villager-delhi.webp}}，{{resources/food.webp}} > {{resources/stone.webp}} + 3 个村民 {{images/unit_worker/villager-delhi.webp}} 从羊 {{resources/sheep.webp}} 调去石料 {{resources/stone.webp}} + {{general/rally.webp}} 石料 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 7,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s5-n1",
+          "text": "{{general/rally.webp}} 黄金 {{resources/gold.webp}} + 侦查的 {{images/unit_tughluq/worker_elephant.webp}} 到了就上黄金 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 4,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s6-n1",
+          "text": "4 个村民 {{images/unit_worker/villager-delhi.webp}} 采黄金 {{resources/gold.webp}} {{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}} 出 Bhakkar，建在你的黄金上 {{resources/gold.webp}}（下一个村民 {{general/build.webp}} 把这个 {{images/building_tughluq/tughluqabad_fort.webp}} 建完，然后接着采 {{resources/gold.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s7-n1",
+          "text": "{{images/unit_worker/villager-delhi.webp}} {{resources/stone.webp}} > {{resources/wood.webp}} + Bhakkar + 升级 {{images/building_tughluq/tughluqabad_fort.webp}}\n{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s8-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s9-n1",
+          "text": "大象经济 1 + 手推车，然后 {{general/build.webp}} {{images/building_economy/house.webp}} 围在 {{images/building_tughluq/tughluqabad_fort.webp}} 周围，1 名 {{images/unit_worker/villager-delhi.webp}} 采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s10",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 11,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s10-n1",
+          "text": "第一个军事建筑 *"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s11",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-OWFiBX39naun6p3S1PSo-s11-n1",
+          "text": "大象经济 1 和手推车完成后，就可以开始出 {{images/unit_tughluq/healer_elephant.webp}}"
+        }
+      ]
+    }
+  ]
+}

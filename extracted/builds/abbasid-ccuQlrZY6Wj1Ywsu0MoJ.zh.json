@@ -1,0 +1,146 @@
+{
+  "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ",
+  "name": "Beastyqt 阿拔斯军事翼",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "TheDJAB",
+  "source": "https://aoe4guides.com/builds/ccuQlrZY6Wj1Ywsu0MoJ",
+  "description": "Beasty 的视频讲了按局势和对位该选哪个翼。\n如果基地后方有贸易站、好到达也守得住，就走贸易翼。对阵法国、德里、贞德和罗斯这类骑兵文明会比较难。\n对英格兰走文化翼，更容易升到城堡时代。通常能守住早期压制，但英格兰封建拖久了成规模就很危险。文化翼能让你一边升时代一边继续出兵。另一种情况是带捕鱼的地图，用文化翼能更快升时代。\n对奥斯曼、英格兰这种早期强势压制的文明走军事翼。目标是军事翼后接第二个城镇中心。\n对中国这种没有早期压制的文明走经济翼。目标是经济翼接 3 个或更多城镇中心。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s1-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} 只用 1 个 {{images/unit_worker/villager-abbasid.webp}}，其余的人 {{general/build.webp}} {{images/building_economy/mill.webp}}，位置在 {{resources/berries.webp}}。这样做是为了把 {{resources/sheep.webp}} 留到对面开始骚扰时用。如果对手不进攻，就保住 {{resources/berries.webp}}，先吃 {{resources/sheep.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s2-n1",
+          "text": "下一个 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/landmark_abbasid/house-of-wisdom.webp}}。建完把那个 {{images/unit_worker/villager-abbasid.webp}} 派去 {{resources/gold.webp}}。之后 3 个 {{images/unit_worker/villager-abbasid.webp}} 都集结到 {{resources/gold.webp}}，直到那里有 4 个。第一个建 {{images/building_economy/mining-camp.webp}}。然后集结点放 {{resources/sheep.webp}}，直到升时代。选 {{images/landmark_abbasid/military-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s3",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s3-n1",
+          "text": "升时代一开始，留 4 个 {{images/unit_worker/villager-abbasid.webp}} 在 {{resources/food.webp}}，其余全送去 {{resources/wood.webp}} 伐木凑 {{images/building_economy/town-center.webp}}。对阵 {{flags/french.webp}} 或 {{flags/rus.webp}} 时，留 5 个 {{images/unit_worker/villager-abbasid.webp}} 在 {{resources/food.webp}} 出长矛兵。集结点放 {{resources/wood.webp}}，直到那里有 9 或 10 个 {{images/unit_worker/villager-abbasid.webp}}，然后转 {{resources/stone.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s4",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s4-n1",
+          "text": "拿到 {{images/landmark_abbasid/military-wing.webp}} 给的兵后，尽量长时间用它们骚扰对手。这招对 {{flags/english.webp}} 不灵，因为有长弓；对 {{flags/rus.webp}} 也不灵，因为有克里姆林宫。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s5-n1",
+          "text": "尽快点 {{images/technology_economy/wheelbarrow.webp}}，然后点 {{images/technology_economy/double-broadaxe.webp}}。攒够这两项的黄金后，把 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/gold.webp}} 转到 {{resources/stone.webp}}。同时用 {{images/building_economy/house.webp}} 把建筑连起来解锁黄金时代 1 级，就算人口没满也要连，并造 {{images/building_military/barracks.webp}}。研究硬化长矛兵。之后如果石头上有 8 个，集结点放木材。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s6-n1",
+          "text": "{{general/build.webp}} 第二个 {{images/building_economy/town-center.webp}}，位置在 {{resources/deer.webp}}，守住 {{resources/food.webp}}。靠建筑位置尽量保护其他资源。建第二个 {{images/building_economy/town-center.webp}} 的同时研究 {{images/technology_abbasid/fresh-foodstuffs.webp}}。接着 {{general/build.webp}} 2 个 {{images/building_military/archery-range.webp}}。建完后 {{images/unit_worker/villager-abbasid.webp}} 去建第二个 {{images/building_economy/town-center.webp}}，位置在 {{resources/deer.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-ccuQlrZY6Wj1Ywsu0MoJ-s7-n1",
+          "text": "把 3 到 5 个采金的 {{images/unit_worker/villager-abbasid.webp}} 放到 {{resources/gold.webp}}，用来点科技，比如 {{images/technology_economy/survival-techniques.webp}}（至少吃到 2 群 {{resources/deer.webp}} 才点），还有 {{images/technology_economy/horticulture.webp}}、{{images/technology_abbasid/boot-camp.webp}}、{{images/technology_military/steeled-arrow.webp}}、{{images/technology_economy/forestry.webp}}。然后把一个 {{images/building_economy/town-center.webp}} 的集结点放 {{resources/food.webp}}，另一个放 {{resources/wood.webp}}。开始出兵，看对手出什么补军事建筑。对手转骑兵就补几个 {{images/unit_abbasid/camel-archer-2.webp}}。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML",
+  "name": "超强「瓦尔德马城堡」战术",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/iwsk3L0UqUcRrOt4pKML",
+  "description": "维京 2 长矛兵转 2TC",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s1-n1",
+          "text": "5 个采 {{resources/sheep.webp}}，1 个建 {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 22,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s2-n1",
+          "text": "2 个新 {{images/unit_worker/villager.webp}} 集结到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s3-n1",
+          "text": "排队 2 个 {{images/unit_vikings/bondi.webp}} 去骚扰敌人（黄金、石料、抢鹿）"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 66,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s4-n1",
+          "text": "2 个新 {{images/unit_worker/villager.webp}} 集结到 {{resources/gold.webp}} 并 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}。当 {{resources/wood.webp}} 够建 {{images/building_economy/mining-camp.webp}} 时，把采 {{resources/wood.webp}} 的那 2 个 {{images/unit_worker/villager.webp}} 也调到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s5-n1",
+          "text": "现在 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s6-n1",
+          "text": "集结点设 {{resources/food.webp}}，一直到 2 本"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s7-n1",
+          "text": "黄金到 200 时把采金村民调到 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s8",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s8-n1",
+          "text": "2-3 个 {{images/unit_worker/villager.webp}} 用 {{images/landmark_vikings/konungr-hall.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s9",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mining-camp.webp}}，建在 {{resources/stone.webp}} 上，木材持续调配。新村民去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 3,
+        "gold": 0,
+        "stone": 4,
+        "builder": 9
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s10-n1",
+          "text": "提前拉 9 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 过去，{{general/build.webp}} 第 2 个 {{images/building_economy/town-center.webp}} 在 {{resources/deer.webp}} 旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s11-n1",
+          "text": "{{general/build.webp}} 第二个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s12-n1",
+          "text": "一有机会立刻 {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s13-n1",
+          "text": "现在开始出兵，10 分钟时用 {{images/landmark_vikings/valdemar-castle.webp}} 升 3 本。"
+        }
+      ]
+    }
+  ]
+}

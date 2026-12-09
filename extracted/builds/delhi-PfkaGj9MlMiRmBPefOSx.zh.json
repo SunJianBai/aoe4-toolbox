@@ -1,0 +1,945 @@
+{
+  "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx",
+  "name": "德里 | 封建节奏（ToV）",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/PfkaGj9MlMiRmBPefOSx",
+  "description": "防守型 顺序，早期出长矛兵应对早期骚扰，并阻止对手职业侦察兵搬野味、抢圣物。\n很适合在对阵骑兵文明时早早控住圣地，团队局里也能保护队友在基地周围建城墙。\n看看我其他的德里指南：\n- 加齐侵略 / 直城：https://aoe4guides.com/builds/lqCTiEwm9Awa7szrZFig",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-delhi.webp}} -> {{resources/wood.webp}}\n1 个 {{images/unit_worker/villager-delhi.webp}} 建 {{images/building_economy/mill.webp}} -> {{images/building_economy/house.webp}} -> {{resources/berries.webp}}\n第一个 {{images/unit_worker/villager-delhi.webp}} 建 {{images/building_religious/mosque.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s2-n1",
+          "text": "放下 50 {{resources/wood.webp}} 后，{{images/unit_worker/villager-delhi.webp}} -> {{resources/berries.webp}}\n第二个 {{images/unit_worker/villager-delhi.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s3-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}}、{{images/technology_economy/survival-techniques.webp}}、{{images/technology_delhi/efficient-production.webp}} 和 {{images/technology_religious/piety.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s4-n1",
+          "text": "第三个 {{images/unit_worker/villager-delhi.webp}} -> {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\n{{general/rally.webp}} -> {{resources/gold.webp}}（3）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s5-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}}（2 个，{{resources/food.webp}} 共 10 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s6-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}}（8）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s7-n1",
+          "text": "2 个 {{resources/sheep.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{images/landmark_delhi/tower-of-victory.webp}} -> {{resources/sheep.webp}}\n5 个 {{resources/berries.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s8-n1",
+          "text": "1 个 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s9-n1",
+          "text": "{{general/rally.webp}} -> {{resources/berries.webp}}（14）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s10-n1",
+          "text": "1 个 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s11",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s11-n1",
+          "text": "{{images/building_religious/mosque.webp}} 取消 {{images/technology_religious/piety.webp}}，造 1 个 {{images/unit_delhi/scholar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s12",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s12-n1",
+          "text": "1 个 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s13",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s13-n1",
+          "text": "造 2 个 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s14",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s14-n1",
+          "text": "排队科技升级：{{images/technology_economy/double-broadaxe.webp}}、{{images/technology_economy/professional-scouts.webp}}、{{images/technology_economy/survival-techniques.webp}}、{{images/technology_economy/horticulture.webp}}、{{images/technology_economy/specialized-pick.webp}}\n{{images/landmark_delhi/tower-of-victory.webp}}：{{images/technology_military/iron-undermesh.webp}} -> {{images/technology_military/steeled-arrow.webp}} -> {{images/technology_military/bloomery.webp}} -> {{images/technology_military/fitted-leatherwork.webp}} -> {{images/technology_military/siege-engineering.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s15-n1",
+          "text": "造 {{images/unit_delhi/scholar.webp}}，在 {{images/building_religious/mosque.webp}} 排队 {{images/technology_delhi/sanctity.webp}}、{{images/technology_religious/piety.webp}} 和 {{images/technology_delhi/all-seeing-eye.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s16",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s16-n1",
+          "text": "1 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s17",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s17-n1",
+          "text": "研究 {{images/unit_infantry/spearman-1.webp}} {{ages/age_2.webp}}，同时把 {{resources/food.webp}} 花在 {{images/unit_delhi/ghazi-raider-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s18",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s18-n1",
+          "text": "1 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-delhi.webp}} -> {{general/build.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s19",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s19-n1",
+          "text": "两种选择："
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s20",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s20-n1",
+          "text": "---------------------------------------- {{ages/age_2.webp}} 压制 -------------------------------------------\n{{general/rally.webp}} -> {{resources/wood.webp}}（16）\n把 1 个 {{images/unit_delhi/scholar.webp}} 放进 {{images/building_military/archery-range.webp}} 里，{{resources/wood.webp}} 一开始富余就攒一大团 {{images/unit_infantry/archer-2.webp}}。造足够的 {{images/unit_infantry/spearman-1.webp}} 保护 {{images/unit_infantry/archer-2.webp}}，剩下的 {{resources/food.webp}} 花在 {{images/unit_delhi/ghazi-raider-2.webp}} 上\n如果想直接打到底，把 {{images/landmark_delhi/tower-of-victory.webp}} 的升级顺序改成：{{images/technology_military/iron-undermesh.webp}} -> {{images/technology_military/steeled-arrow.webp}} -> {{images/technology_military/siege-engineering.webp}} -> {{images/technology_military/bloomery.webp}} -> {{images/technology_military/fitted-leatherwork.webp}}\n这样就能早点开始造 {{images/unit_siege/battering-ram.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s21",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s21-n1",
+          "text": "----------------------------------------- 快速 {{ages/age_3.webp}} --------------------------------------------\n{{general/rally.webp}} -> {{resources/gold.webp}}（8）\n只在需要防守时才出兵。\n{{general/build.webp}} {{images/building_defensive/palisade-wall.webp}} 配 {{images/unit_infantry/spearman-1.webp}} 和 {{images/unit_infantry/archer-2.webp}}，同时让 {{images/unit_delhi/ghazi-raider-2.webp}} 骚扰对手经济。\n把 3 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 调去 {{resources/gold.webp}}，前提是你不造 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s22",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s22-n1",
+          "text": "把 {{images/unit_delhi/scholar.webp}} 移到 {{resources/sacred_sites.webp}}，时机是 {{images/technology_delhi/sanctity.webp}} 完成前几秒。如果某个 {{resources/sacred_sites.webp}} 不安全，就用部队护送 {{images/unit_delhi/scholar.webp}}。\n绝不要冒险损失 {{images/unit_delhi/scholar.webp}}，没有 {{images/landmark_delhi/dome-of-the-faith.webp}} 时它们非常贵"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s23",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s23-n1",
+          "text": "{{images/technology_delhi/sanctity.webp}} 研究好后，把 {{resources/gold.webp}} 花在 {{images/unit_delhi/scholar.webp}} 上（{{ages/age_3.webp}} 前至少 5 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s24",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s24-n1",
+          "text": "{{images/building_military/stable.webp}} 出 {{images/unit_cavalry/scout.webp}} 去拿 {{resources/deer.webp}}，等 {{images/technology_economy/professional-scouts.webp}} 完成后"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s25",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s25-n1",
+          "text": "如果被迫长时间停留在 {{ages/age_2.webp}}，就多造 {{images/unit_delhi/scholar.webp}}，别让 {{resources/gold.webp}} 超过 600，或者换成 {{resources/food.webp}}（在 {{images/building_economy/market.webp}} 里换），以便更快升 {{ages/age_3.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s26",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s26-n1",
+          "text": "{{general/build.webp}} 一小段 {{images/building_defensive/palisade-wall.webp}} 在 {{resources/relics.webp}} 周围，让玩直城的对手拿不到圣物。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s27",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 12
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s27-n1",
+          "text": "8 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 和 4 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-delhi.webp}} -> {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s28",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s28-n1",
+          "text": "{{images/landmark_delhi/house-of-learning.webp}}：大多数情况下更好。适合同时发展军队和经济。\n{{images/landmark_delhi/compound-of-the-defender.webp}}：适合想打防守、尽快发育经济的对局，把 {{ages/age_3.webp}} 拖长到能安全升 {{ages/age_4.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s29",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s29-n1",
+          "text": "把 2 个 {{resources/gold.webp}} {{images/unit_worker/villager-delhi.webp}} 调去 {{resources/food.webp}} ，每占领 1 个 {{resources/sacred_sites.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s30",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s30-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s31",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s31-n1",
+          "text": "继续训练 {{images/unit_delhi/scholar.webp}} 。升 {{ages/age_3.webp}} 前至少 5 个，但 {{resources/gold.webp}} 不要低于 200 ，这些黄金要留给部队。\n{{general/build.webp}} 第二个 {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s32",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s32-n1",
+          "text": "地标快建好时，把 1 个 {{images/unit_delhi/scholar.webp}} 放进 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s33",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s33-n1",
+          "text": "{{images/building_military/stable.webp}} 配上 {{images/unit_delhi/scholar.webp}} ，不停出 {{images/unit_cavalry/lancer-3.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s34",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s34-n1",
+          "text": "研究：\n{{images/landmark_delhi/house-of-learning.webp}} ： {{images/technology_delhi/honed-blades.webp}} {{images/technology_delhi/hearty-rations.webp}} {{images/technology_delhi/paiks.webp}} {{images/technology_delhi/tranquil-venue.webp}} {{images/technology_delhi/reinforced-foundations.webp}} {{images/technology_delhi/mahouts.webp}}\n{{images/landmark_delhi/compound-of-the-defender.webp}} ： {{images/technology_delhi/village-fortresses.webp}} {{images/technology_defensive/boiling-oil.webp}} {{images/technology_defensive/court-architects.webp}} {{images/technology_delhi/slow-burning-defenses.webp}}\n{{images/building_economy/mill.webp}} 、 {{images/building_economy/lumber-camp.webp}} 、 {{images/building_economy/mining-camp.webp}} ： {{images/technology_economy/fertilization.webp}} {{images/technology_economy/lumber-preservation.webp}} 酸液蒸馏\n{{images/building_religious/mosque.webp}} ： {{images/technology_delhi/swiftness.webp}} {{images/technology_religious/herbal-medicine.webp}}\n{{images/building_technology/blacksmith.webp}} ： {{images/technology_military/balanced-projectiles.webp}} {{images/technology_military/wedge-rivets.webp}} {{images/technology_military/decarbonization.webp}} {{images/technology_military/insulated-helm.webp}} {{images/technology_military/military-academy.webp}} {{images/technology_delhi/forced-march.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s35",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s35-n1",
+          "text": "经济够的话，根据敌方部队出 {{images/unit_infantry/crossbowman-3.webp}} 和 {{images/unit_infantry/man-at-arms-1.webp}} 。\n研究 {{images/unit_infantry/spearman-1.webp}} 、 {{images/unit_infantry/archer-2.webp}} 和 {{images/unit_delhi/ghazi-raider-2.webp}} 的 {{ages/age_3.webp}} 升级，生产就靠第二座 {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s36",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s36-n1",
+          "text": "看对手打得多防守：\n{{general/build.webp}} {{images/building_defensive/keep.webp}} 放家里防骚扰。\n或\n{{general/build.webp}} {{images/building_defensive/keep.webp}} 保护地图中间的关键资源。\n* {{images/landmark_delhi/compound-of-the-defender.webp}} ：用步兵 {{general/build.webp}} {{images/building_defensive/stone-wall.webp}} 护住基地。\n3 座 {{images/building_defensive/keep.webp}} 就够让你停采 {{resources/stone.webp}} 。\n之后把采 {{resources/stone.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 转去 {{resources/wood.webp}} 种 {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s37",
+      "age": 3,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 0,
+        "gold": 10,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s37-n1",
+          "text": "<- 理想经济应该是这样"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s38",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s38-n1",
+          "text": "生产建筑：\n2 {{images/building_military/barracks.webp}} ； 2 {{images/building_military/archery-range.webp}} ； 2 {{images/building_military/stable.webp}} ； 1 {{images/building_military/siege-workshop.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s39",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s39-n1",
+          "text": "科技点完后，把 {{images/unit_delhi/scholar.webp}} 驻进军事建筑，或者战后放出来治疗部队。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s40",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s40-n1",
+          "text": "尽量推迟转 {{images/building_economy/farm.webp}} ，先采 {{resources/berries.webp}} 和 {{resources/deer.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s41",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s41-n1",
+          "text": "{{images/landmark_delhi/hisar-academy.webp}} ：节奏更快（后期科技升级更快），食物经济也更好。能腾出人口给更大的部队，同时保持 {{images/unit_infantry/man-at-arms-1.webp}} 和 {{images/unit_delhi/ghazi-raider-2.webp}} 的高产量\n{{images/landmark_delhi/palace-of-the-sultan.webp}} ：产出 {{images/unit_delhi/sultans-elite-tower-elephant-4.webp}} ，非常强，但不如 {{images/unit_infantry/handcannoneer-4.webp}} 配 {{images/landmark_delhi/tower-of-victory.webp}} 那么强"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s42",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s42-n1",
+          "text": "{{images/unit_delhi/scholar.webp}} 最多出到 20 个，但 {{general/build.webp}} 的 {{images/building_religious/mosque.webp}} 不要超过 3 座，其余的驻进 {{images/landmark_delhi/hisar-academy.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s43",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s43-n1",
+          "text": "把 {{images/unit_delhi/scholar.webp}} 驻进 {{images/landmark_delhi/hisar-academy.webp}} / {{images/building_technology/madrasa.webp}} 。\n研究：\n{{images/landmark_delhi/hisar-academy.webp}} / {{images/building_technology/madrasa.webp}} ： {{images/technology_military/elite-army-tactics.webp}} {{images/technology_military/biology.webp}} {{images/technology_military/serpentine-powder.webp}} {{images/technology_military/siege-works.webp}} {{images/technology_military/chemistry.webp}} {{images/technology_defensive/court-architects.webp}} {{images/technology_military/incendiary-arrows.webp}} {{images/technology_military/silk-bowstrings.webp}}\n别忘了 {{images/building_religious/mosque.webp}} ： {{images/technology_delhi/zeal.webp}} {{images/technology_religious/tithe-barns.webp}}\n所有科技都研究，经济和军事的都点，有水的地图连 {{images/building_military/dock.webp}} 的也要点。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s44",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s44-n1",
+          "text": "{{general/build.webp}} 1 座 {{images/building_technology/madrasa.webp}} ，加快科技升级。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s45",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s45-n1",
+          "text": "部队升级、经济科技、 {{images/technology_military/elite-army-tactics.webp}} 和 {{images/technology_military/biology.webp}} 都完成后：把几个 {{images/unit_delhi/scholar.webp}} 驻进军事建筑。\n这套阵容里， {{images/unit_delhi/scholar.webp}} 的治疗不如打大象时那么重要。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s46",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s46-n1",
+          "text": "推进到对手半场时，用部队 {{general/build.webp}} {{images/building_defensive/palisade-wall.webp}} / {{images/building_defensive/stone-wall.webp}} ，保护增援并控住资源。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s47",
+      "age": 4,
+      "villagerCount": 90,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 40,
+        "wood": 20,
+        "gold": 30,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s47-n1",
+          "text": "<- 理想经济应该是这样"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s48",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-PfkaGj9MlMiRmBPefOSx-s48-n1",
+          "text": "生产建筑：\n10 {{images/building_military/barracks.webp}} ； 5 {{images/building_military/archery-range.webp}} ； 10 {{images/building_military/stable.webp}} ； 1 {{images/building_military/siege-workshop.webp}}"
+        }
+      ]
+    }
+  ]
+}

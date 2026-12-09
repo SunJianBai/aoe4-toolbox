@@ -1,0 +1,369 @@
+{
+  "id": "preset-rus-wevzYit9dHsLyWBNhLb9",
+  "name": "罗斯快速上城堡（2025更新）",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/wevzYit9dHsLyWBNhLb9",
+  "description": "这是一个职业级侦察兵 \n标准 ，FC后转兵、双TC或帝王。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s1-n1",
+          "text": "排队生产 {{images/unit_worker/villager.webp}}\n派 5 个 {{images/unit_worker/villager.webp}} 去采 50 {{resources/wood.webp}}（在 {{resources/tree.webp}} 处），然后去采 {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/building_economy/town-center.webp}} 到 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager.webp}} 在第一条木线上 {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}}，然后 {{images/building_economy/house.webp}}，之后去采 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s2-n1",
+          "text": "新出的 {{images/unit_worker/villager.webp}} 在对面的木线上建造第 2 座 {{images/building_rus/hunting-cabin.webp}}（或建在第一座 {{images/building_rus/hunting-cabin.webp}} 旁边、与它相对的一侧）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s3-n1",
+          "text": "第一个 {{images/building_rus/hunting-cabin.webp}} 建好后，排一个 {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s4-n1",
+          "text": "造{{images/landmark_rus/the-golden-gate.webp}}，用4个{{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s5-n1",
+          "text": "重新分配5个{{images/unit_worker/villager.webp}}到{{resources/tree.webp}}，{{general/rally.webp}}{{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s6-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s7-n1",
+          "text": "卖100{{resources/food.webp}}换{{images/technology_economy/professional-scouts.webp}}，排队2个{{images/unit_cavalry/scout.webp}}，出自{{images/building_rus/hunting-cabin.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s8-n1",
+          "text": "{{images/building_rus/wooden-fortress.webp}}造在{{images/building_rus/hunting-cabin.webp}}+{{images/building_economy/lumber-camp.webp}}上"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s9-n1",
+          "text": "卖100{{resources/food.webp}}，走{{images/landmark_rus/the-golden-gate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s10-n1",
+          "text": "再卖100{{resources/food.webp}}，走{{images/landmark_rus/the-golden-gate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s11-n1",
+          "text": "卖100{{resources/wood.webp}}，走{{images/landmark_rus/the-golden-gate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s12",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s12-n1",
+          "text": "该升时代并重新分配了。用{{images/landmark_rus/high-trade-house.webp}}升时代，放在基地附近{{resources/wood.webp}}旁边，稳一点。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s13",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s13-n1",
+          "text": "重新分配并把{{general/rally.webp}}设在{{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s14-n1",
+          "text": "{{images/building_military/archery-range.webp}} -> {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s15",
+      "age": 3,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 485,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s15-n1",
+          "text": "重新分配并{{general/build.webp}}{{images/building_religious/monastery.webp}}。出几个{{images/unit_rus/horse-archer-3.webp}}去捡{{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s16",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s16-n1",
+          "text": "{{images/building_military/barracks.webp}} 然后不停出 {{images/unit_infantry/spearman-1.webp}} / {{images/unit_infantry/crossbowman-3.webp}}（集结点改回木材）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s17",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 14,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 530,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s17-n1",
+          "text": "这里可以走 2TC。我喜欢用 5 个村民远距离采集攒 50 {{resources/stone.webp}}。然后补 300 {{resources/stone.webp}}，从 {{images/landmark_rus/the-golden-gate.webp}} 买"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s18",
+      "age": 3,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 565,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s18-n1",
+          "text": "拉 10 个伐木 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/town-center.webp}} 。"
+        }
+      ]
+    }
+  ]
+}

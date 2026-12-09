@@ -1,0 +1,148 @@
+{
+  "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG",
+  "name": "[为简化已编辑] 黑暗时代压制 - Wam01",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/pf7ftLdvzfuZrQNT2fnG",
+  "description": "我基于 Wam01 黑暗时代压制 BO 的个人修改版。原始 BO 由 snoasis 上传：https://aoe4guides.com/builds/f0od4hPXT5qQI7qhFBik\nFarm Man Official 在 2024 年 4 月 26 日的解说中讲过：https://www.youtube.com/embed/aquoicETlvc\nWam 视角直链：https://www.twitch.tv/videos/2128694536?t=3536s",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s1",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s1-n1",
+          "text": "4 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager-abbasid.webp}} 造 {{images/building_military/barracks.webp}}，然后去 {{resources/tree.webp}}\n立刻排 1 个 {{images/unit_dragon/gilded-spearman-1.webp}} 并骚扰\n{{images/unit_cavalry/scout.webp}} 至少带回 1 只 {{resources/sheep.webp}}\n第一个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/tree.webp}}\n{{general/rally.webp}} {{resources/food.webp}} 直到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s2-n1",
+          "text": "采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 造 {{images/building_economy/house.webp}}，然后去 {{resources/food.webp}}\n把 2 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{resources/wood.webp}}\n{{general/rally.webp}} 保持在 {{resources/food.webp}}（编 2 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 用于 {{ages/age_2.webp}} {{general/build.webp}}）\n有 50 {{resources/wood.webp}} 时，把采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 191,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s3-n1",
+          "text": "2 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{ages/age_2.webp}} {{images/landmark_hre/meinwerk-palace.webp}}\n把 2 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{resources/wood.webp}}\n{{general/rally.webp}} 1 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/food.webp}} 直到 6\n{{general/rally.webp}} 1 个 {{images/unit_worker/villager.webp}} 去 {{ages/age_2.webp}} {{general/build.webp}}，然后去 {{resources/wood.webp}}，再去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s4",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 298,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s4-n1",
+          "text": "{{ages/age_2.webp}} {{general/build.webp}} 后去 {{resources/food.webp}}\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} 保持在 {{resources/food.webp}} 直到 14 个\n出一些 {{images/unit_dragon/gilded-man-at-arms-2.webp}} 并骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s5",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} 直到 5 个\n1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_military/archery-range.webp}}，然后回 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s6",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 7,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s6-n1",
+          "text": "7 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{ages/age_3.webp}} {{images/landmark_hre/regnitz-cathedral.webp}}\n把 2 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} 直到 4 个，然后 {{general/rally.webp}} {{resources/food.webp}}\n{{ages/age_3.webp}} {{general/build.webp}} 后去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s7",
+      "age": 3,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 4,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}，用 {{images/unit_dragon/gilded-knight-3.webp}} 支援\n出 {{images/unit_hre/prelate.webp}} 并去捡 {{resources/relics.webp}}\n要么全压一波在城堡时代结束比赛，要么升 {{ages/age_4.webp}} 用施瓦本 {{images/landmark_hre/palace-of-swabia.webp}}"
+        }
+      ]
+    }
+  ]
+}

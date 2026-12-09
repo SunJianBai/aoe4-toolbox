@@ -1,0 +1,332 @@
+{
+  "id": "preset-hre-gTs94J6tK1M8niCwMy8h",
+  "name": "神圣罗马帝国 封建时代带农田压制",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/gTs94J6tK1M8niCwMy8h",
+  "description": "靠农田爆兵。\n胜利条件：all in 或城堡时代 timing",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s1-n1",
+          "text": "3 个 {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}}，\n3 个 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}}（{{general/build.webp}} {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s2-n1",
+          "text": "集结点放 {{resources/food.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s3-n1",
+          "text": "建筑造好、采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 都到位后，把 {{images/unit_hre/prelate.webp}} 派去激励那 3 个 {{images/unit_worker/villager.webp}} 一次，然后回去激励采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s4-n1",
+          "text": "4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 一路下 {{images/landmark_hre/aachen-chapel.webp}}，位置与 {{resources/wood.webp}} 和 {{images/building_economy/town-center.webp}} 各隔 2 格"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s5",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 131,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s5-n1",
+          "text": "{{general/rally.webp}} 6 {{images/unit_worker/villager.webp}} 去 {{resources/tree.webp}} ，再抽 1 {{images/unit_worker/villager.webp}} 从 {{resources/gold.webp}} 也去 {{resources/tree.webp}} 。\n（采完一整片 {{resources/tree.webp}} 后转去 {{images/landmark_hre/aachen-chapel.webp}} 旁的树林）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 197,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s6-n1",
+          "text": "{{resources/tree.webp}} 采完后，带这 6 {{images/unit_worker/villager.webp}} 转去树林"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s7",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 218,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s7-n1",
+          "text": "{{ages/age_2.webp}} 升好后重新调配经济。\n{{images/unit_hre/prelate.webp}} 放进 {{images/landmark_hre/aachen-chapel.webp}}\n{{general/build.webp}} {{images/building_military/barracks.webp}} + {{images/building_economy/house.webp}}，用 {{resources/gold.webp}} {{images/unit_worker/villager.webp}}。\n{{general/rally.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s8-n1",
+          "text": "开始出 {{images/unit_infantry/man-at-arms-1.webp}} + {{images/unit_infantry/spearman-1.webp}}。\n补一个 {{images/building_military/archery-range.webp}}\n之后补 {{images/building_economy/mill.webp}} 并研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s9-n1",
+          "text": "开始补 {{images/building_economy/farm.webp}}，用多余的 {{resources/wood.webp}}。{{general/build.webp}} 这些田，用采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}}，并保持 10 人采 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s10-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s11-n1",
+          "text": "6 分钟时要有 5 块 {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s12",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s12-n1",
+          "text": "第三栋建筑补 {{images/building_military/barracks.webp}} 或 {{images/building_military/archery-range.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s13",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s13-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 13,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s14-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} 接 {{images/building_military/archery-range.webp}}，想晚点升科技就反过来。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s15",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 15,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s15-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s16",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s16-n1",
+          "text": "从这里开始就一直满产。每个生产建筑不要排超过 1 个，这样才方便持续补田。反过来，也别补太多田，除非需要，因为那是拿兵力换的。\n目标是 10 分钟 40 个兵。"
+        }
+      ]
+    }
+  ]
+}

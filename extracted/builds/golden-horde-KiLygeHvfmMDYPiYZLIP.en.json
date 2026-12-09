@@ -1,0 +1,279 @@
+{
+  "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP",
+  "name": "HORD D'OR",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "CaptainSerie",
+  "source": "https://aoe4guides.com/builds/KiLygeHvfmMDYPiYZLIP",
+  "description": "HORDE",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s1-n1",
+          "text": "{{general/rally.webp}} 4 {{images/unit_worker/villager-mongols.webp}} ---> {{resources/food.webp}}\n4 {{images/unit_worker/villager.webp}} ---> {{resources/sheep.webp}}\n1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} ---> {{images/building_mongols/ovoo.webp}} ---> {{images/landmark_golden_horde/golden_tent.webp}} ---> {{images/building_mongols/ger.webp}} ---> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s2-n1",
+          "text": "UNE FOIS 8 {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} ---> {{general/rally.webp}} 2 {{images/unit_worker/villager-mongols.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s3-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s4-n1",
+          "text": "COCHER Production Edict"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s5-n1",
+          "text": "{{images/technology_golden_horde/golden_tent_building_carts_age2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s6-n1",
+          "text": "{{general/rally.webp}} 4 {{images/unit_worker/villager-mongols.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s7-n1",
+          "text": "4 {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} ---> {{resources/wood.webp}}\n1 {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} ---> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s8-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s9-n1",
+          "text": "1 {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} ---> {{images/building_military/stable.webp}}\n1 {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} ---> {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s10-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} {{resources/wood.webp}} ---> {{general/build.webp}} {{images/building_mongols/ovoo.webp}} ---> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s11-n1",
+          "text": "START PRODUCE {{images/unit_golden_horde/khan.webp}} PUIS {{images/unit_golden_horde/torguud.webp}}\nSTART PRODUCE {{images/unit_infantry/archer-2.webp}} ET {{images/unit_mongols/keshik-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s12-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} ---> {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s13-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} {{resources/wood.webp}} ---> {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s14",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-KiLygeHvfmMDYPiYZLIP-s14-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} {{resources/gold.webp}} ---> {{general/build.webp}} {{images/building_military/archery-range.webp}} ---> {{general/build.webp}} {{images/building_golden_horde/fortified_outpost.webp}} ---> {{resources/gold.webp}}"
+        }
+      ]
+    }
+  ]
+}

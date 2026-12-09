@@ -1,0 +1,253 @@
+{
+  "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX",
+  "name": "6:10 2TC Song Dynasty (Valdemar1902 BO, YT video included at min 12:55)",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Koouka95",
+  "source": "https://aoe4guides.com/builds/ha8cGfSdvqtFBqTzKBTX",
+  "description": "A very effective order for achieving 2TC Song for quick booming",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s1-n1",
+          "text": "Queue {{images/unit_chinese/imperial-official.webp}} Send 6 {{images/unit_worker/villager-china.webp}} to chop 1 trip from {{resources/tree.webp}} and dropoff by building {{images/building_economy/mill.webp}} near {{images/building_economy/town-center.webp}} or on food source"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s2-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} Supervise the {{images/building_economy/mill.webp}} so {{images/unit_worker/villager-china.webp}} drop off 72 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s3-n1",
+          "text": "New {{images/unit_worker/villager-china.webp}} builds {{images/building_chinese/village.webp}} then goes and chops 3 {{resources/wood.webp}} from previous {{resources/tree.webp}} , then builds {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s4",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s4-n1",
+          "text": "2 {{images/unit_worker/villager-china.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s5-n1",
+          "text": "2 {{images/unit_worker/villager-china.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s6-n1",
+          "text": "Add {{images/unit_worker/villager-china.webp}} to {{resources/sheep.webp}} again"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s7-n1",
+          "text": "{{general/build.webp}} {{images/landmark_chinese/imperial-academy.webp}} with 1 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s8",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s8-n1",
+          "text": "{{general/build.webp}} {{images/landmark_chinese/barbican-of-the-sun.webp}} with 3 {{resources/gold.webp}} {{images/unit_worker/villager-china.webp}} , Transition 5 {{images/unit_worker/villager-china.webp}} from {{resources/food.webp}} to {{resources/tree.webp}} , leave 4 {{images/unit_worker/villager-china.webp}} on {{resources/food.webp}} , rest goes on woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s9",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s9-n1",
+          "text": "Create 1 {{images/unit_chinese/imperial-official.webp}} from {{images/landmark_chinese/imperial-academy.webp}} , {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} & {{general/rally.webp}} to {{resources/stone.webp}} and {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s10",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s10-n1",
+          "text": "Supervise both {{images/building_economy/lumber-camp.webp}} & {{images/building_economy/mining-camp.webp}} with {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 10,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s11-n1",
+          "text": "Send {{images/landmark_chinese/barbican-of-the-sun.webp}} {{images/unit_worker/villager-china.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s12",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 0,
+        "stone": 11,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-chinese-ha8cGfSdvqtFBqTzKBTX-s12-n1",
+          "text": "{{general/rally.webp}} {{images/building_economy/town-center.webp}} to {{resources/sheep.webp}} again, {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} on {{resources/deer.webp}}"
+        }
+      ]
+    }
+  ]
+}

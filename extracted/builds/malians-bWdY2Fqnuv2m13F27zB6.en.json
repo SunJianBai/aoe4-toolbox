@@ -1,0 +1,232 @@
+{
+  "id": "preset-malians-bWdY2Fqnuv2m13F27zB6",
+  "name": "2 Stable Sofa Archer Opening",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/bWdY2Fqnuv2m13F27zB6",
+  "description": "20 sofas, 12 archers with upgrades at min 10:30",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s1-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} to {{resources/tree.webp}} and chop 150 {{resources/wood.webp}} then to {{resources/food.webp}} . 1 {{images/unit_worker/villager-malians.webp}} to {{images/building_malians/pit-mine-1.webp}} and {{general/build.webp}} 7 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s2-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager-malians.webp}} to a 2nd {{resources/tree.webp}} and chop an additional 25 {{resources/wood.webp}} . Then {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s3-n1",
+          "text": "4 {{images/unit_worker/villager-malians.webp}} to {{general/build.webp}} {{images/landmark_malians/mansa-quarry-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s4-n1",
+          "text": "Gather 50 {{resources/wood.webp}} from {{resources/tree.webp}} then switch to {{images/building_economy/lumber-camp.webp}} . {{general/rally.webp}} until 10 on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s5-n1",
+          "text": "send 1 {{images/unit_worker/villager-malians.webp}} from LM to {{general/build.webp}} 2nd {{images/building_malians/pit-mine-1.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 264,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until 19 / then {{resources/wood.webp}} until 10 / then {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s7-n1",
+          "text": "Take 2 {{resources/wood.webp}} {{images/unit_worker/villager-malians.webp}} and {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s8-n1",
+          "text": "Take 2 {{resources/wood.webp}} {{images/unit_worker/villager-malians.webp}} and {{general/build.webp}} 2nd {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s9-n1",
+          "text": "When 2nd stable being constructed take vills from wood and go to 19 food"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s10",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s10-n1",
+          "text": "{{images/building_economy/mill.webp}} and {{resources/cattle.webp}} production"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s11",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-malians-bWdY2Fqnuv2m13F27zB6-s11-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} if enemy FC and need dive, 2 {{images/building_military/archery-range.webp}} if feudal v feudal"
+        }
+      ]
+    }
+  ]
+}

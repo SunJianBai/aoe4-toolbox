@@ -1,0 +1,293 @@
+{
+  "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg",
+  "name": "Abbey of Kings Fast Castle → White Tower Timing by Swaggy Professor",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "Swaggy Professor",
+  "source": "https://aoe4guides.com/builds/M8kq5gbI2a7sx3hwRMAg",
+  "description": "Flexible Abbey of Kings Fast Castle into White Tower with adaptive Feudal defense. Early stone for Manor influence, optional pressure with Lords, and strong eco transition with Manors and Relics.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s1-n1",
+          "text": "Send **all villagers** to {{resources/sheep.webp}} .\nUse {{images/unit_cavalry/scout.webp}} to circle base and find more sheep."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s2-n1",
+          "text": "First **3 new villagers** {{general/build.webp}} {{images/building_economy/mining-camp.webp}} on {{resources/gold.webp}} and a {{images/building_economy/house.webp}} near TC."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s3-n1",
+          "text": "Next **3 villagers → {{resources/sheep.webp}} ** (final 9 food / 3 gold).\nWhen resources allow, age up with Image not found. Please make sure to not copy and paste images from other sources. using the **3 gold villagers**."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s4-n1",
+          "text": "Send **2 food villagers → {{resources/stone.webp}} ** and **4 → straggler trees**.\nSet TC {{general/rally.webp}} to {{resources/gold.webp}} until 4 villagers there, then back to sheep."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 4,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s5-n1",
+          "text": "After mining 100 {{resources/stone.webp}} , send both stone vils → {{resources/wood.webp}} .\nOnce 175 {{resources/wood.webp}} gathered, send the 4 straggler wood vils → {{resources/sheep.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s6-n1",
+          "text": "After Feudal age-up: use 4 gold villagers to {{general/build.webp}} {{images/building_lancaster/manor.webp}} to influence {{resources/gold.webp}} + {{resources/sheep.webp}} (include {{resources/wood.webp}} if close).\nScout opponent’s base — if they’re passive, send {{images/unit_lancaster/lord_lancaster.webp}} to harass exposed vils."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s7-n1",
+          "text": "If facing early aggression, you can:\n- Place Manor beside {{resources/wood.webp}} instead for Feudal defense.\n- Transition into military production buildings around it.\n- Defend with Lords or tower gold if needed."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s8-n1",
+          "text": "Continue normal {{general/build.webp}} if safe: maintain **7 gold / 2 wood / rest on food**.\nAt ~6:20, start {{images/landmark_english/the-white-tower.webp}} with **8 food villagers** (send more if pressured).\nPlace landmark near {{resources/gold.webp}} or between gold + woodline."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s9-n1",
+          "text": "While landmark builds, set TC {{general/rally.webp}} to {{resources/wood.webp}} for remainder of game.\nUse 2–3 gold villagers to {{general/build.webp}} 2 {{images/building_military/stable.webp}} nearby.\nTrain 1 extra {{images/unit_lancaster/lord_lancaster.webp}} from {{images/landmark_english/abbey-of-kings.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s10",
+      "age": 1,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 12,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s10-n1",
+          "text": "After aging up, eco layout: 10 food / 12 gold / 1 stone / rest wood.\nStart constant {{images/unit_cavalry/knight-2.webp}} production from stables."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s11",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 12,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s11-n1",
+          "text": "If pressured: use spawned Men-at-Arms + Lords defensively.\nOtherwise, pressure with Knights + Lords to gain map control and relics."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s12",
+      "age": 1,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 12,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s12-n1",
+          "text": "Add {{images/building_technology/blacksmith.webp}} + {{images/building_religious/monastery.webp}} for relics and upgrades.\nOptional tech path: add {{images/building_military/archery-range.webp}} if enemy makes spears/crossbows."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s13",
+      "age": 1,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 12,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s13-n1",
+          "text": "If sheep run out → move to {{resources/berries.webp}} or external food.\nYour 1 stone villager will have enough for another {{images/building_lancaster/manor.webp}} → place near new food source to maintain influence on ≥10 vils.\nAlways aim for 10+ vils under each manor for best passive bonus."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s14",
+      "age": 1,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 12,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-M8kq5gbI2a7sx3hwRMAg-s14-n1",
+          "text": "Keep producing units, complete eco upgrades, and {{general/build.webp}} {{images/building_economy/farm.webp}} clusters around manors.\nAt this stage, your eco should be extremely strong with relics + manor passive income.\nYou can close games with Knight/Lord pushes or safely go Imperial depending on map control."
+        }
+      ]
+    }
+  ]
+}

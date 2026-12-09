@@ -1,0 +1,127 @@
+{
+  "id": "preset-scots-votoiVwKyd52EJHcCAdv",
+  "name": "New Player Guide to Scots",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "Shaada",
+  "source": "https://aoe4guides.com/builds/votoiVwKyd52EJHcCAdv",
+  "description": "Simple, beginner-friendly order for new players. Video below!\nThe goal is to leverage the amazing cattle food economy, Abbey production speed, Caterans/Pikes and Highland Archers to be aggressive in the Feudal Age. This can be played on any land map against any civilisation allowing you to get a foothold in any game and then diverge from there. Also works in team games!\nThere are 2 recommended choices once you complete the below :\n1. Go all-in with aggression! Add more production, proxy for Saint's Relic healing, possibly make MAA, and get siege engineering so you can make rams with your infantry and go for the kill.\n2. Go Castle Age! Put a few more villagers to gold and age up (either landmark works but Tower of Skye allows more cows and cheaper infantry mustering hall techs). Once up, upgrade your existing units and overwhelm your opponent.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-votoiVwKyd52EJHcCAdv-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-votoiVwKyd52EJHcCAdv-s1-n1",
+          "text": "{{images/building_scots/tower-house.webp}} at {{resources/berries.webp}} or {{resources/gold.webp}} with 1 {{images/unit_worker/villager.webp}} who then goes to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-votoiVwKyd52EJHcCAdv-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-votoiVwKyd52EJHcCAdv-s2-n1",
+          "text": "Go up to 6 {{images/unit_scots/highland-cattle.webp}} and the 2 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} go to {{resources/gold.webp}} once you've got 50 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-votoiVwKyd52EJHcCAdv-s3",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-votoiVwKyd52EJHcCAdv-s3-n1",
+          "text": "{{general/build.webp}} {{images/landmark_scots/abbey-of-the-isles.webp}} with 5 {{images/unit_worker/villager.webp}} , leaving 2 {{images/unit_worker/villager.webp}} on {{resources/food.webp}} , and rally {{resources/wood.webp}} until 8 {{images/unit_worker/villager.webp}} . {{general/build.webp}} {{images/building_military/barracks.webp}} as ageing with first 150 {{resources/wood.webp}} . Make {{images/unit_scots/highland-cattle.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-votoiVwKyd52EJHcCAdv-s4",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-votoiVwKyd52EJHcCAdv-s4-n1",
+          "text": "Once up, put {{images/ability_scots/ability-move-saints-relic.webp}} in {{images/building_military/barracks.webp}} and make {{images/unit_scots/cateran.webp}} (or {{images/unit_scots/pikeman.webp}} against {{images/unit_cavalry/knight-2.webp}} ), get {{images/technology_economy/double-broadaxe.webp}} , and add {{images/building_military/archery-range.webp}} when you can"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-votoiVwKyd52EJHcCAdv-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-votoiVwKyd52EJHcCAdv-s5-n1",
+          "text": "Once {{images/unit_scots/highland-cattle.webp}} food is pumping, go to {{resources/deer.webp}} with 8 {{images/unit_worker/villager.webp}} (make a {{images/building_scots/tower-house.webp}} if needed). Prioritise making {{images/unit_scots/highland-archer.webp}} and move {{images/ability_scots/ability-move-saints-relic.webp}} to {{images/building_military/archery-range.webp}} when you can."
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-votoiVwKyd52EJHcCAdv-s6",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-votoiVwKyd52EJHcCAdv-s6-n1",
+          "text": "Once {{resources/deer.webp}} food is pumping, rally to {{resources/wood.webp}} , add {{images/building_technology/blacksmith.webp}} + {{images/technology_military/steeled-arrow.webp}} / {{images/technology_military/iron-undermesh.webp}} when you can, pump units and attack!"
+        }
+      ]
+    }
+  ]
+}

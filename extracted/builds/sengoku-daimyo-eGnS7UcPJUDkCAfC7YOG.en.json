@@ -1,0 +1,292 @@
+{
+  "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG",
+  "name": "Sengoku Opener (Beasty opener)",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "Drumz",
+  "source": "https://aoe4guides.com/builds/eGnS7UcPJUDkCAfC7YOG",
+  "description": "Classic two Yatai opener for Sengoku to transition smoothly into feudal and either go for agression or fast castle.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s1-n1",
+          "text": "5 {{images/unit_worker/villager-japanese.webp}} -> {{resources/wood.webp}}\n1 {{images/unit_worker/villager-japanese.webp}} -> {{images/building_sengoku/matsuri.webp}} (near wood and gold + space for farms) -> {{resources/wood.webp}}\n{{general/rally.webp}} -> {{resources/deer.webp}} or {{resources/sheep.webp}} (until 8)\nIf you go on {{resources/deer.webp}} , kill one with your {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s2-n1",
+          "text": "Bring {{resources/sheep.webp}} on {{resources/berries.webp}} side of the TC"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s3-n1",
+          "text": "If you go on {{resources/deer.webp}} :\n{{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} near corpse.\nElse:\n{{images/building_japanese/farmhouse-1.webp}} then {{general/rally.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s4-n1",
+          "text": "If are on {{resources/deer.webp}} -> Manual deposit\n{{general/build.webp}} {{images/unit_sengoku/yatai.webp}} ( {{resources/boar.webp}} if possible)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s5-n1",
+          "text": "Reasearch {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s6-n1",
+          "text": "Second {{images/unit_sengoku/yatai.webp}} try to maximize {{resources/food.webp}} ( {{resources/berries.webp}} and {{resources/sheep.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s7-n1",
+          "text": "Once you have at least 100 {{resources/wood.webp}}\nAll {{resources/wood.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{images/building_japanese/forge-1.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s8-n1",
+          "text": "Once 8 {{images/unit_worker/villager-japanese.webp}} on {{resources/food.webp}}\n{{general/rally.webp}} -> {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 6,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s9-n1",
+          "text": "Start aging up with 4 {{resources/food.webp}} {{images/unit_worker/villager-japanese.webp}}\n{{images/landmark_sengoku/ryokan.webp}} easier, {{images/landmark_japanese/koka-township-1.webp}} can be busted if correctly used"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s10-n1",
+          "text": "Move 4 {{resources/gold.webp}} {{images/unit_worker/villager-japanese.webp}} -> {{resources/wood.webp}}\n{{general/rally.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s11-n1",
+          "text": "Age up {{images/unit_worker/villager-japanese.webp}} go back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s12-n1",
+          "text": "Start building {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}} (near {{images/landmark_sengoku/ryokan.webp}} if builded) to counter enemy units"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s13",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s13-n1",
+          "text": "Remacro according (move {{resources/wood.webp}} to {{resources/stone.webp}} )\n{{general/rally.webp}} -> {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s14",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s14-n1",
+          "text": "{{general/build.webp}} first {{images/technology_sengoku/hojo_daimyo_1.webp}} or {{images/technology_sengoku/oda_daimyo_1.webp}} or {{images/technology_sengoku/takeda_daimyo_1.webp}} near production building with {{resources/stone.webp}} {{images/unit_worker/villager-japanese.webp}}\nChoose according to enemy comp"
+        }
+      ]
+    }
+  ]
+}

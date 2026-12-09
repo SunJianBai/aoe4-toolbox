@@ -1,0 +1,111 @@
+{
+  "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO",
+  "name": "马里 2TC",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "siberian_wolf",
+  "source": "https://aoe4guides.com/builds/CTkDzhtEbuUSrOO6SEiO",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s1",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s1-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} > {{resources/tree.webp}}（150）\n1 {{images/unit_worker/villager-malians.webp}} > {{images/building_malians/pit-mine-1.webp}} >6 {{images/building_economy/house.webp}} > {{resources/tree.webp}}\n5 {{general/rally.webp}} > {{resources/sheep.webp}}\n3 {{general/rally.webp}} > {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s2",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s2-n1",
+          "text": "3 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-malians.webp}} > {{images/landmark_malians/saharan-trade-network-1.webp}} {{resources/wood.webp}}\n3 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-malians.webp}} > {{images/building_economy/lumber-camp.webp}} > {{resources/wood.webp}}\n5 {{general/rally.webp}} > {{images/building_economy/mining-camp.webp}} > {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s3",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s3-n1",
+          "text": "5 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-malians.webp}} + 3 个 {{images/landmark_malians/saharan-trade-network-1.webp}} {{images/unit_worker/villager-malians.webp}} > {{images/building_economy/town-center.webp}} {{resources/deer.webp}} > {{resources/deer.webp}}\n1 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-malians.webp}} > {{images/building_economy/house.webp}} > {{resources/gold.webp}}\n8 {{general/rally.webp}} > {{images/building_economy/mill.webp}} > {{resources/food.webp}}\n{{images/technology_economy/horticulture.webp}} {{images/technology_economy/survival-techniques.webp}} {{images/technology_economy/specialized-pick.webp}} {{images/technology_economy/double-broadaxe.webp}}\n4 {{general/rally.webp}} > {{resources/wood.webp}}\n5 {{general/rally.webp}} > {{resources/gold.webp}}\n1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-malians.webp}} > {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s4",
+      "age": 2,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 6,
+        "gold": 15,
+        "stone": 0,
+        "builder": 9
+      },
+      "notes": [
+        {
+          "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s4-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} >∞ {{resources/cattle.webp}}\n8 {{resources/sheep.webp}} > {{images/landmark_malians/farimba-garrison-2.webp}}\n5 {{general/rally.webp}} > {{resources/gold.webp}}\n1 {{images/building_military/barracks.webp}} {{images/unit_worker/villager-malians.webp}} >2 {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s5",
+      "age": 3,
+      "villagerCount": 55,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 20,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 845,
+      "notes": [
+        {
+          "id": "preset-malians-CTkDzhtEbuUSrOO6SEiO-s5-n1",
+          "text": "2 {{images/building_economy/mill.webp}} > {{resources/cattle.webp}}\n∞ {{general/rally.webp}} > {{resources/wood.webp}} > {{images/building_religious/mosque.webp}} > {{resources/relics.webp}} > {{images/building_malians/cattle-ranch-2.webp}} > {{images/building_economy/farm.webp}} > {{resources/stone.webp}}\n∞ {{images/unit_malians/musofadi-warrior-2.webp}} + ∞ {{images/unit_malians/freeborn-mansa.webp}}\n第 2 座 + 第 3 座 {{images/building_malians/pit-mine-1.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    }
+  ]
+}

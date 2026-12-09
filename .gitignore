@@ -1,7 +1,36 @@
+# Local Python environment and bytecode
 .venv/
 __pycache__/
 *.py[cod]
-build/
-dist/
-*.spec
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated runnable frontend; rebuilt from extracted/ and desktop/ sources
+/desktop/web/
+
+# Private settings, saved builds, browser profile, caches and test captures
+/desktop/data/
+
+# Reverse-engineering binaries, native profiles and machine-specific evidence
+/native/
+/rea-evidence.json
+/reports/overlay-rendering-fix-2026-12-09/
+
+# Build outputs and local credentials
+/build/
+/dist/
+node_modules/
+.env
+.env.*
+!.env.example
+*.exe
+*.dll
+*.pyd
+*.dmp
 *.log
+*.tmp
+*.zip
+*.7z
+Thumbs.db
+.DS_Store

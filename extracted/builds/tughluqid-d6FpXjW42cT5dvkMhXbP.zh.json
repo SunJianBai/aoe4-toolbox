@@ -1,0 +1,353 @@
+{
+  "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP",
+  "name": "Corvinus 的胜利之塔+2TC+要塞发育",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/d6FpXjW42cT5dvkMhXbP",
+  "description": "从 Corvinus1 的视频转录，方便自己理解",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s1-n1",
+          "text": "全部去 {{resources/berries.webp}} ，{{general/rally.webp}} 到 {{resources/gold.webp}}\n造 1 个 {{images/unit_tughluq/worker_elephant.webp}} 去捡 {{resources/sheep.webp}}\n{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 6,
+        "builder": 2
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s3-n1",
+          "text": "开始升 {{ages/age_2.webp}} {{images/landmark_delhi/tower-of-victory.webp}} ，从 {{resources/gold.webp}} 拉 2 个，然后回 {{resources/wood.webp}}\n从 {{resources/berries.webp}} 拉 6 个去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 6,
+        "builder": 2
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s4-n1",
+          "text": "2 个 {{resources/food.webp}} 转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 4,
+        "gold": 0,
+        "stone": 6,
+        "builder": 2
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s5-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s6-n1",
+          "text": "{{images/landmark_delhi/tower-of-victory.webp}} 4:25 完成"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 6,
+        "builder": 10
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s7-n1",
+          "text": "造第 2 个 {{images/building_economy/town-center.webp}} ，放在 {{resources/gold.webp}} 或 {{resources/deer.webp}} 旁边，从 {{resources/wood.webp}} 拉 10 个过去，然后回 {{resources/food.webp}}\n1 个 {{resources/wood.webp}} 转 {{resources/food.webp}}\n{{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 16
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}} 放在 {{resources/gold.webp}} 或 {{resources/deer.webp}} 旁边，从 {{resources/stone.webp}} 拉 6 个过去，然后回 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s9-n1",
+          "text": "第 2 个 {{images/building_economy/town-center.webp}} 完成。{{general/rally.webp}} 到 {{resources/food.webp}} + {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s10",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s10-n1",
+          "text": "{{images/building_tughluq/tughluqabad_fort.webp}} 完成。选择 Multan"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s11",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s11-n1",
+          "text": "两个都 {{general/rally.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s12",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s12-n1",
+          "text": "8 个 {{resources/food.webp}} 转 {{resources/wood.webp}}\n{{general/rally.webp}} 到 {{resources/food.webp}} + {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s13",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 485,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s13-n1",
+          "text": "开始升 {{ages/age_3.webp}} {{images/landmark_delhi/compound-of-the-defender.webp}} ，从 {{resources/gold.webp}} 拉 9 个，然后回 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s14",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 6,
+        "stone": 8,
+        "builder": 9
+      },
+      "timeSeconds": 495,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s14-n1",
+          "text": "8 个 {{resources/wood.webp}} 转 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s15",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 8,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s15-n1",
+          "text": "分成 8-8-8-8"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s16",
+      "age": 3,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 19,
+        "gold": 8,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 545,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s16-n1",
+          "text": "{{images/landmark_delhi/compound-of-the-defender.webp}} 9:05 完成\n升级要塞\n研究大象经济 1 + {{images/technology_economy/wheelbarrow.webp}}\n现在开始爆兵（ {{images/unit_infantry/spearman-1.webp}} + {{images/unit_infantry/archer-2.webp}} ），然后 {{images/unit_tughluq/elephant_raider_age2.webp}} ，直接赢！"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s17",
+      "age": 3,
+      "villagerCount": 48,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 23,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 625,
+      "notes": [
+        {
+          "id": "preset-tughluqid-d6FpXjW42cT5dvkMhXbP-s17-n1",
+          "text": "研究大象经济 2"
+        }
+      ]
+    }
+  ]
+}

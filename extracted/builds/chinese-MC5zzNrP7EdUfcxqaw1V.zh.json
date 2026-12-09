@@ -1,0 +1,293 @@
+{
+  "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V",
+  "name": "职业侦察兵快速城堡",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/MC5zzNrP7EdUfcxqaw1V",
+  "description": "中国人的独特打法：职业侦察兵，后方快速升时代，接禁军或枪骑兵海",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s1-n1",
+          "text": "6 {{images/unit_worker/villager-china.webp}} 去 {{resources/sheep.webp}}，带上 {{images/building_economy/mill.webp}} + {{images/building_economy/house.webp}} 靠近 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager-china.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s3-n1",
+          "text": "{{general/rally.webp}} 收回 {{resources/sheep.webp}}，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s4-n1",
+          "text": "{{images/landmark_chinese/imperial-academy.webp}} 用 3 {{images/unit_worker/villager-china.webp}}（来自 {{resources/sheep.webp}}）来建"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s5-n1",
+          "text": "重新分配（见左侧标签页），{{general/rally.webp}} {{images/unit_worker/villager-china.webp}} 去 {{resources/tree.webp}} → {{resources/wood.webp}}，直到 8 {{images/unit_worker/villager-china.webp}} 采 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s6",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 197,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s6-n1",
+          "text": "连续排 2 个 {{images/unit_chinese/imperial-official.webp}}，出自 {{images/landmark_chinese/imperial-academy.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}，用 {{images/ability_chinese/supervise.webp}} 监督 {{resources/food.webp}} / {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s8-n1",
+          "text": "{{images/building_military/stable.webp}} & 2 个 {{images/unit_cavalry/scout.webp}}，出自 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s9-n1",
+          "text": "{{images/technology_economy/professional-scouts.webp}}，从 {{images/building_economy/mill.webp}} 研究。拿到第 3 个 {{images/unit_chinese/imperial-official.webp}} 后"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 2,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s10-n1",
+          "text": "{{images/building_defensive/outpost.webp}} 造在 {{resources/gold.webp}}，并重新分配（见左侧标签）。{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 2,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s11-n1",
+          "text": "{{images/building_chinese/village.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 6,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s12-n1",
+          "text": "{{general/build.webp}} {{images/landmark_chinese/imperial-palace.webp}}（这图标是什么鬼 xd），用 8 个 {{images/unit_worker/villager-china.webp}}，从 {{resources/sheep.webp}} 拉来"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s13-n1",
+          "text": "重新分配并拿经济升级。你会升得很快，准备好 macro 去 {{images/ability_chinese/supervise.webp}} {{images/unit_cavalry/lancer-3.webp}} 或 {{images/unit_chinese/palace-guard-3.webp}} 生产。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s14",
+      "age": 3,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 470,
+      "notes": [
+        {
+          "id": "preset-chinese-MC5zzNrP7EdUfcxqaw1V-s14-n1",
+          "text": "{{images/building_religious/monastery.webp}} & {{images/unit_cavalry/lancer-3.webp}} 生产。一直出枪骑兵，直到对手爆 {{images/unit_infantry/spearman-1.webp}} / {{images/unit_infantry/crossbowman-3.webp}}。那时就该转弓箭手，随之重新分配。你也可以走很多别的方向，但现在你已经稳进城堡时代，有食物和圣物。随你怎么玩 :P"
+        }
+      ]
+    }
+  ]
+}

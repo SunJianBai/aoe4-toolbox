@@ -1,0 +1,253 @@
+{
+  "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD",
+  "name": "宋朝 2TC（2026）",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/uKhbeD49dz5DnwZYkcDD",
+  "description": "具体看视频",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s1-n1",
+          "text": "开局 5 个 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} 一个 {{images/building_economy/mill.webp}}，盖在 {{resources/berries.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s2-n1",
+          "text": "{{images/building_chinese/village.webp}} 建在磨坊和城镇中心之间"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} 直到 8 个 {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} 直到 4 个 {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s5-n1",
+          "text": "用 {{images/landmark_zhuxi/meditation-gardens-1.webp}} 升时代，放在资源点上，配 1 个 {{images/unit_worker/villager-china.webp}}（从 {{resources/food.webp}} 调）"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s6-n1",
+          "text": "集结点放 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 4,
+        "builder": 1
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s7-n1",
+          "text": "把采 {{resources/gold.webp}} 的 4 个全调到 {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s8",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 4,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s8-n1",
+          "text": "{{general/build.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}}，用 3 个 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s9-n1",
+          "text": "把 {{images/unit_chinese/imperial-official.webp}} 调去监督 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s10",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s10-n1",
+          "text": "{{images/landmark_zhuxi/meditation-gardens-1.webp}} 建好后（村民转木材）"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s11-n1",
+          "text": "{{images/landmark_zhuxi/jiangnan-tower-2.webp}} 建好后（村民转食物）"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uKhbeD49dz5DnwZYkcDD-s12-n1",
+          "text": "第 2 个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    }
+  ]
+}

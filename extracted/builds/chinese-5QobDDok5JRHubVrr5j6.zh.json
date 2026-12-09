@@ -1,0 +1,311 @@
+{
+  "id": "preset-chinese-5QobDDok5JRHubVrr5j6",
+  "name": "6:00 2TC 宋发育",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/5QobDDok5JRHubVrr5j6",
+  "description": "经典中国宋朝快速第二个 TC 经济流。对其他发育文明很强，怕被压制。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s1-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} 从 {{images/building_economy/town-center.webp}} 排队出，然后排 {{images/unit_worker/villager-china.webp}}。这里要用一个特殊交资源技巧，最好看视频：前 6 个 {{images/unit_worker/villager-china.webp}} 从 {{resources/tree.webp}} 采满一次再交"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s2-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} 用 {{images/ability_chinese/supervise.webp}} 监督 {{images/building_economy/mill.webp}}，{{images/unit_worker/villager-china.webp}} 交资源后去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s3-n1",
+          "text": "{{images/building_chinese/village.webp}} 建在相对伐木线、TC 的另一侧。建造者再去采 3 {{resources/wood.webp}}（从之前的 {{resources/tree.webp}}）。然后交资源回去采食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s4-n1",
+          "text": "8 个采 {{resources/food.webp}}。现在 {{general/rally.webp}} 3 个 {{images/unit_worker/villager-china.webp}} 去 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s5-n1",
+          "text": "从 {{images/building_economy/mill.webp}} 用 {{images/unit_chinese/imperial-official.webp}} 收税，然后再 {{images/ability_chinese/supervise.webp}} 一次。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s6-n1",
+          "text": "继续 {{general/rally.webp}} {{resources/food.webp}}（{{resources/gold.webp}} 之后）"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s7-n1",
+          "text": "{{images/landmark_chinese/imperial-academy.webp}}，用 1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-china.webp}} 朝第一片伐木线建。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s8-n1",
+          "text": "造 {{images/landmark_chinese/imperial-academy.webp}} 期间就 {{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s9-n1",
+          "text": "收税并交 {{resources/gold.webp}}。然后 {{general/build.webp}} {{images/landmark_chinese/barbican-of-the-sun.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s10",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s10-n1",
+          "text": "重新调配"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s11",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s11-n1",
+          "text": "收税，并排队 {{images/unit_chinese/imperial-official.webp}}，从 {{images/landmark_chinese/imperial-academy.webp}} 出。{{general/rally.webp}} 到 {{resources/stone.webp}} 直到 10 个。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s12",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s12-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s13-n1",
+          "text": "派 3 个 {{images/unit_worker/villager-china.webp}}，等 {{images/landmark_chinese/barbican-of-the-sun.webp}} 建好后去 {{resources/stone.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s14",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 365,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s14-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}}，{{general/rally.webp}} 放 {{resources/food.webp}}，用主 {{images/building_economy/town-center.webp}} 产 {{images/unit_worker/villager-china.webp}}（食物 8 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s15-n1",
+          "text": "现在局势由你掌控，想怎么打都行。大多数 2tc vs 2tc 的情况，我建议直接速城堡，抢圣物并开始拉墙，出 {{images/unit_chinese/nest-of-bees.webp}} {{images/unit_infantry/spearman-1.webp}} {{images/unit_infantry/crossbowman-3.webp}} 防守，然后拿地图控制（8K）黄金，升 {{ages/age_4.webp}} 并用 {{images/building_chinese/granary.webp}} 过渡"
+        }
+      ]
+    }
+  ]
+}

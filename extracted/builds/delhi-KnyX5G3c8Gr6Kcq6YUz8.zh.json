@@ -1,0 +1,272 @@
+{
+  "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8",
+  "name": "德里标准 S10 更新版 - CoryCosta 开局",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Dirtnasty",
+  "source": "https://aoe4guides.com/builds/KnyX5G3c8Gr6Kcq6YUz8",
+  "description": "第 10 赛季德里 - 简单 流程 *感谢 Cory Costa",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s1-n1",
+          "text": "{{resources/wood.webp}} 5 个村民砍最近的树 {{resources/berries.webp}} 第 6 个村民 > 在浆果上建造磨坊"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 32,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s2-n1",
+          "text": "{{resources/berries.webp}} 磨坊好了以后全部采浆果，并 {{general/build.webp}} 一个房屋 {{images/building_economy/house.webp}} 科技：{{images/technology_economy/wheelbarrow.webp}} > {{images/technology_economy/professional-scouts.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s3-n1",
+          "text": "{{images/building_religious/mosque.webp}} 第 7 个村民建造清真寺，尽量放在能覆盖更多经济建筑的位置"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s4-n1",
+          "text": "科技 {{images/technology_delhi/efficient-production.webp}} > {{images/technology_delhi/sanctity.webp}} 用第 4 个采木村民 {{general/build.webp}} 伐木场"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s5-n1",
+          "text": "{{resources/berries.webp}} 4 个采浆果的升时代：Dome of the Faith {{images/landmark_delhi/dome-of-the-faith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s6-n1",
+          "text": "{{resources/berries.webp}} 4 个采浆果的升时代：Dome of the Faith {{images/landmark_delhi/dome-of-the-faith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s7-n1",
+          "text": "{{general/build.webp}} 马厩 {{images/building_military/stable.webp}} > 生产 {{images/unit_delhi/ghazi-raider-2.webp}}，除非对面出骑兵（比如法国）> {{images/unit_delhi/scholar.webp}} 把学者放进马厩"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s8-n1",
+          "text": "{{images/building_military/archery-range.webp}} {{general/build.webp}} 第二生产建筑，全看对手，可能是靶场、兵营或铁匠铺"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s10",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s10-n1",
+          "text": "{{images/unit_delhi/scholar.webp}} 去占领所有 {{resources/sacred_sites.webp}}，用 {{images/unit_delhi/ghazi-raider-2.webp}} 保护/骚扰 > 占下圣地后 {{general/build.webp}} 一个市场 {{images/building_economy/market.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s11",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 688,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s11-n1",
+          "text": "{{resources/wood.webp}} 的村民升时代，并 {{general/build.webp}} {{images/landmark_delhi/house-of-learning.webp}} House of Learning"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s12",
+      "age": 3,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 20,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 773,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s12-n1",
+          "text": "别忘了排科技 > 保持生产并守住你的圣地或骚扰对手 > 刷兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s13",
+      "age": 3,
+      "villagerCount": 48,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 28,
+        "wood": 20,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 900,
+      "notes": [
+        {
+          "id": "preset-delhi-KnyX5G3c8Gr6Kcq6YUz8-s13-n1",
+          "text": "这时应该有足够兵力对敌人打一波像样的进攻，或者守住你的圣地"
+        }
+      ]
+    }
+  ]
+}

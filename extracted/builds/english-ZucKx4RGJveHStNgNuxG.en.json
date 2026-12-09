@@ -1,0 +1,372 @@
+{
+  "id": "preset-english-ZucKx4RGJveHStNgNuxG",
+  "name": "2TC White Tower (2026)",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/ZucKx4RGJveHStNgNuxG",
+  "description": "See linked video for the guided tutorial",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s1-n1",
+          "text": "6 / 2 split. {{general/build.webp}} a {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s3-n1",
+          "text": "{{general/rally.webp}} until 8 on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s4-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s5-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager.webp}} to {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s6-n1",
+          "text": "{{general/rally.webp}} 3 {{images/unit_worker/villager.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s7-n1",
+          "text": "3 {{resources/food.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_english/abbey-of-kings.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s8-n1",
+          "text": "Macro {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s9-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} until 6 then {{images/landmark_english/abbey-of-kings.webp}} for faster age up or not"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 11,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 262,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s10-n1",
+          "text": "Age-up {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} & {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s11",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}} with {{resources/stone.webp}} and {{general/rally.webp}} on it"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s12",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s12-n1",
+          "text": "{{images/building_economy/mill.webp}} with {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s13",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 4,
+        "gold": 7,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s13-n1",
+          "text": "TC Done. New splits for fast age 3. Rally {{resources/gold.webp}} & {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s14",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s14-n1",
+          "text": "With 1 full {{images/building_economy/mill.webp}} go to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s15",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 9,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s15-n1",
+          "text": "{{images/landmark_english/the-white-tower.webp}} with 8 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s16",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 550,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s16-n1",
+          "text": "New split & prep wood for {{images/building_religious/monastery.webp}} & {{images/building_military/archery-range.webp}} {{images/building_military/barracks.webp}} . I am also adding more farms or going on the {{resources/deer.webp}} at this point."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s17",
+      "age": 3,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 17,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 614,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s17-n1",
+          "text": "{{images/building_religious/monastery.webp}} & More production"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s18",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s18-n1",
+          "text": "Secure the mid 8K golds and relics. Then prep Imperial or castle aggro"
+        }
+      ]
+    }
+  ]
+}

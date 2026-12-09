@@ -1,0 +1,113 @@
+{
+  "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV",
+  "name": "Simple Macedonian Dynasty - Beasty",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/RaaftHmZf2goLtkEW5dV",
+  "description": "Simple Macedonian Dynasty Order by Beasty",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s1-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}\n3 {{images/unit_worker/villager.webp}} collect 60 {{resources/wood.webp}} from {{resources/tree.webp}} , then go to {{resources/sheep.webp}}\n2 {{images/unit_worker/villager.webp}} make 2 {{images/building_economy/farm.webp}} on the side of {{images/building_economy/town-center.webp}} near the {{resources/berries.webp}}\nRally 1 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} , 2 {{images/unit_worker/villager.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}} , then back to {{resources/sheep.webp}}\n1 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} builds {{images/building_macedonian/varangian_warcamp.webp}}\nPut all {{resources/sheep.webp}} on side of {{images/building_economy/town-center.webp}} nearest to the {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s2-n1",
+          "text": "4 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}} on {{resources/berries.webp}}\n[Make sure its eco bonus radius extends to the 2 {{images/building_economy/farm.webp}} ]\nSend 2 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} to {{resources/tree.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} to {{resources/tree.webp}}\nWhen 1st {{resources/tree.webp}} is depleted, make {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s3",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s3-n1",
+          "text": "4 {{images/landmark_byzantines/grand-winery-1.webp}} {{images/unit_worker/villager.webp}} go to {{resources/berries.webp}}\n[If against Knight or Horse Civ, {{general/build.webp}} {{images/building_macedonian/varangian_stronghold.webp}} into {{images/unit_macedonian/atgeir-1.webp}} and {{images/unit_macedonian/bogmadr-2.webp}} ]\n[Otherwise, {{general/build.webp}} {{images/building_military/stable.webp}} and {{images/building_military/archery-range.webp}} into {{images/unit_cavalry/horseman-1.webp}} and {{images/unit_macedonian/bogmadr-2.webp}} ]\nHarass with {{images/unit_cavalry/horseman-1.webp}} if possible\nWhen 8 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} , Rally {{images/unit_worker/villager.webp}} to {{resources/food.webp}} until 11 {{resources/food.webp}} {{images/unit_worker/villager.webp}} , then back to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s4",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s4-n1",
+          "text": "Get {{images/technology_economy/horticulture.webp}} -> {{images/technology_economy/wheelbarrow.webp}} at {{images/landmark_byzantines/grand-winery-1.webp}} and {{images/technology_economy/double-broadaxe.webp}} at {{images/building_economy/lumber-camp.webp}}\n1 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} builds {{images/building_macedonian/varangian_arsenal.webp}} near {{images/building_economy/mining-camp.webp}}\nGet {{images/technology_macedonian/scale-barding-2.webp}} -> {{images/technology_macedonian/sharpening-stones-2.webp}} at {{images/building_macedonian/varangian_arsenal.webp}}\nWhen 16 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} , Rally {{images/unit_worker/villager.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s5",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 16,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-macedonian-RaaftHmZf2goLtkEW5dV-s5-n1",
+          "text": "[Now you can either go into Feudal Rush to Age-Up to Castle Age]\n[For Age-Up]\nSend 5 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} and Rally to {{resources/gold.webp}} until 10 {{resources/gold.webp}} {{images/unit_worker/villager.webp}}\n6 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_byzantines/golden-horn-tower-2.webp}} in a forward position near {{resources/deer.webp}} / {{resources/gold.webp}} (if possible)\nUpgrade your units and start making {{images/unit_macedonian/riddari-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

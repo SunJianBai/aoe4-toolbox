@@ -1,0 +1,190 @@
+{
+  "id": "preset-french-PPAwgpFY7tvzkmhHS1N5",
+  "name": "FRE | 1TC | Feudal Pressure | School of Cavalry",
+  "civilization": "french",
+  "matchup": "",
+  "author": "exe",
+  "source": "https://aoe4guides.com/builds/PPAwgpFY7tvzkmhHS1N5",
+  "description": "Based on Beasty's guide.\nFight in Feudal.\nLeave room in between your production building to add a keep later in the game.\n1 TC vs. DEL\n1 or 2 TC vs. FRE, HRE, CHI, OTT\nSemantics:\nVillagers count is target after following all steps in the description.\nTime is start trigger per step and can be used as a benchmark.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s1",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s1-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}} (until 7)\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} on {{resources/gold.webp}} (until 4)"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s2-n1",
+          "text": "Optional:\nAll {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{resources/deer.webp}} (except vs. {{flags/english.webp}} {{flags/mongols.webp}} {{flags/ottomans.webp}} )\nResearch {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s3",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s3-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}} (until 10)\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s4",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s4-n1",
+          "text": "{{ages/age_2.webp}} with {{images/landmark_french/school-of-cavalry.webp}} with 4 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}}\nResearch {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/forestry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s5-n1",
+          "text": "When {{ages/age_2.webp}} , {{general/build.webp}} {{images/unit_french/royal-knight-2.webp}}\nResearch {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s6",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s6-n1",
+          "text": "Send {{images/unit_french/royal-knight-2.webp}} immediately across the map\nCheck {{resources/gold.webp}} and {{resources/stone.webp}} since easier to Attack Move\n{{general/build.webp}} {{images/building_military/archery-range.webp}} to counter the spearmen"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s7",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s7-n1",
+          "text": "{{general/build.webp}} {{images/unit_french/royal-knight-2.webp}} {{images/unit_infantry/archer-2.webp}} and pressure for idle time\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}} {{images/building_military/stable.webp}}\nResearch {{images/technology_military/bloomery.webp}} {{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s8",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 18,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s8-n1",
+          "text": "Research {{images/technology_french/chivalry.webp}} {{images/technology_economy/specialized-pick.webp}}\nKeep {{images/unit_worker/villager.webp}} safe on the map to get further ahead\nGroups of 5 {{images/unit_worker/villager.webp}} and {{general/build.webp}} {{images/building_defensive/outpost.webp}} next to {{resources/food.webp}} {{resources/berries.webp}} {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s9",
+      "age": 2,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 18,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s9-n1",
+          "text": "Research {{images/technology_military/iron-undermesh.webp}} {{images/technology_economy/horticulture.webp}}\nPrepare Attack Move and use line formation for {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    }
+  ]
+}

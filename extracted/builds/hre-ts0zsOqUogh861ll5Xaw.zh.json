@@ -1,0 +1,263 @@
+{
+  "id": "preset-hre-ts0zsOqUogh861ll5Xaw",
+  "name": "Beasty 速升帝王",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "daltor",
+  "source": "https://aoe4guides.com/builds/ts0zsOqUogh861ll5Xaw",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s1-n1",
+          "text": "{{images/unit_hre/prelate.webp}} 把鹿赶到磨坊\n第 1 个 {{images/unit_worker/villager.webp}} {{general/rally.webp}} {{resources/deer.webp}}\n第 2 个 {{images/unit_worker/villager.webp}} 贴着城镇中心 {{general/build.webp}} {{images/building_economy/house.webp}}，然后 {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 在 {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}，直到 2 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s3-n1",
+          "text": "2 个 {{general/build.webp}} {{images/landmark_hre/meinwerk-palace.webp}}，贴着黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}}，等 2 个采 {{resources/wood.webp}} 后"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s5",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s5-n1",
+          "text": "继续 {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s6",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": []
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s7-n1",
+          "text": "8 个采鹿或羊的村民 {{general/build.webp}} {{images/landmark_hre/regnitz-cathedral.webp}}，然后重新分配\n派 {{images/unit_hre/prelate.webp}} 去拿圣物\n从城镇中心补 {{images/unit_hre/prelate.webp}} 捡圣物\n{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s8",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s8-n1",
+          "text": "{{images/landmark_hre/regnitz-cathedral.webp}} 建好后重新分配，建好就立刻在雷格尼茨排队 {{images/unit_hre/prelate.webp}}\n至少要有 4 个教士"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s9",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": []
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s10",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 32,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s10-n1",
+          "text": "黄金 950 时把所有 {{images/unit_worker/villager.webp}} 转去食物，剩下的靠圣物补"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s11",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 17
+      },
+      "timeSeconds": 580,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s11-n1",
+          "text": "在伐木线放下 {{images/landmark_hre/palace-of-swabia.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s12",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 0,
+        "stone": 10,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_defensive/outpost.webp}}，放圣物防守\n{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s13",
+      "age": 2,
+      "villagerCount": 65,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 43,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 840,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s13-n1",
+          "text": "所有塔的石料采完后转黄金\n开始 {{images/building_religious/monastery.webp}} {{images/building_economy/farm.webp}}，并 {{general/build.webp}} {{images/building_military/barracks.webp}} {{images/building_military/stable.webp}} 出 {{images/unit_infantry/man-at-arms-1.webp}} {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    }
+  ]
+}

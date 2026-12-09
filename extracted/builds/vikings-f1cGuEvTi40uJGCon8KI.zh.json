@@ -1,0 +1,311 @@
+{
+  "id": "preset-vikings-f1cGuEvTi40uJGCon8KI",
+  "name": "Swaggys：维京 2TC Baugr 奶酪套路（目前最详细的攻略）",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "LouBuilds03",
+  "source": "https://aoe4guides.com/builds/f1cGuEvTi40uJGCon8KI",
+  "description": "大家好！尽量把 2TC 的攻略写得详细了……希望别在排位里看到其他卷王用这套 ;)\n应该是目前最详细的攻略。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}} —— 用离 {{images/building_economy/town-center.webp}} 最近的羊\n把其余 {{resources/sheep.webp}} 全拖到 {{images/building_economy/town-center.webp}} 旁边，省得走路\n{{images/unit_cavalry/scout.webp}} 先找基地周围的 {{resources/sheep.webp}}，再侦察对手：他们是不是要 {{images/unit_infantry/spearman-1.webp}} 压制？"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 22,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s2-n1",
+          "text": "{{general/rally.webp}} 第 1 个新 {{images/unit_worker/villager.webp}}：{{general/build.webp}} {{images/building_economy/mining-camp.webp}} 在 {{resources/gold.webp}} 上，然后开挖"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 66,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s3-n1",
+          "text": "接下来 2 个新 {{images/unit_worker/villager.webp}} 也去 {{resources/gold.webp}}（{{resources/gold.webp}} 上 3 个）\n1 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}}：{{general/build.webp}} {{images/building_vikings/longhouse.webp}} 在你 {{images/building_economy/town-center.webp}} 背对树林的一侧，然后回去采 {{resources/sheep.webp}}\n⚠ 千万别砍任何 {{resources/tree.webp}} —— {{general/build.webp}} 需要全部"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 88,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s4-n1",
+          "text": "{{general/rally.webp}} 新 {{images/unit_worker/villager.webp}} 去 {{resources/tree.webp}}（不是 {{resources/sheep.webp}}）\n不要 {{images/building_economy/lumber-camp.webp}}！木材只交到 {{images/building_economy/town-center.webp}}\n伐木的 {{images/unit_worker/villager.webp}} 均匀分散，让所有 {{resources/tree.webp}} 同时采完"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s5-n1",
+          "text": "{{resources/gold.webp}} 矿剩 3,900 时：3 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 转去 {{resources/tree.webp}}\n先各交一次 {{resources/food.webp}}：6 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}}（你会有 400 {{resources/food.webp}}）\n{{ages/age_2.webp}} 2 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_vikings/konungr-hall.webp}}（或 {{images/landmark_vikings/baugr-fort.webp}}）。另外 4 个去 {{resources/tree.webp}} —— {{resources/food.webp}} 上 0 个\n{{images/landmark_vikings/konungr-hall.webp}} = 更稳的选择：少量食物 + 被压制时叫 {{images/unit_vikings/shield-maiden.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s6-n1",
+          "text": "{{images/unit_cavalry/scout.webp}} 对方要长矛压制？跳过石料，直接看最后的方案 B\n第 12 个 {{images/unit_worker/villager.webp}} 去 {{resources/stone.webp}}。拉 3 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}}（先交木材）去 {{resources/stone.webp}} —— 1 个 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "timeSeconds": 154,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s7-n1",
+          "text": "第 13 个 {{images/unit_worker/villager.webp}} 去 {{resources/stone.webp}}（{{resources/stone.webp}} 上 5 个）\n{{general/rally.webp}} 新 {{images/unit_worker/villager.webp}} 回 {{resources/tree.webp}}。仍然不要 {{images/building_economy/lumber-camp.webp}} —— 木材留给第 2 个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "timeSeconds": 198,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s8-n1",
+          "text": "{{resources/tree.webp}} 上 8 个：{{general/rally.webp}} 新 {{images/unit_worker/villager.webp}} 去帮忙 {{general/build.webp}} {{images/landmark_vikings/konungr-hall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 5,
+        "builder": 5
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s9-n1",
+          "text": "再派 2 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{images/landmark_vikings/konungr-hall.webp}} —— 刚好在 {{resources/stone.webp}} 够时完工"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s10",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 5,
+        "builder": 3
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s10-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_vikings/konungr-hall.webp}} 约 4:15 完工 —— 封建\n伐木 {{images/unit_worker/villager.webp}} 从 {{resources/tree.webp}} 转到主林线"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s11",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 258,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s11-n1",
+          "text": "{{resources/stone.webp}} 矿剩 900 时：强交 {{resources/stone.webp}}，5 个采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} 全部交掉\n{{general/build.webp}} 第 2 个 {{images/building_economy/town-center.webp}} 在主林线上，用 8 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}}\n{{images/landmark_vikings/konungr-hall.webp}} 的人 + 采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} → 砍 {{resources/wood.webp}}，就在新 {{images/building_economy/town-center.webp}} 旁边\n技巧：背 10 木材走回来的 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} → 也让他们帮忙 {{general/build.webp}} {{images/building_economy/town-center.webp}}\n⚠ 距人口上限只剩 3 个 {{images/unit_worker/villager.webp}} 的位置，而 {{images/building_economy/town-center.webp}} 不提供人口 —— 留木材造 {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s12",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s12-n1",
+          "text": "第 2 个 {{images/building_economy/town-center.webp}} 刚好 5:00 前完工。所有人交 {{resources/wood.webp}}\n立刻 {{general/build.webp}} {{images/building_vikings/longhouse.webp}}（共 2 个 {{images/building_vikings/longhouse.webp}}），免得卡人口"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 20,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s13-n1",
+          "text": "{{general/build.webp}} 完成。2 个 {{images/building_economy/town-center.webp}}、2 个 {{images/building_vikings/longhouse.webp}}，两边都送免费 {{images/unit_worker/villager.webp}}\n没压力：所有 {{images/unit_worker/villager.webp}} 采 {{resources/wood.webp}}。爆 {{images/building_vikings/longhouse.webp}}，每个都上 {{images/technology_vikings/bee-skeps.webp}}（每个 +50 {{resources/gold.webp}} /分钟）\n第 3 个 {{images/building_vikings/longhouse.webp}}：采 100 {{resources/gold.webp}}，先研究 {{images/technology_vikings/smithy.webp}}（+1 远程伤害，两个 {{images/building_economy/town-center.webp}} 都吃加成）\n可选：用 {{images/building_defensive/palisade-wall.webp}} 把 2 个 {{images/building_economy/town-center.webp}} 围一圈"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s14-n1",
+          "text": "方案 B —— 你被压制时：\n骑士/轻骑兵 → {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}，直接出 {{images/unit_infantry/spearman-1.webp}}，在 {{images/building_vikings/longhouse.webp}} 里造（不用兵营）\n弓箭手 + 长矛 → 派几个 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}}，补 {{images/unit_vikings/shield-maiden.webp}}\n早期 {{images/unit_infantry/spearman-1.webp}} 压制（约 2:40 侦察到）→ 跳过 {{resources/stone.webp}}，继续 {{resources/sheep.webp}} + {{resources/wood.webp}}，升时代时出 {{images/unit_infantry/spearman-1.webp}}（在 {{images/building_vikings/longhouse.webp}} 里造）。守住后再拿第 2 个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s15-n1",
+          "text": "村民节奏：每个 {{images/building_economy/town-center.webp}} 约 22 秒一个（1 个 {{images/building_economy/town-center.webp}}）：6@0:00、9@1:06、12@2:12、15@3:18、17@4:02、20@5:08"
+        }
+      ]
+    }
+  ]
+}

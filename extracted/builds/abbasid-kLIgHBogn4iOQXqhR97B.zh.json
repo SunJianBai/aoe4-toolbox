@@ -1,0 +1,298 @@
+{
+  "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B",
+  "name": "Beasty 的 2 城镇中心经济翼",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Hannibarka",
+  "source": "https://aoe4guides.com/builds/kLIgHBogn4iOQXqhR97B",
+  "description": "这套 建序来自 Whamen 的 YouTube 频道，那期在复盘 Beasty 在 One Trick Poney 锦标赛的比赛，视频 18:47 处。对骑兵和激进文明效果不错。\n我觉得这套 是个不错的折中：既有军事侧翼早期防守的稳妥，又有经济侧翼给的经济加成。不过时机上得跟得很紧。\nValdemar 那套 4:25 2TC 经济侧翼 我还是没跑通，而这套帮我很大，也许能帮到其他玩家。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s1-n1",
+          "text": "开局 6 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/berries.webp}} ，2 个 {{general/build.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s2-n1",
+          "text": "{{images/unit_worker/villager-abbasid.webp}} 去 {{resources/sheep.webp}} 。用这名村民 {{general/build.webp}} {{images/landmark_abbasid/house-of-wisdom.webp}} + {{images/building_economy/house.webp}} ，建完送回 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s3-n1",
+          "text": "接下来 4 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/gold.webp}} 。第一个去 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s5-n1",
+          "text": "留 5 {{images/unit_worker/villager-abbasid.webp}} 在 {{resources/berries.webp}} ，其余采 {{resources/food.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 转 {{resources/wood.webp}} ，直到 {{resources/wood.webp}} 上 5 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 4,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s6-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/stone.webp}} ，直到够第二个 {{images/building_economy/town-center.webp}} （245 石料）。{{general/build.webp}} {{images/building_economy/mining-camp.webp}} ，就建在 {{resources/stone.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} 视需要，用采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s8-n1",
+          "text": "挖够 150 {{resources/gold.webp}} 出 {{images/technology_abbasid/fresh-foodstuffs.webp}} 和 {{images/technology_abbasid/fertile-crescent-2.webp}} 后，把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 转去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s9",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s9-n1",
+          "text": "研究 {{images/technology_abbasid/fresh-foodstuffs.webp}} 和 {{images/technology_abbasid/fertile-crescent-2.webp}} ，一上 {{ages/age_2.webp}} 就点"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s10-n1",
+          "text": "{{resources/stone.webp}} 上满 8 个后，{{general/rally.webp}} 转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s11",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s11-n1",
+          "text": "挖够 245 {{resources/stone.webp}} 后，把采 {{resources/stone.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 转去木材，直到第二个 {{images/building_economy/town-center.webp}} 建好"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s12",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 14
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s12-n1",
+          "text": "{{general/build.webp}} 第二个 {{images/building_economy/town-center.webp}} ，防守性地放在主 {{images/building_economy/town-center.webp}} 附近。可以留一些 {{images/unit_worker/villager-abbasid.webp}} 在 {{resources/wood.webp}} 上，好更快出第一个产兵建筑。（可选）"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s13",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s13-n1",
+          "text": "第二个 {{images/building_economy/town-center.webp}} {{general/build.webp}} 好后，重新分配 8 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/food.webp}} ，其余转 {{resources/wood.webp}} ，并按防守需要 {{general/build.webp}} 产兵建筑"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s14",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s14-n1",
+          "text": "第一个防守建筑建好后，尽快用房屋把基地连起来，拿到黄金时代1阶。"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s15",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kLIgHBogn4iOQXqhR97B-s15-n1",
+          "text": "等兵力够防守了，重新分配一些 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    }
+  ]
+}

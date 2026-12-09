@@ -1,0 +1,172 @@
+{
+  "id": "preset-malians-RWG8y7plphJ1RuaJoZRd",
+  "name": "马里 S10 养牛发育",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Zilarrezko",
+  "source": "https://aoe4guides.com/builds/RWG8y7plphJ1RuaJoZRd",
+  "description": "Corvinus1 S10 养牛发育",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-malians.webp}} 在 1 棵 {{resources/tree.webp}} 上，shift 队列去 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} 和 6 个 {{images/building_economy/house.webp}}，然后去 {{resources/sheep.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s2-n1",
+          "text": "建 {{images/building_malians/pit-mine-1.webp}} 的 {{images/unit_worker/villager-malians.webp}} 建完第 6 个房屋"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 153,
+      "notes": [
+        {
+          "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s3-n1",
+          "text": "{{images/landmark_malians/mansa-quarry-2.webp}} 用 4 个 {{images/unit_worker/villager-malians.webp}} 建，队列去 {{resources/wood.webp}}\n{{resources/wood.webp}} {{images/unit_worker/villager-malians.webp}} 砍 {{resources/tree.webp}}\n{{general/rally.webp}} 设到 {{resources/wood.webp}}，第一个 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s4-n1",
+          "text": "在 {{resources/wood.webp}} 上有 8 个 {{images/unit_worker/villager-malians.webp}} 时，派一个去 {{general/build.webp}} {{images/building_economy/house.webp}}，第 2 个 {{images/building_malians/pit-mine-1.webp}} 等 {{ages/age_2.webp}} 再建。把 {{images/building_economy/house.webp}} 围成一圈补齐"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s5",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 253,
+      "notes": [
+        {
+          "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s5-n1",
+          "text": "建 {{images/landmark_malians/mansa-quarry-2.webp}} 的 {{images/unit_worker/villager-malians.webp}} 去木材 {{resources/wood.webp}}\n1 个伐木 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 和 {{images/building_economy/house.webp}}，位置在第一个 {{images/building_malians/pit-mine-1.webp}} 旁，把围圈补齐"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 14,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s6-n1",
+          "text": "{{images/unit_worker/villager-malians.webp}} {{general/build.webp}} 2 个 {{images/building_economy/mill.webp}}，然后回 {{resources/wood.webp}}\n{{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_malians/cattle-ranch-2.webp}} 并塞满 {{resources/cattle.webp}}\n{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s7",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 9,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s7-n1",
+          "text": "重新调配。把 {{resources/wood.webp}} 的 {{images/unit_worker/villager-malians.webp}} 从木材 {{resources/wood.webp}} 调到 {{resources/gold.webp}} 去产 {{resources/cattle.webp}}\n用 {{images/building_malians/cattle-ranch-2.webp}} 的 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} 军事生产建筑和 {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s8",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 12
+      },
+      "timeSeconds": 530,
+      "notes": [
+        {
+          "id": "preset-malians-RWG8y7plphJ1RuaJoZRd-s8-n1",
+          "text": "{{resources/food.webp}} {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/landmark_malians/grand-fulani-corral-2.webp}}"
+        }
+      ]
+    }
+  ]
+}

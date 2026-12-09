@@ -1,0 +1,273 @@
+{
+  "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc",
+  "name": "VortiX's Feudal Varangian Guard Rush - Hywan assault",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Birteet",
+  "source": "https://aoe4guides.com/builds/AhBLWhlwd3NBoRd8oWOc",
+  "description": "Vortix's some horse into varangian guard spam order. Utilizing the Hippodrome for early cavalry support and map control before transitioning into a lethal infantry based push. Ideal for countering double Town Center openings.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} {{resources/food.webp}} , {{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} {{resources/gold.webp}} also {{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s2-n1",
+          "text": "Now {{general/rally.webp}} {{images/unit_worker/villager.webp}} {{resources/food.webp}} until age up at 11 {{images/unit_worker/villager.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 142,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s3-n1",
+          "text": "{{ages/age_2.webp}} with 4 {{images/unit_worker/villager.webp}} {{resources/food.webp}} and back to {{resources/food.webp}} (with 1 {{general/build.webp}} {{images/building_economy/house.webp}} before)\nNow {{general/rally.webp}} {{images/unit_worker/villager.webp}} {{resources/wood.webp}} , Move 1 {{images/unit_worker/villager.webp}} {{resources/food.webp}} +2 {{images/unit_worker/villager.webp}} {{resources/gold.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s4",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 243,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s4-n1",
+          "text": "{{images/landmark_byzantines/imperial-hippodrome-1.webp}} finishes at 4:03, age uppers back to {{resources/food.webp}} (with 1 {{general/build.webp}} {{images/building_economy/house.webp}} before)\nMake {{images/unit_cavalry/horseman-1.webp}} until 3-4 and pressure"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s5-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} {{resources/wood.webp}} to {{resources/deer.webp}} and 1 also {{general/build.webp}} {{images/building_macedonian/varangian_stronghold.webp}} (for defense)"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s6-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} {{resources/wood.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s7-n1",
+          "text": "Make 2nd {{images/building_macedonian/varangian_stronghold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s8-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} {{resources/food.webp}} to {{resources/gold.webp}} , also {{general/build.webp}} {{images/building_economy/house.webp}}\nResearch {{images/technology_economy/survival-techniques.webp}} when have enough gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s9",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}} near {{resources/gold.webp}}\nNow spam {{images/unit_byzantines/varangian-guard-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s10",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s10-n1",
+          "text": "When have 200 {{resources/wood.webp}} , Move 5 {{images/unit_worker/villager.webp}} {{resources/wood.webp}} to {{resources/gold.webp}}\nMake the 3rd {{images/building_macedonian/varangian_stronghold.webp}} , Research 1st {{images/technology_macedonian/butted-chainmail-2.webp}} then 1st {{images/technology_macedonian/pattern-welding-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s11",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 490,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s11-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} {{resources/wood.webp}} to {{resources/berries.webp}} with {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s12",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s12-n1",
+          "text": "Research"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 590,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s13-n1",
+          "text": "17 {{images/unit_byzantines/varangian-guard-3.webp}} + 4 {{images/unit_cavalry/horseman-1.webp}} + champions\nResearch {{images/technology_military/siege-engineering.webp}} if {{images/unit_byzantines/cheirosiphon-3.webp}} push needed"
+        }
+      ]
+    }
+  ]
+}

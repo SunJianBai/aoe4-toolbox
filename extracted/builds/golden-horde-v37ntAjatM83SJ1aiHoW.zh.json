@@ -1,0 +1,293 @@
+{
+  "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW",
+  "name": "黑暗时代 Kharash",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "bubby",
+  "source": "https://aoe4guides.com/builds/v37ntAjatM83SJ1aiHoW",
+  "description": "见所附视频的第 2 局。适合打乱封建骑士的节奏。如果黄金被压在对手机地中心下就不管用。\n这套还得再简化，有些村民走位可能是多余的。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s1-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/sheep.webp}}\n{{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_military/barracks.webp}} ➡ {{resources/food.webp}}\n3 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s2-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} 去 {{resources/tree.webp}}，有 110 {{resources/wood.webp}} 时 ➡ {{resources/food.webp}}\n（这样之后可以 {{general/build.webp}} {{resources/gold.webp}} 处的 {{images/building_mongols/ger.webp}}，以及 {{resources/deer.webp}} 处的 {{images/building_mongols/ger.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s3-n1",
+          "text": "{{images/unit_golden_horde/kharash.webp}} {{general/rally.webp}} 到对手的 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s4-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ger.webp}}，位置在 {{resources/gold.webp}} 处\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s5-n1",
+          "text": "{{resources/tree.webp}} 先交一次 ➡ {{general/build.webp}} {{images/building_mongols/ger.webp}}，建在 {{resources/deer.webp}} 旁（尽量 {{general/build.webp}} 在 {{resources/wood.webp}} 边上）\n除 1 个外所有 {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} ➡ {{resources/deer.webp}}\n{{images/unit_golden_horde/kharash.webp}} {{general/rally.webp}} 到对手的 {{resources/deer.webp}} 或其他暴露的资源\n{{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} 去 {{general/build.webp}} {{images/landmark_golden_horde/golden_tent.webp}} ➡ 回 {{resources/sheep.webp}}\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s6-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s7-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} {{resources/tree.webp}}\n{{images/unit_worker/villager-mongols.webp}} 去 {{resources/deer.webp}}，然后 {{general/build.webp}} {{images/building_defensive/palisade-wall.webp}} 把 {{resources/deer.webp}} 围起来"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s8",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s8-n1",
+          "text": "{{images/technology_golden_horde/khan-and-torguuds.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s9",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s9-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} 采 {{resources/gold.webp}}，然后 {{general/build.webp}} {{images/building_mongols/ger.webp}}，位置在 {{resources/wood.webp}} 旁\n{{images/unit_worker/villager-mongols.webp}} {{resources/tree.webp}} ➡ {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s10",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s10-n1",
+          "text": "开始持续排队 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s11-n1",
+          "text": "升级 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s12",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 13,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s12-n1",
+          "text": "{{images/building_mongols/ovoo.webp}}\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s13-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} {{resources/wood.webp}} ➡ {{resources/sheep.webp}}\n{{images/unit_worker/villager-mongols.webp}} {{resources/wood.webp}} ➡ {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s14",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-golden-horde-v37ntAjatM83SJ1aiHoW-s14-n1",
+          "text": "{{images/building_mongols/ovoo.webp}}\n{{images/unit_golden_horde/khan.webp}}\n{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    }
+  ]
+}

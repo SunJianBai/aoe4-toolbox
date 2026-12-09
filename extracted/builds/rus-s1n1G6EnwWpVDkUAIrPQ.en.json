@@ -1,0 +1,151 @@
+{
+  "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ",
+  "name": "Rus One Trick Poney",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Asmitha",
+  "source": "https://aoe4guides.com/builds/s1n1G6EnwWpVDkUAIrPQ",
+  "description": "Krelin 2TC into Age3 and mass production\nImprovise.\nAdapt.\nOvercome.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s1-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} + {{general/rally.webp}} -> {{resources/sheep.webp}}\n2 {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} under {{images/building_economy/town-center.webp}} range next to {{resources/wood.webp}} -> send to each {{general/build.webp}} 1 {{resources/sheep.webp}}\n2nd {{images/unit_cavalry/scout.webp}} from {{images/building_rus/hunting-cabin.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s2-n1",
+          "text": "4 {{general/build.webp}} {{images/landmark_rus/kremlin.webp}} covering {{resources/deer.webp}} + {{resources/wood.webp}} > {{resources/stone.webp}}\n5 {{resources/sheep.webp}} -> {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 3,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s3-n1",
+          "text": "3 {{resources/sheep.webp}} + 3 {{general/rally.webp}} -> {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}} + {{images/building_economy/house.webp}}\n{{images/building_economy/lumber-camp.webp}} under {{images/landmark_rus/kremlin.webp}} range\n{{general/rally.webp}} {{resources/wood.webp}} once 6 on {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s4",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 17,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s4-n1",
+          "text": "once 300 {{resources/stone.webp}} ->all on {{resources/wood.webp}}\n9 {{general/build.webp}} {{images/building_economy/town-center.webp}} -> {{general/rally.webp}} {{resources/deer.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s5",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s5-n1",
+          "text": "{{images/building_military/archery-range.webp}} ( {{images/unit_infantry/archer-2.webp}} )/ {{images/building_military/barracks.webp}} ( {{images/unit_infantry/spearman-1.webp}} )/ {{images/building_military/stable.webp}} ( {{images/unit_cavalry/knight-2.webp}} ) if under pressure\n{{images/building_rus/wooden-fortress.webp}} to cover other {{resources/deer.webp}} against {{images/technology_economy/professional-scouts.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s6-n1",
+          "text": "Remacro {{resources/wood.webp}} massively to {{resources/gold.webp}}\nAgainst 2TC or other economic disadvantage {{images/landmark_rus/abbey-of-the-trinity.webp}} for {{resources/relics.webp}}\nOr else {{images/landmark_rus/high-trade-house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s7",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-s1n1G6EnwWpVDkUAIrPQ-s7-n1",
+          "text": "{{images/unit_rus/warrior-monk.webp}} + {{images/unit_infantry/spearman-1.webp}} / {{images/unit_infantry/man-at-arms-1.webp}} + {{images/unit_cavalry/horseman-1.webp}} + {{images/unit_rus/horse-archer-3.webp}}\nkeep up production with economy\ncall Kremlins if need for a push"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq",
+  "name": "兰开斯特基础流程",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "Manthys",
+  "source": "https://aoe4guides.com/builds/dUrJBR126ujHA6kcynoq",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s1-n1",
+          "text": "所有村民去 {{resources/sheep.webp}} ，{{general/rally.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s2-n1",
+          "text": "用 1 个 {{resources/sheep.webp}} 村民 {{general/build.webp}} {{images/building_economy/house.webp}} ，{{images/building_economy/mining-camp.webp}} 交给新到的 {{resources/gold.webp}} 村民"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s3-n1",
+          "text": "等 {{resources/gold.webp}} 上有 3 个村民，再 {{general/rally.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s4-n1",
+          "text": "尽快用 {{resources/gold.webp}} 村民 {{general/build.webp}} {{images/landmark_english/abbey-of-kings.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s5",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s5-n1",
+          "text": "派 3 个 {{resources/sheep.webp}} 村民去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s6",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s6-n1",
+          "text": "派 1 个 {{resources/sheep.webp}} 村民过去，{{general/rally.webp}} 设到 forum 附近的 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s7",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s7-n1",
+          "text": "采到 90 {{resources/stone.webp}} 后，把所有 {{resources/stone.webp}} 村民调去 forum 附近的 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s8-n1",
+          "text": "225 {{resources/wood.webp}} 时拉 2 个 {{resources/wood.webp}} 村民 {{general/build.webp}} {{images/building_lancaster/manor.webp}} ，罩住 {{resources/sheep.webp}} ，紧挨 {{resources/wood.webp}} 树林（能顺便罩 {{resources/gold.webp}} 更好）"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s9-n1",
+          "text": "{{general/rally.webp}} 并把村民移到 forum 附近的 {{resources/wood.webp}} 树林"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s10-n1",
+          "text": "再出 1 个 {{images/unit_lancaster/lord_lancaster.webp}} ，然后 {{general/build.webp}} {{images/building_military/stable.webp}} 或 {{images/building_military/barracks.webp}} 或 {{images/building_military/archery-range.webp}} ，开始出 1 个 {{images/unit_lancaster/hobelar_age2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s11-n1",
+          "text": "第二个 {{images/building_military/stable.webp}} （或其他）完成后，继续多出 {{images/unit_lancaster/hobelar_age2.webp}} ，开始在中场侦察/进攻。{{general/rally.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s12",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} ，然后转 {{resources/wood.webp}} ，开始出兵骚扰。单位血少就拉回来治疗"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s13-n1",
+          "text": "{{general/rally.webp}} 再次到木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s14",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 7,
+        "gold": 6,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s14-n1",
+          "text": "多出 {{images/unit_lancaster/lord_lancaster.webp}} ，开始 {{images/building_technology/blacksmith.webp}} ，准备把食物来源换成 {{resources/deer.webp}} （如果还没换）"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s15",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s15-n1",
+          "text": "排队 {{images/technology_military/iron-undermesh.webp}} ，准备在 09:00 左右压上，记得把伤兵或整支部队拉回"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s16",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 15,
+        "gold": 6,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 635,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s16-n1",
+          "text": "研究 {{images/technology_economy/survival-techniques.webp}} ，准备 {{general/build.webp}} {{images/building_economy/market.webp}} 放到 {{resources/berries.webp}} 旁边，并扩张 {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s17",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 15,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 650,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s17-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s18",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 675,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s18-n1",
+          "text": "停止出兵，准备升 {{ages/age_3.webp}} 。把 {{resources/sheep.webp}} 村民拉到 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s19",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s19-n1",
+          "text": "这次真的压上"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s20",
+      "age": 2,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 28,
+        "wood": 4,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 760,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-dUrJBR126ujHA6kcynoq-s20-n1",
+          "text": "hobelar 多且位置好就 {{general/build.webp}} {{images/landmark_lancaster/kings_college.webp}} ，否则可以考虑白塔"
+        }
+      ]
+    }
+  ]
+}

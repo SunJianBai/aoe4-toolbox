@@ -1,0 +1,353 @@
+{
+  "id": "preset-knights-templar-41yOCHHtg3snki8AopmV",
+  "name": "Vortix's 2TC Serjeant & Genitour + Pilgrim - Copy for me to understand series",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/41yOCHHtg3snki8AopmV",
+  "description": "Vortix's Principality of Antioch (Serjeants) and the Kingdom of Castile (Genitour) . This strategy focuses on a potent mid-game composition of Serjeant+Spearmen+Genitour to counter diverse enemy unit types. Goes Pilgrim then 2nd TC into Castle Age. Uses healing and damage bonuses of Castilian influence near holy sites.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s1-n1",
+          "text": "6 to {{resources/food.webp}} , {{general/rally.webp}} {{resources/gold.webp}} until 2 with {{general/build.webp}} {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s2-n1",
+          "text": "Now {{general/rally.webp}} {{resources/wood.webp}} until 7"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 143,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s3-n1",
+          "text": "2 {{resources/gold.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 8,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 168,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s4-n1",
+          "text": "Queue {{ages/age_2.webp}} {{images/civilization_flag/ant.webp}} (15 vil-age up)\n5 {{resources/food.webp}} goes to 3 {{resources/stone.webp}} +2 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s5",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 9,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s5-n1",
+          "text": "{{images/civilization_flag/ant.webp}} finishes at 4:00, Research {{images/technology_templar/safepassage.webp}} immediately"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s6",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 6,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s6-n1",
+          "text": "3 {{resources/wood.webp}} to {{resources/stone.webp}} , {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s7",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s7-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} with 8 {{resources/stone.webp}} on {{resources/deer.webp}}\n1 {{resources/food.webp}} go {{general/build.webp}} {{images/building_economy/mill.webp}} then get {{images/technology_economy/survival-techniques.webp}} immediately"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s8-n1",
+          "text": "{{images/building_economy/town-center.webp}} finishes, those go to {{resources/deer.webp}} near"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s9-n1",
+          "text": "{{general/build.webp}} 2x {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s10",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s10-n1",
+          "text": "2 {{resources/food.webp}} to {{resources/gold.webp}} , set 1 {{general/rally.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s11-n1",
+          "text": "{{images/building_military/barracks.webp}} go make {{images/unit_templar/serjeant_age_2.webp}} (later {{images/unit_infantry/spearman-1.webp}} too with upgrade)\n{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s12",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 6,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}} and get {{images/technology_military/bloomery.webp}} (both unit types utilize this)\nStop making units and rush castle if enemy gets archers"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s13",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 6,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 555,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s13-n1",
+          "text": "Queue {{ages/age_3.webp}} {{images/civilization_flag/koc.webp}}\n{{general/build.webp}} 2x {{images/building_military/archery-range.webp}} + {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s14",
+      "age": 2,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 13,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s14-n1",
+          "text": "Set 2nd {{general/rally.webp}} from {{resources/food.webp}} to {{resources/wood.webp}}\n4 {{resources/food.webp}} to {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_religious/monastery.webp}} to get"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s15",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 13,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 605,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s15-n1",
+          "text": "{{ages/age_3.webp}} finishes at 10:05\nGet VETERAN upgrades for {{images/unit_templar/serjeant_age_2.webp}} + {{images/unit_infantry/spearman-1.webp}}\nMake {{images/unit_templar/genitour_age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s16",
+      "age": 3,
+      "villagerCount": 49,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 19,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s16-n1",
+          "text": "{{resources/deer.webp}} finished, go to {{resources/berries.webp}}\nResearch {{images/technology_military/decarbonization.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s17",
+      "age": 3,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 12,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-knights-templar-41yOCHHtg3snki8AopmV-s17-n1",
+          "text": "(for reference, 8 {{images/unit_templar/serjeant_age_2.webp}} +5 {{images/unit_infantry/spearman-1.webp}} +3 {{images/unit_templar/genitour_age_3.webp}} present)\n8 {{resources/wood.webp}} to {{resources/stone.webp}} to start making"
+        }
+      ]
+    }
+  ]
+}

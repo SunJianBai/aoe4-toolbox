@@ -1,0 +1,387 @@
+{
+  "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1",
+  "name": "Beasty 的双城镇中心宋朝开局 [S5]",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "paleblood",
+  "source": "https://aoe4guides.com/builds/RMiYKv9BiOuDTmNMSHI1",
+  "description": "非常灵活。具体细节（比如怎么打英国、经济分配、地标和建筑摆放、兵种搭配等）看视频里的额外技巧。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s1-n1",
+          "text": "排队 IO {{images/unit_chinese/imperial-official.webp}} 和 2 个村民。\n开局 6 个村民 {{images/unit_worker/villager-china.webp}} 砍木材 {{resources/wood.webp}}。\n在村民交木材之前、IO 出来后，造一个 {{images/building_economy/mill.webp}}（最好挨着浆果），别 shift 点击村民！\nIO {{images/unit_chinese/imperial-official.webp}} 在磨坊建造期间监督它，这样村民建完会立刻交木材，而且那批木材还能多拿 20%。\n采集食物 {{resources/food.webp}}，来源是 {{resources/sheep.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s2-n1",
+          "text": "下一个 {{images/unit_worker/villager-china.webp}} 在磨坊旁边建 {{images/building_chinese/village.webp}}。然后去采食物 {{resources/food.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s3-n1",
+          "text": "下一个村民 {{images/unit_worker/villager-china.webp}} 去零散木材 {{resources/wood.webp}}，只采 3 个就强制卸货。然后他去建金矿采矿场 {{images/building_economy/mining-camp.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s4-n1",
+          "text": "接下来 2 个村民 {{images/unit_worker/villager-china.webp}} 去黄金 {{resources/gold.webp}}，采金总共要 3 个村民。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s5-n1",
+          "text": "接下来 3 个村民 {{images/unit_worker/villager-china.webp}} 去食物 {{resources/food.webp}}。记得磨坊攒到 40 就收税，之后持续监督磨坊。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s6-n1",
+          "text": "继续把集结点 {{general/rally.webp}} 设在食物 {{resources/food.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s7-n1",
+          "text": "可以选 2 个村民 {{general/build.webp}} 瓮城 {{images/landmark_chinese/barbican-of-the-sun.webp}}，或者 3 个村民建国子监 {{images/landmark_chinese/imperial-academy.webp}}。用采食物的村民。建完后他们回去采食物 {{resources/food.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s8-n1",
+          "text": "食物上有 10 个村民后，接下来 2 个村民 {{images/unit_worker/villager-china.webp}} 去零散木材 {{resources/wood.webp}}。\n继续把集结点 {{general/rally.webp}} 设在零散木材 {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s9-n1",
+          "text": "用 4 个采食物的村民 {{general/build.webp}} 第二个封建地标（{{images/landmark_chinese/imperial-academy.webp}} 或 {{images/landmark_chinese/barbican-of-the-sun.webp}}）。建完后他们去木材 {{resources/wood.webp}}。现在食物上留 6 个村民。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s10-n1",
+          "text": "黄金 {{resources/gold.webp}} 到 160 后，把采金的村民全调去零散木材 {{resources/wood.webp}}。研究独轮车 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s11-n1",
+          "text": "第二个 IO {{images/unit_chinese/imperial-official.webp}} 从国子监 {{images/landmark_chinese/imperial-academy.webp}} 出\n当你有 14 个村民 {{images/unit_worker/villager-china.webp}} 在木材 {{resources/wood.webp}} 上，就开始把集结点 {{general/rally.webp}} 设到石料。\n{{general/build.webp}} 一个伐木场 {{images/building_economy/lumber-camp.webp}}，用你的 IO {{images/unit_chinese/imperial-official.webp}} 监督它。\n用 4 个伐木村民 {{general/build.webp}} 兵营 {{images/building_military/barracks.webp}} 或靶场 {{images/building_military/archery-range.webp}}，建完后他们去采石料 {{resources/stone.webp}}，石矿也用第二个 IO {{images/unit_chinese/imperial-official.webp}} 监督。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s12-n1",
+          "text": "开始产到 6-7 个长矛兵/诸葛弩 {{images/unit_infantry/spearman-1.webp}} {{images/unit_chinese/zhuge-nu-2.webp}}。\n记得不断从所有采集点收税。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s13-n1",
+          "text": "出第三个 IO {{images/unit_chinese/imperial-official.webp}}。\n你可以开始拉一些小城墙 {{images/building_defensive/palisade-wall.webp}}，用一个伐木村民 {{images/unit_worker/villager-china.webp}}，或者造一个塔 {{images/building_defensive/outpost.webp}} 来保护资源/开视野。别花太多木材，不然第二个城镇中心会被拖慢。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s14-n1",
+          "text": "{{general/build.webp}} 第二个城镇中心 {{images/building_economy/town-center.webp}}，用采石料的村民。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s15-n1",
+          "text": "出第四个 IO {{images/unit_chinese/imperial-official.webp}}。三个分别监督各资源，一个专门收税。按你的整体打法重新分配经济。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s16",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s16-n1",
+          "text": "如果对手打法凶：15 个村民采食物 {{resources/food.webp}}，15 个采木材 {{resources/wood.webp}}，6 个采黄金 {{resources/gold.webp}}，两个城镇中心集结点 {{general/rally.webp}} 都设到食物 {{resources/food.webp}}，开始出防守部队 {{images/unit_infantry/spearman-1.webp}} {{images/unit_chinese/zhuge-nu-2.webp}} 并配科技升级 {{images/building_technology/blacksmith.webp}}。逐步准备农田 {{images/building_chinese/granary.webp}} {{images/building_economy/farm.webp}} 转型。最后，食物上大约 40 个村民时，可以把集结点改到黄金，你就会“自然”升时代 {{ages/age_3.webp}}。如果对手升时代，就进攻他，同时自己也升时代。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s17",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s17-n1",
+          "text": "如果对手打法被动：直接升城堡。派 6 个村民 {{images/unit_worker/villager-china.webp}} 去黄金 {{resources/gold.webp}}，木材 {{resources/wood.webp}} 上只留 6 个，其余全去食物 {{resources/food.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s18",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s18-n1",
+          "text": "如果对手不凶，就用天文钟楼 {{images/landmark_chinese/astronomical-clocktower.webp}} 升城堡，用 8 个村民 {{general/build.webp}} 建它。"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s19",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s19-n1",
+          "text": "这时候开始把集结点 {{general/rally.webp}} 设到黄金 {{resources/gold.webp}}，直到黄金上有 15 个村民 {{images/unit_worker/villager-china.webp}}，并研究科举 {{images/technology_chinese/imperial-examination.webp}}，因为单位科技升级和铁匠铺 {{images/building_technology/blacksmith.webp}} 升级、僧侣 {{images/unit_religious/monk-3.webp}} 和部队都要花很多。组建更强的部队 {{images/unit_chinese/palace-guard-3.webp}} {{images/unit_infantry/crossbowman-3.webp}}，配一些一窝蜂 {{images/unit_chinese/nest-of-bees.webp}}，有机会就抢圣物 {{images/building_religious/monastery.webp}} {{resources/relics.webp}}。"
+        }
+      ]
+    }
+  ]
+}

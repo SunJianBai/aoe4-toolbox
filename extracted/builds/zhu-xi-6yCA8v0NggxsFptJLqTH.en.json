@@ -1,0 +1,332 @@
+{
+  "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH",
+  "name": "Jiangnan Tower with Pro Scouts continued till Castle",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "Ohmzy",
+  "source": "https://aoe4guides.com/builds/6yCA8v0NggxsFptJLqTH",
+  "description": "React of Bell vs Beasty match during The Elite Classic IV tournament",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s1-n1",
+          "text": "With 5 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} under {{images/building_economy/town-center.webp}} to eat {{resources/sheep.webp}} | {{images/unit_chinese/imperial-official.webp}} supervise {{images/building_economy/mill.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s2-n1",
+          "text": "The first 2 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} and {{images/building_economy/mining-camp.webp}} next to {{resources/gold.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s3-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}} for age up."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s4-n1",
+          "text": "Send 1 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} to {{general/build.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}} (let space to {{general/build.webp}} military buildings around {{images/landmark_zhuxi/jiangnan-tower-2.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s5-n1",
+          "text": "Keep 5 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} and send the others to {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}\nAdd 1 {{images/unit_chinese/imperial-official.webp}} to supervise {{images/building_economy/lumber-camp.webp}}\nGet 6 {{images/unit_worker/villager-china.webp}} to {{resources/wood.webp}} , then {{general/rally.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s6-n1",
+          "text": "If needed, {{general/build.webp}} {{images/building_military/barracks.webp}} next to {{images/landmark_zhuxi/jiangnan-tower-2.webp}} and aim to finish the constrction of the ::tower first"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s7",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s7-n1",
+          "text": "{{images/landmark_zhuxi/jiangnan-tower-2.webp}} complete, send {{general/build.webp}} {{images/unit_worker/villager-china.webp}} to {{resources/food.webp}} , {{general/rally.webp}} {{resources/food.webp}}\n{{general/build.webp}} the first military building if it is not a {{images/building_military/barracks.webp}} and start producing units"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s8-n1",
+          "text": "Once 150 {{resources/wood.webp}} , {{general/build.webp}} {{images/building_military/stable.webp}} near {{images/landmark_zhuxi/jiangnan-tower-2.webp}}\nProduce 4 more {{images/unit_cavalry/scout.webp}} from {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s9-n1",
+          "text": "Research {{images/technology_economy/professional-scouts.webp}} , send {{resources/gold.webp}} {{images/unit_worker/villager-china.webp}} to food."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} near {{images/landmark_zhuxi/jiangnan-tower-2.webp}} . If against knight civ {{general/build.webp}} {{images/building_military/barracks.webp}} instead."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s11-n1",
+          "text": "Start training {{images/unit_chinese/zhuge-nu-2.webp}} and {{images/unit_cavalry/horseman-1.webp}} constantly out of mill buildings. Have {{images/unit_cavalry/scout.webp}} take the 2 nearby {{resources/deer.webp}} packs. Use {{images/unit_chinese/imperial-official.webp}} to remacro if needed or to change production. {{general/build.webp}} more {{images/building_military/archery-range.webp}} if fights are going well and it looks like you cand end in feudal, otherwise slowly go for castle and start making {{images/unit_cavalry/lancer-3.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s12-n1",
+          "text": "Send 4 {{resources/food.webp}} villagers to {{resources/wood.webp}} .\nAnd {{general/rally.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s13",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s13-n1",
+          "text": "Use {{resources/wood.webp}} villager to {{general/build.webp}} a {{images/building_chinese/village.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s14",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 0,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s14-n1",
+          "text": "When you want to age up, pull 10 - 15 {{resources/food.webp}} villagers to {{resources/gold.webp}}\nPull the 10 {{resources/wood.webp}} villagers to food\nAdd {{images/unit_chinese/imperial-official.webp}} to supervise {{resources/gold.webp}}\n{{general/build.webp}} 2 towers if necessary\nStop production of units"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s15",
+      "age": 2,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 15,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 750,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s15-n1",
+          "text": "Use 10 {{resources/food.webp}} villagers to age up. {{general/build.webp}} {{images/landmark_zhuxi/mount-lu-academy-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s16",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 8,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 840,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-6yCA8v0NggxsFptJLqTH-s16-n1",
+          "text": "Send the {{general/build.webp}} villagers to {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

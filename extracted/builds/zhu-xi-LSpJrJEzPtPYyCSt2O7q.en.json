@@ -1,0 +1,151 @@
+{
+  "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q",
+  "name": "Zhu XI Feudal Agro - Beastyqt",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "Krayt",
+  "source": "https://aoe4guides.com/builds/LSpJrJEzPtPYyCSt2O7q",
+  "description": "https://www.youtube.com/watch?v=krRp71V0lDE",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s1-n1",
+          "text": "4 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} | {{images/unit_chinese/imperial-official.webp}} supervise {{images/building_economy/mill.webp}} | send {{resources/sheep.webp}}\n1 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_chinese/village.webp}} then goes to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s2-n1",
+          "text": "+1 {{images/unit_worker/villager-china.webp}} to {{resources/gold.webp}} | {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s3-n1",
+          "text": "+2 {{images/unit_worker/villager-china.webp}} to {{resources/sheep.webp}}\n+2 {{images/unit_worker/villager-china.webp}} to {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s4-n1",
+          "text": "1 {{resources/gold.webp}} {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s5-n1",
+          "text": "Keep 4 {{images/unit_worker/villager-china.webp}} on {{resources/food.webp}} and send others to {{resources/tree.webp}}\n{{general/build.webp}} {{images/building_economy/lumber-camp.webp}} & {{general/rally.webp}} {{resources/wood.webp}} until 10"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s6-n1",
+          "text": "Add 1 {{images/unit_chinese/imperial-official.webp}} tp supervise {{images/building_economy/lumber-camp.webp}}\n{{general/rally.webp}} {{resources/food.webp}}\n{{general/build.webp}} 2 {{images/building_military/archery-range.webp}} and 1 {{images/building_military/barracks.webp}} or {{images/building_military/stable.webp}} (depending of the ennemy civ) around {{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s7-n1",
+          "text": "Keep producing {{images/unit_chinese/zhuge-nu-2.webp}} and others - balance {{images/unit_worker/villager-china.webp}}\nPick up {{resources/gold.webp}} from {{images/building_economy/mill.webp}} and {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    }
+  ]
+}

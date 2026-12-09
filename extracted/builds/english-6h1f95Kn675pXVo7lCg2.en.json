@@ -1,0 +1,289 @@
+{
+  "id": "preset-english-6h1f95Kn675pXVo7lCg2",
+  "name": "2TC Standard",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/6h1f95Kn675pXVo7lCg2",
+  "description": "The classic 2TC with feudal defensive units. Good against ram all in where white tower doesn't work. You can, of course, also attempt white tower. :P\nUse this against civs, where Longbow Rush or Stable King Opener doesn't work.\nVideo Linked",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s1-n1",
+          "text": "{{images/building_economy/house.webp}} with 1 {{images/unit_worker/villager.webp}} then {{resources/food.webp}} .\nRally 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s2-n1",
+          "text": "{{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s3-n1",
+          "text": "{{general/rally.webp}} back to {{resources/food.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s4-n1",
+          "text": "{{images/landmark_english/abbey-of-kings.webp}} with 2 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s5-n1",
+          "text": "Pull 2 {{images/unit_worker/villager.webp}} away from {{resources/gold.webp}} to {{resources/stone.webp}} . Rebalance the rest of the vills according to tab on left side."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s6-n1",
+          "text": "Rally total of 6 {{images/unit_worker/villager.webp}} to {{resources/tree.webp}} (dont mess trees up or you will need a lumbercamp.)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/stone.webp}} until 7"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s8-n1",
+          "text": "Take 1 {{images/unit_worker/villager.webp}} from {{images/landmark_english/abbey-of-kings.webp}} to {{resources/tree.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s9-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} on {{resources/gold.webp}} with {{images/building_economy/farm.webp}} -space in between main and 2nd.\n{{general/build.webp}} this with 8+ {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s10",
+      "age": 2,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s10-n1",
+          "text": "{{general/rally.webp}} until 8 on {{resources/food.webp}} . Go up to 15 {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} .\n{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 15,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s11-n1",
+          "text": "{{general/rally.webp}} 3 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} from 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s12",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 15,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s12-n1",
+          "text": "For production add {{images/building_military/archery-range.webp}} + {{images/building_military/barracks.webp}} and slowly add in {{images/building_economy/farm.webp}} . You are aiming for at least 25 units at minute 11 since most ram timings hit that time. If they are late, you are usually in a great spot because ROI comes in at that mark."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s13-n1",
+          "text": "Try to balance eco now with production by 50/50."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-6h1f95Kn675pXVo7lCg2-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-6h1f95Kn675pXVo7lCg2-s14-n1",
+          "text": "If attack is coming focus on getting +1 ranged attack. Otherwise, focus economy techs and age up after farms."
+        }
+      ]
+    }
+  ]
+}

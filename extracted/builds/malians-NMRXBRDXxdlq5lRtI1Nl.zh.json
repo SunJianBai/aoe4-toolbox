@@ -1,0 +1,213 @@
+{
+  "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl",
+  "name": "Vortix 封建索法压制转牛群发育",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Eldritch",
+  "source": "https://aoe4guides.com/builds/NMRXBRDXxdlq5lRtI1Nl",
+  "description": "Vortix 的 流程文字版：用少量武士斥候和索法骚扰，同时出弓箭手防守，后方 牛群发育。这样既拖住对手，城堡时代的阵容也已备好随时升级。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s1-n1",
+          "text": "派 5 {{images/unit_worker/villager-malians.webp}} 采完一片 {{resources/tree.webp}} 后回 {{resources/sheep.webp}} 直到升时代\n派 1 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}}，再围着它造 6 座 {{images/building_economy/house.webp}}，然后回 {{resources/sheep.webp}} 直到升时代\n{{general/rally.webp}} 到 {{resources/sheep.webp}} 直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s2-n1",
+          "text": "{{general/build.webp}} {{images/landmark_malians/mansa-quarry-2.webp}}，用 4 {{images/unit_worker/villager-malians.webp}} 在基地前方\n留 4 {{images/unit_worker/villager-malians.webp}} 采 {{resources/sheep.webp}}\n派 5 个去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}，下一个 {{images/unit_worker/villager-malians.webp}} 从 {{images/building_economy/town-center.webp}} 出来后 {{general/rally.webp}} 到 {{resources/wood.webp}} 直到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s4",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s4-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager-malians.webp}} 去 {{resources/gold.webp}}，{{general/build.webp}} {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}，然后留他挖金"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s5",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s5-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager-malians.webp}} 去 {{resources/berries.webp}}，{{general/build.webp}} {{images/building_economy/mill.webp}} 后留他采浆果\n然后 {{general/rally.webp}} 到 {{resources/wood.webp}} 直到 10 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s6-n1",
+          "text": "送 3 {{images/unit_worker/villager-malians.webp}} 从 {{images/landmark_malians/mansa-quarry-2.webp}} 去 {{resources/sheep.webp}}、1 个去 {{resources/wood.webp}}，让 {{resources/food.webp}} 上共 8 人（连同采 {{resources/berries.webp}} 的 {{images/unit_worker/villager-malians.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}，用 2 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-malians.webp}}，之后回 {{resources/wood.webp}}\n{{general/rally.webp}} 转 {{resources/gold.webp}}，等 {{resources/wood.webp}} 上有 10 人（含造 {{images/building_military/stable.webp}} 的 2 人）\n{{images/building_economy/mill.webp}} 造好后产 3 头 {{resources/cattle.webp}}，赶到你要 {{general/build.webp}} 第一座 {{images/building_malians/cattle-ranch-2.webp}} 的位置"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_malians/cattle-ranch-2.webp}}，用 1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-malians.webp}}\n{{images/building_military/stable.webp}} 造好后研发 {{images/unit_malians/warrior-scout-2.webp}} 老兵升级，然后排 1 个 {{images/unit_malians/warrior-scout-2.webp}} 开始骚扰对手"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s9",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s9-n1",
+          "text": "安全的话，{{general/build.webp}} 第二座 {{images/building_malians/pit-mine-1.webp}} 和 {{images/building_economy/house.webp}}\n不安全就先 {{general/build.webp}} {{images/building_military/archery-range.webp}}，尽可能先出 {{images/unit_infantry/archer-2.webp}} 守住这片\n研发 {{images/technology_economy/wheelbarrow.webp}} 和 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s10-n1",
+          "text": "{{general/build.webp}} 第二座 {{images/building_economy/mill.webp}} 产 {{resources/cattle.webp}}，同时另一座里研发 {{images/technology_economy/wheelbarrow.webp}}\n尽快产 {{images/unit_malians/sofa-2.webp}} 持续骚扰对手，并保持不停\n有机会就 {{general/build.webp}} {{images/building_military/archery-range.webp}} 防守，开始出 {{images/unit_infantry/archer-2.webp}}\n{{general/rally.webp}} 到 {{resources/gold.webp}} 直到 8 人，研发 {{images/technology_economy/specialized-pick.webp}}，然后 {{general/rally.webp}} 转 {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

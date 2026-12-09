@@ -1,0 +1,268 @@
+{
+  "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML",
+  "name": "The OP 'Valdemar Castle' Strategy",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/iwsk3L0UqUcRrOt4pKML",
+  "description": "Vikings 2 spear into 2TC",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s1-n1",
+          "text": "5 on {{resources/sheep.webp}} and 1 {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 22,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s2-n1",
+          "text": "Rally 2 new {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s3-n1",
+          "text": "Queue 2 {{images/unit_vikings/bondi.webp}} and harass enemy (gold, stone, lame deer)"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 66,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s4-n1",
+          "text": "Rally 2 new {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} and {{general/build.webp}} {{images/building_economy/mining-camp.webp}} . When you have enough {{resources/wood.webp}} for {{images/building_economy/mining-camp.webp}} you also pull the 2 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s5-n1",
+          "text": "Now {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s6-n1",
+          "text": "Rally {{resources/food.webp}} until age 2"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s7-n1",
+          "text": "Pull gold vills to {{resources/stone.webp}} when 200 gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s8",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s8-n1",
+          "text": "Age up with 2-3 {{images/unit_worker/villager.webp}} with {{images/landmark_vikings/konungr-hall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s9",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mining-camp.webp}} on {{resources/stone.webp}} and macro wood. New vills to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 3,
+        "gold": 0,
+        "stone": 4,
+        "builder": 9
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s10-n1",
+          "text": "Pre-Pull 9 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to go and {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} on {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s11-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s12-n1",
+          "text": "{{images/building_vikings/longhouse.webp}} immediately when possible"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-iwsk3L0UqUcRrOt4pKML-s13-n1",
+          "text": "Now make units and hit age 3 with {{images/landmark_vikings/valdemar-castle.webp}} at min 10."
+        }
+      ]
+    }
+  ]
+}

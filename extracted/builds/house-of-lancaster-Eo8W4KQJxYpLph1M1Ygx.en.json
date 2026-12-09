@@ -1,0 +1,232 @@
+{
+  "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx",
+  "name": "1 Manor Lords Timing (2026)",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/Eo8W4KQJxYpLph1M1Ygx",
+  "description": "See video link for guide",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s2-n1",
+          "text": "{{general/rally.webp}} 3 {{images/unit_worker/villager.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until age 2"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 115,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s4-n1",
+          "text": "{{general/build.webp}} {{images/landmark_english/abbey-of-kings.webp}} with 3 {{resources/gold.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 3,
+        "builder": 3
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s5-n1",
+          "text": "Macro 3 {{images/unit_worker/villager.webp}} to {{resources/stone.webp}} and {{general/rally.webp}} {{resources/tree.webp}} until {{images/building_lancaster/manor.webp}} on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s6-n1",
+          "text": "gather total 100 {{resources/stone.webp}} and pull off at 3:20"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s7",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_lancaster/manor.webp}} on {{resources/wood.webp}} with 2 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s8",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s8-n1",
+          "text": "{{images/building_military/stable.webp}} and queue {{images/unit_lancaster/lord_lancaster.webp}} until 4"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s9-n1",
+          "text": "2nd {{images/building_military/stable.webp}} or other production buildings. Remember blacksmith b4 8 mins"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s10",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s10-n1",
+          "text": "{{images/technology_military/iron-undermesh.webp}} and when its complete you dive with plenty of hobelars lords and some spear archer"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Eo8W4KQJxYpLph1M1Ygx-s11-n1",
+          "text": "After succesful dive and damage done, go back and heal at {{images/landmark_english/abbey-of-kings.webp}} and then 2nd dive into age 3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT",
+  "name": "金帐汗国怎么打（remix）",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "KingJWEn",
+  "source": "https://aoe4guides.com/builds/LBMlkbduGncgywLXzpVT",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s1-n1",
+          "text": "{{images/building_mongols/ovoo.webp}} {{images/landmark_golden_horde/golden_tent.webp}} {{images/building_mongols/ger.webp}} {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/food.webp}}\n第 8 个 {{images/unit_worker/villager-mongols.webp}} 采 {{resources/food.webp}}，然后派去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s2-n1",
+          "text": "需要 240 木材。150 用于生产、40 用于单位、50 用于蒙古包，留 200 食物。造马厩。升时代前先不造敖包\n2 个采金村民造帐篷，然后一直采金到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 177,
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s3-n1",
+          "text": "{{images/landmark_golden_horde/golden_tent.webp}} 金帐可汗二时代\n调 8 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/tree.webp}}\n升时代前派 {{images/unit_worker/villager-mongols.webp}} 去建第二个 {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s4",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": []
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s5-n1",
+          "text": "对非骑文明：{{images/unit_mongols/keshik-2.webp}} + {{images/unit_infantry/archer-2.webp}} + {{images/unit_golden_horde/khan.webp}} + {{images/unit_golden_horde/torguud.webp}} -> 施压\n对骑士文明：{{images/unit_infantry/spearman-1.webp}} + {{images/unit_infantry/archer-2.webp}}，{{images/building_golden_horde/fortified_outpost.webp}} 建在 {{resources/gold.webp}} 上\n上到 12 个 {{resources/wood.webp}} 才能出 {{images/building_golden_horde/stockyard.webp}}\n部队里始终带 {{images/unit_golden_horde/kharash.webp}}\n{{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s6",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}\n{{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}}\n断对手黄金，研究 {{images/technology_military/iron-undermesh.webp}}\n把 {{resources/wood.webp}} 的村民调去 {{resources/gold.webp}} {{resources/food.webp}}，准备 {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s7-n1",
+          "text": "{{images/technology_golden_horde/golden_tent_lumber_shields_age3.webp}}：适合很快要在 {{ages/age_3.webp}} 用 {{ages/age_2.webp}} 的部队收尾，或在 {{ages/age_3.webp}} 抗压，有助 {{images/building_golden_horde/stockyard.webp}} 转型\n{{images/technology_golden_horde/golden_tent_relic_ovoos_age3.webp}}：配合 {{images/technology_golden_horde/ovoo-tithe-4.webp}}（{{ages/age_4.webp}}）吃经济加成，风险更高"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s8",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s8-n1",
+          "text": "{{images/technology_golden_horde/golden_tent_stone_armies_age4.webp}}：可以用 {{resources/stone.webp}} 造兵\n{{images/technology_golden_horde/golden_tent_yam_network_trade_age4.webp}}：大量 {{resources/gold.webp}} 产出 + {{images/ability_golden_horde/stockyard_edict.webp}}\n但通常 {{images/ability_golden_horde/kharash_edict.webp}} 比 {{images/ability_golden_horde/stockyard_edict.webp}} 更好"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM",
+  "name": "Vikings - MarineLorD - Adaptive 2 TC",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "Krayt",
+  "source": "https://aoe4guides.com/builds/mOEZof0dWcz6sO8PpzoM",
+  "description": "Adaptive 2 TC with conditional openings and Feudal plans. Allocations are reference budgets at the displayed worker totals; keep extra villagers on the priority resource. Opening targets follow the video. Previously unquantified branches and post-2-TC budgets are suggested adaptations, not exact allocations stated by MarineLorD. Use more wood for Archers/Longhouses, more food for Horsemen, and food + gold for Fast Castle.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s1-n1",
+          "text": "{{general/build.webp}} the first {{images/building_vikings/longhouse.webp}} tightly beside the {{images/building_economy/town-center.webp}} . Protect space for future {{images/building_vikings/longhouse.webp}} . Scout the enemy resources."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s2-n1",
+          "text": "Reach 6 {{images/unit_worker/villager.webp}} on {{resources/food.webp}} , then send 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} . {{general/build.webp}} {{images/building_economy/mining-camp.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s3-n1",
+          "text": "At 400 {{resources/food.webp}} + 200 {{resources/gold.webp}} , use the 2 gold {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/landmark_vikings/baugr-fort.webp}} . {{images/landmark_vikings/konungr-hall.webp}} is also viable."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s4",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s4-n1",
+          "text": "Once stone is secure: {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} and a {{images/building_economy/mining-camp.webp}} on stone. Stop at 300 {{resources/stone.webp}} ; move stone miners to {{resources/wood.webp}} . Bank 400 {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s5-n1",
+          "text": "Use 7–9 {{images/unit_worker/villager.webp}} to {{general/build.webp}} the second {{images/building_economy/town-center.webp}} . Cover safe wood/deer; cover exposed {{resources/gold.webp}} against early Knights."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s6-n1",
+          "text": "Use 2 {{images/unit_worker/villager.webp}} to add the second {{images/building_vikings/longhouse.webp}} between the TCs if not already built. Return {{images/unit_worker/villager.webp}} to {{resources/food.webp}} and {{resources/gold.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s7",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 15,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s7-n1",
+          "text": "Keep adding protected {{images/building_vikings/longhouse.webp}} ; never let either {{images/building_economy/town-center.webp}} stop automatic {{images/unit_worker/villager.webp}} production."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s8",
+      "age": 2,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 26,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s8-n1",
+          "text": "Feudal army only: When safe after the military upgrades, research {{images/technology_economy/double-broadaxe.webp}} , {{images/technology_economy/wheelbarrow.webp}} , then {{images/technology_economy/survival-techniques.webp}} when useful. Skip this spending if racing to Castle. If taking Fast Castle, skip this allocation too; retain food + gold."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s9",
+      "age": 2,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s9-n1",
+          "text": "Keep both TCs working and add {{images/building_vikings/longhouse.webp}} before reaching the villager cap. Match army spending to enemy pressure."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s10",
+      "age": 3,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 14,
+        "gold": 8,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s10-n1",
+          "text": "Catch up on delayed {{images/technology_vikings/smithy.webp}} / {{images/technology_vikings/pasture-and-loom.webp}} . When transitioning to farms, upgrade {{images/building_vikings/longhouse.webp}} to {{images/technology_vikings/farmstead.webp}} first."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s11",
+      "age": 3,
+      "villagerCount": 60,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 20,
+        "gold": 8,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s11-n1",
+          "text": "Use 4 {{images/technology_vikings/farmstead.webp}} plus the 2 military-upgrade {{images/building_vikings/longhouse.webp}} to reach 6 upgraded {{images/building_vikings/longhouse.webp}} . Add {{images/technology_vikings/bee-skeps.webp}} later when wood allows."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s12",
+      "age": 3,
+      "villagerCount": 70,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 34,
+        "wood": 24,
+        "gold": 10,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s12-n1",
+          "text": "{{general/build.webp}} a safe {{images/building_vikings/sacred-grove.webp}} on a nearby relic when you can hold it. Add {{images/technology_vikings/bondi-forester.webp}} if producing many {{images/unit_vikings/bondi.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s13",
+      "age": 3,
+      "villagerCount": 80,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 42,
+        "wood": 18,
+        "gold": 12,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-mOEZof0dWcz6sO8PpzoM-s13-n1",
+          "text": "When ready for Imperial, favor {{images/landmark_vikings/kongens-d-r-cathedral.webp}} . Keep adding protected {{images/building_vikings/longhouse.webp}} ."
+        }
+      ]
+    }
+  ]
+}

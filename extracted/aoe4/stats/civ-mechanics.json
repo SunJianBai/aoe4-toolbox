@@ -1,0 +1,1279 @@
+{
+  "hre": {
+    "mechanics": [
+      {
+        "id": "hre-inspiration",
+        "name": "亚琛教堂 / 鼓舞",
+        "icon": "images/aoe4world/aachen-chapel-1.png",
+        "effect": "inspiredVillagers",
+        "value": 40,
+        "resources": [
+          "food",
+          "wood",
+          "gold",
+          "stone"
+        ],
+        "note": "亚琛教堂 7.5 格范围/教士鼓舞：只填实际受鼓舞的农民数（按食物/木材/黄金/石料分别填），这些农民采集 +40%；同一鼓舞不叠加，超出该资源农民总数的部分按总数截断"
+      },
+      {
+        "id": "hre-regnitz",
+        "name": "雷格尼茨圣物",
+        "icon": "images/aoe4world/regnitz-cathedral-2.png",
+        "effect": "perRelicIncome",
+        "gold": 80,
+        "max": 8,
+        "note": "驻扎圣物黄金 +100%；每件圣物按 80 金/分钟估算"
+      }
+    ]
+  },
+  "order-of-the-dragon": {
+    "mechanics": [
+      {
+        "id": "od-aachen",
+        "name": "亚琛教堂",
+        "icon": "images/aoe4world/aachen-chapel-1.png",
+        "effect": "percentAll",
+        "value": 15,
+        "note": "范围内所有村民采集 +15%，不需要教士驻守"
+      }
+    ]
+  },
+  "abbasid": {
+    "mechanics": [
+      {
+        "id": "ab-golden-age",
+        "name": "黄金时代",
+        "icon": "images/aoe4world/ability-golden-age-tier-1.png",
+        "effect": "goldenAge",
+        "value": 15,
+        "max": 5,
+        "thresholds": [
+          10,
+          20,
+          30,
+          50,
+          75
+        ],
+        "note": "17.0 五档门槛 10/20/30/50/75 栋；选已达成的最高档，低档效果一并生效；一档起村民采集 +15%"
+      }
+    ]
+  },
+  "ayyubids": {
+    "mechanics": [
+      {
+        "id": "ay-golden-age",
+        "name": "黄金时代",
+        "icon": "images/aoe4world/ability-golden-age-tier-1.png",
+        "effect": "goldenAge",
+        "value": 10,
+        "max": 5,
+        "thresholds": [
+          10,
+          20,
+          30,
+          50,
+          75
+        ],
+        "note": "智慧宫影响内 10/20/30/50/75 栋；一档起村民采集 +10%，低档一并生效（生产/攻城费用类未计入）"
+      }
+    ]
+  },
+  "chinese": {
+    "mechanics": [
+      {
+        "id": "ch-official",
+        "name": "命官监督",
+        "icon": "images/aoe4world/ability-supervise-1.png",
+        "effect": "supervise",
+        "value": 20,
+        "slots": 4,
+        "resources": [
+          "food",
+          "wood",
+          "gold",
+          "stone"
+        ],
+        "note": "四名命官，各自监督一种资源，被监督资源采集 +20%",
+        "productionBonus": 150
+      },
+      {
+        "id": "ch-granary",
+        "name": "谷仓",
+        "icon": "images/aoe4world/granary-1.png",
+        "effect": "stackPercentFarmFood",
+        "value": 10,
+        "max": 3,
+        "note": "每座谷仓让附近农田采集 +10%，最多 3 座叠加"
+      },
+      {
+        "id": "ch-pagoda",
+        "name": "宝塔中的圣物",
+        "icon": "images/aoe4world/pagoda-1.png",
+        "effect": "perRelicIncome",
+        "gold": 100,
+        "food": 62,
+        "wood": 62,
+        "stone": 25,
+        "max": 4,
+        "note": "每件放入宝塔的圣物 +100 金 / +62 食物 / +62 木材 / +25 石料 每分钟；同一圣物不要和普通圣物重复计"
+      }
+    ]
+  },
+  "zhu-xi": {
+    "mechanics": [
+      {
+        "id": "zx-official",
+        "name": "命官监督",
+        "icon": "images/aoe4world/imperial-official-1.png",
+        "effect": "supervise",
+        "value": 20,
+        "slots": 4,
+        "resources": [
+          "food",
+          "wood",
+          "gold",
+          "stone"
+        ],
+        "note": "四名命官，各自监督一种资源，被监督资源采集 +20%",
+        "productionBonus": 150
+      },
+      {
+        "id": "zx-granary",
+        "name": "谷仓",
+        "icon": "images/aoe4world/granary-1.png",
+        "effect": "stackPercentFarmFood",
+        "value": 10,
+        "max": 3,
+        "note": "每座谷仓让附近农田采集 +10%，最多 3 座叠加"
+      },
+      {
+        "id": "zx-techs",
+        "name": "命官科技",
+        "icon": "images/aoe4world/imperial-official-1.png",
+        "effect": "techRow",
+        "note": "朱熹三条命官科技：一条鞭法、地方巡查、帝王红玺",
+        "items": [
+          {
+            "id": "zx-single-whip",
+            "name": "一条鞭法",
+            "icon": "images/aoe4world/imperial-official-1.png",
+            "note": "命官移动速度 +50%"
+          },
+          {
+            "id": "zx-regional-inspection",
+            "name": "地方巡查",
+            "icon": "images/aoe4world/ability-supervise-1.png",
+            "effect": "supervisionTier",
+            "value": 300,
+            "note": "命官监督加速从 +150% 提升到 +300%"
+          },
+          {
+            "id": "zx-red-seal",
+            "name": "帝王红玺",
+            "icon": "images/aoe4world/imperial-official-1.png",
+            "effect": "extraOfficials",
+            "value": 2,
+            "note": "命官槽位 +2（4 → 6）"
+          }
+        ]
+      },
+      {
+        "id": "zx-pagoda",
+        "name": "宝塔中的圣物",
+        "icon": "images/aoe4world/pagoda-1.png",
+        "effect": "perRelicIncome",
+        "gold": 100,
+        "food": 62,
+        "wood": 62,
+        "stone": 25,
+        "max": 4,
+        "note": "每件放入宝塔的圣物 +100 金 / +62 食物 / +62 木材 / +25 石料 每分钟"
+      }
+    ]
+  },
+  "malians": {
+    "mechanics": [
+      {
+        "id": "ma-quarry",
+        "name": "皇家采石场",
+        "icon": "images/aoe4world/mansa-quarry-1.png",
+        "effect": "toggleIncome",
+        "value": 75,
+        "resources": [
+          "gold",
+          "stone"
+        ],
+        "note": "每分钟 75 资源，可切换黄金或石料（参考版）"
+      },
+      {
+        "id": "ma-cattle",
+        "name": "驻栏牛",
+        "icon": "images/aoe4world/cattle-ranch-2.png",
+        "effect": "perUnitFood",
+        "value": 25,
+        "max": 20,
+        "perFoodTech": 10,
+        "note": "每头牛 +25 食物/分，食物科技每级再 +10%（食物来源「牛」是村民采集，另算）；最多 20 头"
+      },
+      {
+        "id": "ma-corral",
+        "name": "富拉尼大围栏",
+        "icon": "images/aoe4world/grand-fulani-corral-2.png",
+        "effect": "corralFood",
+        "value": 16,
+        "countKey": "ma-cattle",
+        "note": "封建地标已建成：每头牛另 +16 食物/分"
+      },
+      {
+        "id": "ma-pit",
+        "name": "露天矿区",
+        "icon": "images/aoe4world/pit-mine-1.png",
+        "effect": "pitMine",
+        "value": 36,
+        "houseGold": 9,
+        "max": 12,
+        "houseDefault": 8,
+        "note": "每座矿区 36 金/分，周围每座房屋或采矿场 +9 金/分；房屋默认 8 座、最多 12"
+      }
+    ]
+  },
+  "tughluqid": {
+    "mechanics": [
+      {
+        "id": "tug-flat",
+        "name": "固定采集加成",
+        "icon": "images/aoe4world/hisar-academy-3.png",
+        "effect": "percentAll",
+        "value": 5,
+        "alwaysOn": true,
+        "note": "没有采集科技可点，四种资源固定 +5%"
+      },
+      {
+        "id": "tug-governor",
+        "name": "活跃总督",
+        "icon": "images/aoe4world/ability-atabeg-supervision-1.png",
+        "effect": "info",
+        "note": "总督就任后才激活希萨尔学院收益"
+      },
+      {
+        "id": "tug-hisar",
+        "name": "希萨尔学院",
+        "icon": "images/aoe4world/hisar-academy-3.png",
+        "effect": "perGovernorIncome",
+        "food": 70,
+        "gold": 70,
+        "requires": "tug-governor",
+        "note": "每位活跃总督 +70 食物/分、+70 黄金/分；必须先启用活跃总督"
+      }
+    ]
+  },
+  "delhi": {
+    "mechanics": [
+      {
+        "id": "de-hisar",
+        "name": "希萨尔学院",
+        "icon": "images/aoe4world/hisar-academy-3.png",
+        "effect": "perTechFood",
+        "value": 12,
+        "max": 20,
+        "note": "每完成一项合格普通科技或真实单位升阶 +12 食物/分钟；同基础 ID 去重，四项炮台升级不计"
+      },
+      {
+        "id": "de-scholar",
+        "name": "学者监督",
+        "icon": "images/game_ability_sultanate/garrisoned_scholars.webp",
+        "effect": "scholarSupervise",
+        "value": 150,
+        "note": "给当前生产的兵种各驻 1 位学者：该兵种生产速度 +150%（×2.5），再点取消"
+      }
+    ]
+  },
+  "rus": {
+    "mechanics": [
+      {
+        "id": "ru-fortress",
+        "name": "木制要塞",
+        "icon": "images/aoe4world/wooden-fortress-1.png",
+        "effect": "percentResource",
+        "resource": "wood",
+        "value": 20,
+        "note": "影响范围内的伐木场与城镇中心多交 20% 木材"
+      }
+    ]
+  },
+  "mongols": {
+    "mechanics": [
+      {
+        "id": "mo-redoubt",
+        "name": "草原据点",
+        "icon": "images/aoe4world/steppe-redoubt-2.png",
+        "effect": "percentResource",
+        "resource": "gold",
+        "value": 50,
+        "note": "黄金全部交草原据点：采金 +50%（参考版）"
+      },
+      {
+        "id": "mo-ovoo",
+        "name": "工作敖包数量",
+        "icon": "images/aoe4world/ovoo-1.png",
+        "effect": "perUnitResource",
+        "resource": "stone",
+        "values": [
+          70,
+          100,
+          140,
+          170
+        ],
+        "max": 3,
+        "note": "每个工作敖包按时代 +70/100/140/170 石料/分钟（参考版）"
+      },
+      {
+        "id": "mo-stupa",
+        "name": "白色浮屠",
+        "icon": "images/aoe4world/deer-stones-1.png",
+        "effect": "toggleIncome",
+        "resource": "stone",
+        "value": 240,
+        "note": "白色浮屠本地标已建成：+240 石料/分钟"
+      }
+    ]
+  },
+  "byzantines": {
+    "mechanics": [
+      {
+        "id": "by-irrigation",
+        "name": "水池灌溉",
+        "icon": "images/aoe4world/cistern-1.png",
+        "effect": "irrigationLevel",
+        "max": 5,
+        "note": "按游戏内水位对应灌溉加成：1–5 级 = +10% / +14% / +18% / +22% / +26%；只作用于勾选的资源",
+        "values": [
+          10,
+          14,
+          18,
+          22,
+          26
+        ]
+      },
+      {
+        "id": "by-military",
+        "name": "水池军事生产",
+        "icon": "images/aoe4world/cistern-1.png",
+        "effect": "waterMilitary",
+        "note": "水位 1–5：被监督的军事兵种生产速度 +20% / +40% / +60% / +80% / +100%"
+      }
+    ]
+  },
+  "ottomans": {
+    "mechanics": [
+      {
+        "id": "ot-minaret",
+        "name": "双子宣礼塔神学院",
+        "icon": "images/aoe4world/twin-minaret-medrese-1.png",
+        "effect": "percentFoodWhenSource",
+        "sources": [
+          "berries"
+        ],
+        "value": 50,
+        "note": "地标自带 4 丛浆果，可被村民以 +50% 速度采集：食物来源是浆果时按 +50% 算；不是浆果时按 4 名农民 × 60/分 = 240 食物/分 单独计入。浆果丛采完后 120 秒重生（等待时间未计入）。",
+        "flatOther": 240
+      },
+      {
+        "id": "ot-anatolian",
+        "name": "维齐尔点：安奈托利亚山丘",
+        "icon": "images/aoe4world/anatolian-hills-1.png",
+        "effect": "percentResources",
+        "resources": [
+          "gold",
+          "stone"
+        ],
+        "value": 15,
+        "note": "已取得该维齐尔点：采金、采石 +15%（12 只羊是一次赠送，不产生持续食物）"
+      }
+    ]
+  },
+  "golden-horde": {
+    "mechanics": [
+      {
+        "id": "gol-ovoo",
+        "name": "工作敖包",
+        "icon": "images/aoe4world/ovoo-1.png",
+        "effect": "perUnitResource",
+        "resource": "stone",
+        "values": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "max": 4,
+        "capByAge": true,
+        "boostEffect": "ovooBoost",
+        "note": "敖包建在石矿上、不需要村民：每个敖包产 60 石料/分（矿床枯竭也产），建造上限每个时代 +1（I–IV 最多 1–4 座）；敖包祭品 / 敖包仪式 / 圣物敖包各让每敖包 +20%"
+      },
+      {
+        "id": "gol-ovoo-techs",
+        "name": "敖包科技",
+        "icon": "images/aoe4world/ovoo-offering-3.png",
+        "effect": "techRow",
+        "note": "三条敖包科技，每条让每个敖包的石料产出 +20%",
+        "items": [
+          {
+            "id": "gol-ovoo-offering",
+            "name": "敖包祭品",
+            "icon": "images/aoe4world/ovoo-offering-3.png",
+            "effect": "ovooBoost",
+            "value": 20,
+            "note": "每个敖包石料产出 +20%"
+          },
+          {
+            "id": "gol-ovoo-ceremony",
+            "name": "敖包仪式",
+            "icon": "images/aoe4world/ovoo-ceremony-4.png",
+            "effect": "ovooBoost",
+            "value": 20,
+            "note": "每个敖包石料产出 +20%"
+          },
+          {
+            "id": "gol-relic-ovoos",
+            "name": "圣物敖包",
+            "icon": "images/aoe4world/relic-ovoos-2.png",
+            "effect": "ovooBoost",
+            "value": 20,
+            "note": "每个敖包石料产出 +20%，并解锁圣物敖包（不占普通敖包上限）"
+          }
+        ]
+      },
+      {
+        "id": "gol-relic-ovoo",
+        "name": "圣物敖包",
+        "icon": "images/aoe4world/relic-ovoos-2.png",
+        "effect": "perUnitResource",
+        "resource": "stone",
+        "values": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "max": 8,
+        "boostEffect": "ovooBoost",
+        "requires": "gol-relic-ovoos",
+        "note": "萨满消耗圣物建的敖包，不占普通敖包上限；每个同样 60 石料/分（同样吃敖包科技 +20% 加成）"
+      },
+      {
+        "id": "gol-ovoo-tithe",
+        "name": "敖包什一税",
+        "icon": "images/aoe4world/ovoo-tithe-4.png",
+        "effect": "countedIncome",
+        "countLabel": "敖包数（含圣物）",
+        "countKeys": [
+          "gol-ovoo",
+          "gol-relic-ovoo"
+        ],
+        "perUnit": {
+          "food": 60,
+          "wood": 60,
+          "gold": 10
+        },
+        "note": "研究后每个敖包（含圣物敖包）+60 食物 +60 木材 +10 黄金每分钟"
+      },
+      {
+        "id": "gol-stockyard",
+        "name": "牲畜围栏",
+        "icon": "images/aoe4world/stockyard-1.png",
+        "effect": "info",
+        "note": "替代农田与牧场：既是食物交存点也能采食物，每座最多 4 名村民；食物来源请选「牲畜围栏」，轮牧 / 过度放牧各 +10%（只对牲畜围栏生效）"
+      },
+      {
+        "id": "gol-stockyard-edict",
+        "name": "牲畜围栏法令",
+        "icon": "images/aoe4world/ability-stockyard-edict-5.png",
+        "effect": "countedIncome",
+        "perUnit": {
+          "gold": 10
+        },
+        "countLabel": "围栏采集村民数",
+        "max": 40,
+        "note": "黄金帐篷法令（需先研究「解锁牲畜围栏法令」）：强化哨站影响范围内、正在被采集的牲畜围栏，每名村民每 6 秒产 1 黄金（=10 黄金/分）；每座围栏最多 4 人，即每座最多 40 黄金/分"
+      },
+      {
+        "id": "gol-muscovy",
+        "name": "莫斯科贡赋",
+        "icon": "images/aoe4world/muscovy-yasak-2.png",
+        "effect": "countedIncome",
+        "countLabel": "持罗斯盾单位",
+        "base": {
+          "wood": 200
+        },
+        "perUnit": {
+          "wood": -3
+        },
+        "max": 66,
+        "strictMax": true,
+        "note": "每分钟 +200 木材，每名实际装备罗斯盾的单位 −3 木材；超过 66 名后规则未知，按参考版整项不计"
+      },
+      {
+        "id": "gol-yam",
+        "name": "驿站网络贸易",
+        "icon": "images/aoe4world/yam-network-trade-3.png",
+        "effect": "countedIncome",
+        "countLabel": "设防哨站数",
+        "perUnit": {
+          "gold": 60
+        },
+        "max": 6,
+        "note": "每座设防哨站让黄金帐篷 +10 黄金/10 秒（=60 黄金/分），最多计 6 座"
+      }
+    ],
+    "excludedGatherChains": [
+      "food"
+    ]
+  },
+  "jeanne-darc": {
+    "mechanics": [
+      {
+        "id": "je-consecrate",
+        "name": "圣化生产建筑",
+        "icon": "images/landmark_french/royal-institute.webp",
+        "effect": "unitCostDiscount",
+        "buildings": [
+          "town-center",
+          "capital-town-center",
+          "barracks",
+          "archery-range",
+          "stable",
+          "siege-workshop",
+          "monastery",
+          "market",
+          "dock",
+          "school-of-cavalry",
+          "chamber-of-commerce",
+          "college-of-artillery"
+        ],
+        "costs": {
+          "food": 0.75
+        },
+        "bonusCosts": {
+          "wood": 0.75,
+          "gold": 0.75
+        },
+        "bonusRequires": "je-ordinance-company",
+        "note": "已圣化的建筑生产单位食物 -25%；研究圣令连队后木材、黄金也各 -25%，石料不变。只圣化了部分建筑时按实际比例自行折算"
+      },
+      {
+        "id": "je-ordinance-company",
+        "name": "圣令连队",
+        "icon": "images/technology_jeanne/ordinance-company-3.webp",
+        "effect": "toggle",
+        "note": "已圣化建筑的单位木材、黄金再各 -25%"
+      },
+      {
+        "id": "je-cavalry-school",
+        "name": "骑兵学校",
+        "icon": "images/landmark_french/school-of-cavalry.webp",
+        "effect": "productionSpeed",
+        "buildings": [
+          "stable",
+          "school-of-cavalry"
+        ],
+        "value": 20,
+        "note": "骑兵学校建成后，马厩与骑兵学校生产 +20%（自身只乘一次，不重复相乘）"
+      },
+      {
+        "id": "je-college-of-artillery",
+        "name": "炮兵学院",
+        "icon": "images/landmark_french/college-of-artillery.webp",
+        "effect": "productionSpeed",
+        "buildings": [
+          "college-of-artillery"
+        ],
+        "value": 50,
+        "note": "炮兵学院建成后，其生产行 +50%"
+      },
+      {
+        "id": "je-tithe-barns",
+        "name": "什一税仓库",
+        "icon": "images/technology_religious/tithe-barns.webp",
+        "effect": "perRelicIncome",
+        "food": 40,
+        "wood": 40,
+        "stone": 10,
+        "needsToggle": true,
+        "note": "研究后每件已填圣物每分钟 +40 食物 / +40 木材 / +10 石料（假设圣物都驻扎在修道院）"
+      },
+      {
+        "id": "je-merchant-guilds",
+        "name": "商人公会",
+        "icon": "images/technology_french/merchant-guilds-4.webp",
+        "effect": "countedIncome",
+        "countKeys": [
+          "je-trade:trader"
+        ],
+        "perUnit": {
+          "gold": 10
+        },
+        "note": "每个活跃陆上商人另加 10 金/分钟（每 6 秒 1 金）；商船不计"
+      },
+      {
+        "id": "je-trade",
+        "name": "贸易",
+        "icon": "images/game_building_common/merchant_camp.webp",
+        "effect": "tradeCargo",
+        "options": [
+          "food",
+          "wood",
+          "gold"
+        ],
+        "perTrader": 80,
+        "perShip": 96,
+        "note": "陆上商人 80 货物/分钟，商船 96 货物/分钟（已含 +20%）；假设商人都在跑且主货物相同"
+      }
+    ]
+  },
+  "jin": {
+    "mechanics": [
+      {
+        "id": "jin-garden-food",
+        "name": "花园覆盖 · 食物",
+        "icon": "images/aoe4world/flower-pagoda-1.png",
+        "effect": "percentResource",
+        "resource": "food",
+        "value": 25,
+        "note": "假设全部食物村民都站在花园（花塔）范围内：食物采集 +25%；只建地标不算，骑马村民不套本页底数（参考版同口径）",
+        "rowGroup": "jin-garden"
+      },
+      {
+        "id": "jin-garden-wood",
+        "name": "花园覆盖 · 木材",
+        "icon": "images/aoe4world/flower-pagoda-1.png",
+        "effect": "percentResource",
+        "resource": "wood",
+        "value": 25,
+        "note": "假设全部木材村民都站在花园（花塔）范围内：木材采集 +25%；只建地标不算，骑马村民不套本页底数（参考版同口径）",
+        "rowGroup": "jin-garden"
+      },
+      {
+        "id": "jin-garden-gold",
+        "name": "花园覆盖 · 黄金",
+        "icon": "images/aoe4world/flower-pagoda-1.png",
+        "effect": "percentResource",
+        "resource": "gold",
+        "value": 25,
+        "note": "假设全部黄金村民都站在花园（花塔）范围内：黄金采集 +25%；只建地标不算，骑马村民不套本页底数（参考版同口径）",
+        "rowGroup": "jin-garden"
+      },
+      {
+        "id": "jin-garden-stone",
+        "name": "花园覆盖 · 石料",
+        "icon": "images/aoe4world/flower-pagoda-1.png",
+        "effect": "percentResource",
+        "resource": "stone",
+        "value": 25,
+        "note": "假设全部石料村民都站在花园（花塔）范围内：石料采集 +25%；只建地标不算，骑马村民不套本页底数（参考版同口径）",
+        "rowGroup": "jin-garden"
+      },
+      {
+        "id": "jin-small-forests",
+        "name": "塔林区域",
+        "icon": "images/aoe4world/pagoda-forest-3.png",
+        "effect": "countedIncome",
+        "countLabel": "塔林区域数",
+        "perUnit": {
+          "wood": 40
+        },
+        "max": 15,
+        "note": "每片小塔林每 30 秒产 20 木材（=40 木材/分钟），最多计 15 片；不因为建了地标就默认满额"
+      }
+    ]
+  },
+  "house-of-lancaster": {
+    "mechanics": [
+      {
+        "id": "hl-manor",
+        "name": "庄园",
+        "icon": "images/aoe4world/manor-2.png",
+        "effect": "countedIncome",
+        "countLabel": "庄园数",
+        "perUnit": {
+          "food": 30,
+          "wood": 10
+        },
+        "note": "每座庄园 30 食物 + 10 木材/分；填实际建成的庄园数，不因有地标就默认满额"
+      },
+      {
+        "id": "hl-manor-villagers",
+        "name": "庄园范围内村民",
+        "icon": "images/aoe4world/manor-2.png",
+        "effect": "countedIncome",
+        "countLabel": "范围内村民数",
+        "perUnit": {
+          "food": 4,
+          "wood": 2
+        },
+        "requires": "hl-manor",
+        "requiresPositiveCount": "hl-manor",
+        "note": "庄园范围内的村民每人 +4 食物 +2 木材/分，每人只计一座庄园；庄园数为 0 时不计"
+      },
+      {
+        "id": "hl-scutage",
+        "name": "免役税",
+        "icon": "images/aoe4world/scutage-4.png",
+        "effect": "countedIncome",
+        "countKeys": [
+          "hl-manor"
+        ],
+        "countLabel": "庄园数",
+        "perUnit": {
+          "gold": 30
+        },
+        "note": "研究免役税后每座庄园再 +30 黄金/分（数量跟随上面的庄园数）"
+      },
+      {
+        "id": "hl-burgundian-imports",
+        "name": "勃艮第进口货物",
+        "icon": "images/aoe4world/burgundian-imports-3.png",
+        "effect": "unitCostDiscount",
+        "units": [
+          "handcannoneer"
+        ],
+        "costs": {
+          "food": 0.75,
+          "wood": 0.75,
+          "gold": 0.75,
+          "stone": 0.75
+        },
+        "note": "只让单体火枪兵便宜 25%（参考版同口径，批次与其它兵种不折扣）"
+      },
+      {
+        "id": "hl-hill-training",
+        "name": "山地训练",
+        "icon": "images/aoe4world/hill-training-3.png",
+        "effect": "productionSpeed",
+        "units": [
+          "hobelar"
+        ],
+        "value": 100,
+        "note": "骑马步兵生产速度 ×2（参考版同口径，只作用于骑马步兵）"
+      },
+      {
+        "id": "hl-dock-discount",
+        "name": "码头船价 −10%",
+        "icon": "images/aoe4world/dock-1.png",
+        "effect": "unitCostDiscount",
+        "alwaysOn": true,
+        "buildings": [
+          "dock"
+        ],
+        "costs": {
+          "food": 0.9,
+          "wood": 0.9,
+          "gold": 0.9,
+          "stone": 0.9
+        },
+        "note": "兰开斯特在码头生产的船只成本 −10%（常开，参考版的静态生产修正）"
+      }
+    ]
+  },
+  "macedonian": {
+    "mechanics": [
+      {
+        "id": "mac-winery-food",
+        "name": "大酒庄范围 · 食物",
+        "icon": "images/aoe4world/grand-winery-1.png",
+        "effect": "percentFoodWhenSource",
+        "value": 35,
+        "sources": [
+          "berries",
+          "sheep",
+          "farm",
+          "deer",
+          "boar",
+          "cattle",
+          "stockyard"
+        ],
+        "note": "全部食物村民实际在大酒庄光环内：食物采集 +35%（17.0）；不作用渔船/被动食物，页面用食物来源列表排除「鱼」"
+      },
+      {
+        "id": "mac-arsenal-mint-range",
+        "name": "铸银实际范围有效",
+        "icon": "images/aoe4world/ability-varangian-arsenal-influence-1.png",
+        "effect": "toggle",
+        "note": "只对仍在瓦兰吉兵工厂范围内的矿营/非首都城镇中心累计交存按 12%/分产银；不是当前库存或当前白银流量"
+      },
+      {
+        "id": "mac-mined-gold",
+        "name": "合资格原矿金",
+        "icon": "images/aoe4world/mining-camp-1.png",
+        "effect": "countedSilver",
+        "perUnitSilver": 0.4,
+        "countLabel": "原矿金/分",
+        "alwaysOn": true,
+        "note": "金矿开采并交到矿营/非首都城镇中心的实际原矿金；白银副产 40%，不含贸易、圣物或赐福"
+      },
+      {
+        "id": "mac-mined-stone",
+        "name": "合资格原矿石",
+        "icon": "images/aoe4world/mining-camp-1.png",
+        "effect": "countedSilver",
+        "perUnitSilver": 0.4,
+        "countLabel": "原矿石/分",
+        "alwaysOn": true,
+        "note": "石矿开采并交到矿营/非首都城镇中心的实际原矿石；白银副产 40%，不把矿采倍率再乘一次"
+      },
+      {
+        "id": "mac-arsenal-mint",
+        "name": "铸银累计交存",
+        "icon": "images/aoe4world/varangian-arsenal-2.png",
+        "effect": "countedSilver",
+        "perUnitSilver": 0.12,
+        "countLabel": "累计已交白银",
+        "requires": "mac-arsenal-mint-range",
+        "alwaysOn": true,
+        "note": "范围内矿营/非首都城镇中心累计已交存白银的 12%/分；累计真实采矿交存，不是当前库存或再生白银"
+      },
+      {
+        "id": "mac-winery-relic",
+        "name": "酒庄圣物银",
+        "icon": "images/aoe4world/grand-winery-1.png",
+        "effect": "countedSilver",
+        "perUnitSilver": 1,
+        "countLabel": "实际银/分",
+        "alwaysOn": true,
+        "note": "大酒庄圣物实际白银收入，直接填当前到账值；同一圣物不要再填普通产金圣物"
+      }
+    ]
+  },
+  "knights-templar": {
+    "mechanics": [
+      {
+        "id": "kt-treasure-towers",
+        "name": "藏宝塔",
+        "icon": "images/aoe4world/treasure-towers-3.png",
+        "effect": "toggle",
+        "note": "研究后，堡垒范围内修道院、圣地与朝圣者的黄金产出 +20%；需与实际范围条件配合使用"
+      },
+      {
+        "id": "kt-treasure-relic",
+        "name": "范围内圣物黄金",
+        "icon": "images/aoe4world/treasure-towers-3.png",
+        "effect": "countedIncome",
+        "countLabel": "圣物黄金/分",
+        "perUnit": {
+          "gold": 0.2
+        },
+        "requires": "kt-treasure-towers",
+        "alwaysOn": true,
+        "note": "填堡垒范围内圣物当前产金/分；藏宝塔另加 20%，不增加什一税食物/木材/石料"
+      },
+      {
+        "id": "kt-treasure-sacred",
+        "name": "范围内圣地黄金",
+        "icon": "images/aoe4world/treasure-towers-3.png",
+        "effect": "countedIncome",
+        "countLabel": "圣地黄金/分",
+        "perUnit": {
+          "gold": 0.2
+        },
+        "requires": "kt-treasure-towers",
+        "alwaysOn": true,
+        "note": "填堡垒范围内圣地当前产金/分；藏宝塔另加 20%，与圣物分开填，避免重复"
+      },
+      {
+        "id": "kt-safe-passage",
+        "name": "安全通道（朝圣）",
+        "icon": "images/aoe4world/safe-passage-2.png",
+        "effect": "toggle",
+        "note": "研究后启用朝圣者；每 60 秒生成 1 名，初始 1 名、每座堡垒 +1（最多 10）"
+      },
+      {
+        "id": "kt-pilgrimage",
+        "name": "朝圣实际到账黄金",
+        "icon": "images/aoe4world/safe-passage-2.png",
+        "effect": "countedIncome",
+        "countLabel": "到账黄金/分",
+        "perUnit": {
+          "gold": 1
+        },
+        "requires": "kt-safe-passage",
+        "alwaysOn": true,
+        "note": "填朝圣者实际到账总金/分（已含热那亚等加成）；不按路线、距离或失败率推算，也不重复乘加成"
+      },
+      {
+        "id": "kt-landscape-wood",
+        "name": "景观保护 · 木材采集",
+        "icon": "images/aoe4world/landscape-preservation-1.png",
+        "effect": "percentResourceByAge",
+        "resource": "wood",
+        "values": [
+          0,
+          20,
+          35,
+          50
+        ],
+        "alwaysOn": true,
+        "note": "圣殿骑士团伐木无需伐木场、自动交存：基础 0.60 木/秒 = 36/分（不含往返损耗），按时代累计 +20% / +15% / +15%（黑暗 36、封建 43.2、城堡 48.6、帝王 54/分）；没有双阔斧/木材保存/横切锯科技，木材采集链整行隐藏"
+      },
+      {
+        "id": "kt-wood-to-food",
+        "name": "林地经济 · 木材 20% 转食物",
+        "icon": "images/aoe4world/landscape-preservation-1.png",
+        "effect": "woodToFood",
+        "ratio": 0.2,
+        "alwaysOn": true,
+        "note": "伐木收入的 20% 自动转为食物，按当前木材农民数 × 木材采集率计算；不需要玩家填观察值，也不乘食物科技、不递归"
+      },
+      {
+        "id": "kt-kingdom-of-france",
+        "name": "法兰西指挥所",
+        "icon": "images/aoe4world/kingdom-of-france-1.png",
+        "effect": "toggle",
+        "note": "每次升时代三选一；法兰西指挥所让陆上军事单位生产 +15%、黄金费用 −5%"
+      },
+      {
+        "id": "kt-france-production",
+        "name": "法兰西 · 陆军生产 +15%",
+        "icon": "images/aoe4world/kingdom-of-france-1.png",
+        "effect": "productionSpeed",
+        "buildings": [
+          "barracks",
+          "archery-range",
+          "stable",
+          "siege-workshop"
+        ],
+        "value": 15,
+        "requires": "kt-kingdom-of-france",
+        "alwaysOn": true,
+        "note": "只加速陆上军事建筑（兵营/靶场/马厩/攻城武器厂）；不影响码头船只、宗教与支援单位"
+      },
+      {
+        "id": "kt-france-gold",
+        "name": "法兰西 · 黄金费用 −5%",
+        "icon": "images/aoe4world/kingdom-of-france-1.png",
+        "effect": "unitCostDiscount",
+        "buildings": [
+          "barracks",
+          "archery-range",
+          "stable",
+          "siege-workshop"
+        ],
+        "costs": {
+          "gold": 0.95
+        },
+        "requires": "kt-kingdom-of-france",
+        "alwaysOn": true,
+        "note": "只让陆上军事单位黄金费用 ×0.95；不减免研究费、船价或其它资源"
+      },
+      {
+        "id": "kt-siege-wood",
+        "name": "攻城器木材 −25%",
+        "icon": "images/aoe4world/siege-workshop-3.png",
+        "effect": "unitCostDiscount",
+        "buildings": [
+          "siege-workshop"
+        ],
+        "costs": {
+          "wood": 0.75
+        },
+        "alwaysOn": true,
+        "note": "圣殿骑士团攻城武器厂生产的攻城单位木材费用 ×0.75，黄金不随之折扣"
+      },
+      {
+        "id": "kt-republic-of-venice",
+        "name": "威尼斯指挥所",
+        "icon": "images/aoe4world/republic-of-venice-3.png",
+        "effect": "toggle",
+        "note": "升城堡时三选一；最多 5 名威尼斯商人，收入用下方合计实测值，不建立持续训练队列"
+      },
+      {
+        "id": "kt-venetian-gold",
+        "name": "威尼斯商人合计黄金",
+        "icon": "images/aoe4world/republic-of-venice-3.png",
+        "effect": "countedIncome",
+        "countLabel": "合计黄金/分",
+        "perUnit": {
+          "gold": 1
+        },
+        "requires": "kt-republic-of-venice",
+        "alwaysOn": true,
+        "note": "填实际存活威尼斯商人的合计路线收入/分（最多 5 名）；不乘人数、不套普通商人估计"
+      }
+    ],
+    "excludedGatherChains": [
+      "wood"
+    ],
+    "baseGatherRates": {
+      "wood": 36
+    }
+  },
+  "sengoku-daimyo": {
+    "excludedSpecials": [
+      "upgrade_econ_villager_hunting_gear_1"
+    ],
+    "mechanics": [
+      {
+        "id": "sen-survival",
+        "name": "生存技术（开局免费）",
+        "icon": "images/game_technology_graduated/hunting_villager.webp",
+        "effect": "percentFoodWhenHunt",
+        "value": 15,
+        "alwaysOn": true,
+        "note": "战国开局已免费研究生存技术：狩猎（鹿/野猪）+15% 自动生效，不能取消，也不重复收研究费"
+      },
+      {
+        "id": "sen-estate-barracks",
+        "name": "庄园范围 · 兵营",
+        "icon": "images/aoe4world/hojo-clan-daimyo-estate-2.png",
+        "effect": "productionSpeed",
+        "buildings": [
+          "barracks"
+        ],
+        "value": 20,
+        "note": "实际位于任一大名庄园影响范围内的兵营生产 +20%；只对兵营，不影响宗教/攻城/船只",
+        "rowGroup": "sen-estate"
+      },
+      {
+        "id": "sen-estate-archery",
+        "name": "庄园范围 · 靶场",
+        "icon": "images/aoe4world/hojo-clan-daimyo-estate-2.png",
+        "effect": "productionSpeed",
+        "buildings": [
+          "archery-range"
+        ],
+        "value": 20,
+        "note": "实际位于任一大名庄园影响范围内的靶场生产 +20%；只对靶场",
+        "rowGroup": "sen-estate"
+      },
+      {
+        "id": "sen-estate-stable",
+        "name": "庄园范围 · 马厩",
+        "icon": "images/aoe4world/hojo-clan-daimyo-estate-2.png",
+        "effect": "productionSpeed",
+        "buildings": [
+          "stable"
+        ],
+        "value": 20,
+        "note": "实际位于任一大名庄园影响范围内的马厩生产 +20%；只对马厩",
+        "rowGroup": "sen-estate"
+      },
+      {
+        "id": "sen-matsuri",
+        "name": "祭典范围",
+        "icon": "images/aoe4world/matsuri-1.png",
+        "effect": "festivalPercent",
+        "values": [
+          10,
+          20,
+          30
+        ],
+        "resources": [
+          "food",
+          "wood",
+          "gold",
+          "stone"
+        ],
+        "note": "选祭典当前档位 10%/20%/30%，再勾选全部村民都在同一个祭典范围内的资源；不能把多个祭典或屋台存活数相乘"
+      },
+      {
+        "id": "sen-yatai",
+        "name": "屋台（满覆盖）",
+        "icon": "images/aoe4world/yatai-1.png",
+        "effect": "countedIncome",
+        "countLabel": "运作屋台数",
+        "perUnit": {
+          "food": 60
+        },
+        "max": 6,
+        "maxByAgeOffset": 2,
+        "alwaysOn": true,
+        "note": "官方 17.0：屋台每 5 秒从周围食物来源产食物，基础 10/分、满覆盖 60/分；研究「屋台农田采集」后上限 80/分。这里按满覆盖 60 计，来源不足时请按实际下调；上限随时代 3–6 台，不预测行程或失败，送达 50 食物奖励不计"
+      },
+      {
+        "id": "sen-yatai-farm",
+        "name": "屋台农田采集",
+        "icon": "images/aoe4world/yatai-farm-gather-2.png",
+        "effect": "countedIncome",
+        "countKeys": [
+          "sen-yatai"
+        ],
+        "countLabel": "屋台数",
+        "perUnit": {
+          "food": 20
+        },
+        "note": "研究后每台屋台上限从 60 提高到 80 食物/分（+20/台）；数量跟随上面的屋台数，80 是「每块农田 +4、上限 80」的封顶值"
+      },
+      {
+        "id": "sen-temple-discount",
+        "name": "平等院训练 · 一向一揆僧侣",
+        "icon": "images/aoe4world/temple-of-equality-2.png",
+        "effect": "unitCostDiscount",
+        "buildings": [
+          "temple-of-equality"
+        ],
+        "units": [
+          "ikko-ikki-monk"
+        ],
+        "costs": {
+          "food": 0.75,
+          "wood": 0.75,
+          "gold": 0.75,
+          "stone": 0.75
+        },
+        "note": "勾选表示一向一揆僧侣在平等院训练：单位成本 ×0.75（食物/黄金等按比例）；在佛寺训练时保持关闭，其他寺院原价"
+      },
+      {
+        "id": "sen-mineral-byproduct",
+        "name": "矿脉副产",
+        "icon": "images/aoe4world/mining-camp-1.png",
+        "effect": "mineralByproduct",
+        "ratio": 0.2,
+        "alwaysOn": true,
+        "note": "金矿村民产出 20% 石料、石矿村民产出 20% 黄金；按当前矿工分配估算，不递归乘科技"
+      }
+    ]
+  },
+  "japanese": {
+    "mechanics": [
+      {
+        "id": "ja-farm-tier",
+        "name": "大名府邸 · 农田覆盖",
+        "icon": "images/aoe4world/daimyo-manor-1.png",
+        "effect": "farmTierPercent",
+        "values": [
+          20,
+          40,
+          60
+        ],
+        "alwaysOn": true,
+        "note": "全部农田实际位于同一档大名府邸范围内：大名府邸/大名官邸/幕府城分别让农田 +20%/+40%/+60%；三档互斥不相乘，混合范围不套用，只对食物来源=农田生效"
+      },
+      {
+        "id": "ja-go-shintai",
+        "name": "御神体",
+        "icon": "images/aoe4world/floating-gate-2.png",
+        "effect": "goShintai",
+        "pads": [
+          {
+            "id": "farmhouse",
+            "name": "农舍",
+            "icon": "images/aoe4world/farmhouse-1.png",
+            "resource": "food",
+            "value": 70
+          },
+          {
+            "id": "lumber-camp",
+            "name": "伐木场",
+            "icon": "images/aoe4world/lumber-camp-1.png",
+            "resource": "wood",
+            "value": 70
+          },
+          {
+            "id": "forge",
+            "name": "锻造厂",
+            "icon": "images/aoe4world/forge-1.png",
+            "resource": "gold",
+            "value": 50
+          }
+        ],
+        "militaryBonus": 125,
+        "townCenterBonus": 30,
+        "militaryBuildings": [
+          "barracks",
+          "archery-range",
+          "stable",
+          "siege-workshop",
+          "dock"
+        ],
+        "townCenterBuildings": [
+          "town-center",
+          "capital-town-center"
+        ],
+        "capacity": 4,
+        "capacityWithTech": 6,
+        "capacityTech": "ja-bunrei",
+        "alwaysOn": true,
+        "note": "御神体总数 4 件（研究分灵后 6 件）：放在农舍/伐木场/锻造厂各产 70 食物/70 木材/50 黄金每分钟；放在军事建筑或码头每件 +125% 生产，放在城镇中心每件 +30%。超过上限时全部效果不计"
+      },
+      {
+        "id": "ja-bunrei",
+        "name": "分灵",
+        "icon": "images/aoe4world/bunrei-4.png",
+        "effect": "toggle",
+        "note": "研究后御神体上限从 4 件提高到 6 件；不会自动假设已有两件放入"
+      },
+      {
+        "id": "ja-zen",
+        "name": "禅宗",
+        "icon": "images/aoe4world/zen-3.png",
+        "effect": "toggle",
+        "note": "研究后每名实际存活的佛教僧侣每分钟 +25 黄金；寺院生产队列数量不是僧侣人数"
+      },
+      {
+        "id": "ja-monks",
+        "name": "存活佛教僧侣",
+        "icon": "images/aoe4world/buddhist-monk-3.png",
+        "effect": "countedIncome",
+        "countLabel": "实际存活僧侣",
+        "perUnit": {
+          "gold": 25
+        },
+        "requires": "ja-zen",
+        "alwaysOn": true,
+        "note": "只填实际存活的佛教僧侣；需先研究禅宗，每位 +25 黄金/分"
+      },
+      {
+        "id": "ja-mineral-byproduct",
+        "name": "矿脉副产",
+        "icon": "images/aoe4world/mining-camp-1.png",
+        "effect": "mineralByproduct",
+        "ratio": 0.2,
+        "alwaysOn": true,
+        "note": "村民交存黄金时额外产生 20% 石料、交存石料时额外产生 20% 黄金；按当前矿工分配估算，不递归"
+      }
+    ],
+    "excludedGatherChains": [
+      "food"
+    ]
+  },
+  "french": {
+    "mechanics": [
+      {
+        "id": "fr-castle-influence",
+        "name": "城堡范围 · 靶场/马厩成本",
+        "icon": "images/aoe4world/keep-3.png",
+        "effect": "unitCostDiscount",
+        "buildings": [
+          "archery-range",
+          "stable"
+        ],
+        "costs": {
+          "food": 0.8,
+          "wood": 0.8,
+          "gold": 0.8,
+          "stone": 0.8
+        },
+        "discountBonus": 5,
+        "discountBonusRequires": "fr-enlistment-incentives",
+        "note": "城堡影响范围内的靶场/马厩生产单位成本 −20%；研究募兵奖励后再 −5%，合计 −25%。只作用于这两个建筑，不含兵营/攻城厂/码头"
+      },
+      {
+        "id": "fr-enlistment-incentives",
+        "name": "募兵奖励",
+        "icon": "images/aoe4world/enlistment-incentives-3.png",
+        "effect": "toggle",
+        "note": "研究后法国城堡影响里的靶场/马厩单位成本从 −20% 提高到 −25%（额外 −5 个百分点），不是再乘一次 95%"
+      },
+      {
+        "id": "fr-cavalry-school",
+        "name": "骑兵学校",
+        "icon": "images/aoe4world/school-of-cavalry-1.png",
+        "effect": "productionSpeed",
+        "buildings": [
+          "stable"
+        ],
+        "value": 20,
+        "note": "建成骑兵学校地标后，所有马厩生产速度 +20%；只对马厩，不含靶场/兵营"
+      }
+    ]
+  }
+}

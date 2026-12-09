@@ -1,0 +1,293 @@
+{
+  "id": "preset-malians-HhCfM2EIEHN7ryqffWff",
+  "name": "Classic malians opener",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Astralfr",
+  "source": "https://aoe4guides.com/builds/HhCfM2EIEHN7ryqffWff",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s1-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} to {{resources/tree.webp}} take 150 {{resources/wood.webp}} then back {{resources/food.webp}} , 1 {{images/unit_worker/villager-malians.webp}} to {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} and 7 {{images/building_economy/house.webp}} take 10 {{resources/gold.webp}} then back {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s2-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager-malians.webp}} to 2nd {{resources/tree.webp}} to 25 {{resources/wood.webp}} back {{resources/food.webp}} , {{general/rally.webp}} {{resources/food.webp}} until 14"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s3-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} {{images/landmark_malians/mansa-quarry-2.webp}} back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s4-n1",
+          "text": "Gather 50 {{resources/wood.webp}} to {{resources/tree.webp}} then {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} to woodline, {{general/rally.webp}} until 10 on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}} {{resources/berries.webp}} then back {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 251,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s6-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} & {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s7-n1",
+          "text": "{{images/building_military/barracks.webp}} produce {{images/unit_malians/donso-1.webp}} with 1 {{images/unit_worker/villager-malians.webp}} from {{resources/food.webp}} , {{general/rally.webp}} {{resources/food.webp}} when 10 on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s8-n1",
+          "text": "{{images/building_military/archery-range.webp}} produce {{images/unit_malians/javelin-thrower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s9-n1",
+          "text": "1 {{images/unit_worker/villager-malians.webp}} from {{resources/wood.webp}} to {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} and start {{images/building_economy/house.webp}} (total : 7) with 2 donsos and 2 javs to protect him, {{general/build.webp}} {{images/building_economy/mining-camp.webp}} then back {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s10-n1",
+          "text": "upgrade {{images/technology_economy/horticulture.webp}} keep producing unit : 07 donsos & 04 jav"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 415,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s11-n1",
+          "text": "1 {{images/building_malians/cattle-ranch-2.webp}} from 1 {{images/unit_worker/villager-malians.webp}} {{resources/food.webp}} and produce 03 {{resources/cattle.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s12-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} {{resources/food.webp}} to {{resources/deer.webp}} and 4 {{general/build.webp}} {{images/building_economy/mill.webp}} ,1 {{images/unit_worker/villager-malians.webp}} {{images/building_malians/toll-outpost-1.webp}} , protect them with your army and kill deer near mill"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s13-n1",
+          "text": "07 donsos & 04 jav : start again to produce\nContinue to make units until you have minimum 12 cows then you can go age 3, if opponent make 2tc and fast castle, don't make more units and go 20 cows to AGE 3"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 475,
+      "notes": [
+        {
+          "id": "preset-malians-HhCfM2EIEHN7ryqffWff-s14-n1",
+          "text": "2 {{images/unit_worker/villager-malians.webp}} from {{resources/food.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj",
+  "name": "2TC Ottoman",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Swing",
+  "source": "https://aoe4guides.com/builds/a3RKgmLkPdkLSaR3OCpj",
+  "description": "2TC Ottoman Beasty guide (February 2024)\n- Can be play +- vs any civ\nMatchups:\n- English - hardest - they push too fast with LB and military school produces spearman\n- Zhu Xi and China - rough",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s1-n1",
+          "text": "Start: 5 {{images/unit_worker/villager-ottomans.webp}} {{resources/stone.webp}} 1 {{images/unit_worker/villager-ottomans.webp}} {{resources/sheep.webp}} {{resources/food.webp}}\nRally TC to food until 9 {{images/unit_worker/villager-ottomans.webp}} {{resources/sheep.webp}} {{resources/food.webp}}\nGoal is to get 50 stone mined (=1 run without building mining camp -> enough stone for military school)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s2-n1",
+          "text": "Move 5 {{images/unit_worker/villager-ottomans.webp}} {{resources/stone.webp}} to {{resources/wood.webp}} (until 50 wood = with 5 villagers it means 1 run)\nMove 2 {{images/unit_worker/villager-ottomans.webp}} {{resources/sheep.webp}} {{resources/food.webp}} to {{general/build.webp}} {{images/building_ottomans/military-school-1.webp}} ({{general/build.webp}} military buildings in back of your base to not lose it if pushed)\nWood villagers are then moved to food, workers that were building military school too and one of them builds house"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s3-n1",
+          "text": "Move 5 {{images/unit_worker/villager-ottomans.webp}} {{resources/wood.webp}} to {{resources/sheep.webp}} {{resources/food.webp}}\nWhen military school is finished -> 1 {{images/unit_worker/villager-ottomans.webp}} from {{images/building_ottomans/military-school-1.webp}} builds {{images/building_economy/house.webp}} (do not {{general/build.webp}} house where you are going to {{general/build.webp}} military buildings so they are in blacksmith bonus range)\n1 {{images/unit_worker/villager-ottomans.webp}} from {{images/building_economy/house.webp}} goes to {{resources/sheep.webp}} {{resources/food.webp}} (so there will be 9 vills on food)\nChange TC rally point to {{resources/gold.webp}} until 3 {{images/unit_worker/villager-ottomans.webp}}\nOur target at this stage is to have 9 food and 3 gold vills"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s4-n1",
+          "text": "When 9 {{images/unit_worker/villager-ottomans.webp}} {{resources/sheep.webp}} {{resources/food.webp}} and 3 {{images/unit_worker/villager-ottomans.webp}} {{resources/gold.webp}} (until 200 gold)\nRally TC to food until age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s5-n1",
+          "text": "When 200 {{resources/gold.webp}} move 3 {{images/unit_worker/villager-ottomans.webp}} {{resources/gold.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s6-n1",
+          "text": "Age up with {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} with 5 {{images/unit_worker/villager-ottomans.webp}} from {{resources/sheep.webp}} {{resources/food.webp}}\n- {{general/build.webp}} Twin Minaret right next to TC but not too close to berries, so workers on Minaret are not in rage of berries\n- Do not {{general/build.webp}} it in the place where you will place military buildings\nTwin Minaret can support 5 {{images/unit_worker/villager-ottomans.webp}}\nWhen {{images/technology_economy/horticulture.webp}} researched, reduce it to 4 {{images/unit_worker/villager-ottomans.webp}} , when {{images/technology_economy/fertilization.webp}} researched, reduce them to 3 {{images/unit_worker/villager-ottomans.webp}} or just keep 4 all the time to make it easier"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s7-n1",
+          "text": "During age up, move 4 {{images/unit_worker/villager-ottomans.webp}} {{resources/sheep.webp}} {{resources/food.webp}} to {{resources/wood.webp}} and {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}\nRally TC to {{resources/wood.webp}} until 8\nChop 2 {{resources/tree.webp}} next to TC"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s8",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 6,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s8-n1",
+          "text": "1 {{images/unit_worker/villager-ottomans.webp}} {{resources/wood.webp}} builds {{images/building_economy/house.webp}} then moves to {{general/build.webp}} {{images/building_economy/mining-camp.webp}} at {{resources/stone.webp}}\nWhen 2 trees chopped, move 5 {{images/unit_worker/villager-ottomans.webp}} {{resources/wood.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s9-n1",
+          "text": "5 {{images/unit_worker/villager-ottomans.webp}} from age up stay on {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} (see more above about villagers on Minaret)\nSwitch {{images/building_ottomans/military-school-1.webp}} to Sipahi and harras\nMove 4 {{images/unit_worker/villager-ottomans.webp}} from {{resources/sheep.webp}} {{resources/food.webp}} to {{resources/wood.webp}}\nRally TC to {{resources/stone.webp}} until 650 {{resources/stone.webp}} for 2TC\n350 stone is for 2TC and 300 is for military schools"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 9,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s10-n1",
+          "text": "{{general/build.webp}} 2TC with 8 {{images/unit_worker/villager-ottomans.webp}} on {{resources/gold.webp}}\nRally TC to wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s11-n1",
+          "text": "When 650 {{resources/stone.webp}} move {{images/unit_worker/villager-ottomans.webp}} {{resources/stone.webp}} to {{resources/wood.webp}} and {{resources/sheep.webp}} {{resources/food.webp}}\nWorkers that were building 2TC go to {{resources/gold.webp}}\nRally TC to food\nRally 2TC to gold\nTarget at this stage is to have 8 on wood, 8 on gold and rest on food with TC rally point to food"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s12-n1",
+          "text": "1 {{images/unit_worker/villager-ottomans.webp}} {{resources/wood.webp}} builds {{images/building_ottomans/military-school-1.webp}} and {{images/building_technology/blacksmith.webp}}\nGet {{images/technology_economy/wheelbarrow.webp}} and {{images/technology_economy/double-broadaxe.webp}}\n{{general/build.webp}} {{images/building_economy/house.webp}}\nThen get {{images/technology_economy/horticulture.webp}} and {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s13-n1",
+          "text": "What to do next\n- We can age up to Castle (with 8 villagers)\nor\n- Stables and knights\nor\n- barracks, archer ranges and MAA (we do not want to produce janissaries until enemy has cavalry)\nor\n- if opponent has cavalry we want to age up and get janissaries\nor\n- get relics"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s14-n1",
+          "text": "Vizier points\nWith first Vizier Point we get sheeps, so we can place 2TC on gold because we have safe food\nWith second Vizier Point we get +1 military schools"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s15-n1",
+          "text": "Vs some civs\n{{flags/english.webp}} Do not go military school that soon if you play against English and instead age up quicker\n{{flags/rus.webp}} If against Rus - you can kill him some wolfs with spearman to deny bounty\n{{flags/french.webp}} {{flags/jeanne-darc.webp}} Be annoying at their gold with spearman\n{{flags/abbasid.webp}} Be annoying at gold and stone\nKnight civs ( {{flags/jeanne-darc.webp}} {{flags/french.webp}} {{flags/rus.webp}} )\n- When we age up, we make barracks and upgrade spearman to defend"
+        }
+      ]
+    }
+  ]
+}

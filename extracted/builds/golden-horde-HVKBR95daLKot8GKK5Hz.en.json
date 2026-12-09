@@ -1,0 +1,148 @@
+{
+  "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz",
+  "name": "Golden Horde best 2TC in 6min",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Skimsh",
+  "source": "https://aoe4guides.com/builds/HVKBR95daLKot8GKK5Hz",
+  "description": "This is the fastest golden horde 2nd TC with Khan and Torguuds to start harassing or defend.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s1-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}} then 2 {{images/unit_worker/villager-mongols.webp}} on {{resources/sheep.webp}} , 1 {{general/build.webp}} {{images/building_mongols/ovoo.webp}} , 1 {{general/build.webp}} {{images/building_mongols/ger.webp}} , 1 {{general/build.webp}} {{images/landmark_golden_horde/golden_tent.webp}} then all 3 builders go to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s2-n1",
+          "text": "When you have 200 {{resources/gold.webp}} transfer {{resources/gold.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s3-n1",
+          "text": "When you have 11 on {{resources/food.webp}} , {{general/rally.webp}} on {{resources/tree.webp}} (Send villagers on different trees)"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s4-n1",
+          "text": "Age up with either {{images/technology_golden_horde/khan-and-torguuds.webp}} or {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} (Transfer 6 {{resources/food.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/wood.webp}} only after queueing next batch)"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s5-n1",
+          "text": "After age up queue {{images/unit_golden_horde/khan.webp}} and {{images/unit_golden_horde/torguud.webp}}\nAge up will finish before you have enough {{resources/wood.webp}} keep gathering and\nuse {{images/unit_golden_horde/khan.webp}} and {{images/unit_golden_horde/torguud.webp}} to defend or harass"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s6",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 16
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s6-n1",
+          "text": "Once you have enough {{resources/wood.webp}} power {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s7-n1",
+          "text": "Re-macro then adapt to your game."
+        }
+      ]
+    }
+  ]
+}

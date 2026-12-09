@@ -1,0 +1,253 @@
+{
+  "id": "preset-vikings-iXnT8zQbpj6dikgWhspr",
+  "name": "Beasty 建序",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "daltor",
+  "source": "https://aoe4guides.com/builds/iXnT8zQbpj6dikgWhspr",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s1-n1",
+          "text": "{{images/building_vikings/longhouse.webp}} 建在城镇中心旁\n集结点放 {{resources/food.webp}}，直到 150 食物，够出 2 个 {{images/unit_vikings/bondi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s2-n1",
+          "text": "排 2 个 {{images/unit_vikings/bondi.webp}}，出自 {{images/building_vikings/longhouse.webp}}\n如果对上另一个黑暗时代文明，就持续出长矛兵保护鹿\n无论如何，尽量用长矛兵完成 {{images/technology_vikings/hrafn-saga.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s3-n1",
+          "text": "集结点保持在 {{resources/sheep.webp}}\n派 6 个 {{images/unit_worker/villager.webp}} 去 {{resources/deer.webp}}，为 {{images/technology_vikings/jofurr-saga.webp}} 做准备"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s4-n1",
+          "text": "采 {{resources/wood.webp}} 到 50 时，把 2 个 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} 派去 {{resources/gold.webp}} 并 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}\n集结点放 {{resources/gold.webp}} 直到 5 个 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s5-n1",
+          "text": "{{images/landmark_vikings/baugr-fort.webp}} 在 {{resources/deer.webp}} 旁升时代，带 4 个采 {{resources/deer.webp}} 的 {{images/unit_worker/villager.webp}}（如果不带上采食物的村民，食物会多得离谱）\n只留 2 个 {{images/unit_worker/villager.webp}} 在 {{resources/deer.webp}} 采 {{resources/food.webp}}\n集结点放 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s6-n1",
+          "text": "{{images/technology_economy/survival-techniques.webp}}\n集结点放 {{resources/food.webp}}（鹿不安全就放羊）"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s7-n1",
+          "text": "{{images/landmark_vikings/baugr-fort.webp}} 完成后，按对手情况从里面出兵\n出 3 个 {{images/unit_vikings/volur.webp}}，靠树木免费产狂战士（69 rpm，每棵树）\n{{general/build.webp}} {{images/building_vikings/longhouse.webp}} 补村民人口"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s8",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_vikings/longhouse.webp}}\n应该有 6-7 个单位在骚扰，尽量从对手食物那边拿到 {{images/technology_vikings/bjorn-saga.webp}}\n集结点放 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s9",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s9-n1",
+          "text": "尽快升 {{images/technology_vikings/pasture-and-loom.webp}} 拿护甲，之后升 {{images/technology_vikings/smithy.webp}} 科技（在 {{images/building_vikings/longhouse.webp}} 里）"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s10",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s10-n1",
+          "text": "{{images/building_defensive/outpost.webp}} 建在鹿处\n应该有约 15 个单位"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s11",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s11-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s12",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-vikings-iXnT8zQbpj6dikgWhspr-s12-n1",
+          "text": "如果想升时代，放 10 个 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}}，并停止出兵"
+        }
+      ]
+    }
+  ]
+}

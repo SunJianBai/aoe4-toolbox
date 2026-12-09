@@ -1,0 +1,373 @@
+{
+  "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum",
+  "name": "阿拔斯 4TC 发育",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Mad Max",
+  "source": "https://aoe4guides.com/builds/NhLDjLSjQpSPNEYtMGum",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s1-n1",
+          "text": "6 个村民 {{images/unit_worker/villager-abbasid.webp}} 建造磨坊 {{images/building_economy/mill.webp}} 采集浆果 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s2-n1",
+          "text": "第一个村民 {{images/unit_worker/villager-abbasid.webp}} 建造房屋 {{images/building_economy/house.webp}} 和采矿场 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s3-n1",
+          "text": "之后 2 个村民 {{images/unit_worker/villager-abbasid.webp}} 去采黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s4",
+      "age": 1,
+      "villagerCount": 1,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s4-n1",
+          "text": "新村民 {{images/unit_worker/villager-abbasid.webp}} 建造智慧宫 {{images/landmark_abbasid/house-of-wisdom.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s5-n1",
+          "text": "2 个村民 {{images/unit_worker/villager-abbasid.webp}} 去采浆果 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s6-n1",
+          "text": "新村民 {{images/unit_worker/villager-abbasid.webp}} 去采木材 {{resources/wood.webp}}，用经济翼升时代 {{images/landmark_abbasid/economic-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 3,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s7-n1",
+          "text": "木材到 50 {{resources/wood.webp}} 时，从食物调 4 个村民 {{images/unit_worker/villager-abbasid.webp}} 去采石料"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s8-n1",
+          "text": "黄金到 150 {{resources/gold.webp}} 时，采金的 3 个村民 {{images/unit_worker/villager-abbasid.webp}} 转去伐木"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s9-n1",
+          "text": "升时代后点 {{images/technology_abbasid/fertile-crescent-2.webp}} 和 {{images/technology_abbasid/fresh-foodstuffs.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 5
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s10-n1",
+          "text": "5 个 {{resources/wood.webp}} 伐木村民 {{images/unit_worker/villager-abbasid.webp}} 建造第 2 个城镇中心 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 5
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s11-n1",
+          "text": "新村民 {{images/unit_worker/villager-abbasid.webp}} 去采石料 {{resources/stone.webp}} 直到 8 个，建造中的这几个村民直接建第 3 个城镇中心 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 5
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s12-n1",
+          "text": "2 个城镇中心 {{images/building_economy/town-center.webp}} 新出的村民 {{images/unit_worker/villager-abbasid.webp}} 去采羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s13-n1",
+          "text": "石料采到 225 {{resources/stone.webp}} 时，8 个村民 {{images/unit_worker/villager-abbasid.webp}} 去采黄金 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s14",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 2,
+        "gold": 8,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s14-n1",
+          "text": "共 10 个村民 {{images/unit_worker/villager-abbasid.webp}} 建造第 4 个城镇中心 {{images/building_economy/town-center.webp}} - 1TC {{images/building_economy/town-center.webp}} 新出的村民 {{images/unit_worker/villager-abbasid.webp}} 去采黄金 {{resources/gold.webp}}，其余 3 个城镇中心 {{images/building_economy/town-center.webp}} 出的村民去采羊 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s15",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 23,
+        "wood": 2,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s15-n1",
+          "text": "4 个城镇中心建好"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s16",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 27,
+        "wood": 2,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s16-n1",
+          "text": "点手推车 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s17",
+      "age": 2,
+      "villagerCount": 52,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 25,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 565,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s17-n1",
+          "text": "城堡时代到了，用文化翼 {{images/landmark_abbasid/culture-wing.webp}} 升，3TC 出的去伐木，1TC 出的去采黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s18",
+      "age": 3,
+      "villagerCount": 66,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 30,
+        "gold": 18,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 665,
+      "notes": [
+        {
+          "id": "preset-abbasid-NhLDjLSjQpSPNEYtMGum-s18-n1",
+          "text": "升到城堡时代后，可以建 6-7 个马厩 {{images/building_military/stable.webp}} 出骆驼 {{images/unit_abbasid/camel-rider-3.webp}}，或者点 {{images/technology_abbasid/preservation-of-knowledge.webp}} 快速上 4 本"
+        }
+      ]
+    }
+  ]
+}

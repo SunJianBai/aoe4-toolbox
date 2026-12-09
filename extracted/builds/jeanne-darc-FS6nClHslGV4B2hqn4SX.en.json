@@ -1,0 +1,165 @@
+{
+  "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX",
+  "name": "Jean D'arc - Feudal Aggression FIXED",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "Waarmy",
+  "source": "https://aoe4guides.com/builds/FS6nClHslGV4B2hqn4SX",
+  "description": "Early Knight order *Credit to OneofNine",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s1-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} Builds {{images/building_economy/house.webp}} > {{images/building_economy/mining-camp.webp}} and mines gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s2-n1",
+          "text": "3 Villagers to Food {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 75,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s3-n1",
+          "text": "Next 2 to Gold {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s4-n1",
+          "text": "Next 2 to Food {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s5-n1",
+          "text": "{{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}} with {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} +1 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}} > Rally to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": []
+    },
+    {
+      "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s7",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} when you can to protect Knights from spears"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-FS6nClHslGV4B2hqn4SX-s8-n1",
+          "text": "Upgrade Jean > {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} > {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} > send to fight"
+        }
+      ]
+    }
+  ]
+}

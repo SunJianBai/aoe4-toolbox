@@ -1,0 +1,252 @@
+{
+  "id": "preset-english-reinDv5vkVX6KUny571E",
+  "name": "ENG 1TC",
+  "civilization": "english",
+  "matchup": "",
+  "author": "TatoTheBeast",
+  "source": "https://aoe4guides.com/builds/reinDv5vkVX6KUny571E",
+  "description": "混编顺序，用来打对方速城堡",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s2-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 先造 {{images/building_economy/house.webp}} 然后去 {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s3-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 造完 {{images/building_economy/house.webp}} 后去 {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s4-n1",
+          "text": "{{general/rally.webp}} 4 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s5-n1",
+          "text": "3 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 去建 {{images/landmark_english/abbey-of-kings.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} ，1 个 {{images/unit_worker/villager.webp}} 建 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s7-n1",
+          "text": "1 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 去建 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s8-n1",
+          "text": "3 个 {{images/unit_worker/villager.webp}} 在造 {{images/landmark_english/abbey-of-kings.webp}} 的同时去建 {{images/building_economy/mill.webp}} 和 3 个 {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s9-n1",
+          "text": "1 个 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 去建 {{images/building_military/archery-range.webp}}\n1 个 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 去建 {{images/building_military/barracks.webp}}\n{{images/technology_economy/horticulture.webp}} {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s10-n1",
+          "text": "1 个 {{images/unit_worker/villager.webp}} 建完 {{images/building_military/archery-range.webp}} 后接着建 {{images/building_economy/farm.webp}}\n1 个 {{images/unit_worker/villager.webp}} 建完 {{images/building_military/barracks.webp}} 后接着建 {{images/building_economy/farm.webp}}\n出 {{images/unit_infantry/spearman-1.webp}} {{images/unit_english/longbowman-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s11-n1",
+          "text": "1 个 {{images/unit_worker/villager.webp}} 建 {{images/building_technology/blacksmith.webp}}\n1 个 {{images/unit_worker/villager.webp}} 在 {{resources/wood.webp}} 建 {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-reinDv5vkVX6KUny571E-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 13,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-english-reinDv5vkVX6KUny571E-s12-n1",
+          "text": "{{images/technology_military/steeled-arrow.webp}} {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    }
+  ]
+}

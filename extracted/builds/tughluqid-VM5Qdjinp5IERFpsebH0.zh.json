@@ -1,0 +1,132 @@
+{
+  "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0",
+  "name": "Merltron 的堡垒 + 2TC 改编版",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Merltron",
+  "source": "https://aoe4guides.com/builds/VM5Qdjinp5IERFpsebH0",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s1",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s1-n1",
+          "text": "记得生产 2 个 {{images/unit_tughluq/worker_elephant.webp}} ，并把 {{general/rally.webp}} 设到 {{resources/gold.webp}} 。\n在你打算放堡垒的位置先 {{general/build.webp}} 一个 {{images/building_economy/house.webp}} ，之后再 {{general/build.webp}} 堡垒。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s2-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}} ，直到 {{ages/age_2.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 2,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s3-n1",
+          "text": "派 2 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/food.webp}} 去 {{general/build.webp}} {{images/landmark_delhi/dome-of-the-faith.webp}} 。\n派 5 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/food.webp}} 去 {{resources/wood.webp}} 。\n把所有 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/gold.webp}} 调到 {{resources/stone.webp}} 。\n{{general/rally.webp}} 到 {{resources/stone.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s4-n1",
+          "text": "调 1 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/wood.webp}} 去造 {{images/building_economy/house.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 8,
+        "builder": 2
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s5-n1",
+          "text": "2 个 {{images/unit_worker/villager-delhi.webp}} 从 {{images/landmark_delhi/dome-of-the-faith.webp}} 去 {{images/building_tughluq/tughluqabad_fort.webp}} ，然后去第二个 {{images/building_economy/town-center.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s6-n1",
+          "text": "把 {{resources/stone.webp}} 采干，然后再拉 5 个过去。"
+        }
+      ]
+    }
+  ]
+}

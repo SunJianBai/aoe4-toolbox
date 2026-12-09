@@ -1,0 +1,312 @@
+{
+  "id": "preset-scots-wSxw5DnqUmpt4xH0MZta",
+  "name": "Beasty build",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "daltor",
+  "source": "https://aoe4guides.com/builds/wSxw5DnqUmpt4xH0MZta",
+  "description": "rump type shi",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s1-n1",
+          "text": "{{images/unit_scots/highland-cattle.webp}} to {{resources/berries.webp}} , 2 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} , then 1 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_scots/tower-house.webp}} on far side of berries (dark age rush defense)\nRally {{resources/food.webp}}\nmove sheep to woodline side for {{images/building_scots/fishpond.webp}} later\nif getting dark age rushed, make ghillie from tower and can rally it into tower"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s2-n1",
+          "text": "after gathering 50 {{resources/wood.webp}} , send {{resources/wood.webp}} villagers to {{resources/gold.webp}} and {{general/build.webp}} {{images/building_economy/mining-camp.webp}}\nafter villager finishes building the tower, send him to {{resources/gold.webp}} as well"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s3-n1",
+          "text": "need 3 on gold to buy cattle, as one cattle = 30 food per min (or .75 of a villager)\ninstantly queue up cattle when tower is done, up to 6 {{images/unit_scots/highland-cattle.webp}} (however many berry bushes you have, sometimes less)"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s4-n1",
+          "text": "should have 3 cattle at this point"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s5",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s5-n1",
+          "text": "should have 5 cattle at this point"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s6",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s6-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/landmark_scots/stone-of-destiny.webp}} , {{general/build.webp}} in open area as you need to {{general/build.webp}} around it to get the refund in gold\nall {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} , cows are enough for villager production\nStill rallied to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s7",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s7-n1",
+          "text": "can send one villager to another berry patch to create a {{images/building_scots/tower-house.webp}} , we need pop and gives vision. keep making cows till 9"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s8",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s8-n1",
+          "text": "Once ageup is done, immediately queue a {{images/unit_scots/kirkman.webp}} and use a wood {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_military/stable.webp}} inside range of Stone of Destiny ageup building"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s9",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} next to stable\n{{general/build.webp}} {{images/building_scots/fishpond.webp}} with {{images/unit_scots/kirkman.webp}} inbetween sheep and woodline with room for farm\nqueue {{images/unit_cavalry/horseman-1.webp}} from stable\nqueue another {{images/unit_scots/kirkman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s10",
+      "age": 1,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s10-n1",
+          "text": "rally {{resources/wood.webp}} after 10 villagers (+9 cows) on food\nshould be perma producing horsemen and archers\n{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s11",
+      "age": 1,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 11,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}} on berries\n{{general/build.webp}} {{images/building_economy/house.webp}} next to {{images/landmark_scots/stone-of-destiny.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s12",
+      "age": 1,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 13,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s12-n1",
+          "text": "{{images/technology_economy/horticulture.webp}}\n{{general/build.webp}} a 2nd {{images/building_military/stable.webp}} and {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s13",
+      "age": 1,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 14,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s13-n1",
+          "text": "{{images/building_scots/fishpond.webp}} next to {{resources/gold.webp}} for buff with 2nd {{images/unit_scots/kirkman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s14",
+      "age": 1,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 14,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s14-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/forestry.webp}}\nshould have 5 horsemen, 7 archers"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s15",
+      "age": 1,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 17,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s15-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} , should have 9 horsemen 12 archers, can raid now\n{{images/building_scots/mustering-hall.webp}} built next to stables/archery ranges\n{{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf",
+  "name": "Mongol dark age rush",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "barbarossa",
+  "source": "https://aoe4guides.com/builds/CjlwJ9e8ONPIoTO5f2Mf",
+  "description": "Valdemar dark age rus",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s1-n1",
+          "text": "{{images/building_mongols/ger.webp}} next to {{resources/tree.webp}} and 5 {{images/unit_worker/villager-mongols.webp}} , 1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}} , {{images/building_economy/town-center.webp}} on woodline, {{images/unit_mongols/khan-1.webp}} pops movement and scout the opponent. Check if gold is in front or back and check wood."
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s2-n1",
+          "text": "{{images/building_mongols/ovoo.webp}} vill is idle can gather food meanwhile, {{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s3-n1",
+          "text": "{{resources/tree.webp}} is chopped, 3 vill to {{resources/wood.webp}} and 2 to {{resources/sheep.webp}} , {{general/build.webp}} {{images/building_military/barracks.webp}} with food gathering idle vill"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s4-n1",
+          "text": "You need wood for 3x {{images/unit_infantry/spearman-1.webp}} . Gather wood from 1 {{resources/tree.webp}} and 10 wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s5-n1",
+          "text": "When 80 stone click double production on {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 123,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s6-n1",
+          "text": "With 2 {{images/unit_infantry/spearman-1.webp}} take {{resources/food.webp}} {{images/unit_worker/villager-mongols.webp}} and go {{general/build.webp}} tower. Queue 1 single {{images/unit_infantry/spearman-1.webp}} after that queue double {{images/unit_infantry/spearman-1.webp}} afterwards. Attack mining camp and watch out for {{images/building_economy/town-center.webp}} fire. try to burn down mining camp for resources. Sent {{images/unit_worker/villager-mongols.webp}} after building tower"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 196,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s7-n1",
+          "text": "{{general/build.webp}} tower good position. Remacro {{images/unit_worker/villager-mongols.webp}} after gathering 160 {{resources/wood.webp}} . {{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s8-n1",
+          "text": "5 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/landmark_mongols/the-silver-tree.webp}} . Can also built {{images/landmark_mongols/deer-stones.webp}} but long term {{images/landmark_mongols/the-silver-tree.webp}} is better for long game. Remacro {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s9",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 336,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} . Advice not to double produce {{images/unit_mongols/keshik-2.webp}} but double produce {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s10",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 393,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s10-n1",
+          "text": "Place {{images/landmark_mongols/the-silver-tree.webp}} on good spot"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s11",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} and {{images/building_technology/blacksmith.webp}} . Blacksmith can be postponed and double produce {{images/unit_infantry/archer-2.webp}} with all of the stones. Aim is tri comp with {{images/unit_infantry/spearman-1.webp}} {{images/unit_mongols/keshik-2.webp}} {{images/unit_infantry/archer-2.webp}} try to play the hook strat. Get opponent spears to pull forward and snipe with archers."
+        }
+      ]
+    }
+  ]
+}

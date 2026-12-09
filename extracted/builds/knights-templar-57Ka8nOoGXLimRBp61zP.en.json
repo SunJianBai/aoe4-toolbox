@@ -1,0 +1,168 @@
+{
+  "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP",
+  "name": "Beasty New 2TC KT",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "lxwrncx",
+  "source": "https://aoe4guides.com/builds/57Ka8nOoGXLimRBp61zP",
+  "description": "NEW Best 2 TC Knights Templar Order Guide in AOE4",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s1-n1",
+          "text": "6 to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} until 2 - first builds {{images/building_economy/house.webp}} and {{images/building_economy/mining-camp.webp}} , then {{general/rally.webp}} {{resources/wood.webp}} (If straggler, evenly split)"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s3-n1",
+          "text": "At 200 {{resources/gold.webp}} (usually at timing of 4th wood vills), move gold vills to {{resources/wood.webp}} and then {{general/rally.webp}} {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s4-n1",
+          "text": "at age up (15 vills), move all food vills to stone"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s5",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} and force drop off and move all {{resources/stone.webp}} vills to {{general/build.webp}} 2nd TC, usually on deer"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s6-n1",
+          "text": "MOVE ALL WOOD VILLS TO {{resources/food.webp}} WHILE BUILDING SECOND TC. Once you have enough food to produce, back to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s7-n1",
+          "text": "1TC {{general/rally.webp}} {{resources/food.webp}} , 1 TC {{general/rally.webp}} {{resources/wood.webp}} and scout to make counter units"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s8-n1",
+          "text": "When stable with army, aim to age up, go 8-12 on stone for rest of game, make fortresses to secure vulnerable areas and exposed resources"
+        }
+      ]
+    }
+  ]
+}

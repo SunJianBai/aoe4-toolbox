@@ -1,0 +1,222 @@
+{
+  "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On",
+  "name": "Mongol Mangudai & Khan Hunters BO",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Tomioka2003",
+  "source": "https://aoe4guides.com/builds/eST9JVKSuIFQuz6iJ5On",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s1-n1",
+          "text": "5 {{images/unit_worker/villager-mongols.webp}} to {{resources/sheep.webp}} and {{general/rally.webp}} to {{resources/sheep.webp}} till 7 {{images/unit_worker/villager-mongols.webp}}\n1 {{general/build.webp}} {{images/building_mongols/ovoo.webp}} on {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s2-n1",
+          "text": "After 7 {{images/unit_worker/villager-mongols.webp}} on {{resources/sheep.webp}} , {{general/rally.webp}} to {{resources/gold.webp}} till 3 {{images/unit_worker/villager-mongols.webp}}\n{{general/rally.webp}} to {{resources/sheep.webp}} till {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s3-n1",
+          "text": "{{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}} from 4 {{resources/food.webp}} {{images/unit_worker/villager-mongols.webp}} , {{general/rally.webp}} on {{resources/food.webp}} till 5 {{images/unit_worker/villager-mongols.webp}}\nShift 3 {{resources/food.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s4-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s5-n1",
+          "text": "{{images/landmark_mongols/deer-stones.webp}} {{images/unit_worker/villager-mongols.webp}} go back to {{resources/sheep.webp}}\n1 or 2 {{resources/wood.webp}} {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} an {{images/building_military/archery-range.webp}} on {{images/building_mongols/ovoo.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-mongols.webp}} on {{resources/gold.webp}} till 5"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s6-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} building {{images/building_military/archery-range.webp}} go back to {{resources/wood.webp}}\nInstantly queue 2x {{images/unit_mongols/mangudai.webp}} from {{images/building_military/archery-range.webp}} and harass, also make {{images/unit_mongols/khans-hunter.webp}} at some point\nNOTE - DO NOT MAKE {{images/unit_mongols/mangudai.webp}} against {{flags/english.webp}}\nResearch {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s7-n1",
+          "text": "Produce {{images/unit_worker/villager-mongols.webp}} on {{resources/food.webp}}\n{{general/build.webp}} a {{images/building_economy/market.webp}} and start trading (if the opponent is going Fast Castle you can go two {{images/building_economy/market.webp}} and be greedy while harassing the opponent}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 11,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s8-n1",
+          "text": "Shift 4 {{resources/food.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/wood.webp}} to get wood for {{images/unit_worker/trader.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s9",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s9-n1",
+          "text": "{{general/rally.webp}} few {{images/unit_worker/villager-mongols.webp}} on {{resources/gold.webp}}\nResearch {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s10",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s10-n1",
+          "text": "keep {{general/rally.webp}} on {{resources/food.webp}} (You can shift the {{resources/food.webp}} {{images/unit_worker/villager-mongols.webp}} to other Resources like {{resources/wood.webp}} or {{resources/gold.webp}} depending on what you need the most"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s11",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 16,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-eST9JVKSuIFQuz6iJ5On-s11-n1",
+          "text": "Make {{images/building_technology/blacksmith.webp}} and research {{images/technology_military/steeled-arrow.webp}} or {{images/technology_military/iron-undermesh.webp}}\nKeep Spamming {{images/unit_mongols/mangudai.webp}} and harass , if the opponent retaliates back with archers make {{images/unit_mongols/keshik-2.webp}} or {{images/unit_infantry/archer-2.webp}} since you get buff with {{images/unit_mongols/khan-1.webp}} and {{images/unit_mongols/khans-hunter.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t",
+  "name": "拜占庭 2TC 5 蓄水池 FR",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "GAMREEP",
+  "source": "https://aoe4guides.com/builds/SiCxtSbLsTvjLmG2xJ8t",
+  "description": "建序由 Mrblingblong 制作（拜占庭 5 蓄水池 2TC，6:34）法语版",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 1,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s1-n1",
+          "text": "3 名 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}} ，然后派 1 名 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} + {{images/building_economy/house.webp}} ，1 名 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}} 建 {{images/building_economy/mining-camp.webp}} ，再派 1 名 {{images/unit_worker/villager.webp}} 去 {{resources/stone.webp}} 建 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s2-n1",
+          "text": "那个 {{images/unit_worker/villager.webp}} 在 {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} 后会接着修 {{images/building_byzantines/aqueduct-1.webp}} （即使你手上的 {{resources/stone.webp}} 不够刚好 100、还建不了下一个 {{images/building_byzantines/cistern-1.webp}} ），朝外围的 {{resources/berries.webp}} 、 {{resources/deer.webp}} 方向延伸，用来建下一个 {{images/building_byzantines/cistern-1.webp}} ，重复直到凑满 5 个 {{images/building_byzantines/cistern-1.webp}} 。// 确保你的 {{resources/gold.webp}} 或 {{resources/stone.webp}} 也在 {{images/building_byzantines/cistern-1.webp}} 的覆盖范围内"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 1,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s3-n1",
+          "text": "{{general/rally.webp}} 2 名 {{images/unit_worker/villager.webp}} 去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s4-n1",
+          "text": "{{general/rally.webp}} 5 名 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}} （别忘了算上那个在建 {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} 的）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 142,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s5-n1",
+          "text": "当 8 名 {{images/unit_worker/villager.webp}} 在 {{resources/sheep.webp}} 后，开始把 {{general/rally.webp}} 设到 {{resources/tree.webp}} ，一直这样直到你有 9 名 {{images/unit_worker/villager.webp}} 在 {{resources/wood.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 1,
+        "stone": 3,
+        "builder": 5
+      },
+      "timeSeconds": 201,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s6-n1",
+          "text": "用 4 名采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 建 {{images/landmark_byzantines/grand-winery-1.webp}} （升完时代就把所有 {{resources/sheep.webp}} 的人派到 {{resources/berries.webp}} 吃 {{images/ability_byzantines/ability-olive-harvest.webp}} 加成），到 3:41 左右你应该有 4 个 {{images/building_byzantines/cistern-1.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 1,
+        "stone": 3,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s7-n1",
+          "text": "5 个 {{images/building_byzantines/cistern-1.webp}} 现在应该都建好了，把那个 {{images/unit_worker/villager.webp}} （之前在修 {{images/building_byzantines/aqueduct-1.webp}} 和 {{images/building_byzantines/cistern-1.webp}} ）派回 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s8",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 1,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s8-n1",
+          "text": "这时候你应该差不多到 {{ages/age_2.webp}} 了"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s9",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 1,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 324,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s9-n1",
+          "text": "当 9 名 {{images/unit_worker/villager.webp}} 都在 {{resources/wood.webp}} 后，你可以决定要不要把 {{general/rally.webp}} 转到 {{resources/food.webp}} ，还是继续拉 {{resources/wood.webp}} （取决于那时你木材是不是比石料多），就本建序而言我们继续拉 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s10",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 1,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 349,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s10-n1",
+          "text": "等 {{resources/wood.webp}} 和 {{resources/stone.webp}} 都够了就建 {{images/building_economy/town-center.webp}} ，用 4 名采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} 和 4 名采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 。（进度落后就多派 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s11",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 394,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s11-n1",
+          "text": "{{images/building_economy/town-center.webp}} 建好后，把 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 派回伐木线，然后派 3 名采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/berries.webp}} ，只留 1 名采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} 继续吃原来的 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s12",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 394,
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s12-n1",
+          "text": "现在按需要分 {{general/rally.webp}} （速三本就把 {{general/rally.webp}} 设 {{resources/gold.webp}} ；留在二本则 {{general/rally.webp}} {{resources/wood.webp}} {{resources/food.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s13",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-SiCxtSbLsTvjLmG2xJ8t-s13-n1",
+          "text": "建 2 号城镇中心期间，木材应该够出 {{images/building_military/barracks.webp}} 或 {{images/building_byzantines/mercenary-house-2.webp}} 。// 如果你被这些文明黑暗时代快攻：{{flags/japanese.webp}} 、 {{flags/house-of-lancaster.webp}} 、 {{flags/mongols.webp}} ，就跳过 {{images/building_byzantines/cistern-1.webp}} 的建造。（你依然非常脆弱，所以面对这种打法完全不建议这么建。）"
+        }
+      ]
+    }
+  ]
+}

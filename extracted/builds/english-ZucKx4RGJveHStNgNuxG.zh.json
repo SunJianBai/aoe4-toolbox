@@ -1,0 +1,372 @@
+{
+  "id": "preset-english-ZucKx4RGJveHStNgNuxG",
+  "name": "双城镇中心白塔（2026）",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/ZucKx4RGJveHStNgNuxG",
+  "description": "对应教学见链接视频",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s1-n1",
+          "text": "6 / 2 分配。{{general/build.webp}} 建造{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s3-n1",
+          "text": "{{general/rally.webp}} 集结点设在{{resources/food.webp}}，直到 8 人"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s4-n1",
+          "text": "{{general/rally.webp}} 1 名{{images/unit_worker/villager.webp}} 去{{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s5-n1",
+          "text": "{{general/rally.webp}} 1 名{{images/unit_worker/villager.webp}} 去{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s6-n1",
+          "text": "{{general/rally.webp}} 3 名{{images/unit_worker/villager.webp}} 去{{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s7-n1",
+          "text": "3 名{{resources/food.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} 建造{{images/landmark_english/abbey-of-kings.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s8-n1",
+          "text": "主抓{{resources/wood.webp}} 运营"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s9-n1",
+          "text": "{{general/rally.webp}} 集结点设在{{resources/wood.webp}}，直到 6 人，之后视情况用{{images/landmark_english/abbey-of-kings.webp}} 加快升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 11,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 262,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s10-n1",
+          "text": "升时代的{{images/unit_worker/villager.webp}} 转去{{resources/wood.webp}}，同时 {{general/rally.webp}} 集结点设在{{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s11",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s11-n1",
+          "text": "{{general/build.webp}} 建造{{images/building_economy/town-center.webp}}（用{{resources/stone.webp}}），并在上面设{{general/rally.webp}} 集结点"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s12",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s12-n1",
+          "text": "{{images/building_economy/mill.webp}} 配{{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s13",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 4,
+        "gold": 7,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s13-n1",
+          "text": "城镇中心完成。为快速升城堡时代重新分配。集结点设在{{resources/gold.webp}} 和{{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s14",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s14-n1",
+          "text": "1 个{{images/building_economy/mill.webp}} 的农田种满后，转去{{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s15",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 9,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s15-n1",
+          "text": "{{images/landmark_english/the-white-tower.webp}}，用 8 名{{resources/food.webp}} {{images/unit_worker/villager.webp}} 来建"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s16",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 550,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s16-n1",
+          "text": "重新分配，并为{{images/building_religious/monastery.webp}} 和{{images/building_military/archery-range.webp}}、{{images/building_military/barracks.webp}} 备好木材。此时我也会补农田或转去采{{resources/deer.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s17",
+      "age": 3,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 17,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 614,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s17-n1",
+          "text": "{{images/building_religious/monastery.webp}} 与更多产能"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-ZucKx4RGJveHStNgNuxG-s18",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-english-ZucKx4RGJveHStNgNuxG-s18-n1",
+          "text": "控住中场 8K 黄金和圣物。然后准备帝王时代或城堡时代压制"
+        }
+      ]
+    }
+  ]
+}

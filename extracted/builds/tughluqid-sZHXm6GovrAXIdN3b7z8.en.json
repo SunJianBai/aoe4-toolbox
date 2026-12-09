@@ -1,0 +1,213 @@
+{
+  "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8",
+  "name": "Tughlaqabad Fort Rush - Copy for me to understand series - copy",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Wado321",
+  "source": "https://aoe4guides.com/builds/sZHXm6GovrAXIdN3b7z8",
+  "description": "Copied from Swaggy Professor's Tughlaqlaqabad Fort Rush for me to understand\noriginal BO from him: https://aoe4guides.com/builds/NgZR0BG7IShiPG7WH5hC",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s1-n1",
+          "text": "5 to {{resources/tree.webp}} , 1 to {{resources/sheep.webp}} , {{general/rally.webp}} {{resources/sheep.webp}} until age up\nAfter 1st {{resources/wood.webp}} drop, 1 {{general/build.webp}} {{images/building_military/barracks.webp}} +1 {{images/building_economy/house.webp}} and back to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s2-n1",
+          "text": "make 2 {{images/unit_infantry/spearman-1.webp}} and harrass"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s3-n1",
+          "text": "After finishing {{resources/tree.webp}} , all 3 to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s4-n1",
+          "text": "After having 200 {{resources/gold.webp}} , all 3 to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 8,
+        "builder": 3
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s5-n1",
+          "text": "Start {{ages/age_2.webp}} {{images/landmark_delhi/dome-of-the-faith.webp}} with 3 from {{general/rally.webp}} and back to {{resources/food.webp}}\nALL go {{resources/stone.webp}} except 4 from {{resources/food.webp}} , {{general/rally.webp}} {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s6",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}\nAt 425 {{resources/stone.webp}} (795 left with %5 bonus) send all 11 + {{images/unit_tughluq/worker_elephant.webp}} to enemy, {{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}} with Defensive Ajmer Ajmer"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s7",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 11
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s7-n1",
+          "text": "{{images/landmark_delhi/dome-of-the-faith.webp}} finishes at 5:15, start the {{images/building_tughluq/tughluqabad_fort.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 11
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s8-n1",
+          "text": "4 {{resources/wood.webp}} to {{resources/gold.webp}} with a new {{images/unit_tughluq/worker_elephant.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s9-n1",
+          "text": "{{images/building_tughluq/tughluqabad_fort.webp}} finishes, set to Ajmer\n11 builder to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-tughluqid-sZHXm6GovrAXIdN3b7z8-s10-n1",
+          "text": "Now {{general/build.webp}} front {{images/building_military/archery-range.webp}} s and make {{images/unit_infantry/archer-2.webp}} ,\nmake 2 {{images/unit_tughluq/healer_elephant.webp}} and attack with\nwhen lots of units, 4 {{images/unit_tughluq/healer_elephant.webp}} , can gather stone again to make 2nd fort for Bhakkar"
+        }
+      ]
+    }
+  ]
+}

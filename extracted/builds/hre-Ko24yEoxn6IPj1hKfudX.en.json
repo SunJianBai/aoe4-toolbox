@@ -1,0 +1,244 @@
+{
+  "id": "preset-hre-Ko24yEoxn6IPj1hKfudX",
+  "name": "HRE Burgrave Aggression - via RTS_Papercut Video",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Blondeyboy",
+  "source": "https://aoe4guides.com/builds/Ko24yEoxn6IPj1hKfudX",
+  "description": "HRE Aggression via Burgrave timing, brought to you by the goat himself - RTS_Papercut on youtube!\n(Also, this is my first order and is a work in progress! Any advice or thoughts are appreciated!)",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s1-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} - 3 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s2-n1",
+          "text": "Put 1 {{images/unit_worker/villager.webp}} on {{resources/gold.webp}} , then {{general/rally.webp}} to {{resources/sheep.webp}} until age up. Move {{resources/sheep.webp}} to same side of {{images/building_economy/town-center.webp}} as {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s3-n1",
+          "text": "Have {{images/unit_hre/prelate.webp}} visit {{resources/gold.webp}} {{images/unit_worker/villager.webp}} 1 or 2 times for buffs. {{resources/gold.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} when needed."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s4-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_hre/aachen-chapel.webp}} near Woods and Gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s5-n1",
+          "text": "{{general/rally.webp}} to {{resources/wood.webp}} until you have about 250-300 {{resources/wood.webp}} (Wood for 2 {{images/building_economy/house.webp}} and 1 {{images/building_defensive/outpost.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s6-n1",
+          "text": "3 {{resources/food.webp}} {{images/unit_worker/villager.webp}} to gather 1 load of {{resources/stone.webp}} for Tower {{images/technology_defensive/arrow-slits.webp}} (Against Knight civs like {{flags/french.webp}} , {{flags/rus.webp}} etc, get more {{resources/stone.webp}} to upgrade {{images/building_defensive/outpost.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_defensive/outpost.webp}} on {{resources/gold.webp}} . Have 5 {{images/unit_worker/villager.webp}} on {{resources/gold.webp}} after Tower is done."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s8-n1",
+          "text": "Produce 1 {{images/unit_hre/prelate.webp}} from {{images/building_economy/town-center.webp}} before age up is done! He will go into {{images/landmark_hre/aachen-chapel.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s9-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}} until Age Up!"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 6,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s10-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_hre/burgrave-palace.webp}} . Leave at least 8 {{images/unit_worker/villager.webp}} on {{resources/food.webp}} , move the rest of {{images/unit_worker/villager.webp}} to Aachen {{resources/wood.webp}} . Set {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s11-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} building {{images/landmark_hre/burgrave-palace.webp}} go to {{resources/food.webp}} on Completion."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s12",
+      "age": 3,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 8,
+        "stone": 2,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s12-n1",
+          "text": "Right after Age Up - {{general/build.webp}} {{images/building_religious/monastery.webp}} and {{images/building_technology/blacksmith.webp}} and {{images/building_defensive/palisade-wall.webp}} / {{images/building_defensive/stone-wall.webp}} around base."
+        }
+      ]
+    }
+  ]
+}

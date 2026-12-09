@@ -1,0 +1,152 @@
+{
+  "id": "preset-jin-rFQKdRKPXyH7nqZqugo7",
+  "name": "4 分钟骑士一波",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "Jitterbug",
+  "source": "https://aoe4guides.com/builds/rFQKdRKPXyH7nqZqugo7",
+  "description": "Swaggy Professor",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s1-n1",
+          "text": "城镇中心旁的 {{images/unit_jin/mounted-villager.webp}} 采 {{resources/deer.webp}} --> 1 个 {{images/unit_jin/mounted-villager.webp}} 用 {{images/ability_jin/ability-siege-repairs.webp}} 造 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} 到 11"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s6",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s6-n1",
+          "text": "立刻出 1 个 {{images/unit_jin/iron-pagoda.webp}}，再出 1 个 {{images/unit_jin/mohe-tribesman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s7",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s7-n1",
+          "text": "继续出 {{images/unit_jin/iron-pagoda.webp}} 和几个 {{images/unit_jin/mohe-tribesman.webp}} 去骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-rFQKdRKPXyH7nqZqugo7-s8-n1",
+          "text": "有空补 {{images/building_technology/blacksmith.webp}} --> {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    }
+  ]
+}

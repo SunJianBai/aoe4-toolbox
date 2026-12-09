@@ -1,0 +1,291 @@
+{
+  "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG",
+  "name": "beastyqtSC2 Ottoman 2TC Simple",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Kye",
+  "source": "https://aoe4guides.com/builds/hxBrBlltofjNQDDPe4WG",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s1",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s1-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} until 9\n1 {{images/unit_worker/villager-ottomans.webp}} to {{resources/sheep.webp}}\n5 {{images/unit_worker/villager-ottomans.webp}} to {{resources/stone.webp}} for 1 Trip\n5 {{images/unit_worker/villager-ottomans.webp}} to {{resources/wood.webp}} for 1 Trip\n2 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} {{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}\n{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} until 3\n1 {{images/unit_worker/villager-ottomans.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} until {{ages/age_2.webp}}\nWhen 200 {{resources/gold.webp}} move 3 {{resources/gold.webp}} {{images/unit_worker/villager-ottomans.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s4-n1",
+          "text": "{{general/build.webp}} {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} with 4 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}}\nMove 3 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} to {{resources/wood.webp}}\n{{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s5-n1",
+          "text": "1 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}\n1 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} {{images/unit_worker/villager-ottomans.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s6-n1",
+          "text": "Move 4 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} to {{general/build.webp}} {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/stone.webp}}\nPut 4 {{general/build.webp}} {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} {{images/unit_worker/villager-ottomans.webp}} + 1 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} on {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} {{resources/berries.webp}}\nPut all {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} on {{resources/wood.webp}}\nSwitch {{images/building_ottomans/military-school-1.webp}} to {{images/unit_ottomans/sipahi-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 8,
+        "builder": 8
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}} with 8 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s9",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s9-n1",
+          "text": "{{general/rally.webp}} 1 {{images/building_economy/town-center.webp}} {{resources/gold.webp}}\n{{general/rally.webp}} 1 {{images/building_economy/town-center.webp}} {{resources/sheep.webp}}\nVizier Point {{images/technology_ottomans/anatolian-hills-1.webp}}\nPut 8 {{general/build.webp}} {{images/building_economy/town-center.webp}} {{images/unit_worker/villager-ottomans.webp}} on {{resources/gold.webp}}\nRebalance {{resources/stone.webp}} {{images/unit_worker/villager-ottomans.webp}} once 300 {{resources/stone.webp}}\n{{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s10",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s10-n1",
+          "text": "Research {{images/technology_economy/specialized-pick.webp}} {{images/technology_economy/horticulture.webp}} {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s11",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s11-n1",
+          "text": "Research {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/forestry.webp}} {{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s12",
+      "age": 2,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 15,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s12-n1",
+          "text": "{{general/build.webp}} {{images/landmark_ottomans/mehmed-imperial-armory-2.webp}} with 8 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}}\nResearch {{images/technology_military/iron-undermesh.webp}} {{images/technology_economy/textiles.webp}} {{images/technology_military/bloomery.webp}} {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s13",
+      "age": 3,
+      "villagerCount": 48,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 15,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s13-n1",
+          "text": "Vizier Point {{images/technology_ottomans/military-campus-1.webp}}\n{{general/build.webp}} 2 {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s14",
+      "age": 3,
+      "villagerCount": 51,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 18,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-ottomans-hxBrBlltofjNQDDPe4WG-s14-n1",
+          "text": "Win the Game."
+        }
+      ]
+    }
+  ]
+}

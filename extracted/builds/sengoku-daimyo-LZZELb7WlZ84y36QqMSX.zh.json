@@ -1,0 +1,113 @@
+{
+  "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX",
+  "name": "简单战国大名 - Beasty",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/LZZELb7WlZ84y36QqMSX",
+  "description": "简单战国大名建序，作者 Beasty",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s1-n1",
+          "text": "5 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/wood.webp}}\n1 {{images/unit_worker/villager-japanese.webp}} 在 {{resources/wood.webp}} 上距 {{images/building_economy/town-center.webp}} 2 格处造 {{images/building_sengoku/matsuri.webp}}，然后去 {{resources/deer.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} 到 {{images/building_japanese/farmhouse-1.webp}} 采 {{resources/deer.webp}}，直到 8 个 {{resources/food.webp}} {{images/unit_worker/villager-japanese.webp}}\n用 {{images/building_sengoku/matsuri.webp}} 出 2 个 {{images/unit_sengoku/yatai.webp}}，派去 {{resources/boar.webp}}（或其他 {{resources/food.webp}} 来源）\n升级 {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s2-n1",
+          "text": "有 2 个 {{images/unit_sengoku/yatai.webp}} 和 100 {{resources/wood.webp}} 后，所有伐木 {{images/unit_worker/villager-japanese.webp}} 去 {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}\n1 个采 {{resources/deer.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 造 {{images/building_defensive/outpost.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} 到 {{resources/gold.webp}}，直到 6 个采金村民\n{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s3-n1",
+          "text": "4 个采 {{resources/deer.webp}} 的 {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/landmark_sengoku/ryokan.webp}}（或者更喜欢就选 {{images/landmark_japanese/koka-township-1.webp}}）\n采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 只留 2 个，其余全去 {{resources/wood.webp}}\n继续 {{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} 到 {{resources/wood.webp}}\n1 个采 {{resources/deer.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 在 {{images/landmark_sengoku/ryokan.webp}} 附近造 {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s4",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s4-n1",
+          "text": "对骑士文明就出 {{images/building_military/stable.webp}} + {{images/building_military/barracks.webp}}，转 {{images/unit_infantry/spearman-1.webp}} + {{images/unit_sengoku/yari-2.webp}}\n否则出 {{images/building_military/stable.webp}} + {{images/building_military/archery-range.webp}}，转 {{images/unit_japanese/yumi-ashigaru-2.webp}} + {{images/unit_sengoku/yari-2.webp}}\n伐木到 10 个 {{images/unit_worker/villager-japanese.webp}} 时，{{general/rally.webp}} 3 个 {{images/unit_worker/villager-japanese.webp}} 到 {{images/building_economy/mining-camp.webp}} 采 {{resources/stone.webp}}，然后去 {{resources/food.webp}}\n升级 {{images/technology_economy/double-broadaxe.webp}} -> {{images/technology_japanese/takezaiku-2.webp}}\n{{resources/stone.webp}} 满 150 时，1 个采 {{resources/deer.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 在 {{images/building_military/barracks.webp}}、{{images/building_military/archery-range.webp}}、{{images/building_military/stable.webp}} 附近造 Hojo 大名庄园\n3 个采 {{resources/stone.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s5",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s5-n1",
+          "text": "在 Hojo 氏族庄园出 {{images/unit_sengoku/daimyo.webp}}\n升级 {{images/technology_japanese/tatara-1.webp}}\n{{resources/deer.webp}} 采完后，把采 {{resources/deer.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 派到 {{resources/deer.webp}}、{{resources/berries.webp}}、{{resources/boar.webp}} 上的 {{images/building_defensive/outpost.webp}} + {{images/building_japanese/farmhouse-1.webp}}\n现在可以封建压制对手，也可以升时代"
+        }
+      ]
+    }
+  ]
+}

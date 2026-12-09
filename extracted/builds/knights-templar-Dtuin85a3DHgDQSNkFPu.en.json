@@ -1,0 +1,153 @@
+{
+  "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu",
+  "name": "2TC after TC cost update (2026)",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "RonnieFlex",
+  "source": "https://aoe4guides.com/builds/Dtuin85a3DHgDQSNkFPu",
+  "description": "Valdemars 2026 2TC , adapted to TC cost update.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s1-n1",
+          "text": "start 6 {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}} with 1 bulding {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} , 1st building {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s3-n1",
+          "text": "{{general/rally.webp}} back to {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s4-n1",
+          "text": "age up with {{images/civilization_flag/hos.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 7,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s5-n1",
+          "text": "macro 7 {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} and 5 on {{resources/stone.webp}} while 1 stays on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s6",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 7,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s6-n1",
+          "text": "pull {{resources/stone.webp}} {{images/unit_worker/villager.webp}} and maybe some {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} in the back on {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s7",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-knights-templar-Dtuin85a3DHgDQSNkFPu-s7-n1",
+          "text": "{{images/unit_cavalry/scout.webp}} enemy base and {{general/build.webp}} counter {{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/stable.webp}} If enemy not building units can go fast {{ages/age_3.webp}}"
+        }
+      ]
+    }
+  ]
+}

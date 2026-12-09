@@ -1,0 +1,252 @@
+{
+  "id": "preset-byzantines-nMx1PC09RvwX920CLGF1",
+  "name": "Aussie Drongo 拜占庭建序",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Drmhanif3644",
+  "source": "https://aoe4guides.com/builds/nMx1PC09RvwX920CLGF1",
+  "description": "新补丁，如果对面是英国重装步兵一波，开局就 4 人采金。羊少的话早点 磨坊",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s1-n1",
+          "text": "把{{images/building_economy/town-center.webp}}城镇中心的集结点设到{{resources/sheep.webp}}羊，直到 11 个{{images/unit_worker/villager.webp}}。前 5 个{{images/unit_worker/villager.webp}}去{{resources/stone.webp}}石料跑一趟，1 个{{images/unit_worker/villager.webp}}杀{{resources/sheep.webp}}羊，并造{{images/building_byzantines/cistern-1.webp}}在{{resources/gold.webp}}黄金附近，然后{{images/building_economy/mining-camp.webp}}建在{{resources/gold.webp}}黄金上"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 22,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s2-n1",
+          "text": "5 个{{images/unit_worker/villager.webp}}从{{resources/stone.webp}}石料转去{{resources/sheep.webp}}羊。第 1 个{{images/unit_worker/villager.webp}}（{{images/building_economy/town-center.webp}}城镇中心出的）去造{{images/building_economy/house.webp}}，再造一个{{images/building_byzantines/cistern-1.webp}}把这两个{{images/building_byzantines/cistern-1.webp}}连起来，然后去{{resources/gold.webp}}，"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s3-n1",
+          "text": "5 个从 {{resources/sheep.webp}} 去 {{images/landmark_byzantines/imperial-hippodrome-1.webp}} 再回 {{resources/sheep.webp}} 。1 个 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 造 {{images/building_economy/house.webp}} 。{{images/unit_cavalry/scout.webp}} 去敌方基地。{{images/building_economy/town-center.webp}} 去 {{images/building_economy/lumber-camp.webp}} 和 {{resources/wood.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s4",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s4-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}} 。排队 {{images/unit_cavalry/horseman-1.webp}} ，出来后研究 {{images/technology_byzantines/expilatores-2.webp}} ，配 {{images/building_byzantines/cistern-1.webp}} 放在 Dialecticus，再排队一个 {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s5",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 322,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} 并造 {{images/unit_infantry/archer-2.webp}} 。1 个 {{images/unit_worker/villager.webp}} 从 {{resources/gold.webp}} 造 {{images/building_economy/house.webp}} 并研究 {{images/technology_byzantines/border-settlements-2.webp}} 。按需继续造 {{images/building_economy/house.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s6",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 12,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s6-n1",
+          "text": "研究 {{images/technology_byzantines/trapezites-2.webp}} ，{{images/building_byzantines/cistern-1.webp}} 放在 Dialecticus。{{general/build.webp}} {{images/building_economy/mill.webp}} 在 {{images/building_byzantines/olive-grove-1.webp}} 上，把 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} 转去 {{resources/berries.webp}} ，先研究 {{images/technology_economy/horticulture.webp}} 再研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s7",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 12,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_byzantines/mercenary-house-2.webp}} 并拿合约。持续造兵。{{resources/food.webp}} 多就 {{general/build.webp}} {{images/unit_cavalry/horseman-1.webp}} ，{{resources/wood.webp}} 多就 {{general/build.webp}} {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s8",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 15,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s8-n1",
+          "text": "研究 {{images/technology_economy/forestry.webp}} 。{{resources/wood.webp}} 够了后，拉 5 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_defensive/outpost.webp}} 和 {{images/building_economy/mill.webp}} ，放在 {{images/building_byzantines/olive-grove-1.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s9",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 7,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s9-n1",
+          "text": "{{images/building_economy/town-center.webp}} 去 {{images/building_economy/mining-camp.webp}} 和 {{resources/stone.webp}} ，直到 6 个 {{images/unit_worker/villager.webp}} ，并留他们到 5 级 {{images/building_byzantines/cistern-1.webp}} 。1 个 {{images/unit_worker/villager.webp}} 从 {{resources/gold.webp}} 造 {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s10",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 7,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} ，用 2 个 {{resources/stone.webp}} {{images/unit_worker/villager.webp}} 并连接。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s11",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 7,
+        "gold": 2,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s11-n1",
+          "text": "{{images/building_economy/town-center.webp}} 去 {{resources/gold.webp}} 直到升时代。2 个 {{images/unit_worker/villager.webp}} 从 {{resources/stone.webp}} 造 {{images/building_byzantines/cistern-1.webp}} 并连接，所有 {{resources/stone.webp}} {{images/unit_worker/villager.webp}} 转去 {{resources/gold.webp}} 。{{general/build.webp}} 3 个 {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s12",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-nMx1PC09RvwX920CLGF1-s12-n1",
+          "text": "{{images/landmark_byzantines/golden-horn-tower-2.webp}} 用 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 造。拿满所有升级，随机应变..."
+        }
+      ]
+    }
+  ]
+}

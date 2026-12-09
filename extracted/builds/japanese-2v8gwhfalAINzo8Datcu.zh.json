@@ -1,0 +1,367 @@
+{
+  "id": "preset-japanese-2v8gwhfalAINzo8Datcu",
+  "name": "日本双城镇中心 (BeastyqtSC2)",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "megamind",
+  "source": "https://aoe4guides.com/builds/2v8gwhfalAINzo8Datcu",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s1-n1",
+          "text": "3 个 {{images/unit_worker/villager-japanese.webp}} 采 {{resources/stone.webp}}，3 个采 {{resources/sheep.webp}}，{{general/build.webp}} {{images/building_japanese/forge-1.webp}}，位置在 {{resources/stone.webp}} 旁，用 1 个采 {{resources/stone.webp}} 的 {{images/unit_worker/villager-japanese.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s2-n1",
+          "text": "派第 7 个 {{images/unit_worker/villager-japanese.webp}} 去 {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}}，并采 {{resources/berries.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 62,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s3-n1",
+          "text": "派第 8、9 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 142,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s4-n1",
+          "text": "如果有 300 {{resources/stone.webp}}，就出 {{images/technology_japanese/daimyo-manor-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "timeSeconds": 206,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s5-n1",
+          "text": "派 4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 去 {{general/build.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}}。留 4 个 {{images/unit_worker/villager-japanese.webp}} 采 {{resources/food.webp}}，其余采 {{resources/tree.webp}}，"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 253,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s6-n1",
+          "text": "把 5 个从 {{resources/stone.webp}} 调到 {{resources/wood.webp}}，如果有 350 {{resources/stone.webp}} 的话。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s7",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 13,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s7-n1",
+          "text": "已升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s8-n1",
+          "text": "派 8 个采 {{resources/tree.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 去 {{general/build.webp}} 第二个 {{images/building_economy/town-center.webp}} 在 {{resources/gold.webp}} 上，之后把集结点全设到 {{resources/gold.webp}}。派 3 个 {{images/landmark_japanese/kura-storehouse-1.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/wood.webp}}，{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}。派 1 个 {{images/unit_worker/villager-japanese.webp}} 去 {{images/landmark_japanese/kura-storehouse-1.webp}} 产出的 {{images/building_economy/farm.webp}}，出来就派过去。采 {{resources/berries.webp}}，如果 {{resources/sheep.webp}} 不够的话。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s9",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 365,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s9-n1",
+          "text": "第二个 {{images/building_economy/town-center.webp}} 完成，{{general/rally.webp}} 两个 {{images/building_economy/town-center.webp}} 的集结点都设到 {{resources/food.webp}}，"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s10",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 373,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s10-n1",
+          "text": "{{general/build.webp}} 第一个 {{images/building_military/barracks.webp}} 并出 {{images/unit_japanese/onna-bugeisha-2.webp}}，多余 {{resources/wood.webp}} 用来造 {{images/building_defensive/palisade-wall.webp}}、更多 {{images/building_military/barracks.webp}}，以及 {{images/building_economy/farm.webp}}，围着 {{images/building_economy/town-center.webp}} 放，按需补。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s11",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 412,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s11-n1",
+          "text": "研究 {{images/technology_japanese/towara-1.webp}}、{{images/technology_japanese/takezaiku-2.webp}}、{{images/technology_economy/double-broadaxe.webp}}、{{images/technology_japanese/tatara-1.webp}} 和 {{images/technology_economy/specialized-pick.webp}}。用 2 个以上 {{images/unit_japanese/onna-bugeisha-2.webp}} 骚扰经济，始终带上 {{images/unit_japanese/katana-bannerman-2.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s12",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 530,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s12-n1",
+          "text": "研究 {{images/technology_japanese/hizukuri-2.webp}}、强化 {{images/unit_japanese/samurai-1.webp}}，用 {{images/unit_japanese/samurai-1.webp}} + {{images/unit_japanese/onna-bugeisha-2.webp}} 成团打普通单位 + {{images/unit_cavalry/horseman-1.webp}}，或用 {{images/unit_infantry/spearman-1.webp}} 打骑士。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s13",
+      "age": 2,
+      "villagerCount": 46,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s13-n1",
+          "text": "用 {{images/unit_cavalry/scout.webp}} 侦察对手，判断是升 {{ages/age_3.webp}} 还是成团出兵。加几个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/gold.webp}} 备着升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s14",
+      "age": 2,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 8,
+        "gold": 10,
+        "stone": 3,
+        "builder": 12
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s14-n1",
+          "text": "准备升时代时，{{general/build.webp}} {{images/landmark_japanese/floating-gate-2.webp}} 配 12 个 {{images/unit_worker/villager-japanese.webp}}，并在旁边 {{general/build.webp}} 2 个 {{images/building_japanese/forge-1.webp}}。把 {{images/landmark_japanese/floating-gate-2.webp}} 的 {{resources/relics.webp}} 按需放进 {{images/building_japanese/forge-1.webp}} 或军事建筑（被一波的话）。研究 {{images/technology_military/decarbonization.webp}}、{{images/technology_military/fitted-leatherwork.webp}} 和 {{images/technology_military/iron-undermesh.webp}}。用 {{images/building_japanese/farmhouse-1.webp}} 顶住人口上限。开始慢慢采 {{resources/stone.webp}} 准备出 {{images/technology_japanese/daimyo-palace-2.webp}}。再加几个 {{images/unit_worker/villager-japanese.webp}} 用于升级"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s15",
+      "age": 3,
+      "villagerCount": 57,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 29,
+        "wood": 9,
+        "gold": 11,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s15-n1",
+          "text": "为 {{images/technology_japanese/daimyo-palace-2.webp}} 采石，开始把更多 {{images/unit_worker/villager-japanese.webp}} 调到 {{resources/wood.webp}}，往 40+ {{images/building_economy/farm.webp}} 冲，并研究酸蒸馏、{{images/technology_japanese/kobuse-gitae-3.webp}}、{{images/technology_military/insulated-helm.webp}}、{{images/technology_military/wedge-rivets.webp}} 和 {{images/technology_japanese/odachi-3.webp}}。多余 {{resources/wood.webp}} 用来堆 {{images/building_military/barracks.webp}} 和/或 {{images/building_military/archery-range.webp}}/{{images/building_military/stable.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s16",
+      "age": 3,
+      "villagerCount": 60,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 20,
+        "gold": 13,
+        "stone": 11,
+        "builder": 0
+      },
+      "timeSeconds": 803,
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s17",
+      "age": 3,
+      "villagerCount": 74,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 28,
+        "wood": 22,
+        "gold": 13,
+        "stone": 11,
+        "builder": 0
+      },
+      "timeSeconds": 945,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s17-n1",
+          "text": "抽一些 {{images/unit_worker/villager-japanese.webp}} 从 {{resources/wood.webp}} 转到 {{resources/stone.webp}}，围着 {{images/technology_japanese/shogunate-castle-3.webp}} 种田，拿 70% 的 {{images/building_economy/farm.webp}} 加成。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s18",
+      "age": 3,
+      "villagerCount": 84,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 55,
+        "wood": 16,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 1020,
+      "notes": [
+        {
+          "id": "preset-japanese-2v8gwhfalAINzo8Datcu-s18-n1",
+          "text": "补完剩余科技升级/研究，升 {{ages/age_4.webp}} 用 {{images/landmark_japanese/tanegashima-gunsmith-3.webp}}，或在城堡时代成团。出 {{images/unit_japanese/ozutsu-4.webp}} 用 {{images/landmark_japanese/tanegashima-gunsmith-3.webp}}，用 {{images/unit_japanese/samurai-1.webp}} 配合 {{images/unit_japanese/onna-bugeisha-2.webp}}/{{images/unit_infantry/spearman-1.webp}}/{{images/unit_japanese/onna-musha-3.webp}} 成团，并看对手阵容用 {{images/unit_japanese/ozutsu-4.webp}} 和攻城武器拆建筑。"
+        }
+      ]
+    }
+  ]
+}

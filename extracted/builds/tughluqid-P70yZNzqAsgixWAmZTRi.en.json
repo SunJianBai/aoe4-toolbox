@@ -1,0 +1,393 @@
+{
+  "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi",
+  "name": "Vortix's Fort Boom into Castle Push - Copy for me to understand series",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/P70yZNzqAsgixWAmZTRi",
+  "description": "VortiX's defensive fort boom into -unit supported- castle push order. Focuses on early fort boom. Resilient against early pressure while preparing army transition into the Castle Age",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s1-n1",
+          "text": "6 to {{resources/berries.webp}} , {{general/rally.webp}} {{resources/gold.webp}} until 2 with {{general/build.webp}} {{images/building_economy/house.webp}} ready for a fort pattern"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s2-n1",
+          "text": "Now {{general/rally.webp}} 1 more {{resources/berries.webp}} then {{resources/sheep.webp}} until age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s3-n1",
+          "text": "(Villager distribution before aging up)"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s4-n1",
+          "text": "Start {{ages/age_2.webp}} {{images/landmark_delhi/tower-of-victory.webp}} with 3 from {{resources/sheep.webp}} and back to {{resources/berries.webp}} (with 1 {{general/build.webp}} {{images/building_military/stable.webp}} before)\n3 {{resources/berries.webp}} goes to {{resources/wood.webp}} with an extra {{images/unit_tughluq/worker_elephant.webp}} , {{general/rally.webp}} {{resources/wood.webp}} until 5"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 3,
+        "builder": 3
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s5-n1",
+          "text": "Now {{general/rally.webp}} {{resources/stone.webp}} until 7\nAt 75 {{resources/gold.webp}} those 2 go to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 6,
+        "builder": 3
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s6-n1",
+          "text": "Make 2nd {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s7-n1",
+          "text": "{{images/landmark_delhi/dome-of-the-faith.webp}} finishes at 4:05, age uppers back to {{resources/berries.webp}} (with 1 {{general/build.webp}} {{images/building_military/stable.webp}} before)"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s8-n1",
+          "text": "Now {{general/rally.webp}} {{resources/food.webp}}\n{{images/building_military/stable.webp}} finishes, make 1 {{images/unit_tughluq/elephant_raider_age2.webp}} and try pressure with it (can go 3-4 gradually)"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s9",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 0,
+        "stone": 7,
+        "builder": 3
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}} with 3 from {{resources/sheep.webp}} . can go to 2nd {{resources/berries.webp}} patch if have no pressure"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 0,
+        "stone": 7,
+        "builder": 5
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s10-n1",
+          "text": "2 on {{resources/sheep.webp}} goes to 1 help {{images/building_tughluq/tughluqabad_fort.webp}} + 1 start multiple {{images/building_economy/house.webp}} around it"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 0,
+        "stone": 7,
+        "builder": 1
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s11-n1",
+          "text": "{{images/building_tughluq/tughluqabad_fort.webp}} finishes, set Bhakkar and Tughluqabad Fort Tier2 + Tughluqabad Fort Tier3\n4 builders go back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 1,
+        "stone": 7,
+        "builder": 1
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s12-n1",
+          "text": "Now {{general/rally.webp}} {{resources/gold.webp}} until 9, at 275 {{resources/stone.webp}} those 7 goes to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s13",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 6,
+        "gold": 9,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s13-n1",
+          "text": "Now {{general/rally.webp}} {{resources/wood.webp}} , Research Elephant Economics 1 when possible\n( {{images/technology_economy/wheelbarrow.webp}} is optional, if going outside {{resources/berries.webp}} etc)"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s14",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s14-n1",
+          "text": "Make 2 {{images/building_military/archery-range.webp}}\n{{images/building_economy/house.webp}} builder goes to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s15",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 10,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s15-n1",
+          "text": "Start {{ages/age_3.webp}} {{images/landmark_delhi/house-of-learning.webp}} with 6 {{resources/food.webp}} +2 {{resources/wood.webp}} back to where they were\nMake {{images/unit_tughluq/elephant_raider_age2.webp}} + 10 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s16",
+      "age": 3,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 15,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 645,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s16-n1",
+          "text": "{{images/landmark_delhi/house-of-learning.webp}} finishes at 10:45\nResearch VETERAN {{images/unit_tughluq/elephant_raider_age2.webp}} + {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s17",
+      "age": 3,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 16,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s17-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}\n)You should have 6 {{images/unit_tughluq/elephant_raider_age2.webp}} +10 {{images/unit_infantry/archer-2.webp}} as reference)"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s18",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 17,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s18-n1",
+          "text": "Research {{images/technology_military/steeled-arrow.webp}} + {{images/technology_tughluq/collateral_damage.webp}} + {{images/technology_delhi/mahouts.webp}} in that order AND ATTACK\n{{general/build.webp}} 2nd {{images/building_military/stable.webp}} when possible"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s19",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 20,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 750,
+      "notes": [
+        {
+          "id": "preset-tughluqid-P70yZNzqAsgixWAmZTRi-s19-n1",
+          "text": "Research {{images/technology_military/balanced-projectiles.webp}} + {{images/technology_military/iron-undermesh.webp}} when possible in that order"
+        }
+      ]
+    }
+  ]
+}

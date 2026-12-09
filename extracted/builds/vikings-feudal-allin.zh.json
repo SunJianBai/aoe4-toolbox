@@ -1,0 +1,252 @@
+{
+  "id": "preset-vikings-feudal-allin",
+  "name": "维京 封建一波",
+  "civilization": "vikings",
+  "author": "Valdemar1902",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/WiWD5PRXgC5LVHet9Hth",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "2a48c8cd-0b99-44e6-ab2d-e23e795c5a41",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "2615cd13-e8d7-4489-a52b-5fe0885c8dea",
+          "text": "6 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}，并建造 {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "7317dd99-cd74-4e9a-a631-17b1061441c2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 22,
+      "notes": [
+        {
+          "id": "c8efcee2-5c1a-4961-b98e-a3a1d78df88d",
+          "text": "接下来 3 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}} 造 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "cc862fb1-7e9f-4f24-9893-839e6f0835e7",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 88,
+      "notes": [
+        {
+          "id": "5ca5ddd6-253a-48fb-86af-2e4049b4e407",
+          "text": "接着 5 个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "bfcada20-5f02-42b0-b771-196d1ae9ada2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 115,
+      "notes": [
+        {
+          "id": "cb8c9658-d65d-4f80-b161-d6952f164ed0",
+          "text": "用 4 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 在 {{images/landmark_vikings/baugr-fort.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "3ae184b8-1078-4376-9498-2cc4887385e2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 157,
+      "notes": [
+        {
+          "id": "d6718106-7064-4934-aacc-664a4fd33361",
+          "text": "造 {{images/building_economy/lumber-camp.webp}}，采 {{resources/sheep.webp}} 的人数上到 12"
+        }
+      ]
+    },
+    {
+      "id": "ff943440-6dc1-48c5-b66b-ae6c5c5207d6",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 213,
+      "notes": [
+        {
+          "id": "52ec420a-9b48-4a0e-949f-bf34abd757ad",
+          "text": "排上 {{images/technology_vikings/pasture-and-loom.webp}}，并在最近的 {{resources/relics.webp}} 边上造 {{images/building_vikings/sacred-grove.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "f7266b35-fa52-40e7-b01c-e1085f21203b",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 243,
+      "notes": [
+        {
+          "id": "c1f8364e-1e6f-451a-8f92-1799a67915d3",
+          "text": "补第 2 个 {{images/building_vikings/longhouse.webp}}，开始不停出 {{images/unit_vikings/hirdman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "1870f6d2-42f2-495f-9c18-ca8014048a1d",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "a1f64bf7-b739-4b4d-a0ec-f76bc8d908f7",
+          "text": "抽 5 个 {{images/unit_worker/villager.webp}} 去 {{resources/deer.webp}}，{{general/build.webp}} 一座 {{images/building_defensive/outpost.webp}} + {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "c10d05fa-faab-4281-9c2c-14775268e72c",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "84bc7c89-1db6-4e92-b1c3-541337aafdb1",
+          "text": "{{resources/food.webp}} 上到 12 人时，把 8 人拉去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "0fc166e1-b1c3-4f1f-b25d-1ca0630b9f2f",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "726c9092-c4bc-4db4-9e8e-8bb7b324f853",
+          "text": "{{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "ec0da5b6-62a4-4c9a-810a-8f6e8bd788a4",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "19508855-b78a-47aa-9cba-2033323cbc51",
+          "text": "再补 2 个 {{images/building_vikings/sacred-grove.webp}}（总共最多 3 个）"
+        }
+      ]
+    },
+    {
+      "id": "3b6ed6af-02c8-4966-9496-dcd683b8cbef",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "7ce6f3bf-3557-4e5f-908f-14e79b82993b",
+          "text": "现在调 8 个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

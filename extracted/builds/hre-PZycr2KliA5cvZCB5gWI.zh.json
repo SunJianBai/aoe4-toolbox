@@ -1,0 +1,192 @@
+{
+  "id": "preset-hre-PZycr2KliA5cvZCB5gWI",
+  "name": "HRE 封建压制转城堡（2026）",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/PZycr2KliA5cvZCB5gWI",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s1-n1",
+          "text": "3 个 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}，3 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 10,
+      "notes": [
+        {
+          "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s2-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}，用采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s3-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s4-n1",
+          "text": "给所有采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 只鼓舞一次，然后 {{images/unit_hre/prelate.webp}} 回去采食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s5",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 131,
+      "notes": [
+        {
+          "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s5-n1",
+          "text": "把 3 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 全部拉走，{{general/build.webp}} {{images/landmark_hre/meinwerk-palace.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s6-n1",
+          "text": "调配 3 个 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}，7 个 {{images/unit_worker/villager.webp}} 采 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s7-n1",
+          "text": "如果 {{resources/deer.webp}} 近且对局允许，就 {{general/rally.webp}} 5 个 {{images/unit_worker/villager.webp}} 去 {{resources/deer.webp}}，并研究 {{images/technology_economy/survival-techniques.webp}}。（否则就吃羊）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s8-n1",
+          "text": "升时代的 {{images/unit_worker/villager.webp}} 回去采 {{resources/gold.webp}}。{{general/build.webp}} {{images/building_military/barracks.webp}} 和 {{images/building_military/archery-range.webp}} 并开始出兵\n1：对手直城就出 {{images/unit_infantry/spearman-1.webp}} {{images/unit_infantry/archer-2.webp}}。\n2：如果对手出骑手、长矛兵、弓箭手，那就出 {{images/unit_infantry/man-at-arms-1.webp}} {{images/unit_infantry/archer-2.webp}}。\n3：如果对手出骑士+弓箭手，那就出 {{images/unit_cavalry/horseman-1.webp}} {{images/unit_infantry/spearman-1.webp}}，配上 {{images/technology_hre/awl-pike.webp}} 和铁匠铺科技升级"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-PZycr2KliA5cvZCB5gWI-s9-n1",
+          "text": "最后补经济科技升级并扩张野猪。然后在对手升好、你也打完伤害之后再考虑升3。如果是封建对封建，就继续大量出长矛兵、重装步兵、弓箭手"
+        }
+      ]
+    }
+  ]
+}

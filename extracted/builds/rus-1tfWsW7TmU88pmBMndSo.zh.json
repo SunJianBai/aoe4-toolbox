@@ -1,0 +1,328 @@
+{
+  "id": "preset-rus-1tfWsW7TmU88pmBMndSo",
+  "name": "标准罗斯 2TC",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Munchy",
+  "source": "https://aoe4guides.com/builds/1tfWsW7TmU88pmBMndSo",
+  "description": "这是视频第一局的",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s1-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/sheep.webp}}\n2 个 {{images/building_rus/hunting-cabin.webp}}、{{images/building_economy/house.webp}}\n出 2/3 个 {{images/unit_cavalry/scout.webp}}，用 {{images/building_rus/hunting-cabin.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s2-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_rus/kremlin.webp}}，位置在 {{resources/deer.webp}} 处"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s3-n1",
+          "text": "留 4 个在 {{resources/food.webp}}，其余去 {{resources/tree.webp}}，{{general/rally.webp}} 到 {{resources/stone.webp}}（{{general/build.webp}} {{images/building_economy/mining-camp.webp}}，当有 50 {{resources/wood.webp}} 时）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 10,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s4-n1",
+          "text": "砍完 1 棵 {{resources/tree.webp}} 后，把采 {{resources/wood.webp}} 的全部转去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s5",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s5-n1",
+          "text": "{{resources/stone.webp}} 到 300 时，把 {{images/unit_worker/villager.webp}} 派去 {{resources/wood.webp}} 并 {{general/rally.webp}} 到 {{resources/wood.webp}}\n升时代的 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s6",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s6-n1",
+          "text": "{{resources/wood.webp}} 到 400 时：\n抽 9 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/town-center.webp}}，位置靠 {{images/landmark_rus/kremlin.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s7",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s7-n1",
+          "text": "留 4 个 {{images/unit_worker/villager.webp}} 在 {{resources/wood.webp}}，其余去 {{resources/deer.webp}}，在 {{images/landmark_rus/kremlin.webp}} 那边\n主 {{images/building_economy/town-center.webp}} {{general/rally.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s8-n1",
+          "text": "第 2 个 {{images/building_economy/town-center.webp}} 完成后，{{general/rally.webp}} 到 {{resources/deer.webp}}\n开始研发 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s9-n1",
+          "text": "被骚扰就出 {{images/building_military/barracks.webp}} 或 {{images/building_military/archery-range.webp}}\n用 {{images/building_rus/fortified-palisade-wall.webp}} {{images/building_rus/fortified-palisade-wall.webp}} {{images/building_rus/fortified-palisade-wall.webp}} 围住基地"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s10",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 445,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s10-n1",
+          "text": "{{general/rally.webp}} 两个 {{images/building_economy/town-center.webp}} 到 {{resources/gold.webp}} 直到 9 个，然后回 {{resources/food.webp}}\n依次点 {{images/technology_economy/wheelbarrow.webp}} → {{images/technology_economy/horticulture.webp}} → {{images/technology_economy/double-broadaxe.webp}}（一个接一个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s11",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 9,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 565,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s11-n1",
+          "text": "{{images/landmark_rus/high-trade-house.webp}}\n或\n{{images/landmark_rus/abbey-of-the-trinity.webp}}，如果要打 {{images/unit_rus/horse-archer-3.webp}} {{images/unit_rus/warrior-monk.webp}} {{images/unit_infantry/man-at-arms-1.webp}} 组合"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s12-n1",
+          "text": "{{general/rally.webp}} 两个 {{images/building_economy/town-center.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s13",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 14,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 620,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s13-n1",
+          "text": "升时代的 {{images/unit_worker/villager.webp}} 回去 {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s14",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s14-n1",
+          "text": "开始把 {{images/unit_worker/villager.webp}} 从 {{resources/gold.webp}} 撤下来，等从 {{images/landmark_rus/high-trade-house.webp}} 或 {{resources/relics.webp}} 有了被动收入\n{{resources/food.webp}} 和 {{resources/wood.webp}} 保持对半分"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s15-n1",
+          "text": "记得用 {{images/building_rus/wooden-fortress.webp}} 保护你的 {{resources/deer.webp}} {{resources/berries.webp}} {{resources/boar.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s16",
+      "age": 3,
+      "villagerCount": 66,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 50,
+        "wood": 10,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 960,
+      "notes": [
+        {
+          "id": "preset-rus-1tfWsW7TmU88pmBMndSo-s16-n1",
+          "text": "把采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 拉回来种 {{images/building_economy/farm.webp}}，爆兵就赢了 {{flags/rus.webp}} {{flags/rus.webp}}\n祝好运！"
+        }
+      ]
+    }
+  ]
+}

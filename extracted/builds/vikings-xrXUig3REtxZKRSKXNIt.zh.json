@@ -1,0 +1,184 @@
+{
+  "id": "preset-vikings-xrXUig3REtxZKRSKXNIt",
+  "name": "维京 BO 长屋 Jeando",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "spikountry",
+  "source": "https://aoe4guides.com/builds/xrXUig3REtxZKRSKXNIt",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager.webp}} > {{resources/wood.webp}} | 1 个 > {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s2-n1",
+          "text": "集结点 > {{resources/wood.webp}} > {{images/technology_vikings/bee-skeps.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s3-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s4",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s4-n1",
+          "text": "等这片 {{resources/tree.webp}} 砍完后，5 个 {{images/unit_worker/villager.webp}} 留在 {{resources/wood.webp}}，其余的 >"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s5",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s5-n1",
+          "text": "{{images/building_vikings/longhouse.webp}} > {{images/technology_vikings/bee-skeps.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s6",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s6-n1",
+          "text": "4 个 {{images/unit_worker/villager.webp}} > {{images/landmark_vikings/konungr-hall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s7",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s7-n1",
+          "text": "所有 {{images/unit_worker/villager.webp}} > {{resources/wood.webp}}，为了凑 4 个 {{images/building_vikings/longhouse.webp}} > {{images/technology_vikings/bee-skeps.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s8-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-xrXUig3REtxZKRSKXNIt-s9-n1",
+          "text": "要升 3 本时，就派 {{images/unit_worker/villager.webp}} 去"
+        }
+      ]
+    }
+  ]
+}

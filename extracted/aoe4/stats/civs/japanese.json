@@ -1,0 +1,1995 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-06T09:16:06.824Z",
+ "source": "public/aoe4/stats/{units,buildings,technologies,civ-zh}.json",
+ "id": "japanese",
+ "code": "ja",
+ "name": "Japanese",
+ "nameZh": "日本",
+ "variantOf": null,
+ "tagline": "升级城镇中心带动农田和旗本，武士与独有步骑兵组成主力。",
+ "focus": [
+  "农业",
+  "旗本",
+  "步兵"
+ ],
+ "bonuses": [
+  "城镇中心可升级，强化防御、附近农田采集与旗本武士生产上限。",
+  "旗本武士为附近步兵和骑兵提供加成。",
+  "日本武士的偏斜护甲可格挡远程或近战攻击。",
+  "兵营建造费用更低。",
+  "农舍兼具食物交存与人口容量；锻造厂兼具矿物交存和军事升级。",
+  "村民交存黄金时额外产生石料，交存石料时额外产生黄金。",
+  "黑暗时代（I）可研究额外的近战伤害科技。",
+  "城堡时代（III）地标决定使用佛教僧侣或神道教神主。",
+  "帝王时代（IV）的城堡生命更高，并配备火箭炮台。",
+  "渔船生产费用更低。"
+ ],
+ "features": [
+  {
+   "title": "大名城镇",
+   "text": "城镇中心可升级为大名府邸、大名官邸和幕府城堡；附近农田采集速度依次 +20%／+40%／+60%，旗本武士上限依次 +1／+2／+3，并改善防御。"
+  },
+  {
+   "title": "旗本武士",
+   "text": "刀剑旗本武士使附近近战步兵伤害 +15%，弓箭旗本武士使远程步兵伤害 +15%，骑马旗本武士使骑兵伤害 +10%。阵亡后的旗帜继续提供对应加成 30 秒。"
+  },
+  {
+   "title": "静心御敌",
+   "text": "日本武士在黑暗时代（I）可生产，偏斜护甲可周期性格挡近战或远程攻击。"
+  },
+  {
+   "title": "农舍与锻造厂",
+   "text": "农舍提供人口并替代磨坊交存食物；锻造厂替代采矿场与铁匠铺，可交存黄金、石料，并在黑暗时代提供额外近战伤害科技。"
+  },
+  {
+   "title": "强固城堡",
+   "text": "帝王时代（IV）城堡费用更高、生命更多，自带快速攻击、单体伤害很高的火箭炮台。"
+  },
+  {
+   "title": "矿物伴生",
+   "text": "村民交存黄金时额外产生相当于 20% 的石料，交存石料时额外产生相当于 20% 的黄金。"
+  },
+  {
+   "title": "宗教选择",
+   "text": "选择时代 III 地标决定解锁神道教神主或佛教僧侣，两者提供不同能力。"
+  },
+  {
+   "title": "武士与渔村",
+   "text": "兵营建造费用 -50%；渔船生产费用 -25%。"
+  }
+ ],
+ "counts": {
+  "units": 45,
+  "buildings": 29,
+  "techs": 74,
+  "uniqueUnits": 22,
+  "uniqueBuildings": 12,
+  "uniqueTechs": 22,
+  "landmarks": 6,
+  "wonders": 1
+ },
+ "units": [
+  {
+   "id": "samurai-1",
+   "baseId": "samurai",
+   "name": "Samurai",
+   "nameZh": "武士",
+   "age": 1,
+   "icon": "images/unit_japanese/samurai-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "scout-1",
+   "baseId": "scout",
+   "name": "Scout",
+   "nameZh": "侦察兵",
+   "age": 1,
+   "icon": "images/unit_cavalry/scout.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "spearman-1",
+   "baseId": "spearman",
+   "name": "Spearman",
+   "nameZh": "长矛兵",
+   "age": 1,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "villager-1",
+   "baseId": "villager",
+   "name": "Villager",
+   "nameZh": "村民",
+   "age": 1,
+   "icon": "images/unit_worker/villager.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "battering-ram-2",
+   "baseId": "battering-ram",
+   "name": "Battering Ram",
+   "nameZh": "攻城锤",
+   "age": 2,
+   "icon": "images/unit_siege/battering-ram.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "explosive-junk-2",
+   "baseId": "explosive-junk",
+   "name": "Explosive Junk",
+   "nameZh": "爆破帆船",
+   "age": 2,
+   "icon": "images/aoe4world/explosive-junk-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fishing-boat-2",
+   "baseId": "fishing-boat",
+   "name": "Fishing Boat",
+   "nameZh": "渔船",
+   "age": 2,
+   "icon": "images/unit_ship/fishing-boat.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "samurai-2",
+   "baseId": "samurai",
+   "name": "Hardened Samurai",
+   "nameZh": "强化武士",
+   "age": 2,
+   "icon": "images/unit_japanese/samurai-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "spearman-2",
+   "baseId": "spearman",
+   "name": "Hardened Spearman",
+   "nameZh": "强化长矛兵",
+   "age": 2,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "horseman-2",
+   "baseId": "horseman",
+   "name": "Horseman",
+   "nameZh": "骑手",
+   "age": 2,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "junk-2",
+   "baseId": "junk",
+   "name": "Junk",
+   "nameZh": "帆船",
+   "age": 2,
+   "icon": "images/aoe4world/junk-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "katana-bannerman-2",
+   "baseId": "katana-bannerman",
+   "name": "Katana Bannerman",
+   "nameZh": "刀剑旗本武士",
+   "age": 2,
+   "icon": "images/unit_japanese/katana-bannerman-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "onna-bugeisha-2",
+   "baseId": "onna-bugeisha",
+   "name": "Onna-Bugeisha",
+   "nameZh": "女武艺者",
+   "age": 2,
+   "icon": "images/unit_japanese/onna-bugeisha-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "shinobi-2",
+   "baseId": "shinobi",
+   "name": "Shinobi",
+   "nameZh": "忍者",
+   "age": 2,
+   "icon": "images/unit_japanese/shinobi-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "koka-township"
+   ]
+  },
+  {
+   "id": "siege-tower-2",
+   "baseId": "siege-tower",
+   "name": "Siege Tower",
+   "nameZh": "攻城塔",
+   "age": 2,
+   "icon": "images/unit_siege/siege-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "handcannon-ashigaru",
+    "katana-bannerman",
+    "onna-bugeisha",
+    "ozutsu"
+   ]
+  },
+  {
+   "id": "trade-ship-2",
+   "baseId": "trade-ship",
+   "name": "Trade Ship",
+   "nameZh": "商船",
+   "age": 2,
+   "icon": "images/unit_ship/trade-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "trader-2",
+   "baseId": "trader",
+   "name": "Trader",
+   "nameZh": "商人",
+   "age": 2,
+   "icon": "images/unit_worker/trader.webp",
+   "tags": [],
+   "producedBy": [
+    "market"
+   ]
+  },
+  {
+   "id": "transport-ship-2",
+   "baseId": "transport-ship",
+   "name": "Transport Ship",
+   "nameZh": "运输船",
+   "age": 2,
+   "icon": "images/unit_ship/transport-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "uma-bannerman-2",
+   "baseId": "uma-bannerman",
+   "name": "Uma Bannerman",
+   "nameZh": "骑马旗本武士",
+   "age": 2,
+   "icon": "images/unit_japanese/uma-bannerman-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "yumi-ashigaru-2",
+   "baseId": "yumi-ashigaru",
+   "name": "Yumi Ashigaru",
+   "nameZh": "弓足轻",
+   "age": 2,
+   "icon": "images/unit_japanese/yumi-ashigaru-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "yumi-bannerman-2",
+   "baseId": "yumi-bannerman",
+   "name": "Yumi Bannerman",
+   "nameZh": "弓箭旗本武士",
+   "age": 2,
+   "icon": "images/unit_japanese/yumi-bannerman-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "buddhist-monk-3",
+   "baseId": "buddhist-monk",
+   "name": "Buddhist Monk",
+   "nameZh": "佛教僧侣",
+   "age": 3,
+   "icon": "images/unit_japanese/buddhist-monk-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "buddhist-temple",
+    "temple-of-equality"
+   ]
+  },
+  {
+   "id": "counterweight-trebuchet-3",
+   "baseId": "counterweight-trebuchet",
+   "name": "Counterweight Trebuchet",
+   "nameZh": "配重式巨型投石机",
+   "age": 3,
+   "icon": "images/unit_siege/trebuchet.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "mangonel-3",
+   "baseId": "mangonel",
+   "name": "Mangonel",
+   "nameZh": "轻型投石车",
+   "age": 3,
+   "icon": "images/unit_siege/mangonel-3.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "mounted-samurai-3",
+   "baseId": "mounted-samurai",
+   "name": "Mounted Samurai",
+   "nameZh": "骑马武士",
+   "age": 3,
+   "icon": "images/unit_japanese/mounted-samurai-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "onna-musha-3",
+   "baseId": "onna-musha",
+   "name": "Onna-Musha",
+   "nameZh": "女武者",
+   "age": 3,
+   "icon": "images/unit_japanese/onna-musha-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "shinto-priest-3",
+   "baseId": "shinto-priest",
+   "name": "Shinto Priest",
+   "nameZh": "神道教神主",
+   "age": 3,
+   "icon": "images/unit_japanese/shinto-priest-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "shinto-shrine"
+   ]
+  },
+  {
+   "id": "springald-3",
+   "baseId": "springald",
+   "name": "Springald",
+   "nameZh": "扭力弩炮",
+   "age": 3,
+   "icon": "images/unit_siege/springald.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "horseman-3",
+   "baseId": "horseman",
+   "name": "Veteran Horseman",
+   "nameZh": "老练骑手",
+   "age": 3,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "onna-bugeisha-3",
+   "baseId": "onna-bugeisha",
+   "name": "Veteran Onna-Bugeisha",
+   "nameZh": "老练女武艺者",
+   "age": 3,
+   "icon": "images/unit_japanese/onna-bugeisha-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "samurai-3",
+   "baseId": "samurai",
+   "name": "Veteran Samurai",
+   "nameZh": "老练武士",
+   "age": 3,
+   "icon": "images/unit_japanese/samurai-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "spearman-3",
+   "baseId": "spearman",
+   "name": "Veteran Spearman",
+   "nameZh": "老练长矛兵",
+   "age": 3,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "yumi-ashigaru-3",
+   "baseId": "yumi-ashigaru",
+   "name": "Veteran Yumi Ashigaru",
+   "nameZh": "老练弓足轻",
+   "age": 3,
+   "icon": "images/unit_japanese/yumi-ashigaru-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "war-junk-3",
+   "baseId": "war-junk",
+   "name": "War Junk",
+   "nameZh": "战舰",
+   "age": 3,
+   "icon": "images/aoe4world/war-junk-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "atakebune-4",
+   "baseId": "atakebune",
+   "name": "Atakebune",
+   "nameZh": "安宅船",
+   "age": 4,
+   "icon": "images/unit_japanese/atakebune-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "bombard-4",
+   "baseId": "bombard",
+   "name": "Bombard",
+   "nameZh": "手推炮",
+   "age": 4,
+   "icon": "images/unit_siege/bombard.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop",
+    "tanegashima-gunsmith"
+   ]
+  },
+  {
+   "id": "horseman-4",
+   "baseId": "horseman",
+   "name": "Elite Horseman",
+   "nameZh": "精锐骑手",
+   "age": 4,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "mounted-samurai-4",
+   "baseId": "mounted-samurai",
+   "name": "Elite Mounted Samurai",
+   "nameZh": "精锐骑马武士",
+   "age": 4,
+   "icon": "images/unit_japanese/mounted-samurai-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "onna-bugeisha-4",
+   "baseId": "onna-bugeisha",
+   "name": "Elite Onna-Bugeisha",
+   "nameZh": "精锐女武艺者",
+   "age": 4,
+   "icon": "images/unit_japanese/onna-bugeisha-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "onna-musha-4",
+   "baseId": "onna-musha",
+   "name": "Elite Onna-Musha",
+   "nameZh": "精锐女武者",
+   "age": 4,
+   "icon": "images/unit_japanese/onna-musha-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "samurai-4",
+   "baseId": "samurai",
+   "name": "Elite Samurai",
+   "nameZh": "精锐武士",
+   "age": 4,
+   "icon": "images/unit_japanese/samurai-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "spearman-4",
+   "baseId": "spearman",
+   "name": "Elite Spearman",
+   "nameZh": "精锐长矛兵",
+   "age": 4,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "yumi-ashigaru-4",
+   "baseId": "yumi-ashigaru",
+   "name": "Elite Yumi Ashigaru",
+   "nameZh": "精锐弓足轻",
+   "age": 4,
+   "icon": "images/unit_japanese/yumi-ashigaru-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "handcannon-ashigaru-4",
+   "baseId": "handcannon-ashigaru",
+   "name": "Handcannon Ashigaru",
+   "nameZh": "铁炮足轻",
+   "age": 4,
+   "icon": "images/aoe4world/handcannon-ashigaru-4.png",
+   "tags": [],
+   "producedBy": [
+    "archery-range",
+    "tanegashima-gunsmith"
+   ]
+  },
+  {
+   "id": "ozutsu-4",
+   "baseId": "ozutsu",
+   "name": "Ozutsu",
+   "nameZh": "大筒兵",
+   "age": 4,
+   "icon": "images/unit_japanese/ozutsu-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "tanegashima-gunsmith"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "barracks-1",
+   "baseId": "barracks",
+   "name": "Barracks",
+   "nameZh": "兵营",
+   "age": 1,
+   "icon": "images/building_military/barracks.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "capital-town-center-1",
+   "baseId": "capital-town-center",
+   "name": "Capital Town Center",
+   "nameZh": "首都城镇中心",
+   "age": 1,
+   "icon": "images/aoe4world/capital-town-center.png",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "dock-1",
+   "baseId": "dock",
+   "name": "Dock",
+   "nameZh": "码头",
+   "age": 1,
+   "icon": "images/building_military/dock.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "farm-1",
+   "baseId": "farm",
+   "name": "Farm",
+   "nameZh": "农田",
+   "age": 1,
+   "icon": "images/building_economy/farm.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "farmhouse-1",
+   "baseId": "farmhouse",
+   "name": "Farmhouse",
+   "nameZh": "农舍",
+   "age": 1,
+   "icon": "images/building_japanese/farmhouse-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "forge-1",
+   "baseId": "forge",
+   "name": "Forge",
+   "nameZh": "锻造厂",
+   "age": 1,
+   "icon": "images/building_japanese/forge-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "koka-township-1",
+   "baseId": "koka-township",
+   "name": "Koka Township",
+   "nameZh": "甲贺城镇",
+   "age": 1,
+   "icon": "images/landmark_japanese/koka-township-1.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "kura-storehouse-1",
+   "baseId": "kura-storehouse",
+   "name": "Kura Storehouse",
+   "nameZh": "藏造仓库",
+   "age": 1,
+   "icon": "images/landmark_japanese/kura-storehouse-1.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "lumber-camp-1",
+   "baseId": "lumber-camp",
+   "name": "Lumber Camp",
+   "nameZh": "伐木场",
+   "age": 1,
+   "icon": "images/building_economy/lumber-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "outpost-1",
+   "baseId": "outpost",
+   "name": "Outpost",
+   "nameZh": "哨站",
+   "age": 1,
+   "icon": "images/building_defensive/outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-1",
+   "baseId": "palisade",
+   "name": "Palisade",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-gate-1",
+   "baseId": "palisade-gate",
+   "name": "Palisade Gate",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "town-center-1",
+   "baseId": "town-center",
+   "name": "Town Center",
+   "nameZh": "城镇中心",
+   "age": 1,
+   "icon": "images/building_economy/town-center.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "archery-range-2",
+   "baseId": "archery-range",
+   "name": "Archery Range",
+   "nameZh": "靶场",
+   "age": 2,
+   "icon": "images/building_military/archery-range.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "floating-gate-2",
+   "baseId": "floating-gate",
+   "name": "Floating Gate",
+   "nameZh": "水上鸟居",
+   "age": 2,
+   "icon": "images/landmark_japanese/floating-gate-2.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "market-2",
+   "baseId": "market",
+   "name": "Market",
+   "nameZh": "市场",
+   "age": 2,
+   "icon": "images/building_economy/market.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stable-2",
+   "baseId": "stable",
+   "name": "Stable",
+   "nameZh": "马厩",
+   "age": 2,
+   "icon": "images/building_military/stable.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-2",
+   "baseId": "stone-wall",
+   "name": "Stone Wall",
+   "nameZh": "石墙",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-gate-2",
+   "baseId": "stone-wall-gate",
+   "name": "Stone Wall Gate",
+   "nameZh": "石墙城门",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-tower-2",
+   "baseId": "stone-wall-tower",
+   "name": "Stone Wall Tower",
+   "nameZh": "石墙塔",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "temple-of-equality-2",
+   "baseId": "temple-of-equality",
+   "name": "Temple of Equality",
+   "nameZh": "平等院",
+   "age": 2,
+   "icon": "images/landmark_japanese/temple-of-equality-2.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "buddhist-temple-3",
+   "baseId": "buddhist-temple",
+   "name": "Buddhist Temple",
+   "nameZh": "佛寺",
+   "age": 3,
+   "icon": "images/building_japanese/buddhist-temple-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "castle-of-the-crow-3",
+   "baseId": "castle-of-the-crow",
+   "name": "Castle of the Crow",
+   "nameZh": "乌城",
+   "age": 3,
+   "icon": "images/landmark_japanese/castle-of-the-crow-4.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "shinto-shrine-3",
+   "baseId": "shinto-shrine",
+   "name": "Shinto Shrine",
+   "nameZh": "神社",
+   "age": 3,
+   "icon": "images/building_japanese/shinto-shrine-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "siege-workshop-3",
+   "baseId": "siege-workshop",
+   "name": "Siege Workshop",
+   "nameZh": "攻城武器厂",
+   "age": 3,
+   "icon": "images/building_military/siege-workshop.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "tanegashima-gunsmith-3",
+   "baseId": "tanegashima-gunsmith",
+   "name": "Tanegashima Gunsmith",
+   "nameZh": "种子岛枪匠",
+   "age": 3,
+   "icon": "images/landmark_japanese/tanegashima-gunsmith-3.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "castle-4",
+   "baseId": "castle",
+   "name": "Castle",
+   "nameZh": "城堡",
+   "age": 4,
+   "icon": "images/building_japanese/castle-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "tokugawa-shrine-4",
+   "baseId": "tokugawa-shrine",
+   "name": "Tokugawa Shrine",
+   "nameZh": "德川神社",
+   "age": 4,
+   "icon": "images/landmark_japanese/tokugawa-shrine-4.webp",
+   "tags": [
+    "unique",
+    "wonder"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "university-4",
+   "baseId": "university",
+   "name": "University",
+   "nameZh": "大学",
+   "age": 4,
+   "icon": "images/building_technology/university.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  }
+ ],
+ "techs": [
+  {
+   "id": "daimyo-manor-1",
+   "baseId": "daimyo-manor",
+   "name": "Daimyo Manor",
+   "nameZh": "大名府邸",
+   "age": 1,
+   "icon": "images/technology_japanese/daimyo-manor-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "five-mountain-ministries-1",
+   "baseId": "five-mountain-ministries",
+   "name": "Five Mountain Ministries",
+   "nameZh": "五项山地事工",
+   "age": 1,
+   "icon": "images/technology_japanese/five_ministries.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "buddhist-temple",
+    "temple-of-equality"
+   ]
+  },
+  {
+   "id": "forestry-1",
+   "baseId": "forestry",
+   "name": "Forestry",
+   "nameZh": "林业",
+   "age": 1,
+   "icon": "images/technology_economy/forestry.webp",
+   "tags": [],
+   "producedBy": [
+    "kura-storehouse",
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "survival-techniques-1",
+   "baseId": "survival-techniques",
+   "name": "Survival Techniques",
+   "nameZh": "生存技术",
+   "age": 1,
+   "icon": "images/technology_economy/survival-techniques.webp",
+   "tags": [],
+   "producedBy": [
+    "farmhouse",
+    "kura-storehouse"
+   ]
+  },
+  {
+   "id": "tatara-1",
+   "baseId": "tatara",
+   "name": "Tatara",
+   "nameZh": "吹踏鞴制钢法",
+   "age": 1,
+   "icon": "images/technology_japanese/tatara-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "tawara-1",
+   "baseId": "tawara",
+   "name": "Tawara",
+   "nameZh": "编织袋",
+   "age": 1,
+   "icon": "images/technology_japanese/towara-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "farmhouse",
+    "kura-storehouse"
+   ]
+  },
+  {
+   "id": "arrowslits-2",
+   "baseId": "arrowslits",
+   "name": "Arrowslits",
+   "nameZh": "射箭槽",
+   "age": 2,
+   "icon": "images/technology_defensive/arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "daimyo-palace-2",
+   "baseId": "daimyo-palace",
+   "name": "Daimyo Palace",
+   "nameZh": "大名官邸",
+   "age": 2,
+   "icon": "images/technology_japanese/daimyo-palace-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "double-broadax-2",
+   "baseId": "double-broadax",
+   "name": "Double Broadax",
+   "nameZh": "双阔斧",
+   "age": 2,
+   "icon": "images/technology_economy/double-broadaxe.webp",
+   "tags": [],
+   "producedBy": [
+    "kura-storehouse",
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "extended-lines-2",
+   "baseId": "extended-lines",
+   "name": "Extended Lines",
+   "nameZh": "延绳钓",
+   "age": 2,
+   "icon": "images/technology_economy/extended-lines.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fitted-leatherwork-2",
+   "baseId": "fitted-leatherwork",
+   "name": "Fitted Leatherwork",
+   "nameZh": "合身皮具",
+   "age": 2,
+   "icon": "images/technology_military/fitted-leatherwork.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "fortify-outpost-2",
+   "baseId": "fortify-outpost",
+   "name": "Fortify Outpost",
+   "nameZh": "强化哨站",
+   "age": 2,
+   "icon": "images/technology_defensive/fortify-outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "hizukuri-2",
+   "baseId": "hizukuri",
+   "name": "Hizukuri",
+   "nameZh": "火造",
+   "age": 2,
+   "icon": "images/technology_japanese/hizukuri-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "iron-undermesh-2",
+   "baseId": "iron-undermesh",
+   "name": "Iron Undermesh",
+   "nameZh": "铁制底网",
+   "age": 2,
+   "icon": "images/technology_military/iron-undermesh.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "naval-arrowslits-2",
+   "baseId": "naval-arrowslits",
+   "name": "Naval Arrowslits",
+   "nameZh": "海军射箭槽",
+   "age": 2,
+   "icon": "images/technology_naval/naval-arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "professional-scouts-2",
+   "baseId": "professional-scouts",
+   "name": "Professional Scouts",
+   "nameZh": "专业侦察兵",
+   "age": 2,
+   "icon": "images/technology_economy/professional-scouts.webp",
+   "tags": [],
+   "producedBy": [
+    "farmhouse",
+    "kura-storehouse"
+   ]
+  },
+  {
+   "id": "siege-engineering-2",
+   "baseId": "siege-engineering",
+   "name": "Siege Engineering",
+   "nameZh": "攻城工程学",
+   "age": 2,
+   "icon": "images/technology_military/siege-engineering.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "specialized-pick-2",
+   "baseId": "specialized-pick",
+   "name": "Specialized Pick",
+   "nameZh": "特制矿锄",
+   "age": 2,
+   "icon": "images/technology_economy/specialized-pick.webp",
+   "tags": [],
+   "producedBy": [
+    "kura-storehouse"
+   ]
+  },
+  {
+   "id": "steeled-arrow-2",
+   "baseId": "steeled-arrow",
+   "name": "Steeled Arrow",
+   "nameZh": "钢制箭头",
+   "age": 2,
+   "icon": "images/technology_military/steeled-arrow.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "takezaiku-2",
+   "baseId": "takezaiku",
+   "name": "Takezaiku",
+   "nameZh": "竹细工",
+   "age": 2,
+   "icon": "images/technology_japanese/takezaiku-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "farmhouse",
+    "kura-storehouse"
+   ]
+  },
+  {
+   "id": "textiles-2",
+   "baseId": "textiles",
+   "name": "Textiles",
+   "nameZh": "纺织品",
+   "age": 2,
+   "icon": "images/technology_economy/textiles.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "armored-hull-3",
+   "baseId": "armored-hull",
+   "name": "Armored Hull",
+   "nameZh": "装甲船身",
+   "age": 3,
+   "icon": "images/technology_naval/armored-hull.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "balanced-projectiles-3",
+   "baseId": "balanced-projectiles",
+   "name": "Balanced Projectiles",
+   "nameZh": "平衡炮弹",
+   "age": 3,
+   "icon": "images/technology_military/balanced-projectiles.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "boiling-oil-3",
+   "baseId": "boiling-oil",
+   "name": "Boiling Oil",
+   "nameZh": "沸油",
+   "age": 3,
+   "icon": "images/technology_defensive/boiling-oil.webp",
+   "tags": [],
+   "producedBy": [
+    "castle",
+    "castle-of-the-crow"
+   ]
+  },
+  {
+   "id": "upgrade-shinobi-3",
+   "baseId": "upgrade-shinobi-3",
+   "name": "Castle Age Shinobi",
+   "nameZh": "城堡时代忍者",
+   "age": 3,
+   "icon": "images/technology_japanese/upgrade-shinobi-3.webp",
+   "tags": []
+  },
+  {
+   "id": "copper-plating-3",
+   "baseId": "copper-plating",
+   "name": "Copper Plating",
+   "nameZh": "镀铜",
+   "age": 3,
+   "icon": "images/technology_japanese/copper-plating-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "drift-nets-3",
+   "baseId": "drift-nets",
+   "name": "Drift Nets",
+   "nameZh": "流刺网",
+   "age": 3,
+   "icon": "images/technology_economy/drift-nets.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "extra-hammocks-3",
+   "baseId": "extra-hammocks",
+   "name": "Extra Hammocks",
+   "nameZh": "额外吊床",
+   "age": 3,
+   "icon": "images/technology_chinese/extra-hammocks.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fudasashi-3",
+   "baseId": "fudasashi",
+   "name": "Fudasashi",
+   "nameZh": "札差",
+   "age": 3,
+   "icon": "images/technology_japanese/fudasashi-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "farmhouse",
+    "kura-storehouse"
+   ]
+  },
+  {
+   "id": "greased-axles-3",
+   "baseId": "greased-axles",
+   "name": "Greased Axles",
+   "nameZh": "润滑轮轴",
+   "age": 3,
+   "icon": "images/technology_military/greased-axles.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "incendiaries-3",
+   "baseId": "incendiaries",
+   "name": "Incendiaries",
+   "nameZh": "燃烧弹",
+   "age": 3,
+   "icon": "images/technology_naval/incendiaries-3.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "insulated-helm-3",
+   "baseId": "insulated-helm",
+   "name": "Insulated Helm",
+   "nameZh": "绝缘头盔",
+   "age": 3,
+   "icon": "images/technology_military/insulated-helm.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "kabura-ya-whistling-arrow-3",
+   "baseId": "kabura-ya-whistling-arrow",
+   "name": "Kabura-ya Whistling Arrow",
+   "nameZh": "鸣镝矢",
+   "age": 3,
+   "icon": "images/technology_japanese/kabura-ya-whistling-arrow-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "kobuse-gitae-3",
+   "baseId": "kobuse-gitae",
+   "name": "Kobuse-gitae",
+   "nameZh": "甲伏锻",
+   "age": 3,
+   "icon": "images/technology_japanese/kobuse-gitae-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "lumber-preservation-3",
+   "baseId": "lumber-preservation",
+   "name": "Lumber Preservation",
+   "nameZh": "木材保存",
+   "age": 3,
+   "icon": "images/technology_economy/lumber-preservation.webp",
+   "tags": [],
+   "producedBy": [
+    "kura-storehouse",
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "military-academy-3",
+   "baseId": "military-academy",
+   "name": "Military Academy",
+   "nameZh": "军事学院",
+   "age": 3,
+   "icon": "images/technology_military/military-academy.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "odachi-3",
+   "baseId": "odachi",
+   "name": "Odachi",
+   "nameZh": "大太刀",
+   "age": 3,
+   "icon": "images/technology_japanese/odachi-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "shaft-mining-3",
+   "baseId": "shaft-mining",
+   "name": "Shaft Mining",
+   "nameZh": "竖井开采",
+   "age": 3,
+   "icon": "images/technology_economy/shaft-mining.webp",
+   "tags": [],
+   "producedBy": [
+    "kura-storehouse"
+   ]
+  },
+  {
+   "id": "shinto-rituals-3",
+   "baseId": "shinto-rituals",
+   "name": "Shinto Rituals",
+   "nameZh": "神道教仪式",
+   "age": 3,
+   "icon": "images/technology_japanese/shinto_rituals.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "shinto-shrine"
+   ]
+  },
+  {
+   "id": "shogunate-castle-3",
+   "baseId": "shogunate-castle",
+   "name": "Shogunate Castle",
+   "nameZh": "幕府城",
+   "age": 3,
+   "icon": "images/technology_japanese/shogunate-castle-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "springald-crews-3",
+   "baseId": "springald-crews",
+   "name": "Springald Crews",
+   "nameZh": "扭力弩炮队",
+   "age": 3,
+   "icon": "images/technology_naval/springald-crews-3.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "springald-emplacement-3",
+   "baseId": "springald-emplacement",
+   "name": "Springald Emplacement",
+   "nameZh": "扭力弩炮炮台",
+   "age": 3,
+   "icon": "images/technology_defensive/springald-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "castle",
+    "castle-of-the-crow"
+   ]
+  },
+  {
+   "id": "wedge-rivets-3",
+   "baseId": "wedge-rivets",
+   "name": "Wedge Rivets",
+   "nameZh": "楔形铆钉",
+   "age": 3,
+   "icon": "images/technology_military/wedge-rivets.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "zen-3",
+   "baseId": "zen",
+   "name": "Zen",
+   "nameZh": "禅宗",
+   "age": 3,
+   "icon": "images/technology_japanese/zen.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "buddhist-temple",
+    "temple-of-equality"
+   ]
+  },
+  {
+   "id": "adjustable-crossbars-4",
+   "baseId": "adjustable-crossbars",
+   "name": "Adjustable Crossbars",
+   "nameZh": "可调式横杆",
+   "age": 4,
+   "icon": "images/technology_units/adjustable-crossbars.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "angled-surfaces-4",
+   "baseId": "angled-surfaces",
+   "name": "Angled Surfaces",
+   "nameZh": "斜面",
+   "age": 4,
+   "icon": "images/technology_military/angled-surfaces.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "biology-4",
+   "baseId": "biology",
+   "name": "Biology",
+   "nameZh": "生物学",
+   "age": 4,
+   "icon": "images/technology_military/biology.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "bunrei-4",
+   "baseId": "bunrei",
+   "name": "Bunrei",
+   "nameZh": "分灵",
+   "age": 4,
+   "icon": "images/technology_japanese/bunrei.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "shinto-shrine"
+   ]
+  },
+  {
+   "id": "cannon-emplacement-4",
+   "baseId": "cannon-emplacement",
+   "name": "Cannon Emplacement",
+   "nameZh": "加农炮炮台",
+   "age": 4,
+   "icon": "images/technology_defensive/cannon-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "castle",
+    "castle-of-the-crow"
+   ]
+  },
+  {
+   "id": "chemistry-4",
+   "baseId": "chemistry",
+   "name": "Chemistry",
+   "nameZh": "化学",
+   "age": 4,
+   "icon": "images/technology_military/chemistry.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "court-architects-4",
+   "baseId": "court-architects",
+   "name": "Court Architects",
+   "nameZh": "宫廷建筑师",
+   "age": 4,
+   "icon": "images/technology_defensive/court-architects.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "crosscut-saw-4",
+   "baseId": "crosscut-saw",
+   "name": "Crosscut Saw",
+   "nameZh": "横切锯",
+   "age": 4,
+   "icon": "images/technology_economy/crosscut-saw.webp",
+   "tags": [],
+   "producedBy": [
+    "kura-storehouse",
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "cupellation-4",
+   "baseId": "cupellation",
+   "name": "Cupellation",
+   "nameZh": "灰吹法",
+   "age": 4,
+   "icon": "images/technology_economy/cupellation.webp",
+   "tags": [],
+   "producedBy": [
+    "kura-storehouse"
+   ]
+  },
+  {
+   "id": "do-maru-armor-4",
+   "baseId": "do-maru-armor",
+   "name": "Do-maru Armor",
+   "nameZh": "胴丸护甲",
+   "age": 4,
+   "icon": "images/technology_japanese/do-maru-armor-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "explosives-4",
+   "baseId": "explosives",
+   "name": "Explosives",
+   "nameZh": "炸药",
+   "age": 4,
+   "icon": "images/technology_japanese/explosives-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "geometry-4",
+   "baseId": "geometry",
+   "name": "Geometry",
+   "nameZh": "几何学",
+   "age": 4,
+   "icon": "images/technology_military/geometry.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "gion-festival-4",
+   "baseId": "gion-festival",
+   "name": "Gion Festival",
+   "nameZh": "祗园祭",
+   "age": 4,
+   "icon": "images/technology_japanese/gion_festival.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "shinto-shrine"
+   ]
+  },
+  {
+   "id": "heated-shot-4",
+   "baseId": "heated-shot",
+   "name": "Heated Shot",
+   "nameZh": "加热射击",
+   "age": 4,
+   "icon": "images/technology_japanese/heated-shot-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "upgrade-shinobi-4",
+   "baseId": "upgrade-shinobi-4",
+   "name": "Imperial Age Shinobi",
+   "nameZh": "帝王时代忍者",
+   "age": 4,
+   "icon": "images/technology_japanese/upgrade-shinobi-4.webp",
+   "tags": []
+  },
+  {
+   "id": "incendiary-arrows-4",
+   "baseId": "incendiary-arrows",
+   "name": "Incendiary Arrows",
+   "nameZh": "燃烧箭",
+   "age": 4,
+   "icon": "images/technology_military/incendiary-arrows.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "lightweight-beams-4",
+   "baseId": "lightweight-beams",
+   "name": "Lightweight Beams",
+   "nameZh": "轻质横梁",
+   "age": 4,
+   "icon": "images/technology_units/lightweight-beams-4.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "master-smiths-4",
+   "baseId": "master-smiths",
+   "name": "Master Smiths",
+   "nameZh": "铁匠大师",
+   "age": 4,
+   "icon": "images/technology_military/master-smiths.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "nagae-yari-4",
+   "baseId": "nagae-yari",
+   "name": "Nagae Yari",
+   "nameZh": "日本长枪",
+   "age": 4,
+   "icon": "images/technology_japanese/nagae-yari-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "nehan-4",
+   "baseId": "nehan",
+   "name": "Nehan",
+   "nameZh": "涅槃",
+   "age": 4,
+   "icon": "images/technology_japanese/nehan.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "buddhist-temple",
+    "temple-of-equality"
+   ]
+  },
+  {
+   "id": "oda-tactics-4",
+   "baseId": "oda-tactics",
+   "name": "Oda Tactics",
+   "nameZh": "织田战术",
+   "age": 4,
+   "icon": "images/technology_japanese/oda-tactics-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "platecutter-point-4",
+   "baseId": "platecutter-point",
+   "name": "Platecutter Point",
+   "nameZh": "箭头穿孔板甲",
+   "age": 4,
+   "icon": "images/technology_military/platecutter-point.webp",
+   "tags": [],
+   "producedBy": [
+    "forge"
+   ]
+  },
+  {
+   "id": "roller-shutter-triggers-4",
+   "baseId": "roller-shutter-triggers",
+   "name": "Roller Shutter Triggers",
+   "nameZh": "卷帘式触发器",
+   "age": 4,
+   "icon": "images/technology_units/roller-shutter-triggers.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "serpentine-powder-4",
+   "baseId": "serpentine-powder",
+   "name": "Serpentine Powder",
+   "nameZh": "蛇纹石粉末",
+   "age": 4,
+   "icon": "images/technology_military/serpentine-powder.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "shipwrights-4",
+   "baseId": "shipwrights",
+   "name": "Shipwrights",
+   "nameZh": "造船工",
+   "age": 4,
+   "icon": "images/technology_naval/shipwrights-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "siege-works-4",
+   "baseId": "siege-works",
+   "name": "Siege Works",
+   "nameZh": "攻城武器",
+   "age": 4,
+   "icon": "images/technology_military/siege-works.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "silk-bowstrings-4",
+   "baseId": "silk-bowstrings",
+   "name": "Silk Bowstrings",
+   "nameZh": "蚕丝弓弦",
+   "age": 4,
+   "icon": "images/technology_military/silk-bowstrings.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "spyglass-4",
+   "baseId": "spyglass",
+   "name": "Spyglass",
+   "nameZh": "小型望远镜",
+   "age": 4,
+   "icon": "images/technology_units/spyglass-4.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "swivel-cannon-4",
+   "baseId": "swivel-cannon",
+   "name": "Swivel Cannon",
+   "nameZh": "旋转加农炮",
+   "age": 4,
+   "icon": "images/technology_japanese/swivel-cannon-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "yaki-ire-4",
+   "baseId": "yaki-ire",
+   "name": "Yaki-ire",
+   "nameZh": "淬火",
+   "age": 4,
+   "icon": "images/technology_japanese/yaki-ire-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "forge"
+   ]
+  }
+ ]
+}

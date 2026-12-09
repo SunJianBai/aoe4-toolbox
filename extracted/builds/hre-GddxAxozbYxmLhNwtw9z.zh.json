@@ -1,0 +1,241 @@
+{
+  "id": "preset-hre-GddxAxozbYxmLhNwtw9z",
+  "name": "BeastyQT 第 6 赛季 HRE 城堡压制",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Lasco senpai",
+  "source": "https://aoe4guides.com/builds/GddxAxozbYxmLhNwtw9z",
+  "description": "BeastyQT 的第 6 赛季 HRE 城堡压制指南",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s1-n1",
+          "text": "尽快 3 个 {{images/unit_worker/villager.webp}} 采食物、3 个采黄金。{{images/unit_hre/prelate.webp}} 过去激励所有采金的 {{images/unit_worker/villager.webp}}，然后立刻回去激励食物。第一个新 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}，然后 {{general/rally.webp}} {{resources/sheep.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s2-n1",
+          "text": "这里应该可以升 {{ages/age_2.webp}} 了。等有 8 个 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}，就 {{general/rally.webp}} {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s3-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_hre/aachen-chapel.webp}}，用 4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}}，之后把他们调回 {{resources/food.webp}}。重要：优先保证这个地标的安全。尽量别让 {{images/landmark_hre/aachen-chapel.webp}} 正面朝前，因为之后我们要在这里放农田。\n理想的 {{images/landmark_hre/aachen-chapel.webp}} 能覆盖 {{resources/food.webp}} {{resources/wood.webp}} 和 {{resources/gold.webp}}，但视出生点不一定总能做到。多数时候只能覆盖其中 2/3，所以先保 {{resources/food.webp}}（HRE 快速城堡食物最重要），再根据出生点覆盖 {{resources/wood.webp}} 或 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s4-n1",
+          "text": "找到放 {{images/landmark_hre/aachen-chapel.webp}} 的好位置后，集结点改到 {{resources/wood.webp}}，并从 {{resources/food.webp}} 拉 1 个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}。先吃 {{resources/wood.webp}}，找 {{images/building_economy/town-center.webp}} 周围零散的树。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s5-n1",
+          "text": "当有 6 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 时，{{resources/wood.webp}} 就够下第一个 {{images/building_defensive/outpost.webp}} 了，通常放在采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 附近。让 1 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_defensive/outpost.webp}}。尽量让 {{images/building_defensive/outpost.webp}} 覆盖更多资源。\n再让 1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 下另一个 {{images/building_economy/house.webp}}，然后回去采 {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s6-n1",
+          "text": "升时代完成后 {{images/unit_hre/prelate.webp}} 进 {{images/landmark_hre/aachen-chapel.webp}}。\n趁这个时间调整一些 {{images/unit_worker/villager.webp}} 的数量，因为此时要重新分配采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}}。\n5 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 会在 {{images/building_defensive/outpost.webp}} 建好后到位。{{images/building_economy/town-center.webp}} 的 {{general/rally.webp}} 设到 {{resources/food.webp}}。\n4 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 直接去 {{resources/stone.webp}}。不要 {{general/build.webp}} 采矿场。他们只采一轮矿，然后 {{general/rally.webp}} {{resources/food.webp}}。\n2 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_military/stable.webp}} / {{images/building_military/barracks.webp}}，或者 {{general/build.webp}} 第二个 {{images/building_defensive/outpost.webp}} 保护资源。此时不要两个都做。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s7-n1",
+          "text": "这时我们的 {{resources/stone.webp}} {{images/unit_worker/villager.webp}} 应该采完一轮石料了，接着去 {{resources/food.webp}}。我们那 2 个 {{images/unit_worker/villager.webp}} 之前在造 {{images/building_military/barracks.webp}} / {{images/building_military/stable.webp}} 或第二座 {{images/building_defensive/outpost.webp}}，现在回去采 {{resources/wood.webp}}（如果他们只是在建 {{images/building_defensive/outpost.webp}}，回来的路上会久一点）。\n如果选择造军事建筑，就按需出 3-5 个单位，别出太多。记住目标是尽快离开 {{ages/age_2.webp}}，打得越久胜率越低。\n给塔研究 {{images/technology_defensive/arrow-slits.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s8-n1",
+          "text": "这是我们希望结束 {{ages/age_2.webp}} 时达到的配置。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s9-n1",
+          "text": "{{ages/age_3.webp}} {{images/landmark_hre/regnitz-cathedral.webp}} 用 8 个 {{resources/food.webp}} {{images/unit_worker/villager.webp}} 来起。然后 {{images/building_economy/town-center.webp}} {{general/rally.webp}} 挂 {{resources/wood.webp}}。\n现在开始拿经济科技升级：先升 {{images/technology_economy/double-broadaxe.webp}} 和 {{images/technology_economy/specialized-pick.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s10",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s10-n1",
+          "text": "开始抢圣物 {{resources/relics.webp}}！这非常关键，基本决定了这局怎么走。如果还能更早升时代并且同时安全，那就更好。至少要拿 2 个圣物，越多越好，滚雪球越快。如果能顺便控住 {{resources/sacred_sites.webp}}，也一定要拿。\n{{images/building_economy/town-center.webp}} 的 {{general/rally.webp}} 继续挂 {{resources/wood.webp}}。开始准备升 {{images/technology_economy/forestry.webp}} 和 {{images/technology_economy/wheelbarrow.webp}}。如果出不了门去拿更多食物，就开始转 {{images/building_economy/farm.webp}}。否则就考虑去拿地图上更多的 {{resources/deer.webp}} 甚至 {{resources/boar.webp}}。一有机会就造 {{images/building_economy/market.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s11",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s11-n1",
+          "text": "到这时候就得看局势打了。如果还没造军事建筑，现在就该造。HRE 升到 {{ages/age_3.webp}} 时最强的兵是 {{images/unit_cavalry/knight-2.webp}}，因为这时别人基本还没有三本骑士。不过自己判断，我们后期阵容几乎总是 {{images/unit_infantry/man-at-arms-1.webp}}，那是满科技后最强的单位。\n本指南剩下的部分假设 8:00 之后局势对你相对稳定~"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s12",
+      "age": 3,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 15,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-GddxAxozbYxmLhNwtw9z-s12-n1",
+          "text": "如果你成功拿到了 {{resources/relics.webp}} 和/或 {{resources/sacred_sites.webp}}。HRE 有个小优势：不需要 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} 就能升 {{ages/age_4.webp}}。假设你至少有 3 个 {{resources/relics.webp}} 和军事单位，用这组数字就能升时代。不过留一些 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} 仍然更好。\n按需升单位科技，再补剩下的经济科技。\n尽量在 16:00 前到 {{ages/age_4.webp}}，祝好运！"
+        }
+      ]
+    }
+  ]
+}

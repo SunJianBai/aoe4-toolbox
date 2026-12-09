@@ -1,0 +1,323 @@
+{
+  "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i",
+  "name": "Corvinus1 ZXL 2 TC S10",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "DsT.Sol",
+  "source": "https://aoe4guides.com/builds/Kq7tEZGkliDuPdh0XM8i",
+  "description": "Corvinus1 2TC BO",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s1-n1",
+          "text": "5 {{images/unit_worker/villager-china.webp}} to {{resources/wood.webp}} and drop after building {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s2-n1",
+          "text": "First {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}} then {{images/building_chinese/village.webp}} then to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s3-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}} until Age Up and supervise {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s4-n1",
+          "text": "Age up with 2 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} {{images/landmark_zhuxi/meditation-gardens-1.webp}} then {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s5-n1",
+          "text": "{{general/rally.webp}} to {{resources/gold.webp}} until {{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s6-n1",
+          "text": "2 {{resources/gold.webp}} {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}} then {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s7-n1",
+          "text": "Remacro, get {{resources/tree.webp}} {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s9-n1",
+          "text": "Produce 2 {{images/unit_chinese/imperial-official.webp}} supervise {{resources/wood.webp}} and {{resources/stone.webp}}\n* {{general/build.webp}} {{images/building_military/stable.webp}} if opp is {{flags/knights-templar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s10",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s10-n1",
+          "text": "move 8 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} to {{resources/stone.webp}} {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s11-n1",
+          "text": "{{resources/stone.webp}} {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/town-center.webp}} , move {{resources/wood.webp}} {{images/unit_worker/villager-china.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s12-n1",
+          "text": "If opponent is agressive, get {{resources/berries.webp}} , {{resources/sheep.webp}} and transition to {{images/building_chinese/granary.webp}} , otherwise get {{resources/deer.webp}} , map control, then {{images/building_chinese/granary.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s13-n1",
+          "text": "Start building production facilities to put pressure."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s14",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 25,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s14-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} move 5 {{resources/food.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s15",
+      "age": 2,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 700,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s15-n1",
+          "text": "Age up with {{images/landmark_zhuxi/mount-lu-academy-1.webp}} and 10 {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-Kq7tEZGkliDuPdh0XM8i-s16",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 730,
+      "notes": []
+    }
+  ]
+}

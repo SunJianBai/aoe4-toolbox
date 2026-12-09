@@ -1,0 +1,272 @@
+{
+  "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx",
+  "name": "2 Stone Opener Into Full Feudal Aggro",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/b1YN8NhfFMYMrqOpd2vx",
+  "description": "Eat berries, cisterns towards berries, go heavy jav/longbow with spears and ram push at 9min.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s1-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} .\n1 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}} ,\n1 to {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}} ,\n1 to {{general/build.webp}} {{images/building_economy/house.webp}} + {{images/building_byzantines/cistern-1.webp}} then {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s2-n1",
+          "text": "New {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} until 7 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s3-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} & {{general/rally.webp}} {{resources/food.webp}} again."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s4-n1",
+          "text": "2nd {{images/building_byzantines/cistern-1.webp}} ({{general/build.webp}} with stone vill)"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 2,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s5-n1",
+          "text": "{{images/landmark_byzantines/grand-winery-1.webp}} with 4 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 2,
+        "stone": 2,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 2,
+        "stone": 2,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s7-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 2,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s8-n1",
+          "text": "{{resources/gold.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} 3rd {{images/building_byzantines/cistern-1.webp}} & {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 254,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s9-n1",
+          "text": "{{images/technology_economy/horticulture.webp}} & pull {{resources/sheep.webp}} to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s10-n1",
+          "text": "{{images/building_military/barracks.webp}} and 4th {{images/building_byzantines/cistern-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s11-n1",
+          "text": "{{images/building_byzantines/mercenary-house-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s12",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s12-n1",
+          "text": "5th {{images/building_byzantines/cistern-1.webp}} & {{images/building_technology/blacksmith.webp}} for {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/iron-undermesh.webp}} & {{images/technology_military/siege-engineering.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-b1YN8NhfFMYMrqOpd2vx-s13-n1",
+          "text": "Non stop units and ram around min 8-10 for a big push."
+        }
+      ]
+    }
+  ]
+}

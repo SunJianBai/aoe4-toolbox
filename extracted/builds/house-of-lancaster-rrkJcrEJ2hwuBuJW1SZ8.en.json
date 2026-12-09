@@ -1,0 +1,290 @@
+{
+  "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8",
+  "name": "6 MANORS - S11",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "Hkeu",
+  "source": "https://aoe4guides.com/builds/rrkJcrEJ2hwuBuJW1SZ8",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s1-n1",
+          "text": "All to sheep, Send next 3 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 64,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s2-n1",
+          "text": "Rally next {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} until age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 129,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s3-n1",
+          "text": "Age up with 3 {{resources/gold.webp}} {{images/unit_worker/villager.webp}}\nMove 3 villagers from food/sheep to {{resources/stone.webp}} and {{resources/wood.webp}} . Remember to make {{images/building_economy/mining-camp.webp}} {{images/building_economy/lumber-camp.webp}}\nRally to {{resources/wood.webp}} UNTIL 9!"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 4,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 159,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s4-n1",
+          "text": "It should look like this after completed eco-buildings."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s5",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 1,
+        "stone": 3,
+        "builder": 2
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s5-n1",
+          "text": "With two of the villagers building the Landmark, {{general/build.webp}} the first {{images/building_lancaster/manor.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 9,
+        "gold": 1,
+        "stone": 3,
+        "builder": 2
+      },
+      "timeSeconds": 243,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s6-n1",
+          "text": "Rally to {{resources/gold.webp}} UNTIL 10. Because we want {{images/technology_lancaster/condensed_land_practices.webp}} to get 6 manors."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s7",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 8,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s7-n1",
+          "text": "Halfway done on the second manor, send all the {{resources/food.webp}} villagers to {{resources/gold.webp}} .\nRally to {{resources/food.webp}} when you have 10 on {{resources/gold.webp}} incl. the one's building the manor(s)."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 9,
+        "gold": 9,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 352,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s8-n1",
+          "text": "Get {{images/technology_lancaster/condensed_land_practices.webp}} to {{general/build.webp}} last 3 {{images/building_lancaster/manor.webp}} . {{general/build.webp}} the next 2 {{images/building_lancaster/manor.webp}} when you can."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s9-n1",
+          "text": "When enough {{resources/wood.webp}} to {{general/build.webp}} last manor (200) move the {{resources/wood.webp}} villagers to {{resources/food.webp}} .\nWhen enough {{resources/stone.webp}} to {{general/build.webp}} the last manor (100) move them to {{resources/gold.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 477,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s10-n1",
+          "text": "Try to get the timing right for 8x {{images/unit_lancaster/demilancer.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s11",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 12
+      },
+      "timeSeconds": 548,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s11-n1",
+          "text": "With 12 villagers from {{resources/food.webp}} {{general/build.webp}} {{images/landmark_english/the-white-tower.webp}} protecting gold."
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s12",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 548,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s12-n1",
+          "text": "{{general/build.webp}} 2 {{images/building_military/stable.webp}} with {{resources/food.webp}} villagers.\nSend 5 {{resources/food.webp}} villagers to {{resources/wood.webp}} .\nContinue just rally to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s13",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 1,
+        "gold": 20,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s13-n1",
+          "text": "Rally to {{resources/wood.webp}}\nGet upgrades {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/steeled-arrow.webp}} {{images/technology_economy/specialized-pick.webp}}\nTry to contest the relics by building {{images/building_religious/monastery.webp}} .\nMass {{images/unit_lancaster/hobelar_age2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s14",
+      "age": 3,
+      "villagerCount": 57,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 20,
+        "stone": 7,
+        "builder": 12
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-rrkJcrEJ2hwuBuJW1SZ8-s14-n1",
+          "text": "{{images/technology_lancaster/open_field_system.webp}} + 3 manors\n{{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_military/bloomery.webp}}"
+        }
+      ]
+    }
+  ]
+}

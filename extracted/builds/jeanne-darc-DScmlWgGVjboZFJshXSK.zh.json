@@ -1,0 +1,431 @@
+{
+  "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK",
+  "name": "Beastyqt 的贞德速封建 3 级英雄",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "RMSeba13",
+  "source": "https://aoe4guides.com/builds/DScmlWgGVjboZFJshXSK",
+  "description": "这套 流程旨在快速提升贞德等级，在封建时代用 3 级（甚至 4 级）贞德和一支强力部队作战。\n开局用侦察兵探图，找到野猪，因为你需要让贞德去打野猪获取经验。\n这套 流程由 Beastyqt 制作",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s1-n1",
+          "text": "把全部 5 个 {{images/unit_worker/villager.webp}} 派去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s2-n1",
+          "text": "派 {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 去 {{general/build.webp}} 一座 {{images/building_economy/house.webp}}，然后让她去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s3-n1",
+          "text": "把下一个 {{images/unit_worker/villager.webp}} 派去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s4-n1",
+          "text": "把下一个 {{images/unit_worker/villager.webp}} 派去 {{general/build.webp}} 一座 {{images/building_economy/mining-camp.webp}}，然后去 {{resources/gold.webp}}。接下来 3 个 {{images/unit_worker/villager.webp}} 也派去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s5-n1",
+          "text": "把接下来 2 个 {{images/unit_worker/villager.webp}} 派去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s6-n1",
+          "text": "派 {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 去 {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}，升时代到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s7-n1",
+          "text": "派 1 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 去 {{general/build.webp}} {{images/building_economy/mill.webp}}，然后去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s8",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s8-n1",
+          "text": "把 {{images/unit_worker/villager.webp}} 的集结点设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s9-n1",
+          "text": "资源够了就研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s10",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s10-n1",
+          "text": "资源够时：{{general/build.webp}} 一个 {{images/building_economy/house.webp}} 和一个 {{images/building_economy/lumber-camp.webp}}，用 {{images/unit_worker/villager.webp}}（来自 {{resources/wood.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s11",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s11-n1",
+          "text": "当 {{images/landmark_french/school-of-cavalry.webp}} 到 60 - 70 % 时，派 {{images/unit_worker/villager.webp}}（来自 {{resources/sheep.webp}}）帮 {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}，然后回 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s12",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s12-n1",
+          "text": "立刻开始无限排队 {{images/unit_french/royal-knight-2.webp}}，并研究 {{images/technology_economy/double-broadaxe.webp}} 和 {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s13-n1",
+          "text": "EXP 够时把 {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 升到 {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}}，用 {{images/ability_jeanne/ability-path-of-the-warrior-1.webp}}，然后立刻派她去打 {{resources/boar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s14",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s14-n1",
+          "text": "根据敌方部队或军事建筑，{{general/build.webp}} {{images/building_military/archery-range.webp}} 或 {{images/building_military/barracks.webp}}，用 {{images/unit_worker/villager.webp}}（{{resources/wood.webp}} 的），并立刻开始无限排队 {{images/unit_infantry/archer-2.webp}} 或 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s15",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s15-n1",
+          "text": "派 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s16",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s16-n1",
+          "text": "{{general/build.webp}} 一个 {{images/building_economy/house.webp}}，用刚建完 {{images/building_military/archery-range.webp}} 或 {{images/building_military/barracks.webp}} 的村民"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s17",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s17-n1",
+          "text": "{{general/build.webp}} 一个 {{images/building_technology/blacksmith.webp}}，用 {{images/unit_worker/villager.webp}}（来自 {{resources/wood.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s18",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s18-n1",
+          "text": "把 {{images/unit_worker/villager.webp}} 的集结点设到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s19",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s19-n1",
+          "text": "用 {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} 的技能 {{images/ability_jeanne/ability-consecrate-1.webp}} 依次对 {{images/building_economy/town-center.webp}}、{{images/landmark_french/school-of-cavalry.webp}} 和 {{images/building_military/archery-range.webp}} / {{images/building_military/barracks.webp}} 使用（按此顺序）"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s20",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s20-n1",
+          "text": "带 {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}}、{{images/unit_french/royal-knight-2.webp}} 和 {{images/unit_infantry/archer-2.webp}} / {{images/unit_infantry/spearman-1.webp}} 去打敌人。别让 {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} 死掉。她若阵亡，立刻在 {{images/building_economy/town-center.webp}} 复活她"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s21",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s21-n1",
+          "text": "根据敌方部队构成和自己的资源，研究 {{images/technology_military/iron-undermesh.webp}}、{{images/technology_military/steeled-arrow.webp}}、{{images/technology_military/fitted-leatherwork.webp}} 和 {{images/technology_military/bloomery.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s22",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-DScmlWgGVjboZFJshXSK-s22-n1",
+          "text": "从现在起，局势取决于对手的应对和你的计划，据此做选择。继续补军事建筑保持压制，或者开第二个 {{images/building_economy/town-center.webp}} 打发育、升 {{ages/age_3.webp}}。按敌方部队构成给 {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} 升 {{images/unit_jeanne/jeanne-darc-knight-3.webp}} 选路线（{{images/ability_jeanne/ability-champion-companions-1.webp}} 用于对手出 {{images/unit_infantry/spearman-1.webp}} - {{images/unit_infantry/archer-2.webp}}，{{images/ability_jeanne/ability-rider-companions-1.webp}} 用于对手出 {{images/unit_infantry/crossbowman-3.webp}}）"
+        }
+      ]
+    }
+  ]
+}

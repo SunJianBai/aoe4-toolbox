@@ -1,0 +1,133 @@
+{
+  "id": "preset-jin-g5v65v26XATuup1K7yzy",
+  "name": "2TC->城堡时代",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "ElPavelo",
+  "source": "https://aoe4guides.com/builds/g5v65v26XATuup1K7yzy",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-g5v65v26XATuup1K7yzy-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-g5v65v26XATuup1K7yzy-s1-n1",
+          "text": "2 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/gold.webp}} ，1 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/food.webp}} ，{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-g5v65v26XATuup1K7yzy-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-jin-g5v65v26XATuup1K7yzy-s2-n1",
+          "text": "1 {{images/unit_jin/mounted-villager.webp}} 造 {{images/landmark_jin/flower-pagoda.webp}} ，2 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/wood.webp}} （1 个从 {{resources/gold.webp}} 调，1 个从 {{resources/food.webp}} 调），2 {{images/unit_jin/mounted-villager.webp}} 采 {{resources/stone.webp}} ，{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-g5v65v26XATuup1K7yzy-s3",
+      "age": 2,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 5,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-jin-g5v65v26XATuup1K7yzy-s3-n1",
+          "text": "{{ages/age_2.webp}} 时 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-g5v65v26XATuup1K7yzy-s4",
+      "age": 2,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 5,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-jin-g5v65v26XATuup1K7yzy-s4-n1",
+          "text": "{{images/building_economy/town-center.webp}} 建在 {{resources/gold.webp}} ，{{general/rally.webp}} {{resources/food.webp}} + {{resources/gold.webp}} -> {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-g5v65v26XATuup1K7yzy-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 1,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-jin-g5v65v26XATuup1K7yzy-s5-n1",
+          "text": "4 {{images/unit_jin/mounted-villager.webp}} -> {{images/landmark_jin/dragon-pavilion.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-g5v65v26XATuup1K7yzy-s6",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 535,
+      "notes": [
+        {
+          "id": "preset-jin-g5v65v26XATuup1K7yzy-s6-n1",
+          "text": "{{ages/age_3.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "id": "preset-chinese-K0iw9xrCUopBESFVdMcY",
+  "name": "标准",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Don D",
+  "source": "https://aoe4guides.com/builds/K0iw9xrCUopBESFVdMcY",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 1,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s1-n1",
+          "text": "{{images/building_economy/mill.webp}} 靠近基地，尽量贴着木材（让官员同时靠近 {{images/building_economy/mill.webp}} 和 {{images/building_economy/lumber-camp.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s2",
+      "age": 1,
+      "villagerCount": 2,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s2-n1",
+          "text": "集结点拉两个 {{images/unit_worker/villager-china.webp}} 去 {{resources/gold.webp}}，第一个建 {{images/building_economy/mining-camp.webp}}，第二个建 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s3-n1",
+          "text": "集结点放食物，直到够资源下 {{images/landmark_chinese/imperial-academy.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s4-n1",
+          "text": "3 个 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_chinese/imperial-academy.webp}} - 从 {{resources/food.webp}} 拉两个 {{images/unit_worker/villager-china.webp}} 去 {{resources/wood.webp}} - 之后的 {{images/unit_worker/villager-china.webp}} 集结点放 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 193,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s5-n1",
+          "text": "{{general/build.webp}} 2 个 {{images/unit_chinese/imperial-official.webp}} - {{images/landmark_chinese/imperial-academy.webp}} 出的 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s6-n1",
+          "text": "监督 {{images/building_economy/lumber-camp.webp}}，或村民最多的那个经济建筑"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 229,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_chinese/village.webp}} 谁有空谁建，看村庄放哪里最好"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s8-n1",
+          "text": "第二个 {{images/unit_chinese/imperial-official.webp}} 监督 {{images/building_economy/mill.webp}}，记得微操多收黄金。APM 不够就出第三个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 256,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s9-n1",
+          "text": "造 {{images/building_military/stable.webp}} - 拉 3 个 {{images/unit_worker/villager-china.webp}} 去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s10",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s10-n1",
+          "text": "用 {{images/unit_chinese/imperial-official.webp}} 造 {{images/unit_cavalry/horseman-1.webp}}，然后造 {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s11",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s11-n1",
+          "text": "研究 {{images/technology_economy/professional-scouts.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s12",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s12-n1",
+          "text": "凑到 5 个 {{images/unit_cavalry/scout.webp}}，包括白送的那个。其中一个去侦察，不需要就另算"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s13",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s13-n1",
+          "text": "出第三个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s14",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s14-n1",
+          "text": "造 {{images/building_military/archery-range.webp}} 和 {{images/building_military/barracks.webp}}，出 {{images/unit_infantry/spearman-1.webp}} {{images/unit_infantry/archer-2.webp}}；如果对面是骑兵加弓箭手，就暴 {{images/unit_cavalry/horseman-1.webp}} {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s15",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s15-n1",
+          "text": "{{images/technology_economy/professional-scouts.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/horticulture.webp}}，打进攻就点 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s16",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s16-n1",
+          "text": "决定是打一波留在封建，还是升城堡"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s17",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s17-n1",
+          "text": "拉满黄金，冲 {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s18",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 9,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s18-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}} 和 {{images/building_economy/market.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s19",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s19-n1",
+          "text": "8 个村民下 {{images/landmark_chinese/imperial-palace.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s20",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 14,
+      "notes": [
+        {
+          "id": "preset-chinese-K0iw9xrCUopBESFVdMcY-s20-n1",
+          "text": "慢转农田"
+        }
+      ]
+    }
+  ]
+}

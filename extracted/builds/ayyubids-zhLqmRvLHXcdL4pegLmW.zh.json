@@ -1,0 +1,392 @@
+{
+  "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW",
+  "name": "阿尤布速城堡指南",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/zhLqmRvLHXcdL4pegLmW",
+  "description": "这是阿尤布速城堡的标准 流程。打任何文明都能用，但高分段打德里和英格兰不适用。遇到这两个文明要换打法。\n视频链接见下方",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/berries.webp}} ，2 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s2-n1",
+          "text": "新出的 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/house.webp}} 把 {{images/building_economy/mill.webp}} 和 {{images/building_economy/town-center.webp}} 连起来，然后去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s3-n1",
+          "text": "加 4 个新 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}} 。第 1 个 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/mining-camp.webp}} ，第 2 个建 {{images/landmark_abbasid/house-of-wisdom.webp}} ，靠近 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s4-n1",
+          "text": "1 个新 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s5-n1",
+          "text": "{{ages/age_2.webp}} {{images/technology_ayyubids/military-wing-reinforcement-1.webp}}（用 DR 去骚扰和/或反制骑兵，同时争取升 3 本的时间）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s6-n1",
+          "text": "从 {{resources/food.webp}} 抽 4 个 {{images/unit_worker/villager-abbasid.webp}} + 1 个 {{images/unit_worker/villager-abbasid.webp}} ，从 {{images/building_economy/town-center.webp}} 出来，派去 {{resources/tree.webp}} 。采 150 {{resources/wood.webp}} 后去采 50 {{resources/stone.webp}} （不建采矿场）\n继续 {{general/rally.webp}} {{images/building_economy/town-center.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s7",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s7-n1",
+          "text": "1 {{images/unit_worker/villager-abbasid.webp}} 在 {{resources/gold.webp}} {{general/build.webp}} {{images/building_defensive/outpost.webp}}（有 50 {{resources/stone.webp}} 时升级）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s8-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s9-n1",
+          "text": "5 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/stone.webp}} 去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s10-n1",
+          "text": "<--- 重新分配，{{general/rally.webp}} 到 {{resources/food.webp}} 直到升 3 时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s11-n1",
+          "text": "交完资源后升 {{ages/age_3.webp}} {{images/technology_ayyubids/economic-wing-growth-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s12",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s12-n1",
+          "text": "<--- 重新分配。{{images/building_economy/town-center.webp}} {{general/rally.webp}} 新 {{images/unit_worker/villager-abbasid.webp}} 到 {{resources/gold.webp}} 直到 12 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s13",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s13-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s14",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s14-n1",
+          "text": "{{images/building_military/stable.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s15",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 505,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s15-n1",
+          "text": "{{images/technology_ayyubids/economic-wing-growth-1.webp}} 转去 {{resources/food.webp}}\n造 {{images/building_religious/mosque.webp}}，尽量多拿 {{resources/relics.webp}}（3 个 {{images/unit_ayyubids/dervish-3.webp}}）\n{{images/technology_economy/horticulture.webp}}（条件允许时）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s16",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 12,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s16-n1",
+          "text": "第 2 个 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s17",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 14,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s17-n1",
+          "text": "{{images/building_technology/blacksmith.webp}}（出 {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/wedge-rivets.webp}} -> {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/balanced-projectiles.webp}} ->（苏丹马穆鲁克）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s18",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 16,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s18-n1",
+          "text": "{{general/build.webp}} 3 个 {{images/building_military/archery-range.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/archery-range.webp}}，安排 15 个 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/wood.webp}}（每个靶场 5 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s19",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-zhLqmRvLHXcdL4pegLmW-s19-n1",
+          "text": "更多细节：\n资源开始溢出时就不断补产能。必须一直出 {{images/unit_infantry/archer-2.webp}} 和 {{images/unit_ayyubids/camel-lancer-3.webp}}。多找机会开团，压到对面时出 2-4 个 {{images/unit_ayyubids/manjaniq-3.webp}}，用火攻慢慢磨，把对手逼出基地。\n科技升级（{{images/technology_military/balanced-projectiles.webp}} + {{images/technology_military/wedge-rivets.webp}}）极其关键，弓箭手升满能用很久，也就不用早出昂贵的弩手。必要的话别怕再补一个 {{images/building_technology/blacksmith.webp}}。{{images/unit_ayyubids/camel-lancer-3.webp}} + {{images/unit_infantry/archer-2.webp}} 这套组合非常强。\n经济升级同样重要，能塞就塞，但不要优先于 {{images/building_technology/blacksmith.webp}} 的升级和 {{images/unit_ayyubids/dervish-3.webp}}。"
+        }
+      ]
+    }
+  ]
+}

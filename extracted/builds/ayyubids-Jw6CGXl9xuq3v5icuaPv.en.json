@@ -1,0 +1,231 @@
+{
+  "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv",
+  "name": "Dervish Desert Raider Cheese Strat",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/Jw6CGXl9xuq3v5icuaPv",
+  "description": "A fast dervish desert raider strat for countering knight civs. This can also work against infantry, but less likely tho. It is good for snowballing and harassing pro scouts and taking fights with the healers for help-",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} to {{resources/sheep.webp}} and 2 {{images/unit_worker/villager-abbasid.webp}} each {{general/build.webp}} a {{images/building_economy/house.webp}} and a {{images/landmark_abbasid/house-of-wisdom.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager-abbasid.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s3-n1",
+          "text": "{{general/rally.webp}} back to {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s4-n1",
+          "text": "{{ages/age_2.webp}} {{images/technology_ayyubids/culture-wing-logistics-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s5-n1",
+          "text": "Remacro and gather wood from {{resources/tree.webp}} ( {{general/rally.webp}} wood until 10 on wood)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s6-n1",
+          "text": "3 {{images/building_economy/house.webp}} + {{images/building_economy/lumber-camp.webp}} + {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 254,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s7-n1",
+          "text": "remacro and {{general/rally.webp}} to {{resources/berries.webp}} . {{general/build.webp}} a {{images/building_military/stable.webp}} & queue {{images/technology_economy/wheelbarrow.webp}} . {{general/build.webp}} constant {{images/unit_ayyubids/desert-raider-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s8-n1",
+          "text": "2nd {{images/building_military/stable.webp}} for more {{images/unit_ayyubids/desert-raider-2.webp}} production"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s9-n1",
+          "text": "Keep rallying {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s10",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 11,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s10-n1",
+          "text": "3rd {{images/building_military/stable.webp}} + {{images/building_economy/house.webp}} and {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Jw6CGXl9xuq3v5icuaPv-s11-n1",
+          "text": "When you want to go castle, cut desert raider production and go on food / gold. By 10 mins you should have 20 {{images/unit_ayyubids/desert-raider-2.webp}} and your {{images/unit_ayyubids/dervish-3.webp}} to heal.\nFor age 3, click {{images/technology_ayyubids/military-wing-reinforcement-1.webp}} and take {{resources/relics.webp}}"
+        }
+      ]
+    }
+  ]
+}

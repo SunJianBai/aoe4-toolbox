@@ -1,0 +1,224 @@
+{
+  "id": "preset-malians-DyvB0RhqekhGpC8PN9ae",
+  "name": "Malien jeando éco/déf",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Nauhell",
+  "source": "https://aoe4guides.com/builds/DyvB0RhqekhGpC8PN9ae",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s1-n1",
+          "text": "5 {{images/unit_worker/villager-malians.webp}} au {{resources/tree.webp}} and shift clik sur {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s2-n1",
+          "text": "1 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} + 6 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s3-n1",
+          "text": "Tous sur {{resources/sheep.webp}} et {{general/rally.webp}} sur {{resources/sheep.webp}} jusqu'a"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s4-n1",
+          "text": "4 {{images/unit_worker/villager-malians.webp}} sur {{ages/age_2.webp}} {{images/landmark_malians/mansa-quarry-2.webp}} 4 {{images/unit_worker/villager-malians.webp}} sur {{resources/food.webp}} les autres sur {{resources/wood.webp}} ( {{images/landmark_malians/saharan-trade-network-1.webp}} possible pour prendre une position sur la map)"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}} a coté {{resources/berries.webp}} avec 1 {{resources/wood.webp}} {{images/unit_worker/villager-malians.webp}} et cliquer sur {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s6-n1",
+          "text": "Si pas d'aggro en face {{ages/age_2.webp}} sur {{resources/gold.webp}}\nSi aggro en face {{ages/age_2.webp}} go sur bois + {{general/build.webp}} {{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}} et pas de {{images/building_malians/pit-mine-1.webp}} tout de suite"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s7-n1",
+          "text": "{{general/build.webp}} deuxième {{images/building_malians/pit-mine-1.webp}} + {{images/building_economy/house.webp}}\nTech {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/specialized-pick.webp}} {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s8-n1",
+          "text": "commnce a faire des {{images/building_malians/cattle-ranch-2.webp}} + 2 {{images/building_economy/mill.webp}} -> {{resources/cattle.webp}} si full éco\nSinon faire - de {{images/building_malians/cattle-ranch-2.webp}} et {{resources/cattle.webp}} et + de militaire si besoin"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s9-n1",
+          "text": "une fois les 7 ranch a bovin laisser 4 {{resources/wood.webp}} reste {{resources/food.webp}}\nRemplir une bonne partie des {{images/building_malians/cattle-ranch-2.webp}} ensuite {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s10-n1",
+          "text": "8 sur {{ages/age_3.webp}}\n{{general/build.webp}} {{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/stable.webp}} en fonction des adversaires\nEt re macro les villageois en fonction de ce besoin"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s11",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-DyvB0RhqekhGpC8PN9ae-s11-n1",
+          "text": "Tech militaire + tech {{images/building_technology/blacksmith.webp}}\nfull unités bonne chance"
+        }
+      ]
+    }
+  ]
+}

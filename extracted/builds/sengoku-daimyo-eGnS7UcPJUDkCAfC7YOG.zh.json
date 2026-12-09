@@ -1,0 +1,292 @@
+{
+  "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG",
+  "name": "战国开局（Beasty 开局）",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "Drumz",
+  "source": "https://aoe4guides.com/builds/eGnS7UcPJUDkCAfC7YOG",
+  "description": "战国经典双 Yatai 开局，平稳过渡到封建时代，之后选择压制或快速城堡。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-japanese.webp}} -> {{resources/wood.webp}}\n1 个 {{images/unit_worker/villager-japanese.webp}} -> {{images/building_sengoku/matsuri.webp}}（靠近木材和黄金，并留出农田空间）-> {{resources/wood.webp}}\n{{general/rally.webp}} -> {{resources/deer.webp}} 或 {{resources/sheep.webp}}（直到 8 个）\n如果打 {{resources/deer.webp}} ，用 {{images/unit_cavalry/scout.webp}} 先杀一头"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s2-n1",
+          "text": "把 {{resources/sheep.webp}} 带到城镇中心靠 {{resources/berries.webp}} 的一侧"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s3-n1",
+          "text": "如果打 {{resources/deer.webp}} ：\n在尸体旁 {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} 。\n否则：\n先 {{images/building_japanese/farmhouse-1.webp}} ，然后 {{general/rally.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s4-n1",
+          "text": "如果打 {{resources/deer.webp}} -> 手动交资源\n{{general/build.webp}} {{images/unit_sengoku/yatai.webp}}（尽量放在 {{resources/boar.webp}} 旁）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s5-n1",
+          "text": "研究 {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s6-n1",
+          "text": "第二个 {{images/unit_sengoku/yatai.webp}} 尽量最大化 {{resources/food.webp}}（{{resources/berries.webp}} 和 {{resources/sheep.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s7-n1",
+          "text": "至少有 100 {{resources/wood.webp}} 后\n所有采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-japanese.webp}} -> {{images/building_japanese/forge-1.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s8-n1",
+          "text": "{{images/unit_worker/villager-japanese.webp}} 到 8 个在 {{resources/food.webp}} 上后\n{{general/rally.webp}} -> {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} ，放在 {{resources/food.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 6,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s9-n1",
+          "text": "用 4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 开始升时代\n{{images/landmark_sengoku/ryokan.webp}} 更稳，{{images/landmark_japanese/koka-township-1.webp}} 用得好可以很爆"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s10-n1",
+          "text": "把 4 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-japanese.webp}} -> {{resources/wood.webp}}\n{{general/rally.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s11-n1",
+          "text": "升时代的 {{images/unit_worker/villager-japanese.webp}} 回去采 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s12-n1",
+          "text": "开始建造 {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}}（若已建 {{images/landmark_sengoku/ryokan.webp}} 就建在旁边）来克制敌方单位"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s13",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s13-n1",
+          "text": "重新分配采集（把 {{resources/wood.webp}} 改去 {{resources/stone.webp}}）\n{{general/rally.webp}} -> {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s14",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-eGnS7UcPJUDkCAfC7YOG-s14-n1",
+          "text": "{{general/build.webp}} 先建 {{images/technology_sengoku/hojo_daimyo_1.webp}} 或 {{images/technology_sengoku/oda_daimyo_1.webp}} 或 {{images/technology_sengoku/takeda_daimyo_1.webp}}，用 {{resources/stone.webp}} {{images/unit_worker/villager-japanese.webp}} 建在产兵建筑附近\n根据敌方兵种组合选择"
+        }
+      ]
+    }
+  ]
+}

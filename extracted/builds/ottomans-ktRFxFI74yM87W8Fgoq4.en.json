@@ -1,0 +1,894 @@
+{
+  "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4",
+  "name": "Ottoman | FC (with early military school)",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/ktRFxFI74yM87W8Fgoq4",
+  "description": "FC order with military schools for defending.\nWith late game tips.\nCheck my other ottoman guides:\n- Feudal tempo: https://aoe4guides.com/builds/QFjboWF6Ofjl3p6djYe1\n- 2TC: https://aoe4guides.com/builds/JeAwZ5Ra2EnZNH137nZS\n- Fast Imperial: https://aoe4guides.com/builds/i5Z9xOcROOI7ijlpjNv6",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s1-n1",
+          "text": "5 {{images/unit_worker/villager-ottomans.webp}} -> 50 {{resources/stone.webp}}\n1 {{images/unit_worker/villager-ottomans.webp}} -> {{resources/sheep.webp}}\nFirst {{images/unit_worker/villager-ottomans.webp}} -> {{images/building_economy/house.webp}} -> {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s2-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/sheep.webp}} (9)\n5 {{images/unit_worker/villager-ottomans.webp}} -> 50 {{resources/wood.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s3-n1",
+          "text": "Builder {{images/unit_worker/villager-ottomans.webp}} -> {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/gold.webp}} (3)\n{{images/building_ottomans/military-school-1.webp}} {{general/rally.webp}} -> enemy {{resources/gold.webp}} / {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s4-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/wood.webp}} (5)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 175,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s5-n1",
+          "text": "4 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{images/landmark_ottomans/twin-minaret-medrese-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s6-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/stone.webp}} (2)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s7-n1",
+          "text": "1 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s8",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 3,
+        "stone": 1,
+        "builder": 4
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s8-n1",
+          "text": "1 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 3,
+        "stone": 2,
+        "builder": 4
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s9-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/gold.webp}} (5)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s10-n1",
+          "text": "{{images/landmark_ottomans/twin-minaret-medrese-1.webp}} -> {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s11-n1",
+          "text": "{{images/building_ottomans/military-school-1.webp}} -> {{images/unit_ottomans/sipahi-2.webp}}\nOR --- vs {{flags/delhi.webp}} {{flags/french.webp}} {{flags/jeanne-darc.webp}} {{flags/knights-templar.webp}} {{flags/mongols.webp}} {{flags/byzantines.webp}} ( {{images/landmark_byzantines/imperial-hippodrome-1.webp}} ) ---\n{{images/building_ottomans/military-school-1.webp}} -> {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 5,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s12-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/food.webp}} (18)\nIf there are {{resources/deer.webp}} available and it's safe: {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} -> {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s13",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 5,
+        "stone": 1,
+        "builder": 1
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s13-n1",
+          "text": "1 {{resources/stone.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s14",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 5,
+        "stone": 1,
+        "builder": 1
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s14-n1",
+          "text": "{{general/build.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s15-n1",
+          "text": "Vizier Point : {{images/technology_ottomans/field-work-1.webp}}\nKeep your {{images/unit_abbasid/imam.webp}} safe in your base until your {{ages/age_3.webp}} landmark is almost finished, then move them near {{resources/relics.webp}} to immediately pick them up once it's completed."
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s16",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 5,
+        "stone": 1,
+        "builder": 1
+      },
+      "timeSeconds": 415,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s16-n1",
+          "text": "{{general/build.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s17",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 5,
+        "stone": 1,
+        "builder": 1
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s17-n1",
+          "text": "{{general/build.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s18",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 5,
+        "gold": 5,
+        "stone": 1,
+        "builder": 1
+      },
+      "timeSeconds": 470,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s18-n1",
+          "text": "{{general/build.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s19",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 5,
+        "stone": 1,
+        "builder": 10
+      },
+      "timeSeconds": 475,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s19-n1",
+          "text": "10 {{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s20",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s20-n1",
+          "text": "{{images/landmark_ottomans/mehmed-imperial-armory-2.webp}} : Is the standard, good in all circumstances, {{general/build.webp}} orders, matchups, maps, team compositions... Always a good choice.\n{{images/landmark_ottomans/istanbul-imperial-palace-2.webp}} : Is only better in maps where trade is viable or when playing 2TC. That way you can play more greedy, get some free units with {{images/technology_ottomans/janissary-company-1.webp}} / Great Bombard Vizier to defend with and still have some Vizier Point for the more important upgrades like {{images/technology_ottomans/military-campus-1.webp}} , {{images/technology_ottomans/advanced-academy-1.webp}} , {{images/technology_ottomans/siege-crews-1.webp}} and {{images/technology_ottomans/trade-bags-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s21",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 5,
+        "stone": 1,
+        "builder": 10
+      },
+      "timeSeconds": 485,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s21-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/gold.webp}} (15)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s22",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s22-n1",
+          "text": "Produce 1 {{images/unit_ottomans/mehter-2.webp}} on {{images/building_military/stable.webp}} and then {{images/unit_ottomans/sipahi-2.webp}} or {{images/unit_infantry/spearman-1.webp}} to defend"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s23",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s23-n1",
+          "text": "Research {{images/technology_economy/horticulture.webp}} / {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s24",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s24-n1",
+          "text": "Remember that {{images/technology_military/steeled-arrow.webp}} upgrades don't affect {{images/unit_ottomans/janissary-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s25",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 5,
+        "stone": 2,
+        "builder": 10
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s25-n1",
+          "text": "{{general/build.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s26",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s26-n1",
+          "text": "Produce either {{images/unit_infantry/spearman-1.webp}} or {{images/unit_ottomans/sipahi-2.webp}} while aging up, but try to keep at least 240 {{resources/food.webp}} in reserve to immediately produce {{ages/age_3.webp}} units upon completing the landmark."
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s27",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 8,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 555,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s27-n1",
+          "text": "5 {{ages/age_3.webp}} {{general/build.webp}} -> {{resources/food.webp}}\n5 {{ages/age_3.webp}} {{general/build.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s28",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s28-n1",
+          "text": "Produce {{images/unit_cavalry/lancer-3.webp}} nonstop and 1 {{images/unit_ottomans/mehter-2.webp}} to accelerate Vizier Point .\nIf you have any excess {{resources/food.webp}} , produce {{images/unit_infantry/man-at-arms-1.webp}} / {{images/unit_infantry/spearman-1.webp}} too.\nDelay upgrades for now."
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s29",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s29-n1",
+          "text": "{{images/building_ottomans/military-school-1.webp}} -> {{images/unit_infantry/man-at-arms-1.webp}} / {{images/unit_infantry/crossbowman-3.webp}} / {{images/unit_ottomans/sipahi-2.webp}} depending on enemy army"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s30",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 9,
+        "gold": 8,
+        "stone": 2,
+        "builder": 1
+      },
+      "timeSeconds": 560,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s30-n1",
+          "text": "{{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s31",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 9,
+        "gold": 10,
+        "stone": 2,
+        "builder": 1
+      },
+      "timeSeconds": 590,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s31-n1",
+          "text": "{{general/build.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s32",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 9,
+        "gold": 12,
+        "stone": 2,
+        "builder": 1
+      },
+      "timeSeconds": 625,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s32-n1",
+          "text": "Vizier Point {{images/technology_ottomans/military-campus-1.webp}}\n{{general/build.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s33",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 15,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 685,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s33-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/food.webp}} (40)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s34",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s34-n1",
+          "text": "If enemy has a lot of {{images/unit_infantry/archer-2.webp}} , produce {{images/unit_infantry/crossbowman-3.webp}} and {{images/unit_cavalry/lancer-3.webp}} instead of {{images/unit_ottomans/janissary-3.webp}} and {{images/unit_ottomans/sipahi-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s35",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s35-n1",
+          "text": "Production buildings:\n1 {{images/building_military/barracks.webp}} ; 2 {{images/building_military/archery-range.webp}} ; 2 {{images/building_military/stable.webp}} ; 4 {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s36",
+      "age": 3,
+      "villagerCount": 48,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 10,
+        "gold": 15,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 845,
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s36-n1",
+          "text": "Once you get 350 {{resources/stone.webp}} , {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} behind your base to protect future {{images/building_economy/farm.webp}} placements. Ideally you want it near {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s37",
+      "age": 3,
+      "villagerCount": 75,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 40,
+        "wood": 15,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s37-n1",
+          "text": "<- Ideal economy balance should look like this:"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s38",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s38-n1",
+          "text": "Make a big army, fight a lot with your opponent before they can set up their economy and slowly grab {{resources/relics.webp}} and capture {{resources/sacred_sites.webp}}\nOur goal now is to slow down the game to get Vizier Point until our economy is strong enough to go {{ages/age_4.webp}} comfortably."
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s39",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s39-n1",
+          "text": "Vizier Point {{images/technology_ottomans/advanced-academy-1.webp}} -> * -> {{images/technology_ottomans/siege-crews-1.webp}}\n*For the 4th Vizier Point , you can choose any upgrade you want, but it's too early to really benefit from {{images/technology_ottomans/siege-crews-1.webp}} , so leave that one for last. My recommendations:\n- {{images/technology_ottomans/janissary-company-1.webp}} can help you turn around a complicated situation or get an edge over the opponent's army and start a snowball effect.\n- Pax Ottomana on 1 {{images/building_economy/town-center.webp}} is helpful, but not that great. On 2 {{images/building_economy/town-center.webp}} though, it's a massive boost that allows you to reach optimal {{images/unit_worker/villager-ottomans.webp}} count just as quickly as if you had started the game with the additional {{images/building_economy/town-center.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s40",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s40-n1",
+          "text": "{{images/landmark_ottomans/istanbul-observatory-3.webp}} : Always the best choice.\n{{images/landmark_ottomans/sea-gate-castle-3.webp}} : Only if you desperately need to protect your base from an incoming all-in OR if you are trading (which we are not doing in this guide)."
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s41",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s41-n1",
+          "text": "Upgrade {{images/unit_ottomans/sipahi-2.webp}} to elite.\nIf enemy is not making a lot of {{images/unit_infantry/archer-2.webp}} , also upgrade {{images/unit_ottomans/janissary-3.webp}} to elite and research {{images/technology_ottomans/janissary-guns-4.webp}} .\nOtherwise upgrade {{images/unit_infantry/crossbowman-3.webp}} to elite."
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s42",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s42-n1",
+          "text": "{{images/building_technology/university.webp}} : {{images/technology_military/biology.webp}} (-> {{images/technology_military/incendiary-arrows.webp}} ) -> {{images/technology_military/elite-army-tactics.webp}} -> {{images/technology_military/chemistry.webp}} -> {{images/technology_military/siege-works.webp}}\n{{images/technology_military/incendiary-arrows.webp}} only if you are making {{images/unit_infantry/crossbowman-3.webp}} instead of {{images/unit_ottomans/janissary-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s43",
+      "age": 4,
+      "villagerCount": 112,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 42,
+        "wood": 30,
+        "gold": 30,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s43-n1",
+          "text": "<- Ideal economy balance should look like this:\nOnce you have a good bank of resources, you can delete {{images/unit_worker/villager-ottomans.webp}} thanks to {{images/building_ottomans/military-school-1.webp}} free units."
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s44",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s44-n1",
+          "text": "Production balance:\n5 {{images/building_military/barracks.webp}} ; 5 {{images/building_military/archery-range.webp}} ; 5 {{images/building_military/stable.webp}} ; 2 {{images/building_military/siege-workshop.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s45",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-ktRFxFI74yM87W8Fgoq4-s45-n1",
+          "text": "Once you are close to max population, gather a lot of {{resources/wood.webp}} and do the {{images/building_economy/farm.webp}} transition. You can keep reinforcing your army slowly thanks to {{images/building_ottomans/military-school-1.webp}} and {{images/landmark_ottomans/mehmed-imperial-armory-2.webp}} , so the impact should be lower than for other civilizations."
+        }
+      ]
+    }
+  ]
+}

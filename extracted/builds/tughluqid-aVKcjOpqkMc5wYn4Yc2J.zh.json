@@ -1,0 +1,93 @@
+{
+  "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J",
+  "name": "简单图格鲁克王朝 - Beasty",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/aVKcjOpqkMc5wYn4Yc2J",
+  "description": "简单图格鲁克王朝 建序 by Beasty",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s1-n1",
+          "text": "[可选] 立刻出 2 个 {{images/unit_tughluq/worker_elephant.webp}}，用 {{images/building_economy/town-center.webp}} 去采 {{resources/sheep.webp}}\n1 个 {{images/unit_tughluq/worker_elephant.webp}} 探基地后方，然后去 {{resources/gold.webp}}\n5 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager-delhi.webp}} 建 {{images/building_economy/house.webp}} -> {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-delhi.webp}} 到 {{resources/sheep.webp}}，直到 8 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-delhi.webp}}\n把 4-5 个 {{images/unit_worker/villager-delhi.webp}} 集结点设到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s2-n1",
+          "text": "4 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 派去 {{general/build.webp}} {{images/landmark_delhi/dome-of-the-faith.webp}} -> {{resources/tree.webp}}\n把 2 个 {{images/unit_worker/villager-delhi.webp}} 集结点设到 {{resources/sheep.webp}}\n把 {{images/unit_worker/villager-delhi.webp}} 集结点设到 {{resources/tree.webp}}，并右键让 1 个 {{images/unit_tughluq/worker_elephant.webp}} 也去同一棵 {{resources/tree.webp}}\n第 3 个 {{images/unit_tughluq/worker_elephant.webp}} 回来时，右键点 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s3",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s3-n1",
+          "text": "把 4 个 {{images/landmark_delhi/dome-of-the-faith.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 派去 {{resources/tree.webp}}\n立刻并持续造 {{images/unit_tughluq/healer_elephant.webp}}（在 {{images/landmark_delhi/dome-of-the-faith.webp}} 处），去骚扰敌人的 {{resources/gold.webp}}\n根据对手兵种应对\n[对手造 {{images/building_military/barracks.webp}} ，就造 {{images/building_military/archery-range.webp}} ]\n[对手造 {{images/building_military/archery-range.webp}} ，就造 {{images/building_military/stable.webp}} ]\n[对手造 {{images/building_military/stable.webp}} ，就造 {{images/building_military/barracks.webp}} 或 {{images/building_military/stable.webp}} ]"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s4",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-tughluqid-aVKcjOpqkMc5wYn4Yc2J-s4-n1",
+          "text": "当 {{resources/wood.webp}} 上有 8 个 {{images/unit_worker/villager-delhi.webp}} 时，把 {{images/unit_worker/villager-delhi.webp}} 的集结点改到 {{resources/sheep.webp}}\n在 {{images/unit_tughluq/worker_elephant.webp}} 处研究大象经济学 1"
+        }
+      ]
+    }
+  ]
+}

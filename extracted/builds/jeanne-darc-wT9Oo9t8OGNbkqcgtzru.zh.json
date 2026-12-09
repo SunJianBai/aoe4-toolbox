@@ -1,0 +1,213 @@
+{
+  "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru",
+  "name": "简单贞德封建压制流",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/wT9Oo9t8OGNbkqcgtzru",
+  "description": "一个重度偏封建的 ，用来给贞德刷经验。你要让她升到3级解锁神圣之怒，才能打出有效伤害。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s1-n1",
+          "text": "所有 {{images/unit_worker/villager.webp}} 去食物，{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 建造 {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}} 并采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s2-n1",
+          "text": "{{general/rally.webp}} 新 {{images/unit_worker/villager.webp}} 到 {{resources/food.webp}}，直到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s3-n1",
+          "text": "{{general/rally.webp}}2个新{{images/unit_worker/villager.webp}}到{{resources/gold.webp}}，然后把{{general/rally.webp}}再设回食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 133,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s4-n1",
+          "text": "当{{resources/gold.webp}}矿脉剩3900/4000时，把所有采{{resources/food.webp}}/{{resources/gold.webp}}的村民拉走，{{general/build.webp}}{{images/landmark_french/school-of-cavalry.webp}}，由{{images/unit_jeanne/jeanne-darc-peasant-1.webp}}+1个{{images/unit_worker/villager.webp}}来建"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s5-n1",
+          "text": "<- 按标签页重新分配。{{general/rally.webp}}到{{resources/tree.webp}}，满5个后再{{general/rally.webp}}回{{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s6-n1",
+          "text": "1个采{{resources/gold.webp}}的{{images/unit_worker/villager.webp}}去造{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 254,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s7-n1",
+          "text": "<- 按标签页重新分配。排队1个{{images/unit_french/royal-knight-2.webp}}。{{images/unit_jeanne/jeanne-darc-peasant-1.webp}}去造{{images/building_military/archery-range.webp}}，然后用{{images/ability_jeanne/ability-path-of-the-warrior-1.webp}}升级。{{general/rally.webp}}{{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s8-n1",
+          "text": "排队1个{{images/unit_french/royal-knight-2.webp}}和{{images/unit_infantry/archer-2.webp}}。一直排这两个兵直到赢，之后再补经济科技升级。"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s9-n1",
+          "text": "{{images/ability_jeanne/ability-path-of-the-warrior-1.webp}} -> {{resources/boar.webp}}（x2），然后打敌人刷经验。"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-wT9Oo9t8OGNbkqcgtzru-s10-n1",
+          "text": "{{general/build.webp}}{{images/building_economy/house.webp}}+{{images/building_economy/lumber-camp.webp}}，持续出兵。\n技巧：封建时代打 timing 压制时，要确保贞德到3级解锁{{images/ability_jeanne/ability-holy-wrath-1.webp}}，才能打出有效伤害。这时贞德作为单位的价值极高，面对成群的敌人也能 carry，配合 galvanize 能三下点死敌方单位。"
+        }
+      ]
+    }
+  ]
+}

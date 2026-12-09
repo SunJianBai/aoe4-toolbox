@@ -1,0 +1,269 @@
+{
+  "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI",
+  "name": "2TC 要塞开局，封建转突袭象兵等，第 12 赛季",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "PeNDraGoN",
+  "source": "https://aoe4guides.com/builds/oXV1l7k0vt8shbv6tKhI",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/sheep.webp}}，立刻 {{general/build.webp}} 1 个 {{images/unit_tughluq/worker_elephant.webp}}，用它左右探图找羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 5,
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s2-n1",
+          "text": "{{general/rally.webp}} 2 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/gold.webp}}，用第 1 个村民 {{general/build.webp}} {{images/building_economy/house.webp}}（确保这里之后适合放要塞，用农田和房屋把要塞围起来，然后把 {{general/rally.webp}} 改到 {{resources/sheep.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s3-n1",
+          "text": "把 {{images/unit_tughluq/worker_elephant.webp}} 调回 {{resources/gold.webp}} 采约 50 秒"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s4",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s4-n1",
+          "text": "攒到 200 {{resources/gold.webp}} 时，把 2 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/gold.webp}}、另外 2 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/sheep.webp}} 转去 {{resources/stone.webp}}，{{images/unit_tughluq/worker_elephant.webp}} 也一起转"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s5-n1",
+          "text": "把另一个 {{images/unit_tughluq/worker_elephant.webp}} 移到 {{resources/wood.webp}} 线，把它的 {{resources/sheep.webp}} 放下"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 139,
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s6-n1",
+          "text": "升时代时，用 2 个 {{images/unit_worker/villager-delhi.webp}} 采 {{resources/sheep.webp}}，第 3 个 {{images/unit_worker/villager-delhi.webp}} 用 {{general/rally.webp}} 从 {{images/building_economy/town-center.webp}} 拉来，共 3 个去造 {{images/landmark_delhi/tower-of-victory.webp}} 升时代；{{general/rally.webp}} 第 2 个设到 {{resources/stone.webp}}（采石共 5 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s7",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s7-n1",
+          "text": "{{images/building_economy/town-center.webp}} 集结点调到 {{resources/wood.webp}}，采到 8 个；再调 2 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/sheep.webp}} 去 {{resources/wood.webp}}（食物留 4 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s8-n1",
+          "text": "升时代完成后，把 2 个 {{images/unit_worker/villager-delhi.webp}} 从 {{images/landmark_delhi/tower-of-victory.webp}} 调去 {{resources/sheep.webp}}，再拉 1 个其他 {{images/unit_worker/villager-delhi.webp}} 去 {{general/build.webp}} {{images/building_economy/house.webp}}；在第 1 个 {{images/building_economy/house.webp}} 处，把建第 2 个房屋的 {{images/unit_worker/villager-delhi.webp}} 集结点改到 {{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}}，和采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 一起（见下方步骤）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s9",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s9-n1",
+          "text": "把 4 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/wood.webp}} 拉下来，去 {{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}}，建在 {{images/building_economy/house.webp}} 和 {{resources/gold.webp}} 之间，共 5 个 {{images/unit_worker/villager-delhi.webp}} 一起建"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s10",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s10-n1",
+          "text": "{{images/building_tughluq/tughluqabad_fort.webp}} 建好后，把这 5 个 {{images/unit_worker/villager-delhi.webp}} 调去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s11",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 5,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s11-n1",
+          "text": "在 {{images/building_tughluq/tughluqabad_fort.webp}} 里研究 Bhakkar 总督，用来出 {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s12",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s12-n1",
+          "text": "当有 350 {{resources/stone.webp}} 和 400 {{resources/wood.webp}} 时，{{general/build.webp}} 第 2 个 {{images/building_economy/town-center.webp}}，贴着 {{resources/wood.webp}} 那条线"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s13",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-oXV1l7k0vt8shbv6tKhI-s13-n1",
+          "text": "7 分到 7 分 30 左右 {{general/build.webp}} {{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/stable.webp}}，看情况选最优；{{images/building_military/barracks.webp}} 转 {{images/building_military/stable.webp}} 用来打 {{images/unit_cavalry/lancer-3.webp}} 文明"
+        }
+      ]
+    }
+  ]
+}

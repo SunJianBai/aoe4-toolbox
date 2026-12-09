@@ -1,0 +1,70 @@
+{
+  "id": "preset-english-xHnd8O5HCkOk8dK3oEQh",
+  "name": "Drongo 的 2 TC 快速城堡 - 为浮层显示优化",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Jargo",
+  "source": "https://aoe4guides.com/builds/xHnd8O5HCkOk8dK3oEQh",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s1",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s1-n1",
+          "text": "（5 {{resources/sheep.webp}} / 1 {{resources/gold.webp}} ）{{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 建造 {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}}\n第 7 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}\n第 8 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}\n{{general/rally.webp}} 放 {{resources/sheep.webp}}（直到 9 {{resources/food.webp}} / 2 {{resources/gold.webp}} ）\n{{general/rally.webp}} 放 {{resources/tree.webp}}（城镇中心旁 3 棵树平均砍）\n为升时代强制交 {{resources/food.webp}} / {{resources/gold.webp}}（2:10）"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s2",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s2-n1",
+          "text": "2 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{ages/age_2.webp}} {{images/landmark_english/council-hall.webp}}（2:10）\n4 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/stone.webp}} / 2 个 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}\n2 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/tree.webp}}\n（6 {{resources/wood.webp}} ）下一个 {{images/unit_worker/villager.webp}} 去 {{resources/stone.webp}}\n（3 {{resources/food.webp}} / 6 {{resources/wood.webp}} / 5 {{resources/stone.webp}} ）\n{{general/rally.webp}} 放 {{resources/sheep.webp}}（直到 8 {{resources/food.webp}} ）\n{{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 建造 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s3",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 28,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s3-n1",
+          "text": "（350 {{resources/stone.webp}} ）{{resources/gold.webp}} {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/town-center.webp}}（4:45）\n{{resources/tree.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} {{resources/wood.webp}}\n（8 {{resources/food.webp}} ）接下来 2 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}\n5 个 {{general/build.webp}} 完的 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}} / 2 个 {{general/build.webp}} {{images/building_economy/mill.webp}} {{images/building_economy/farm.webp}}\n（8 {{resources/wood.webp}} / 5 {{resources/gold.webp}} ）\n{{general/rally.webp}} 两个 {{images/building_economy/town-center.webp}} 都放 {{resources/food.webp}} / {{general/build.webp}} 16 {{images/building_economy/farm.webp}}\n所有 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_english/the-white-tower.webp}} {{images/landmark_english/kings-palace.webp}} {{ages/age_3.webp}}（8:45）"
+        }
+      ]
+    }
+  ]
+}

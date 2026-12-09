@@ -1,0 +1,184 @@
+{
+  "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA",
+  "name": "日本快速进攻",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "bignut64",
+  "source": "https://aoe4guides.com/builds/QrLsEvlKtlU4RoH1IhKA",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s1-n1",
+          "text": "7 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/berries.webp}}，并研究 {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s2-n1",
+          "text": "4 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s3-n1",
+          "text": "3 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s4-n1",
+          "text": "3 个 {{images/unit_worker/villager-japanese.webp}} 从 {{resources/berries.webp}} 撤出，升时代用 {{images/landmark_japanese/kura-storehouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s5-n1",
+          "text": "3 个 {{images/unit_worker/villager-japanese.webp}} 从 {{resources/sheep.webp}} 转去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s6-n1",
+          "text": "4 个 {{images/unit_worker/villager-japanese.webp}} 从 {{resources/gold.webp}} 转去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s7-n1",
+          "text": "rally {{images/unit_worker/villager-japanese.webp}} 到 {{resources/sheep.webp}}，{{general/build.webp}} {{images/building_military/barracks.webp}}，每 150 {{resources/wood.webp}} 一个，直到 4 或 5 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s8-n1",
+          "text": "采够 300 {{resources/stone.webp}} 后升级 {{images/technology_japanese/daimyo-manor-1.webp}}，并派 5 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s9",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-QrLsEvlKtlU4RoH1IhKA-s9-n1",
+          "text": "{{images/unit_worker/villager-japanese.webp}} 补到 8 个在 {{resources/gold.webp}}"
+        }
+      ]
+    }
+  ]
+}

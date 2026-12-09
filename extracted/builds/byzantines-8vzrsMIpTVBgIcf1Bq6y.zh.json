@@ -1,0 +1,192 @@
+{
+  "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y",
+  "name": "拜占庭 2 TC 发育 Dum Dum 复刻（remix）",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "itadvi",
+  "source": "https://aoe4guides.com/builds/8vzrsMIpTVBgIcf1Bq6y",
+  "description": "慢速 2TC 发育 。不适合对抗进攻型文明（蒙古、法国、贞德、日本）",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s1-n1",
+          "text": "4 个 {{images/unit_worker/villager.webp}} 吃 {{resources/sheep.webp}}；{{general/rally.webp}} 点到 {{resources/food.webp}}；2 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} 建造 {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}} 放在 {{resources/gold.webp}} 上 -> {{images/building_economy/mining-camp.webp}} 放在 {{resources/stone.webp}} 上（看哪个更近）；建完后把这名 {{images/unit_worker/villager.webp}} 派去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s2-n1",
+          "text": "1 个 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 拉出来 {{general/build.webp}} 建造 {{images/building_byzantines/cistern-1.webp}}，优先（{{resources/wood.webp}} > {{resources/stone.webp}} > {{resources/food.webp}} > {{resources/gold.webp}}）；然后把这名 {{images/unit_worker/villager.webp}} 派去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s3-n1",
+          "text": "采够 200 {{resources/gold.webp}} 后转去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 2
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s4-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 转出，用 {{images/landmark_byzantines/grand-winery-1.webp}} 升时代（靠近 {{resources/berries.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 3,
+        "builder": 2
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s5-n1",
+          "text": "{{general/rally.webp}} 1 个 {{images/unit_worker/villager.webp}} 到 {{resources/stone.webp}}（5 个 {{images/building_byzantines/cistern-1.webp}} 建好前他们不会动）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s6-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/wood.webp}}，然后 {{general/build.webp}} 建造 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 8
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s7-n1",
+          "text": "用 8 个 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 抽出来 {{general/build.webp}} 建造 {{images/building_economy/town-center.webp}}，位置选另一片 {{resources/berries.webp}} 附近（如果太暴露，也可以看局势 {{general/build.webp}} 建在 {{resources/gold.webp}} 或 {{resources/wood.webp}} 上）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 9
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s8-n1",
+          "text": "1 个 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 出来 {{general/build.webp}} 建造 {{images/building_byzantines/cistern-1.webp}}，然后在二 TC 处建第 3 个 {{images/building_byzantines/cistern-1.webp}}，别忘了两者之间还要 {{general/build.webp}} 建造 {{images/building_byzantines/aqueduct-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-byzantines-8vzrsMIpTVBgIcf1Bq6y-s9-n1",
+          "text": "接下来要看对局决定路线：如果对面快速升 {{ages/age_3.webp}}，你也跟着冲 {{ages/age_3.webp}}；如果对面打得很凶，就把 {{images/unit_worker/villager.webp}} 重点放在 {{resources/wood.webp}} 上，开始出 {{images/unit_byzantines/longbowman-2.webp}}（多数情况），配合 {{images/technology_byzantines/western-mercenary-contract-1.webp}} 挂在 {{images/building_byzantines/mercenary-house-2.webp}} 上，再根据对面兵营选择 {{images/unit_byzantines/limitanei-1.webp}} 或 {{images/unit_cavalry/horseman-1.webp}}。（对法国这类骑兵文明，{{images/technology_byzantines/silk-road-mercenary-contract-1.webp}} 是好选择）；用 {{images/landmark_byzantines/golden-horn-tower-2.webp}} 升时代"
+        }
+      ]
+    }
+  ]
+}

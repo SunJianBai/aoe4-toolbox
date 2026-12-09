@@ -1,0 +1,292 @@
+{
+  "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ",
+  "name": "Full Knight Pro Scouts JD (S9)",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/oWCEbxLgWsIqrWchtgKZ",
+  "description": "Simple and efficient pro scouts to play Jeanne aggressively.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s1-n1",
+          "text": "Open 5 {{images/unit_worker/villager.webp}} on {{resources/food.webp}} and {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} to {{general/build.webp}} {{images/building_economy/house.webp}} and 1 {{images/unit_worker/villager.webp}} {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until 8 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s4-n1",
+          "text": "Take {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} & 1 {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s5-n1",
+          "text": "Remacro according to tab on the left."
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s6-n1",
+          "text": "{{general/rally.webp}} {{images/building_economy/lumber-camp.webp}} {{resources/wood.webp}} & {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s7-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 252,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s8-n1",
+          "text": "Queue {{images/unit_french/royal-knight-2.webp}} & {{images/technology_economy/professional-scouts.webp}} .\n{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} {{general/build.webp}} a {{images/building_economy/house.webp}} & goes to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s9-n1",
+          "text": "Macro & Full produce {{images/unit_french/royal-knight-2.webp}} out of {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s10-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}} & 2nd {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 4,
+        "gold": 6,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s11-n1",
+          "text": "Make {{images/unit_cavalry/scout.webp}} & {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s12-n1",
+          "text": "Harass with {{images/unit_french/royal-knight-2.webp}} {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s13-n1",
+          "text": "{{images/building_military/archery-range.webp}} & produce 11-12 {{images/unit_infantry/archer-2.webp}} (takes 3 mins)"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s14",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 6,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-oWCEbxLgWsIqrWchtgKZ-s14-n1",
+          "text": "More production and {{images/technology_french/chivalry.webp}} for damaged knights. Keep grinding experience and go for the all in or age up timing attack.\nfor level 3 pick {{images/unit_jeanne/jeanne-darc-knight-3.webp}} and {{images/unit_jeanne/jeannes-champion-3.webp}} , or {{images/unit_jeanne/jeannes-rider-3.webp}} if against mounted archers like Onna Musha or Horsearchers"
+        }
+      ]
+    }
+  ]
+}

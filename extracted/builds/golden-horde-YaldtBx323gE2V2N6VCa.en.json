@@ -1,0 +1,153 @@
+{
+  "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa",
+  "name": "Golden Horde Feudal All-in with Khan & Torguuds",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Eldritch",
+  "source": "https://aoe4guides.com/builds/YaldtBx323gE2V2N6VCa",
+  "description": "A Order to go aggro all-in in Feudal, with Khan & Torguuds + Archers. You can aggro a bit earlier than with Building Carts and produce Torguuds more consistently. Aggressive strat best to deal with civs you don't want to play the long game against like Knights Templars or Ottomans.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s1-n1",
+          "text": "Queue 2 {{images/unit_worker/villager-mongols.webp}} batches and {{general/rally.webp}} to {{resources/sheep.webp}}\nSend 4 to {{resources/sheep.webp}}\nSend 1 to {{general/build.webp}} {{images/building_mongols/ovoo.webp}} then {{images/landmark_golden_horde/golden_tent.webp}} (near {{resources/gold.webp}} if front because you'll make {{images/building_golden_horde/fortified_outpost.webp}} later on it) and then go {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 37,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s2-n1",
+          "text": "Send 1 of the 2 new {{images/unit_worker/villager-mongols.webp}} to {{general/build.webp}} {{images/building_mongols/ger.webp}} on {{resources/gold.webp}} and mine\nKeep 2 {{images/unit_worker/villager-mongols.webp}} on {{resources/gold.webp}} and {{general/rally.webp}} {{resources/sheep.webp}} until age-up"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s3-n1",
+          "text": "Age-up with Khan\nSend 6 {{resources/sheep.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/tree.webp}} and {{general/rally.webp}} the next two to {{resources/tree.webp}} as well\nThen {{general/rally.webp}} back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s4",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s4-n1",
+          "text": "Produce {{images/unit_golden_horde/khan.webp}} and {{images/unit_golden_horde/torguud.webp}} from {{images/landmark_golden_horde/golden_tent.webp}} and send to enemy {{resources/gold.webp}} to harass, try to keep him alive, dodge {{images/unit_infantry/spearman-1.webp}}\nSend 1 {{images/unit_worker/villager-mongols.webp}} to {{general/build.webp}} {{images/building_mongols/ovoo.webp}}\n{{general/build.webp}} {{images/building_military/archery-range.webp}} near {{images/landmark_golden_horde/golden_tent.webp}} with space for future {{images/building_golden_horde/fortified_outpost.webp}}\n{{general/build.webp}} {{images/building_mongols/ger.webp}} on {{resources/wood.webp}} when necessary"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s5-n1",
+          "text": "Produce 1 {{images/unit_infantry/archer-2.webp}} batch and rally to the enemy base\nContinue producing {{images/unit_infantry/archer-2.webp}}\nResearch {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s6",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s6-n1",
+          "text": "Produce {{images/unit_golden_horde/torguud.webp}} as soon as you have 160 {{resources/stone.webp}} and rally to enemy base, heal {{images/unit_golden_horde/khan.webp}} if necessary\nOnce 11 {{images/unit_worker/villager-mongols.webp}} on {{resources/food.webp}} then {{general/rally.webp}} {{resources/wood.webp}} until 14 then send 2-3 more {{images/unit_worker/villager-mongols.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s7",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 13,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_golden_horde/fortified_outpost.webp}} near your production\n{{general/build.webp}} second production building when necessary, according to enemy composition\nWhenever possible {{general/build.webp}} {{images/building_technology/blacksmith.webp}} and research {{images/technology_military/steeled-arrow.webp}} and {{images/technology_military/iron-undermesh.webp}}\nResearch {{images/technology_military/siege-engineering.webp}} if enemy goes 2 TC and you're in a safe position to push it with 2 rams"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "id": "preset-vikings-f1cGuEvTi40uJGCon8KI",
+  "name": "Swaggys: Vikings 2TC Baugr CHEEEESE (most detailed guide out right now)",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "LouBuilds03",
+  "source": "https://aoe4guides.com/builds/f1cGuEvTi40uJGCon8KI",
+  "description": "Hello! Tried to make as detailed a guide as possible for the 2 TC .. hoping not to see any other nerds using this in ladder ;)\nShould be most detailed guide up right now.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} — use the sheep closest to your {{images/building_economy/town-center.webp}}\nDrag every other {{resources/sheep.webp}} under your {{images/building_economy/town-center.webp}} so nobody walks\n{{images/unit_cavalry/scout.webp}} Find {{resources/sheep.webp}} around your base, then scout the enemy: are they going {{images/unit_infantry/spearman-1.webp}} rush?"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 22,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s2-n1",
+          "text": "{{general/rally.webp}} 1st new {{images/unit_worker/villager.webp}} : {{general/build.webp}} {{images/building_economy/mining-camp.webp}} on {{resources/gold.webp}} , then mine"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 66,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s3-n1",
+          "text": "Next 2 new {{images/unit_worker/villager.webp}} also to {{resources/gold.webp}} (3 on {{resources/gold.webp}} )\n1 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} : {{general/build.webp}} {{images/building_vikings/longhouse.webp}} on the side of your {{images/building_economy/town-center.webp}} AWAY from the woodline, then back to {{resources/sheep.webp}}\n⚠ Never cut down any {{resources/tree.webp}} — the {{general/build.webp}} needs all of them"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 88,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s4-n1",
+          "text": "{{general/rally.webp}} new {{images/unit_worker/villager.webp}} to {{resources/tree.webp}} (NOT {{resources/sheep.webp}} )\nNo {{images/building_economy/lumber-camp.webp}} ! Drop wood at the {{images/building_economy/town-center.webp}} only\nSpread wood {{images/unit_worker/villager.webp}} evenly so all {{resources/tree.webp}} run out at the same time"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s5-n1",
+          "text": "When the {{resources/gold.webp}} vein shows 3,900 left: 3 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to {{resources/tree.webp}}\nForce drop {{resources/food.webp}} on all 6 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} (you'll have 400 {{resources/food.webp}} )\n{{ages/age_2.webp}} 2 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_vikings/konungr-hall.webp}} (or {{images/landmark_vikings/baugr-fort.webp}} ). Other 4 to {{resources/tree.webp}} — 0 on {{resources/food.webp}}\n{{images/landmark_vikings/konungr-hall.webp}} = safer pick: a little food + call {{images/unit_vikings/shield-maiden.webp}} if rushed"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s6-n1",
+          "text": "{{images/unit_cavalry/scout.webp}} Spear rush coming? Skip stone, go to PLAN B at the bottom\n12th {{images/unit_worker/villager.webp}} to {{resources/stone.webp}} . Pull 3 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} (drop wood first) to {{resources/stone.webp}} — 1 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "timeSeconds": 154,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s7-n1",
+          "text": "13th {{images/unit_worker/villager.webp}} to {{resources/stone.webp}} (5 on {{resources/stone.webp}} )\n{{general/rally.webp}} new {{images/unit_worker/villager.webp}} back to {{resources/tree.webp}} . Still no {{images/building_economy/lumber-camp.webp}} — save wood for {{images/building_economy/town-center.webp}} #2"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "timeSeconds": 198,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s8-n1",
+          "text": "8 on {{resources/tree.webp}} : {{general/rally.webp}} new {{images/unit_worker/villager.webp}} to help {{general/build.webp}} {{images/landmark_vikings/konungr-hall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 5,
+        "builder": 5
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s9-n1",
+          "text": "Send 2 more {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{images/landmark_vikings/konungr-hall.webp}} — finish it right as {{resources/stone.webp}} is ready"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s10",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 5,
+        "builder": 3
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s10-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_vikings/konungr-hall.webp}} done ~4:15 — FEUDAL\nWood {{images/unit_worker/villager.webp}} move from {{resources/tree.webp}} to the main woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s11",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 258,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s11-n1",
+          "text": "{{resources/stone.webp}} outcrop at 900 left: force drop {{resources/stone.webp}} on all 5 {{resources/stone.webp}} {{images/unit_worker/villager.webp}}\n{{general/build.webp}} {{images/building_economy/town-center.webp}} #2 ON THE MAIN WOODLINE with 8 {{resources/wood.webp}} {{images/unit_worker/villager.webp}}\n{{images/landmark_vikings/konungr-hall.webp}} + {{resources/stone.webp}} {{images/unit_worker/villager.webp}} → chop {{resources/wood.webp}} next to the new {{images/building_economy/town-center.webp}}\nTrick: {{resources/wood.webp}} {{images/unit_worker/villager.webp}} walking back with 10 wood → have them help {{general/build.webp}} {{images/building_economy/town-center.webp}} too\n⚠ 3 {{images/unit_worker/villager.webp}} from pop cap and {{images/building_economy/town-center.webp}} gives NO pop — save wood for a {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s12",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s12-n1",
+          "text": "{{images/building_economy/town-center.webp}} #2 done just before 5:00. Everyone drops {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_vikings/longhouse.webp}} right away (2 {{images/building_vikings/longhouse.webp}} ) so you don't get housed"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 20,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s13-n1",
+          "text": "{{general/build.webp}} DONE. 2 {{images/building_economy/town-center.webp}} , 2 {{images/building_vikings/longhouse.webp}} , free {{images/unit_worker/villager.webp}} from both\nNo pressure: all {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} . Spam {{images/building_vikings/longhouse.webp}} + {{images/technology_vikings/bee-skeps.webp}} on each (+50 {{resources/gold.webp}} /min each)\n3rd {{images/building_vikings/longhouse.webp}} : mine 100 {{resources/gold.webp}} , research {{images/technology_vikings/smithy.webp}} first (+1 range dmg, boosts both {{images/building_economy/town-center.webp}} )\nOptional: {{images/building_defensive/palisade-wall.webp}} around the 2 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s14-n1",
+          "text": "PLAN B — you're pressured:\nKnights/horsemen → {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} , make {{images/unit_infantry/spearman-1.webp}} from your {{images/building_vikings/longhouse.webp}} (no barracks needed)\nArchers + spears → put a few {{images/unit_worker/villager.webp}} on {{resources/gold.webp}} , add {{images/unit_vikings/shield-maiden.webp}}\nEarly {{images/unit_infantry/spearman-1.webp}} rush (scout by ~2:40) → skip {{resources/stone.webp}} , stay {{resources/sheep.webp}} + {{resources/wood.webp}} , make {{images/unit_infantry/spearman-1.webp}} from {{images/building_vikings/longhouse.webp}} while aging. Take {{images/building_economy/town-center.webp}} #2 after you hold"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-f1cGuEvTi40uJGCon8KI-s15-n1",
+          "text": "Villager clock: every ~22s per {{images/building_economy/town-center.webp}} (1 {{images/building_economy/town-center.webp}} ): 6@0:00, 9@1:06, 12@2:12, 15@3:18, 17@4:02, 20@5:08"
+        }
+      ]
+    }
+  ]
+}

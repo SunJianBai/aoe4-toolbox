@@ -1,0 +1,298 @@
+{
+  "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt",
+  "name": "维京人 - Beastyqt - 1 TC 压制",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "Krayt",
+  "source": "https://aoe4guides.com/builds/9UNixlhUDJXE1Dzm6ZJt",
+  "description": "Beastyqt 维京人攻略里的 1 TC 步兵压制。资源数量是检查点，未说明的时间和村民数已省略。\n建序由 AI 生成",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s1",
+      "age": 1,
+      "villagerCount": 2,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s1-n1",
+          "text": "在城镇中心附近 {{general/build.webp}} 建造 {{images/building_vikings/longhouse.webp}}。持续训练村民。2 个去 {{resources/wood.webp}}；新村民集结点设到 {{resources/food.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s2",
+      "age": 1,
+      "villagerCount": 2,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s2-n1",
+          "text": "训练 2 个 {{images/unit_vikings/bondi.webp}}。骚扰对面 {{resources/gold.webp}}；保住这两个单位。对英国/兰开斯特效果较差。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s3-n1",
+          "text": "第二个 {{images/unit_vikings/bondi.webp}} 排队后：6 个村民去 {{resources/deer.webp}} + {{images/building_economy/mill.webp}}。为经济萨迦采集 2500 狩猎/海岸鱼食物。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s4-n1",
+          "text": "留 50 {{resources/wood.webp}} 建 {{images/building_economy/mining-camp.webp}}，然后把伐木村民转去 {{resources/gold.webp}}。达到 8 {{resources/food.webp}} / 5 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s5-n1",
+          "text": "拆掉 2 座经济/科技建筑，拿科技折扣萨迦。持续骚扰。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s6",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s6-n1",
+          "text": "用 {{images/landmark_vikings/baugr-fort.webp}} 升时代。留 2 个在 {{resources/food.webp}} / 5 个在 {{resources/gold.webp}}；多余村民转 {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s7",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s7-n1",
+          "text": "达到 6 {{resources/wood.webp}} / 5 {{resources/gold.webp}}；集结点设到 {{resources/food.webp}}。地标建造者回到 {{resources/deer.webp}}。拿 {{images/technology_economy/survival-techniques.webp}}。在村民上限前加 {{images/building_vikings/longhouse.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s8",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s8-n1",
+          "text": "先出 {{images/unit_vikings/hirdman.webp}}，然后 {{images/unit_vikings/hirdman.webp}} / {{images/unit_vikings/berserker.webp}}。对骑兵补 {{images/unit_vikings/bondi.webp}}。把堡垒和长屋编在一起出 Bondi。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s9",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s9-n1",
+          "text": "训练 3 个 {{images/unit_vikings/volur.webp}}；在圣物上建 3 座圣林，免费获得 {{images/unit_vikings/berserker.webp}}。设好集结点并保护它们。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s10-n1",
+          "text": "把受伤步兵拉回来；用「就地取材」在对面食物区回血。为比约恩萨迦恢复 1000 生命值。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s11-n1",
+          "text": "在 10 {{resources/food.webp}} / 6 {{resources/wood.webp}} 时，集结点设到 {{resources/gold.webp}}。游戏内约 7:00：先 {{images/technology_vikings/pasture-and-loom.webp}}，再 {{images/technology_vikings/smithy.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s12",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s12-n1",
+          "text": "目标 16 {{resources/food.webp}} / 6 {{resources/wood.webp}} / 7 {{resources/gold.webp}}。控住新鹿群；加一座兵营。用多余资源拿 {{images/technology_economy/wheelbarrow.webp}} 和经济升级。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s13-n1",
+          "text": "打封建全押：断食物，持续出兵。加 {{images/technology_vikings/turnshoes.webp}} 和 Berserkergang 升级。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s14-n1",
+          "text": "升时代：暂停军事生产；把更多村民转去 {{resources/gold.webp}}。步兵选 {{images/landmark_vikings/gullinn-temple.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-9UNixlhUDJXE1Dzm6ZJt-s15-n1",
+          "text": "升时代后保护或转移圣林。优先做最多 6 个 {{images/technology_vikings/farmstead.webp}} 升级，再铺普通农田。"
+        }
+      ]
+    }
+  ]
+}

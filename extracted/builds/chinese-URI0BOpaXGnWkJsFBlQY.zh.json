@@ -1,0 +1,253 @@
+{
+  "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY",
+  "name": "Marinelord - 2 城镇中心宋朝",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Sharp'",
+  "source": "https://aoe4guides.com/builds/URI0BOpaXGnWkJsFBlQY",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s1-n1",
+          "text": "所有 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} 建在 {{images/building_economy/town-center.webp}} 旁，采 {{resources/sheep.webp}} 收税\n{{general/rally.webp}} {{resources/gold.webp}} （直到 2）"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s2-n1",
+          "text": "第一个 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} ， {{images/building_economy/mining-camp.webp}} 建在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s3-n1",
+          "text": "当 {{resources/gold.webp}} 上有 2 个时，{{general/rally.webp}} {{resources/sheep.webp}} （直到 10）"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s4-n1",
+          "text": "当 {{resources/food.webp}} 上有 10 个时，{{general/rally.webp}} {{resources/tree.webp}} （直到 2）"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s5-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_chinese/imperial-academy.webp}} ，用 3 个 {{resources/sheep.webp}} {{images/unit_worker/villager-china.webp}}\n（尽量让地标覆盖城镇中心附近尽可能多的资源）"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s6-n1",
+          "text": "当 {{resources/tree.webp}} 上有 2 个时，{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s7",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s7-n1",
+          "text": "把 {{images/landmark_chinese/imperial-academy.webp}} 的 {{images/unit_worker/villager-china.webp}} 调回 {{resources/sheep.webp}}\n排队 2 个 {{images/unit_chinese/imperial-official.webp}} ，从 {{images/landmark_chinese/imperial-academy.webp}} 出"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s8",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s8-n1",
+          "text": "第一个 {{images/unit_chinese/imperial-official.webp}} 先从 {{images/building_economy/mill.webp}} 收税，然后 {{images/ability_chinese/supervise.webp}} 监督"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s9-n1",
+          "text": "第二个 {{images/unit_chinese/imperial-official.webp}} 自由游走收税"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s10-n1",
+          "text": "3 个 {{resources/sheep.webp}} {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_chinese/barbican-of-the-sun.webp}}\n排队第 3 个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 6,
+        "builder": 3
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s11-n1",
+          "text": "重新调配，准备第二个 {{images/building_economy/town-center.webp}}\n撤走 {{resources/gold.webp}} {{images/unit_worker/villager-china.webp}} ，留 4 个 {{images/unit_worker/villager-china.webp}} 在 {{resources/food.webp}}\n把他们分到 {{resources/wood.webp}} / {{resources/stone.webp}} （木材上的村民应始终比石料多 1 到 2 个）\n{{images/ability_chinese/supervise.webp}} {{images/building_economy/lumber-camp.webp}} 和 {{images/building_economy/mining-camp.webp}} 采 {{resources/stone.webp}} ，交给 {{images/unit_chinese/imperial-official.webp}} 监督"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s12",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-chinese-URI0BOpaXGnWkJsFBlQY-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}} ，用 {{resources/stone.webp}} {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    }
+  ]
+}

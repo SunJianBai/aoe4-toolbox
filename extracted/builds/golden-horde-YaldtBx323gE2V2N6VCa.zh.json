@@ -1,0 +1,153 @@
+{
+  "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa",
+  "name": "金帐汗国封建全压：可汗 + 托尔古特",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Eldritch",
+  "source": "https://aoe4guides.com/builds/YaldtBx323gE2V2N6VCa",
+  "description": "一套 ：封建直接全压，可汗 + 托尔古特 + 弓箭手。相比建筑车开局能更早压制，托尔古特也出得更稳定。遇到不想打后期的文明（比如圣殿骑士团、奥斯曼）就用它。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s1-n1",
+          "text": "排 2 批 {{images/unit_worker/villager-mongols.webp}} ，{{general/rally.webp}} 到 {{resources/sheep.webp}}\n派 4 个去 {{resources/sheep.webp}}\n派 1 个去 {{general/build.webp}} {{images/building_mongols/ovoo.webp}} ，然后 {{images/landmark_golden_horde/golden_tent.webp}} （如果打前线就放在 {{resources/gold.webp}} 旁边，因为之后要在上面造 {{images/building_golden_horde/fortified_outpost.webp}} ），然后去采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 37,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s2-n1",
+          "text": "把 2 个新 {{images/unit_worker/villager-mongols.webp}} 中的 1 个派去 {{general/build.webp}} {{images/building_mongols/ger.webp}} 在 {{resources/gold.webp}} 上并采金\n留 2 个 {{images/unit_worker/villager-mongols.webp}} 在 {{resources/gold.webp}} ，{{general/rally.webp}} {{resources/sheep.webp}} 直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s3-n1",
+          "text": "带可汗升时代\n把 6 个 {{resources/sheep.webp}} {{images/unit_worker/villager-mongols.webp}} 派去 {{resources/tree.webp}} ，接下来 2 个也 {{general/rally.webp}} 到 {{resources/tree.webp}}\n然后 {{general/rally.webp}} 改回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s4",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s4-n1",
+          "text": "出 {{images/unit_golden_horde/khan.webp}} 和 {{images/unit_golden_horde/torguud.webp}} ，来自 {{images/landmark_golden_horde/golden_tent.webp}} ，派去骚扰对方 {{resources/gold.webp}} ，尽量保命，躲开 {{images/unit_infantry/spearman-1.webp}}\n派 1 个 {{images/unit_worker/villager-mongols.webp}} 去 {{general/build.webp}} {{images/building_mongols/ovoo.webp}}\n{{general/build.webp}} {{images/building_military/archery-range.webp}} 放在 {{images/landmark_golden_horde/golden_tent.webp}} 旁，留出之后放 {{images/building_golden_horde/fortified_outpost.webp}} 的位置\n需要时 {{general/build.webp}} {{images/building_mongols/ger.webp}} 在 {{resources/wood.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s5-n1",
+          "text": "出一批 {{images/unit_infantry/archer-2.webp}} ，集结点设到对方基地\n继续出 {{images/unit_infantry/archer-2.webp}}\n研究 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s6",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s6-n1",
+          "text": "{{images/unit_golden_horde/torguud.webp}} 等 {{resources/stone.webp}} 到 160 就出，集结点设到对方基地，必要时给 {{images/unit_golden_horde/khan.webp}} 回血\n等 11 个 {{images/unit_worker/villager-mongols.webp}} 到 {{resources/food.webp}} 后，{{general/rally.webp}} {{resources/wood.webp}} 到 14 个，然后再派 2-3 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s7",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 13,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-golden-horde-YaldtBx323gE2V2N6VCa-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_golden_horde/fortified_outpost.webp}} 放在你的产兵点附近\n需要时 {{general/build.webp}} 第二个产兵建筑，按对方兵种决定\n尽量找机会 {{general/build.webp}} {{images/building_technology/blacksmith.webp}} ，研究 {{images/technology_military/steeled-arrow.webp}} 和 {{images/technology_military/iron-undermesh.webp}}\n对方双城镇中心而你位置安全时，研究 {{images/technology_military/siege-engineering.webp}} ，用 2 台冲车直接推"
+        }
+      ]
+    }
+  ]
+}

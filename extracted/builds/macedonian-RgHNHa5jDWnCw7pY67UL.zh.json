@@ -1,0 +1,273 @@
+{
+  "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL",
+  "name": "VortiX 的封建瓦兰吉卫队一波 - 自用抄录，便于理解这套流程",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/RgHNHa5jDWnCw7pY67UL",
+  "description": "Vortix 的少量骑兵转瓦兰吉卫队爆兵 建序。用赛马场提供前期骑兵支援和地图控制，之后转为致命的步兵推进。适合针对双城镇中心开局。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s1-n1",
+          "text": "6 个去 {{resources/food.webp}}，{{general/rally.webp}} 集结点设到 {{resources/gold.webp}}，直到 2 个，同时 {{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s2-n1",
+          "text": "现在 {{general/rally.webp}} 到 {{resources/food.webp}}，直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 142,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s3-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}}：用 4 个采 {{resources/food.webp}} 的村民起，然后回去（之前先 {{general/build.webp}} 1 个 {{images/building_economy/house.webp}}）\n现在 {{general/rally.webp}} 集结点设到 {{resources/wood.webp}}，1 个采 {{resources/food.webp}} 的 +2 个采 {{resources/gold.webp}} 的转去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s4",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 243,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s4-n1",
+          "text": "{{images/landmark_byzantines/imperial-hippodrome-1.webp}} 4:03 完工，升时代的村民回去采 {{resources/food.webp}}（之前先 {{general/build.webp}} 1 {{images/building_economy/house.webp}}）\n出 {{images/unit_cavalry/horseman-1.webp}} 到 3-4 个并压制"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s5-n1",
+          "text": "5 个采 {{resources/wood.webp}} 的去 {{resources/deer.webp}}，其中 1 个顺带 {{general/build.webp}} {{images/building_macedonian/varangian_stronghold.webp}}（防守用）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s6-n1",
+          "text": "2 个采 {{resources/wood.webp}} 的转 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s7-n1",
+          "text": "造第 2 个 {{images/building_macedonian/varangian_stronghold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s8-n1",
+          "text": "3 个采 {{resources/food.webp}} 的转 {{resources/gold.webp}}，造 {{images/building_economy/house.webp}}\n黄金够了就升 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s9",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s9-n1",
+          "text": "在 {{resources/gold.webp}} 附近 {{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}}\n然后开始爆 {{images/unit_byzantines/varangian-guard-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s10",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s10-n1",
+          "text": "有 200 {{resources/wood.webp}} 后，其中 5 个转 {{resources/gold.webp}}\n造第 3 个 {{images/building_macedonian/varangian_stronghold.webp}}，先升 1 级 {{images/technology_macedonian/butted-chainmail-2.webp}}，再升 1 级 {{images/technology_macedonian/pattern-welding-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s11",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 490,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s11-n1",
+          "text": "5 个采 {{resources/wood.webp}} 的转 {{resources/berries.webp}}，配 {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s12",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s12-n1",
+          "text": "研究"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 590,
+      "notes": [
+        {
+          "id": "preset-macedonian-RgHNHa5jDWnCw7pY67UL-s13-n1",
+          "text": "（17 {{images/unit_byzantines/varangian-guard-3.webp}} + 4 {{images/unit_cavalry/horseman-1.webp}} + 若干冠军单位，仅供参考）\n升 {{images/technology_military/siege-engineering.webp}}，供 {{images/unit_byzantines/cheirosiphon-3.webp}} 一波时使用"
+        }
+      ]
+    }
+  ]
+}

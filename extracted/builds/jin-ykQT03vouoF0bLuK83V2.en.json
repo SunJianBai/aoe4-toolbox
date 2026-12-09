@@ -1,0 +1,173 @@
+{
+  "id": "preset-jin-ykQT03vouoF0bLuK83V2",
+  "name": "Swaggy's 8 Minute Ender - Copy for me to understand series",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/ykQT03vouoF0bLuK83V2",
+  "description": "Copied from Swaggy Professor's video for me to understand",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s1-n1",
+          "text": "2 {{images/unit_jin/mounted-villager.webp}} \"rein {{resources/deer.webp}} \", 1 to {{resources/gold.webp}} with {{images/building_economy/mining-camp.webp}}\n{{general/rally.webp}} normal {{images/unit_worker/villager-china.webp}} to {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s2-n1",
+          "text": "Ready to force drop off to age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s3-n1",
+          "text": "Force drop + Start {{ages/age_2.webp}} {{images/landmark_jin/great-pasture.webp}} with 2 {{images/unit_jin/mounted-villager.webp}} from {{resources/food.webp}} back to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s4-n1",
+          "text": "Make {{images/building_economy/house.webp}} with {{resources/gold.webp}} vil"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s5-n1",
+          "text": "{{general/rally.webp}} 1 to {{resources/gold.webp}} now, then {{resources/food.webp}} again"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s6",
+      "age": 2,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 192,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s6-n1",
+          "text": "{{images/landmark_jin/great-pasture.webp}} finishes at 3:12\nMake {{images/unit_jin/iron-pagoda.webp}} + {{images/unit_jin/mohe-tribesman.webp}} ASAP and pressure"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s7",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s7-n1",
+          "text": "After reaching 10 {{resources/food.webp}} + 4 {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} WITH making {{images/unit_jin/mounted-villager.webp}} from now on"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-ykQT03vouoF0bLuK83V2-s8",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-jin-ykQT03vouoF0bLuK83V2-s8-n1",
+          "text": "Make more {{images/unit_jin/mohe-tribesman.webp}} to defend your {{images/unit_jin/iron-pagoda.webp}} raids, also pressure open points"
+        }
+      ]
+    }
+  ]
+}

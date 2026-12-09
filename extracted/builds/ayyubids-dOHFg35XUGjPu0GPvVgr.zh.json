@@ -1,0 +1,381 @@
+{
+  "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr",
+  "name": "Beasty 的阿尤布直城",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "ferg40",
+  "source": "https://aoe4guides.com/builds/dOHFg35XUGjPu0GPvVgr",
+  "description": "封建选苦行僧翼转马厩出沙漠突袭者，速升城堡选经济翼出骆驼枪骑兵，5 圣物 + 骚扰",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} 起 {{images/building_economy/mill.webp}} ，选近处的 {{resources/deer.webp}} 。鹿不近就改 {{resources/berries.webp}} 。浆果按 2-2-2 分采，省着留给经济翼。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s2-n1",
+          "text": "第 7 个 {{images/unit_worker/villager-abbasid.webp}} 造 {{images/landmark_abbasid/house-of-wisdom.webp}} ，把 {{images/building_economy/town-center.webp}} + {{images/building_economy/mill.webp}} 连起来"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s3-n1",
+          "text": "第 1 个 {{resources/gold.webp}} {{images/unit_worker/villager-abbasid.webp}} 造 {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}} ，与 {{images/building_economy/town-center.webp}} 连上。集结点拉 4 {{images/unit_worker/villager-abbasid.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s4-n1",
+          "text": "集结点设 {{resources/sheep.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s5-n1",
+          "text": "{{images/landmark_abbasid/culture-wing.webp}} {{images/technology_ayyubids/culture-wing-logistics-1.webp}} 。打 {{flags/delhi.webp}} 就改 {{images/landmark_abbasid/economic-wing.webp}} {{images/technology_ayyubids/economic-wing-growth-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s6-n1",
+          "text": "拉 2 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/sheep.webp}} 去 {{resources/wood.webp}} 。集结点设 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} + {{images/building_economy/lumber-camp.webp}} ，用 {{resources/wood.webp}} {{images/unit_worker/villager-abbasid.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s8",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s8-n1",
+          "text": "{{ages/age_2.webp}} 时代完成。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s9",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} ，用 2 {{resources/wood.webp}} {{images/unit_worker/villager-abbasid.webp}} ，并补 {{images/building_economy/house.webp}} 冲黄金时代一级。等 {{resources/wood.webp}} 有 9 {{images/unit_worker/villager-abbasid.webp}} 就集结点设 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s10",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s10-n1",
+          "text": "出 2-4 {{images/unit_ayyubids/desert-raider-2.webp}} 配 2 {{images/unit_ayyubids/dervish-3.webp}} 去骚扰。能压就压对手经济。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s11",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s11-n1",
+          "text": "黄金时代一级时把 {{resources/wood.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 拉去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s12",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s12-n1",
+          "text": "集结点设 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s13",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s13-n1",
+          "text": "{{images/landmark_abbasid/economic-wing.webp}} {{images/technology_ayyubids/economic-wing-growth-1.webp}} 。打骑兵文明就改 {{images/landmark_abbasid/military-wing.webp}} {{images/technology_ayyubids/military-wing-reinforcement-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s14",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 14,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s14-n1",
+          "text": "重新分配 {{images/unit_worker/villager-abbasid.webp}} 到 {{resources/wood.webp}} / {{resources/gold.webp}} ，为城堡时代爆兵/节奏压制做准备。集结点设 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s15",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s15-n1",
+          "text": "造 2 个 {{images/building_military/stable.webp}} 和 1 个 {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s16",
+      "age": 1,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 14,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s16-n1",
+          "text": "{{ages/age_3.webp}} 时代完成。拿 {{resources/relics.webp}} ，用 {{images/unit_ayyubids/dervish-3.webp}} 去捡"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s17",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s17-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}} 和经济科技。按对手出兵种科技。大多数文明用 {{images/unit_infantry/archer-2.webp}} {{images/unit_ayyubids/camel-lancer-3.webp}} ，打骑兵文明用 {{images/unit_ayyubids/desert-raider-2.webp}} {{images/unit_ayyubids/camel-lancer-3.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s18",
+      "age": 1,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 16,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s18-n1",
+          "text": "推进、开打，把对手卡在地图外。{{resources/food.webp}} / {{resources/wood.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 保持平衡。留 12 {{images/unit_worker/villager-abbasid.webp}} 在 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s19",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-dOHFg35XUGjPu0GPvVgr-s19-n1",
+          "text": "如果收不掉，就一边骚扰一边开 2TC。"
+        }
+      ]
+    }
+  ]
+}

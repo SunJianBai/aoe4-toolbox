@@ -1,0 +1,89 @@
+{
+  "id": "preset-delhi-GxD8pofciL7swtIUbMBs",
+  "name": "Ultimate Dehli aggro with Ghazi - copy",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "flking",
+  "source": "https://aoe4guides.com/builds/GxD8pofciL7swtIUbMBs",
+  "description": "BeastyQT BO. Main idea - roll out in feudal. Try to capture sacred sites at around 8 minute mark and overwhelm your opponent with units",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-GxD8pofciL7swtIUbMBs-s1",
+      "age": 1,
+      "villagerCount": 51,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 50,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-GxD8pofciL7swtIUbMBs-s1-n1",
+          "text": "get one round of {{resources/wood.webp}} with 5 vills. one vill builds {{images/building_religious/mosque.webp}} {{images/building_economy/mill.webp}} , next one builds {{images/building_economy/house.webp}}\ngo on {{resources/berries.webp}} with 8 {{images/unit_worker/villager-delhi.webp}} , then 3 {{images/unit_worker/villager-delhi.webp}} {{resources/gold.webp}} (get {{images/technology_economy/wheelbarrow.webp}} {{images/technology_delhi/efficient-production.webp}} {{images/technology_religious/piety.webp}} )\n8 {{resources/food.webp}} 3 {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} (hasta 10)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-GxD8pofciL7swtIUbMBs-s2",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-GxD8pofciL7swtIUbMBs-s2-n1",
+          "text": "4 {{images/unit_worker/villager-delhi.webp}} {{resources/food.webp}} {{images/landmark_delhi/tower-of-victory.webp}}\nGet 130 gold for 1 {{images/unit_delhi/scholar.webp}} (3770 in vein) and send 3 {{images/unit_worker/villager-delhi.webp}} {{resources/gold.webp}} to {{resources/wood.webp}}\nnote: do not {{general/build.webp}} {{images/building_economy/farm.webp}} until all natural food is expired"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-GxD8pofciL7swtIUbMBs-s3",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-GxD8pofciL7swtIUbMBs-s3-n1",
+          "text": "UPS: remove {{images/technology_religious/piety.webp}} , get {{images/technology_delhi/sanctity.webp}} {{images/technology_delhi/all-seeing-eye.webp}} and {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/horticulture.webp}} {{images/technology_economy/specialized-pick.webp}} , then everything else\n{{general/build.webp}} {{images/building_military/stable.webp}} , produce {{images/unit_delhi/ghazi-raider-2.webp}} non-stop with {{images/unit_delhi/scholar.webp}} inside\n{{general/build.webp}} 2 {{images/building_technology/blacksmith.webp}} , get {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/iron-undermesh.webp}} , {{images/technology_military/bloomery.webp}} {{images/technology_military/fitted-leatherwork.webp}} , {{images/technology_military/siege-engineering.webp}}\n7:30 !!! send {{images/unit_delhi/scholar.webp}} on {{resources/sacred_sites.webp}} , {{general/build.webp}} {{images/building_military/archery-range.webp}} ( {{images/building_military/barracks.webp}} against {{images/unit_cavalry/lancer-3.webp}} )\nuse w for {{images/building_defensive/palisade-wall.webp}} , {{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}} , {{images/unit_siege/battering-ram.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-GxD8pofciL7swtIUbMBs-s4",
+      "age": 2,
+      "villagerCount": 48,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 20,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-GxD8pofciL7swtIUbMBs-s4-n1",
+          "text": "if game lasts long enough or enemy gets to {{ages/age_3.webp}} , you may {{general/build.webp}} {{images/landmark_delhi/compound-of-the-defender.webp}} for scailing with {{images/technology_delhi/village-fortresses.webp}} , so send around 8-10 on stone\nnote: if timer on sacred site win is about 1 minute, its good idea to went fully all-in (30 seconds is a non-decap time)\nget {{images/unit_infantry/man-at-arms-1.webp}} {{images/unit_cavalry/lancer-3.webp}} {{images/unit_infantry/crossbowman-3.webp}} ASAP cause your tech is slow ({{general/build.webp}} additional production only for researching)"
+        }
+      ]
+    }
+  ]
+}

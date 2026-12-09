@@ -1,0 +1,232 @@
+{
+  "id": "preset-rus-TLVhxK9zxHk0ubbczbMX",
+  "name": "Rus 2TC Kremlin - Based on Beasty",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "TyrusLunarspear",
+  "source": "https://aoe4guides.com/builds/TLVhxK9zxHk0ubbczbMX",
+  "description": "Now that pro scouts is nerfed, 2TC Kremlin is back to being more relevant.\nHowever, this is probably not worth doing on any map that isn't Enlightened Horizons, and you shouldn't place Rus on Enlightened Horizons to begin with\nThe order here is taken from the Beasty video I've linked",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s1-n1",
+          "text": "Queue up {{images/unit_worker/villager.webp}}\nSend 5 {{images/unit_worker/villager.webp}} to gather 50 {{resources/wood.webp}} from a {{resources/tree.webp}} then send them to {{resources/sheep.webp}}\nSend 1 {{images/unit_worker/villager.webp}} to the woodline and {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} then {{images/building_economy/house.webp}} then goes to {{resources/sheep.webp}}\n{{general/rally.webp}} to woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s2-n1",
+          "text": "First {{images/unit_worker/villager.webp}} that pops out builds another {{images/building_rus/hunting-cabin.webp}} covering different trees then goes to {{resources/sheep.webp}}\nRemember to send 5 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}\n{{general/rally.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s3-n1",
+          "text": "Queue up a {{images/unit_cavalry/scout.webp}} when first {{images/building_rus/hunting-cabin.webp}} finishes\nRally onto {{resources/sheep.webp}} until age-up"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s4-n1",
+          "text": "Rally to the chopped {{resources/tree.webp}} until 3 on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 3,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s5-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} go to {{general/build.webp}} {{images/landmark_rus/kremlin.webp}} , try to {{general/build.webp}} it close to {{resources/deer.webp}} and {{resources/wood.webp}} , if you can push the deer to it. If you can't, you can place it on the {{resources/stone.webp}}\n3 {{resources/food.webp}} go to gather {{resources/stone.webp}} , {{general/build.webp}} a {{images/building_economy/mining-camp.webp}}\n3 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} on {{resources/tree.webp}} go to {{resources/stone.webp}} after they finish gathering, also {{general/build.webp}} a {{images/building_economy/house.webp}}\n{{general/rally.webp}} to {{resources/stone.webp}} until you have 8 on stone"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 7,
+        "builder": 4
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s6-n1",
+          "text": "At this point you should start pushing the {{resources/deer.webp}} if you can with 3 {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 8,
+        "builder": 4
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s7-n1",
+          "text": "{{general/rally.webp}} to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s8-n1",
+          "text": "Age up {{images/unit_worker/villager.webp}} go to {{resources/wood.webp}} near Kremlin, {{general/build.webp}} a {{images/building_economy/lumber-camp.webp}}\nAlso kill the {{resources/deer.webp}} with {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s9-n1",
+          "text": "You should have enough {{resources/stone.webp}} (350), re-macro to {{resources/wood.webp}} until you have 400"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s10",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s10-n1",
+          "text": "You should have enough {{resources/wood.webp}} to {{general/build.webp}} a {{images/building_economy/town-center.webp}} on {{resources/deer.webp}} with 8 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s11-n1",
+          "text": "{{general/rally.webp}} to {{resources/gold.webp}} until 3"
+        }
+      ]
+    }
+  ]
+}

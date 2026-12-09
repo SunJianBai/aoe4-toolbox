@@ -1,0 +1,133 @@
+{
+  "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL",
+  "name": "贞德 - 手推车",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "BAD CAT IRL",
+  "source": "https://aoe4guides.com/builds/3nVGgFwNCmva9Sa66oJL",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s1-n1",
+          "text": "派 5 个 {{images/unit_worker/villager.webp}} 去 {{resources/tree.webp}} 砍 33 {{resources/wood.webp}} 后回去采羊，用 {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} 在浆果上，还有 {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s2-n1",
+          "text": "再派 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}} ，并研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s3-n1",
+          "text": "集结点设到 {{resources/gold.webp}} 直到 6 个 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s4-n1",
+          "text": "集结点设到你已经砍开的 {{resources/tree.webp}} ，直到 5 个 {{images/unit_worker/villager.webp}} ，然后 {{general/build.webp}} 一个 {{images/building_economy/house.webp}} 和 {{images/building_economy/lumber-camp.webp}} 在 {{resources/wood.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s5-n1",
+          "text": "点 {{ages/age_2.webp}} ，用 {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 加一个 {{images/unit_worker/villager.webp}} （从 {{resources/gold.webp}} 抽）去 {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s6",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-3nVGgFwNCmva9Sa66oJL-s6-n1",
+          "text": "集结点拉回 {{resources/sheep.webp}} 直到 12 个 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E",
+  "name": "Sengoku Daimyo - BeastyqtSC2 - copy",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "daltor",
+  "source": "https://aoe4guides.com/builds/KtF0ODFxI3ZM1KO9eD0E",
+  "description": "A Sengoku Daimyo Order by BeastyqtSC2",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s1-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} -> {{resources/wood.webp}}\n4 {{images/unit_worker/villager.webp}} -> {{resources/gold.webp}} ( 1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_sengoku/matsuri.webp}} On Gold)\n{{general/rally.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s2-n1",
+          "text": "make 2 {{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s3-n1",
+          "text": "After Making 2 {{images/unit_sengoku/yatai.webp}} Collect 75 {{resources/wood.webp}} Then the 2 {{images/unit_worker/villager.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s4-n1",
+          "text": "Buy 100 {{resources/wood.webp}} on {{images/building_sengoku/matsuri.webp}} make 1 {{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s5-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} {{resources/gold.webp}} -> {{general/build.webp}} {{images/landmark_sengoku/ryokan.webp}} For {{ages/age_2.webp}} THEN -> {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s6-n1",
+          "text": "All {{images/unit_worker/villager.webp}} {{resources/food.webp}} But 1 -> {{resources/wood.webp}}\n{{general/rally.webp}} -> {{resources/wood.webp}} Until 11 {{images/unit_worker/villager.webp}}\nUpgrade {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s7-n1",
+          "text": "After Age up Make 1 {{images/unit_sengoku/yatai.webp}}\nThen {{images/building_military/stable.webp}} & {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s8-n1",
+          "text": "Upgrade {{images/technology_economy/double-broadaxe.webp}} & {{images/technology_japanese/takezaiku-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-KtF0ODFxI3ZM1KO9eD0E-s9-n1",
+          "text": "Make {{images/unit_japanese/yumi-ashigaru-2.webp}} & {{images/unit_sengoku/yari-2.webp}}\n{{general/build.webp}} {{images/building_japanese/forge-1.webp}} On {{resources/stone.webp}} Upgrade {{images/technology_military/steeled-arrow.webp}} Then {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    }
+  ]
+}

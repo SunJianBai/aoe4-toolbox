@@ -1,0 +1,207 @@
+{
+  "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA",
+  "name": "（2026）1TC 速 2x Pilgrim 转压制（remix）_RH",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "mr.ryanhamilton",
+  "source": "https://aoe4guides.com/builds/LJ5kR5sojeLpRTbDUwsA",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}，并 {{general/build.webp}} 1 个 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} 一直采到 2:20，然后升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s4-n1",
+          "text": "点升封建时代。我习惯默认选 {{images/civilization_flag/hos.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s5-n1",
+          "text": "重新分配：3 个去 {{resources/food.webp}}，10 个去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s6",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s6-n1",
+          "text": "排队 {{images/technology_templar/safepassage.webp}} -> 2 {{images/unit_worker/villager.webp}} -> {{images/technology_templar/sanctuary.webp}}，然后开始出兵。更多见攻略。"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s7",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s7-n1",
+          "text": "我习惯先 {{images/building_military/barracks.webp}} 和 {{images/building_military/archery-range.webp}}，再接 {{images/building_technology/blacksmith.webp}}，必要时补 {{images/building_military/stable.webp}}。用 {{images/building_economy/mill.webp}} 吃 {{resources/deer.webp}} 和 {{resources/boar.webp}} 等地图资源，并造塔。"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s8-n1",
+          "text": "升级 {{images/technology_economy/horticulture.webp}} 和 {{images/technology_economy/wheelbarrow.webp}}，同时出 2 {{images/unit_templar/hospitaller_knight_age_2.webp}}、2 {{images/unit_infantry/spearman-1.webp}}、10 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s9",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": []
+    },
+    {
+      "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-LJ5kR5sojeLpRTbDUwsA-s10-n1",
+          "text": "12-14 分钟左右升城堡，然后出 {{images/unit_templar/templar_brother_age_3.webp}} 并爆弓箭手。派 5 个采石料，出 {{images/landmark_templar/fortress.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "preset-macedonian-tkinyzpDPGLzyYtntneD",
+  "name": "对法国：MC FC",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "zxl",
+  "source": "https://aoe4guides.com/builds/tkinyzpDPGLzyYtntneD",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s1-n1",
+          "text": "1x {{images/building_macedonian/varangian_warcamp.webp}} 5x {{resources/sheep.webp}}，6x 转 {{resources/deer.webp}} {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s2-n1",
+          "text": "3x {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s3-n1",
+          "text": "{{images/building_economy/town-center.webp}} ->"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s4-n1",
+          "text": "{{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s5-n1",
+          "text": "100 木材 -> 1x {{images/unit_worker/villager.webp}} 采 {{resources/wood.webp}} -> {{images/building_defensive/outpost.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s6-n1",
+          "text": "50 木材 -> {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s7-n1",
+          "text": "{{resources/deer.webp}} -> {{resources/sheep.webp}}，赶在骑士到达前"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s8",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s8-n1",
+          "text": "{{images/building_macedonian/varangian_arsenal.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s9",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 415,
+      "notes": [
+        {
+          "id": "preset-macedonian-tkinyzpDPGLzyYtntneD-s9-n1",
+          "text": "{{ages/age_3.webp}}，10-12x {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}}"
+        }
+      ]
+    }
+  ]
+}

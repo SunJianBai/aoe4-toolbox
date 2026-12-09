@@ -1,0 +1,233 @@
+{
+  "id": "preset-jin-starter",
+  "name": "Jin Dynasty Starter",
+  "civilization": "jin",
+  "author": "murtuk",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/tu8Z6S1y6myRbMBsEfWO",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "227cc577-96fc-4bd2-9313-f42f6c91e767",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "bafa372b-2232-4170-bb6c-9b3de7c8148d",
+          "text": "3 {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}} with {{images/building_economy/mining-camp.webp}}\n{{general/rally.webp}} \"rein {{resources/deer.webp}} \""
+        }
+      ]
+    },
+    {
+      "id": "41b155b0-64d0-40ba-81fe-26f4b41cf802",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 35,
+      "notes": [
+        {
+          "id": "012a81fd-7e75-4cac-acf6-37f75ddaba76",
+          "text": "Full produce {{images/unit_jin/mounted-villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "f49f4140-0656-4713-85cc-2bbfcae800c5",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "811600e0-38c7-4df1-bf3d-b71452f4b5b9",
+          "text": "When mined 400 {{resources/gold.webp}} (3600 left on node) all go to {{resources/deer.webp}}\n{{general/build.webp}} 1st {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "276f10ea-fcf8-4eaf-9035-df53f90d4ca7",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "e9840b57-e6aa-4659-8ae4-3e20788384bc",
+          "text": "Start {{ages/age_2.webp}} {{images/landmark_jin/great-pasture.webp}} with 3 from {{resources/food.webp}} back to 1 {{resources/gold.webp}} 2 {{resources/food.webp}}\n3 {{resources/deer.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "3149178d-5c7f-4dee-8f29-e4c4f46ce318",
+      "age": 2,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "88ef6fa9-871c-4149-9b9d-f2877b34c53f",
+          "text": "{{images/landmark_jin/great-pasture.webp}} finishes at 3:55\nMake {{images/unit_jin/iron-pagoda.webp}} ASAP and pressure"
+        }
+      ]
+    },
+    {
+      "id": "d6fad548-6a0c-4163-9dbf-495128dc6345",
+      "age": 2,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "0496e1a8-1d70-4e71-86ce-02aa10d65f3c",
+          "text": "1 from {{resources/wood.webp}} to {{general/build.webp}} {{images/building_jin/grassland.webp}}\n1 {{resources/food.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "13066503-225a-474f-8508-71671b8b8afc",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "3d7caff0-9ff2-4dae-a3b5-135c2548ab6a",
+          "text": "{{images/building_jin/grassland.webp}} finishes, builder goes to {{resources/gold.webp}}\nIf opponent go spears, then make {{images/unit_jin/mohe-tribesman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "02c00878-198d-4575-9f5d-83aaa81f85f3",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "e29e7ce6-b756-4186-a39a-d4cc5bcf7ecd",
+          "text": "When having 8 on {{resources/food.webp}} , send them to {{resources/boar.webp}} / {{resources/deer.webp}}\nAlso research {{images/technology_jin/mohe-ancestry.webp}} from {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "ccd86c0b-9538-40cc-845d-5751f9529a15",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "a8960862-58e1-4e40-9310-8d17636f1b43",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "bc6314ed-1ca3-4e77-86f2-6a90eae1999a",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 610,
+      "notes": [
+        {
+          "id": "502517d2-4acd-482f-a686-0f5668ab50b0",
+          "text": "Start {{ages/age_3.webp}} with {{images/landmark_jin/dragon-pavilion.webp}} 7 from {{resources/gold.webp}} back to {{resources/gold.webp}}\n20 {{images/unit_jin/mounted-villager.webp}} fulled up (at 9:55 if perfect timing)"
+        }
+      ]
+    },
+    {
+      "id": "53447e3e-a446-4059-84ae-4dddfa2f3d55",
+      "age": 3,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 670,
+      "notes": [
+        {
+          "id": "a00246e4-d23e-4bf4-a215-e165d8b94de0",
+          "text": "{{images/landmark_jin/dragon-pavilion.webp}} finishes at 11:10\n{{images/unit_jin/emissary.webp}} goes to neutral {{images/building_economy/market.webp}} to use ability"
+        }
+      ]
+    }
+  ]
+}

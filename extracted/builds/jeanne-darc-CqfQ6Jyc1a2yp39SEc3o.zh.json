@@ -1,0 +1,167 @@
+{
+  "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o",
+  "name": "Marinelord 打法：只出骑士",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "azdipoj",
+  "source": "https://aoe4guides.com/builds/CqfQ6Jyc1a2yp39SEc3o",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s1-n1",
+          "text": "x3 {{images/unit_worker/villager.webp}} -> {{resources/tree.webp}}，Shift 点 {{resources/sheep.webp}}\nx2 {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}}\n{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} -> {{images/building_economy/mill.webp}} 并尽快 {{images/technology_economy/wheelbarrow.webp}} -> {{images/building_economy/house.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s2-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} -> {{images/building_defensive/outpost.webp}} {{resources/gold.webp}} -> {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s3-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 开始建 {{images/building_economy/mining-camp.webp}} 时 -> 3 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s4-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} + 2 个 {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}} -> {{images/landmark_french/school-of-cavalry.webp}}\nx5 采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s5",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s5-n1",
+          "text": "保持 {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s6-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 快升级时 -> {{resources/boar.webp}}\n派 x5 {{images/unit_worker/villager.webp}} -> {{images/building_defensive/outpost.webp}} {{images/building_economy/mill.webp}} 建在 {{resources/boar.webp}} 上\nx2 采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} -> {{resources/gold.webp}}\n尽快 {{images/technology_economy/survival-techniques.webp}} 与 {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s7-n1",
+          "text": "只刷 {{images/unit_french/royal-knight-2.webp}}\n持续交战（尽量别死骑士）\n50/50 {{resources/food.webp}} {{resources/gold.webp}}\n造 x3 {{images/building_military/stable.webp}} 并用 {{images/ability_jeanne/ability-consecrate-1.webp}}，然后 {{images/building_technology/blacksmith.webp}} {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-CqfQ6Jyc1a2yp39SEc3o-s8-n1",
+          "text": "压制到 {{ages/age_3.webp}}（用 {{images/landmark_french/royal-institute.webp}}），拿完科技升级后 all-in"
+        }
+      ]
+    }
+  ]
+}

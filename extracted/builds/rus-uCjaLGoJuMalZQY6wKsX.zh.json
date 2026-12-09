@@ -1,0 +1,291 @@
+{
+  "id": "preset-rus-uCjaLGoJuMalZQY6wKsX",
+  "name": "罗斯 1TC 压制弓箭手海（2025 更新）",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/uCjaLGoJuMalZQY6wKsX",
+  "description": "用黄金门平衡经济的进攻打法。前期卖资源换黄金点科技，后期用黄金买资源平衡食物和木材。非常强力的弓箭手团打法。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s1-n1",
+          "text": "排队生产 {{images/unit_worker/villager.webp}}\n派 5 个 {{images/unit_worker/villager.webp}} 去采 50 {{resources/wood.webp}}（在 {{resources/tree.webp}} 处），然后去采 {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/building_economy/town-center.webp}} 到 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager.webp}} 在第一条木线上 {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}}，然后 {{images/building_economy/house.webp}}，之后去采 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s2-n1",
+          "text": "新出的 {{images/unit_worker/villager.webp}} 在对面的木线上建造第 2 座 {{images/building_rus/hunting-cabin.webp}}（或建在第一座 {{images/building_rus/hunting-cabin.webp}} 旁边、与它相对的一侧）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s3-n1",
+          "text": "{{images/landmark_rus/the-golden-gate.webp}}，用 4 个 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s4-n1",
+          "text": "重新分配去 {{resources/tree.webp}}，{{general/rally.webp}} {{resources/wood.webp}} 直到 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 192,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s5-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s6-n1",
+          "text": "升时代的村民 {{general/build.webp}} {{images/building_military/stable.webp}} -> {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}} 在 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s7-n1",
+          "text": "{{images/unit_cavalry/knight-2.webp}}（{{general/build.webp}} 一共 3 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s8-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} 直到 11"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s9-n1",
+          "text": "{{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s10",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s10-n1",
+          "text": "卖 100 {{resources/food.webp}}，点出 {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s11-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}}，一共补到 3 个靶场。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s12-n1",
+          "text": "8 分钟时应该有 3 个 {{images/building_military/archery-range.webp}} 和 1 个 {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s13-n1",
+          "text": "点出 {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/siege-engineering.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s14",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 20,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-rus-uCjaLGoJuMalZQY6wKsX-s14-n1",
+          "text": "{{images/building_military/barracks.webp}} 出几个长矛兵。"
+        }
+      ]
+    }
+  ]
+}

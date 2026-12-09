@@ -1,0 +1,1201 @@
+{
+ "generatedAt": "2026-11-30T12:02:12.352Z",
+ "source": "data.aoe4world.com/technologies/<civ>.json",
+ "civs": {
+  "english": [
+   {
+    "id": "enclosures-4",
+    "name": "Enclosures",
+    "nameZh": "圈地",
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/enclosures-4.png",
+    "description": "Each Farm Enclosure being worked by a Villager generates +1 Gold every 6 seconds.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [
+      {
+       "amount": 1,
+       "resource": "gold",
+       "seconds": 6
+      }
+     ],
+     "perMinute": []
+    },
+    "attribBonus": 1
+   }
+  ],
+  "french": [
+   {
+    "id": "merchant-guilds-4",
+    "name": "Merchant Guilds",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/merchant-guilds-4.png",
+    "description": "Active Traders generate 1 gold every 6 seconds.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [
+      {
+       "amount": 1,
+       "resource": "gold",
+       "seconds": 6
+      }
+     ],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "hre": [
+   {
+    "id": "cistercian-abbeys-3",
+    "name": "Cistercian Abbeys",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/cistercian-abbeys-3.png",
+    "description": "Monasteries become self-sufficient, working their lands through Lay Brothers. Villagers can drop off resources in Monasteries. Prelates can be garrisoned in Monasteries to inspire all nearby Villagers, increasing their gather speed.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "devoutness-3",
+    "name": "Devoutness",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/devoutness-3.png",
+    "description": "Inspired Villagers gather resources +5% faster and construct buildings and defenses +25% quicker.",
+    "resources": [],
+    "values": {
+     "percents": [
+      5,
+      25
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "slate-and-stone-construction-3",
+    "name": "Slate and Stone Construction",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/slate-and-stone-construction-3.png",
+    "description": "All buildings gain +5 fire armor.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "mongols": [
+   {
+    "id": "forestry-improved-1",
+    "name": "Forestry (Improved)",
+    "nameZh": null,
+    "age": 1,
+    "icon": "https://data.aoe4world.com/images/technologies/forestry-improved-1.png",
+    "description": "Villagers fell trees in a single chop. Wood carry capacity increased by +2.",
+    "resources": [
+     "wood"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "survival-techniques-improved-1",
+    "name": "Survival Techniques (Improved)",
+    "nameZh": "生存技术 (已强化)",
+    "age": 1,
+    "icon": "https://data.aoe4world.com/images/technologies/survival-techniques-improved-1.png",
+    "description": "Increase Villagers' hunted meat gather rate by +25%. If Survival Techniques has already been researched, increase hunted meat gather rate by +10% instead.",
+    "resources": [],
+    "values": {
+     "percents": [
+      25,
+      10
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 25
+   },
+   {
+    "id": "wheelbarrow-improved-1",
+    "name": "Wheelbarrow (Improved)",
+    "nameZh": null,
+    "age": 1,
+    "icon": "https://data.aoe4world.com/images/technologies/wheelbarrow-improved-1.png",
+    "description": "Increase Villagers' resource carry capacity by +9 and movement speed by +15%. If Wheelbarrow has already been researched, increase carry capacity by +4 instead.",
+    "resources": [],
+    "values": {
+     "percents": [
+      15
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "double-broadax-improved-2",
+    "name": "Double Broadax (Improved)",
+    "nameZh": "双阔斧 (已强化)",
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/double-broadax-improved-2.png",
+    "description": "Increase Villagers' gathering rate for Wood by 35%. If Double Broadax has already been researched, increase it by 20% instead.",
+    "resources": [
+     "wood"
+    ],
+    "values": {
+     "percents": [
+      35,
+      20
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 35
+   },
+   {
+    "id": "horticulture-improved-2",
+    "name": "Horticulture (Improved)",
+    "nameZh": "园艺学 (已强化)",
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/horticulture-improved-2.png",
+    "description": "Increase Villagers' gathering rate for Food by 30%. Does not apply to hunted meat. If Horticulture has already been researched, increase it by 20% instead.",
+    "resources": [
+     "food"
+    ],
+    "values": {
+     "percents": [
+      30,
+      20
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 30
+   },
+   {
+    "id": "piracy-2",
+    "name": "Piracy",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/piracy-2.png",
+    "description": "Gain +25 Wood and +25 Gold when sinking an enemy ship.",
+    "resources": [
+     "wood",
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "raid-bounty-2",
+    "name": "Raid Bounty",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/raid-bounty-2.png",
+    "description": "Increase the raid income for igniting a building to +50 Food and Gold.",
+    "resources": [
+     "food",
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "raid-bounty-improved-2",
+    "name": "Raid Bounty (Improved)",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/raid-bounty-improved-2.png",
+    "description": "Increase the raid income for igniting a building to +75 Food and Gold. If Raid Bounty has already been researched, increase the raid income for igniting a building by +25 Food and Gold.",
+    "resources": [
+     "food",
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "specialized-pick-improved-2",
+    "name": "Specialized Pick (Improved)",
+    "nameZh": "特制矿锄 (已强化)",
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/specialized-pick-improved-2.png",
+    "description": "Increase Villagers' gathering rate for Gold by 35%. If Specialized Pick has already been researched, increase it by 20% instead.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [
+      35,
+      20
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 35
+   },
+   {
+    "id": "yam-network-3",
+    "name": "Yam Network",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/yam-network-3.png",
+    "description": "Yam speed aura applies to all units instead of just Traders and cavalry units. Does not apply to siege engines.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "stone-bounty-4",
+    "name": "Stone Bounty",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/stone-bounty-4.png",
+    "description": "Add +50 Stone to the raid income for igniting a building.",
+    "resources": [
+     "stone"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "stone-bounty-improved-4",
+    "name": "Stone Bounty (Improved)",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/stone-bounty-improved-4.png",
+    "description": "Add +75 Stone to the raid income for igniting a building. If Stone Bounty has already been researched, add +25 Stone to the raid income for igniting a building.",
+    "resources": [
+     "stone"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "stone-commerce-4",
+    "name": "Stone Commerce",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/stone-commerce-4.png",
+    "description": "Traders supply +10% Stone to their trades.",
+    "resources": [
+     "stone"
+    ],
+    "values": {
+     "percents": [
+      10
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "stone-commerce-improved-4",
+    "name": "Stone Commerce (Improved)",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/stone-commerce-improved-4.png",
+    "description": "Traders supply +20% Stone to their trades. If Stone Commerce has already been researched, supply +10% Stone instead.",
+    "resources": [
+     "stone"
+    ],
+    "values": {
+     "percents": [
+      20,
+      10
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "tithe-barns-improved-4",
+    "name": "Tithe Barns (Improved)",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/tithe-barns-improved-4.png",
+    "description": "Relics placed in a Prayer Tent provide an income of +60 Food, +60 Wood, and +15 Stone every minute. If Tithe Barns has already been researched, increase the income of Food and Wood by +20 and Stone by +5 instead.",
+    "resources": [
+     "food",
+     "wood",
+     "stone"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": [
+      {
+       "amount": 15,
+       "resource": "stone"
+      }
+     ]
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "yam-network-improved-4",
+    "name": "Yam Network (Improved)",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/yam-network-improved-4.png",
+    "description": "Yam speed aura applies to all units instead of just Traders and cavalry units. Does not apply to siege engines. Improved Yam Network allows Traders to regenerate 1 health every 2 seconds while in Yam's aura.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "rus": [
+   {
+    "id": "castle-turret-2",
+    "name": "Castle Turret",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/castle-turret-1.png",
+    "description": "Increase the damage of arrows fired from this Wooden Fortress by +2.",
+    "resources": [
+     "wood"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "castle-watch-2",
+    "name": "Castle Watch",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/castle-watch-1.png",
+    "description": "Increase the sight range of this Wooden Fortress by 6 tiles.",
+    "resources": [
+     "wood"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "chinese": [
+   {
+    "id": "imperial-examinations-2",
+    "name": "Imperial Examinations",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/imperial-examinations-2.png",
+    "description": "Increase the maximum amount of Gold carried by Imperial Officials from +40 to +70.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "ancient-techniques-4",
+    "name": "Ancient Techniques",
+    "nameZh": "古代技术",
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/ancient-techniques-4.png",
+    "description": "Increase the gathering rate of Villagers by +5% for each dynasty achieved.",
+    "resources": [],
+    "values": {
+     "percents": [
+      5
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 5
+   }
+  ],
+  "delhi": [
+   {
+    "id": "sanctity-2",
+    "name": "Sanctity",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/sanctity-2.png",
+    "description": "Allow Scholars to capture Sacred Sites before the Castle Age (III). Sacred Sites generate +25% more Gold.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [
+      25
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "slow-burning-defenses-3",
+    "name": "Slow-Burning Defenses",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/slow-burning-defenses-3.png",
+    "description": "Increase the fire armor of Stone Wall Towers, Keeps, and Outposts by +10.",
+    "resources": [
+     "stone"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "slow-burning-defenses-4",
+    "name": "Slow-Burning Defenses",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/slow-burning-defenses-4.png",
+    "description": "Increase the fire armor of Stone Wall Towers, Keeps, and Outposts by +10.",
+    "resources": [
+     "stone"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "abbasid": [
+   {
+    "id": "armored-caravans-2",
+    "name": "Armored Caravans",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/armored-caravans-2.png",
+    "description": "Grant +2 armor to Traders and Trade Ships.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "fresh-foodstuffs-2",
+    "name": "Fresh Foodstuffs",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/fresh-foodstuffs-2.png",
+    "description": "Reduce the cost to produce Villagers by -40%.",
+    "resources": [],
+    "values": {
+     "percents": [
+      -40
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "agriculture-3",
+    "name": "Agriculture",
+    "nameZh": "农业",
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/agriculture-3.png",
+    "description": "Improve Villagers' gathering rate from Farms by +15%.",
+    "resources": [],
+    "values": {
+     "percents": [
+      15
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 15
+   },
+   {
+    "id": "algebra-3",
+    "name": "Algebra",
+    "nameZh": "代数",
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/algebra-3.png",
+    "description": "The House of Wisdom generates 3 Food, 3 Wood, and 2 Gold per minute for each Military Technology completed.",
+    "resources": [
+     "food",
+     "wood",
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": [
+      {
+       "amount": 2,
+       "resource": "gold"
+      }
+     ]
+    },
+    "attribBonus": 3
+   },
+   {
+    "id": "grand-bazaar-4",
+    "name": "Grand Bazaar",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/grand-bazaar-4.png",
+    "description": "Traders and Trade Ships also return with a secondary resource. This resource is 25% the base Gold value and is set at the market.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [
+      25
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "improved-processing-4",
+    "name": "Improved Processing",
+    "nameZh": "强化加工",
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/improved-processing-4.png",
+    "description": "Villagers drop off +8% more resources.",
+    "resources": [],
+    "values": {
+     "percents": [
+      8
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 8
+   },
+   {
+    "id": "proselytization-4",
+    "name": "Proselytization",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/proselytization-4.png",
+    "description": "Imams can convert units without holding a Relic, but can only target a single unit.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "public-libraries-4",
+    "name": "Public Libraries",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/public-libraries-4.png",
+    "description": "Villagers and Traders gain +2 health per economic upgrade.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "ottomans": [
+   {
+    "id": "trade-bags-1",
+    "name": "Trade Bags",
+    "nameZh": null,
+    "age": 1,
+    "icon": "https://data.aoe4world.com/images/technologies/trade-bags-1.png",
+    "description": "Increase the amount of Gold Traders collect and Income from the Sultanhani Trade Network by +40%.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [
+      40
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "malians": [],
+  "byzantines": [
+   {
+    "id": "expilatores-2",
+    "name": "Expilatores",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/expilatores-2.png",
+    "description": "Horseman damage vs. Workers increased by +2. Workers eliminated by your Horsemen reward +30 Gold.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "japanese": [
+   {
+    "id": "daimyo-manor-1",
+    "name": "Daimyo Manor",
+    "nameZh": null,
+    "age": 1,
+    "icon": "https://data.aoe4world.com/images/technologies/daimyo-manor-1.png",
+    "description": "Increases the production cap of Bannerman Samurai by +1 and provides a free Villager. Increases Town Center health by +1000, adds an additional arrow slit, and adds an aura which enhances Villagers harvest rate from Farms by +20%.",
+    "resources": [],
+    "values": {
+     "percents": [
+      20
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "tawara-1",
+    "name": "Tawara",
+    "nameZh": null,
+    "age": 1,
+    "icon": "https://data.aoe4world.com/images/technologies/tawara-1.png",
+    "description": "Increase the carry capacity of Villagers by +3, their movement speed by +7%, and +25% gather rate from Berry Bushes.",
+    "resources": [],
+    "values": {
+     "percents": [
+      7,
+      25
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "daimyo-palace-2",
+    "name": "Daimyo Palace",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/daimyo-palace-2.png",
+    "description": "Increases the production cap of Bannerman Samurai by +2 and provides a free Villager. Increases Town Center health by +2000, fire armor by +2, adds an additional arrow slit, and adds an aura which enhances Villagers harvest rate from Farms by +40%.",
+    "resources": [],
+    "values": {
+     "percents": [
+      40
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "takezaiku-2",
+    "name": "Takezaiku",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/takezaiku-2.png",
+    "description": "Increase the carry capacity of Villagers by +3, their movement speed by +7%, and +25% gather rate from Berry Bushes.",
+    "resources": [],
+    "values": {
+     "percents": [
+      7,
+      25
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "fudasashi-3",
+    "name": "Fudasashi",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/fudasashi-3.png",
+    "description": "Increase the carry capacity of Villagers by +3, their movement speed by +7%, and +25% gather rate from Berry Bushes.",
+    "resources": [],
+    "values": {
+     "percents": [
+      7,
+      25
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "shogunate-castle-3",
+    "name": "Shogunate Castle",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/shogunate-castle-3.png",
+    "description": "Increases the production cap of Bannerman Samurai by +3 and provides a free Villager. Increases Town Center health by +3000, fire armor by +3, adds an aura which enhances Villagers harvest rate from Farms by +60%, and equips a Rocket Emplacement.",
+    "resources": [],
+    "values": {
+     "percents": [
+      60
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "zen-3",
+    "name": "Zen",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/zen-3.png",
+    "description": "Buddhist Monks generate 25 gold every 60 seconds.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [
+      {
+       "amount": 25,
+       "resource": "gold",
+       "seconds": 60
+      }
+     ],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "ayyubids": [],
+  "vikings": [
+   {
+    "id": "bee-skeps-1",
+    "name": "Bee Skeps",
+    "nameZh": null,
+    "age": 1,
+    "icon": "https://data.aoe4world.com/images/technologies/bee-skeps-1.png",
+    "description": "Generates 50 Gold per minute. Increases Longhouse health by 500. Limited to 6 Bee Skep upgraded Longhouses.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": [
+      {
+       "amount": 50,
+       "resource": "gold"
+      }
+     ]
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "farmstead-1",
+    "name": "Farmstead",
+    "nameZh": "农庄",
+    "age": 1,
+    "icon": "https://data.aoe4world.com/images/technologies/farmstead-1.png",
+    "description": "The Longhouse becomes a Food dropoff and adds two workable vegetable fields that can be gathered from 50% faster than a farm. Increases Longhouse health by 500. Limited to 6 Farmstead upgraded Longhouses.",
+    "resources": [
+     "food"
+    ],
+    "values": {
+     "percents": [
+      50
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 50
+   },
+   {
+    "id": "bondi-forester-2",
+    "name": "Bondi Forester",
+    "nameZh": "邦地护林员",
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/bondi-forester-2.png",
+    "description": "Each Bondi provides 10 Wood every minute up to a maximum of 250 Wood per minute.",
+    "resources": [
+     "wood"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": [
+      {
+       "amount": 10,
+       "resource": "wood"
+      },
+      {
+       "amount": 250,
+       "resource": "wood"
+      }
+     ]
+    },
+    "attribBonus": 10
+   },
+   {
+    "id": "farmathr-2",
+    "name": "Farmathr",
+    "nameZh": "法马瑟尔",
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/farmathr-2.png",
+    "description": "Increases Trader and Trade Ship health by 25% and movement speed by 10%.",
+    "resources": [],
+    "values": {
+     "percents": [
+      25,
+      10
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 25
+   },
+   {
+    "id": "sunstones-2",
+    "name": "Sunstones",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/sunstones-2.png",
+    "description": "Increases ship vision range by +50% and movement speed by +15%.",
+    "resources": [],
+    "values": {
+     "percents": [
+      50,
+      15
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "order-of-the-dragon": [],
+  "golden-horde": [],
+  "macedonian": [
+   {
+    "id": "sharpening-stones-tier1-2",
+    "name": "Sharpening Stones (1/6)",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/sharpening-stones-tier1-2.png",
+    "description": "Increase the ranged damage of all arrows and bolts by +1. Can be researched twice in Feudal, Castle and Imperial Age, for a total of 6 times.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "sharpening-stones-tier2-2",
+    "name": "Sharpening Stones (2/6)",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/sharpening-stones-tier2-2.png",
+    "description": "Increase the ranged damage of all arrows and bolts by +1. Can be researched twice in Feudal, Castle and Imperial Age, for a total of 6 times.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "sharpening-stones-tier3-3",
+    "name": "Sharpening Stones (3/6)",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/sharpening-stones-tier3-3.png",
+    "description": "Increase the ranged damage of all arrows and bolts by +1. Can be researched twice in Feudal, Castle and Imperial Age, for a total of 6 times.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "sharpening-stones-tier4-3",
+    "name": "Sharpening Stones (4/6)",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/sharpening-stones-tier4-3.png",
+    "description": "Increase the ranged damage of all arrows and bolts by +1. Can be researched twice in Feudal, Castle and Imperial Age, for a total of 6 times.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "sharpening-stones-tier5-4",
+    "name": "Sharpening Stones (5/6)",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/sharpening-stones-tier5-4.png",
+    "description": "Increase the ranged damage of all arrows and bolts by +1. Can be researched twice in Feudal, Castle and Imperial Age, for a total of 6 times.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "sharpening-stones-tier6-4",
+    "name": "Sharpening Stones (6/6)",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/sharpening-stones-tier6-4.png",
+    "description": "Increase the ranged damage of all arrows and bolts by +1. Can be researched twice in Feudal, Castle and Imperial Age, for a total of 6 times.",
+    "resources": [],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "templar": [
+   {
+    "id": "lettre-de-change-3",
+    "name": "Lettre de Change",
+    "nameZh": "本票",
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/lettre-de-change-3.png",
+    "description": "Unlocks the Pilgrim Loan abilities, which loan a large sum of food for a return in gold over time.",
+    "resources": [
+     "food",
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "treasure-towers-3",
+    "name": "Treasure Towers",
+    "nameZh": "藏宝塔",
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/treasure-towers-3.png",
+    "description": "Increases the gold generation of Monasteries, Sacred Sites and Pilgrims by 20% within the aura of a Fortress.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [
+      20
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 20
+   },
+   {
+    "id": "iron-clamps-4",
+    "name": "Iron Clamps",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/iron-clamps-4.png",
+    "description": "Iron Clamps reinforcing the walls reduces incoming damage from gunpowder by 20% for Stone Walls and Fortresses.",
+    "resources": [
+     "stone"
+    ],
+    "values": {
+     "percents": [
+      20
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "lancaster": [
+   {
+    "id": "scutage-4",
+    "name": "Scutage",
+    "nameZh": null,
+    "age": 4,
+    "icon": "https://data.aoe4world.com/images/technologies/scutage-4.png",
+    "description": "The Lord of Lancaster levies a tax on all vassals to fund war efforts. Manors generate 30 gold per minute.",
+    "resources": [
+     "gold"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": [
+      {
+       "amount": 30,
+       "resource": "gold"
+      }
+     ]
+    },
+    "attribBonus": null
+   }
+  ],
+  "sengoku": [
+   {
+    "id": "tawara-1",
+    "name": "Tawara",
+    "nameZh": null,
+    "age": 1,
+    "icon": "https://data.aoe4world.com/images/technologies/tawara-1.png",
+    "description": "Increase the carry capacity of Villagers by +3, their movement speed by +7%, and +25% gather rate from Berry Bushes.",
+    "resources": [],
+    "values": {
+     "percents": [
+      7,
+      25
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "takezaiku-2",
+    "name": "Takezaiku",
+    "nameZh": null,
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/takezaiku-2.png",
+    "description": "Increase the carry capacity of Villagers by +3, their movement speed by +7%, and +25% gather rate from Berry Bushes.",
+    "resources": [],
+    "values": {
+     "percents": [
+      7,
+      25
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   },
+   {
+    "id": "yatai-farm-gather-2",
+    "name": "Yatai Farm Gather",
+    "nameZh": "屋台农田采集",
+    "age": 2,
+    "icon": "https://data.aoe4world.com/images/technologies/yatai-farm-gather-2.png",
+    "description": "Yatai can collect Food from nearby Farm Fields, with each Farm Field providing +4 Food / min. Increases the maximum rate to 80 Food / min.",
+    "resources": [
+     "food"
+    ],
+    "values": {
+     "percents": [],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": 4
+   },
+   {
+    "id": "fudasashi-3",
+    "name": "Fudasashi",
+    "nameZh": null,
+    "age": 3,
+    "icon": "https://data.aoe4world.com/images/technologies/fudasashi-3.png",
+    "description": "Increase the carry capacity of Villagers by +3, their movement speed by +7%, and +25% gather rate from Berry Bushes.",
+    "resources": [],
+    "values": {
+     "percents": [
+      7,
+      25
+     ],
+     "perInterval": [],
+     "perMinute": []
+    },
+    "attribBonus": null
+   }
+  ],
+  "tughlaq": [],
+  "zhu-xi": [],
+  "knights-templar": [],
+  "jeanne-darc": [],
+  "jin": []
+ },
+ "count": 64
+}

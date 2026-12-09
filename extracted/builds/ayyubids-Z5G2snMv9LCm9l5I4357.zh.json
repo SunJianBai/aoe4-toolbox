@@ -1,0 +1,341 @@
+{
+  "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357",
+  "name": "AYY 直城",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Lokey444",
+  "source": "https://aoe4guides.com/builds/Z5G2snMv9LCm9l5I4357",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s1-n1",
+          "text": "前 6 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/berries.webp}}，并 {{general/build.webp}} {{images/building_economy/house.webp}} 和 {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s2-n1",
+          "text": "第一个出的村民造 {{images/building_economy/mining-camp.webp}} 和 {{images/landmark_abbasid/house-of-wisdom.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s3-n1",
+          "text": "第二个出的村民去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s4-n1",
+          "text": "把 3 个集结点设到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s5-n1",
+          "text": "集结点设在 {{resources/sheep.webp}}，直到用 {{images/technology_ayyubids/culture-wing-logistics-1.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s6-n1",
+          "text": "从 {{resources/sheep.webp}} 调 3 个去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s7-n1",
+          "text": "再设 2 个集结点到 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s8",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s8-n1",
+          "text": "集结点继续设在羊\n有 100 木材了吗？{{general/build.webp}} {{images/building_defensive/outpost.webp}}（在 {{resources/gold.webp}} 上）\n把排队的 {{resources/tree.webp}} {{images/unit_worker/villager-abbasid.webp}} 交完资源后去采 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 5,
+        "builder": 1
+      },
+      "timeSeconds": 229,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s9-n1",
+          "text": "交完最后 50 {{resources/wood.webp}}（从 {{resources/tree.webp}}）后，让这 5 个 {{images/unit_worker/villager-abbasid.webp}} 采 50 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s10",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 5,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s10-n1",
+          "text": "{{general/build.webp}} 第二间 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s11",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s11-n1",
+          "text": "派 1 个 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/stone.webp}} 去 {{resources/gold.webp}}，再派 4 个去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s12",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s12-n1",
+          "text": "把 {{images/unit_ayyubids/dervish-3.webp}} 派到黄金或任何你被压制的地方"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s13",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s13-n1",
+          "text": "上 {{images/technology_defensive/arrow-slits.webp}}（{{images/building_defensive/outpost.webp}} 上），集结点继续设在羊并持续采集，直到用 {{images/technology_ayyubids/economic-wing-industry-1.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s14",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s14-n1",
+          "text": "从 {{resources/sheep.webp}} 调 5 个去 {{resources/gold.webp}}，再从 {{resources/sheep.webp}} 调 8 个去木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s15",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s15-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}，然后 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s16",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s16-n1",
+          "text": "如果可以，把 {{images/unit_ayyubids/dervish-3.webp}} 派去远处的 {{resources/relics.webp}}\n{{general/build.webp}} {{images/building_economy/market.webp}} 卖 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s17",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 505,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Z5G2snMv9LCm9l5I4357-s17-n1",
+          "text": "把 {{resources/stone.webp}} 在 {{images/building_economy/market.webp}} 卖掉\n{{general/build.webp}} {{images/building_religious/mosque.webp}}、{{images/building_technology/blacksmith.webp}} 以及 2 个 {{images/building_military/stable.webp}} 和 2 个 {{images/building_military/archery-range.webp}}\n保持生产不断\n只有在每座建筑都能排 2 个单位时才 {{general/build.webp}} 更多生产建筑"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "id": "preset-delhi-lOmhDMotQhVspbtsynG6",
+  "name": "德里快速帝王转大象 - 副本",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Javert",
+  "source": "https://aoe4guides.com/builds/lOmhDMotQhVspbtsynG6",
+  "description": "德里快速帝王 转大象，灵感来自 Corvinus1 - 视频从 01:17 开始\nhttps://www.twitch.tv/videos/2293374213?t=4624s",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/tree.webp}} 跑一趟\n1 个 {{images/unit_worker/villager-delhi.webp}} 去 {{general/build.webp}} {{images/building_religious/mosque.webp}} + {{images/building_economy/house.webp}} ，位置在 {{resources/berries.webp}} 附近（之后留在浆果上）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s2-n1",
+          "text": "{{general/rally.webp}} 2 个新 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/gold.webp}} ，第一个 {{images/unit_worker/villager-delhi.webp}} 留下 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}\n5 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 去 {{general/build.webp}} {{images/building_economy/mill.webp}} ，位置在 {{resources/berries.webp}} 附近（之后留在浆果上）\n{{general/rally.webp}} 3 个新 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/berries.webp}}\n之后\n{{general/rally.webp}} 7 个去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s3-n1",
+          "text": "{{images/landmark_delhi/dome-of-the-faith.webp}} 用 5 个采 {{resources/berries.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 去建，建好再回 {{resources/berries.webp}}\n{{general/rally.webp}} 7 个新 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s4",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s4-n1",
+          "text": "{{general/rally.webp}} 3 个新 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}（共 12 个），4 个新 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}\n{{general/rally.webp}} {{images/unit_delhi/scholar.webp}} 从 {{images/landmark_delhi/dome-of-the-faith.webp}} 去 {{images/building_religious/mosque.webp}}，并研究所有科技升级\n{{general/build.webp}} {{images/building_military/stable.webp}} 去骚扰/压制对手，然后 {{images/building_technology/blacksmith.webp}}\n{{general/build.webp}} 第二个 {{images/building_economy/mill.webp}} 在 {{resources/berries.webp}} 处，并研究 {{images/technology_economy/professional-scouts.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s5",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 7,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s5-n1",
+          "text": "{{general/rally.webp}} 4 个新 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}\n{{general/build.webp}} 第二个 {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s6",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 13,
+        "builder": 11
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s6-n1",
+          "text": "{{general/rally.webp}} 所有采 {{resources/wood.webp}} 和 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/stone.webp}}（为了凑 750 石料）\n{{images/landmark_delhi/compound-of-the-defender.webp}} 用 11 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 来建，然后去 {{resources/gold.webp}}\n{{general/rally.webp}} 新 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s7",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 11,
+        "stone": 13,
+        "builder": 0
+      },
+      "timeSeconds": 560,
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s7-n1",
+          "text": "研究 {{images/technology_delhi/village-fortresses.webp}} 和 {{images/technology_defensive/boiling-oil.webp}}（在 {{images/landmark_delhi/compound-of-the-defender.webp}} 里研究）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s8",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 11
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s8-n1",
+          "text": "{{general/rally.webp}} 采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}\n{{general/build.webp}} {{images/building_defensive/keep.webp}}，用采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 建在 {{resources/gold.webp}} 附近，然后去 {{resources/food.webp}}\n{{general/rally.webp}} 新 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}（总共 40+）\n{{general/rally.webp}} 3/4 {{images/unit_cavalry/scout.webp}}，把 {{resources/deer.webp}} 赶到你的城镇中心下"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s9",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 17,
+        "gold": 0,
+        "stone": 0,
+        "builder": 18
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s9-n1",
+          "text": "7 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}\n17 {{images/unit_worker/villager.webp}} 采 {{resources/wood.webp}}\n{{images/landmark_delhi/palace-of-the-sultan.webp}} 用剩下的 {{images/unit_worker/villager.webp}} 建，然后派 13 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}，其余去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s10",
+      "age": 4,
+      "villagerCount": 47,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 30,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s10-n1",
+          "text": "{{general/rally.webp}} 4 {{images/unit_delhi/scholar.webp}} 进驻 {{images/landmark_delhi/palace-of-the-sultan.webp}}\n{{general/rally.webp}} 新 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}（共 30 个），然后去 {{resources/gold.webp}}\n{{general/build.webp}} 3 个 {{images/building_technology/university.webp}} + 1 个 {{images/building_military/archery-range.webp}} + 3 个 {{images/building_military/stable.webp}} + 第三个 {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s11",
+      "age": 4,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 15,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 900,
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s11-n1",
+          "text": "保留 15 {{images/unit_worker/villager.webp}} 在 {{resources/wood.webp}}，剩下的 {{images/unit_worker/villager.webp}} 派去 {{resources/food.webp}}\n开始从马厩只产 {{images/unit_byzantines/war-elephant.webp}}。研究 {{images/technology_delhi/armored-beasts.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s12",
+      "age": 4,
+      "villagerCount": 65,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 15,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-lOmhDMotQhVspbtsynG6-s12-n1",
+          "text": "这时候你可以开始 {{images/building_economy/mining-camp.webp}}，采 {{resources/stone.webp}}，在地图上再加几个主楼，或者用成群的大象 + 在他基地里建主楼，直接干掉对手。"
+        }
+      ]
+    }
+  ]
+}

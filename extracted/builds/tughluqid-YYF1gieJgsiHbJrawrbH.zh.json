@@ -1,0 +1,271 @@
+{
+  "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH",
+  "name": "图格拉克速城堡（DLC 发布版本）",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/YYF1gieJgsiHbJrawrbH",
+  "description": "一套围绕封建时代治疗象作战的进攻型",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/sheep.webp}} ，3 个 {{images/unit_tughluq/worker_elephant.webp}} 收集基地和地图上各处的羊。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s2-n1",
+          "text": "2 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/sheep.webp}} ，并 {{general/build.webp}} 一个 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} 直到 4 个 {{images/unit_worker/villager-delhi.webp}} ，并把 3 个 {{images/unit_tughluq/worker_elephant.webp}} 中的 1 个派去那里交资源"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s4-n1",
+          "text": "{{ages/age_2.webp}} ：用 2 个 {{images/unit_worker/villager-delhi.webp}} 的 {{resources/food.webp}} 敲 {{images/landmark_delhi/dome-of-the-faith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s5-n1",
+          "text": "升时代期间，采满 1 棵 {{resources/tree.webp}} （150 木材），并采 50 个 {{resources/stone.webp}} 用于 {{images/technology_defensive/arrow-slits.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s6-n1",
+          "text": "造 {{images/building_economy/house.webp}} 和 {{images/building_defensive/outpost.webp}} ，放在 {{resources/gold.webp}} 上，并拿 {{images/technology_defensive/arrow-slits.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s7-n1",
+          "text": "封建很简单。集结点一直放食物到 3 本 ;)"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s8-n1",
+          "text": "{{general/build.webp}} {{images/landmark_delhi/compound-of-the-defender.webp}} ，用 8 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s9-n1",
+          "text": "现在经济重点放在 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s10-n1",
+          "text": "{{images/building_economy/house.webp}} ，并在 {{images/landmark_delhi/dome-of-the-faith.webp}} 排伊玛目去捡 {{resources/relics.webp}} （前提是没被压制）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s11",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 435,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s11-n1",
+          "text": "{{images/building_military/stable.webp}} ，用 2 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s12",
+      "age": 3,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s12-n1",
+          "text": "{{general/build.webp}} 第二个 {{images/building_military/stable.webp}} ，经济也跟着重新调配"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s13",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-YYF1gieJgsiHbJrawrbH-s13-n1",
+          "text": "现在在 3 本狂出 {{images/unit_cavalry/lancer-3.webp}} 和 {{images/unit_infantry/archer-2.webp}} 并抢圣物。经典的城堡时代打法。游戏到 15-18 分钟时，派村民去采石料出巴卡尔总督，在那座要塞周围开始转种田。如果圣物拿得多，就出塞赫万换黄金收入。对方如果还在出封建兵，你也可以在城堡时代打 {{images/unit_delhi/war-elephant.webp}} + {{images/unit_infantry/archer-2.webp}} ，那就直接用弓箭手开局。别忘了升科技，并狂出伊玛目给部队大加血！"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG",
+  "name": "双城镇中心圣殿骑士团",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Fenil",
+  "source": "https://aoe4guides.com/builds/sTpj6WJQsFtFZbNC6aCG",
+  "description": "4 分钟双城镇中心 顺序",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s1-n1",
+          "text": "所有 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 57,
+      "notes": [
+        {
+          "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s2-n1",
+          "text": "接下来 2 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 和 {{images/building_economy/house.webp}}，都放在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s3-n1",
+          "text": "接下来 3 个 {{images/unit_worker/villager.webp}} 各砍一棵 {{resources/tree.webp}} 采 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 123,
+      "notes": [
+        {
+          "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s4-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s5-n1",
+          "text": "黄金到 200 {{resources/gold.webp}} 时，把 {{images/unit_worker/villager.webp}} 改去采 {{resources/stone.webp}} 并 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s6-n1",
+          "text": "把 5 个 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 改去采 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s7-n1",
+          "text": "把 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 改去采 {{resources/wood.webp}}，{{general/rally.webp}} 也设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s8-n1",
+          "text": "{{images/civilization_flag/ant.webp}} {{images/unit_templar/serjeant_age_2.webp}} 顶在攻城武器前当肉盾很硬 —— 与 {{images/unit_infantry/spearman-1.webp}} 混编"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s9",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-knights-templar-sTpj6WJQsFtFZbNC6aCG-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}} 在 {{resources/wood.webp}} 附近 —— 研究 {{images/technology_templar/safepassage.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU",
+  "name": "Ayyubids 6mins 3TC",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Skimsh",
+  "source": "https://aoe4guides.com/builds/EkAZJeiSviH0eiIW3BxU",
+  "description": "Adapted from \"Fastest 2nd TC available in ALL of the game from Beasty\" to 3TC boom for team games just like Abbasid.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s1-n1",
+          "text": "Send 5 {{images/unit_worker/villager-abbasid.webp}} to {{resources/sheep.webp}} then 1 builds {{images/landmark_abbasid/house-of-wisdom.webp}} + {{images/building_economy/house.webp}} +Stone {{images/building_economy/mining-camp.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s2-n1",
+          "text": "Rally to {{resources/tree.webp}} ( Send them on 2 different {{resources/tree.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s3-n1",
+          "text": "-After 2 on {{resources/tree.webp}} , {{general/rally.webp}} to {{resources/stone.webp}} until you have 4 then back to wood (When 4th {{images/unit_worker/villager-abbasid.webp}} Come out send one {{resources/sheep.webp}} {{images/unit_worker/villager-abbasid.webp}} to {{resources/wood.webp}} )."
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 72,
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s4-n1",
+          "text": "Start aging up with {{images/technology_ayyubids/culture-wing-advancement-1.webp}} on {{images/landmark_abbasid/house-of-wisdom.webp}}\nTry to rally {{images/unit_worker/villager-abbasid.webp}} on different {{resources/tree.webp}} (Rally until you have 8 on {{resources/wood.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s5",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s5-n1",
+          "text": "Rally back to {{resources/food.webp}} until 7. Then back to"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s6-n1",
+          "text": "Age up should be finished by now but keep gathering resources for 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 4,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s7-n1",
+          "text": "When 900 left on {{resources/stone.webp}} deposit force drop as well as {{resources/wood.webp}}\n({{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} with 8 {{resources/wood.webp}} {{images/unit_worker/villager-abbasid.webp}} (Power {{general/build.webp}} if about to get pop capped or if about to get harassed)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 4,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s8-n1",
+          "text": "Add 1 {{images/unit_worker/villager-abbasid.webp}} to {{resources/stone.webp}} then {{general/rally.webp}} {{resources/wood.webp}} until 14\nKeep {{resources/stone.webp}} {{images/unit_worker/villager-abbasid.webp}} gather for 3rd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 14,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s9-n1",
+          "text": "2 {{images/building_economy/town-center.webp}} rally to {{resources/wood.webp}} until 3rd {{images/building_economy/town-center.webp}} (Add {{images/building_economy/house.webp}} if about to get pop capped)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s10",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 14
+      },
+      "timeSeconds": 359,
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s10-n1",
+          "text": "When enough resources {{general/build.webp}} 3rd {{images/building_economy/town-center.webp}} with {{resources/wood.webp}} {{images/unit_worker/villager-abbasid.webp}} then they go to which resources you want. 5 {{resources/stone.webp}} {{images/unit_worker/villager-abbasid.webp}} transfer to {{resources/gold.webp}} then {{general/rally.webp}} to {{resources/food.webp}} to support 3TC queue."
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s11",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 14,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-EkAZJeiSviH0eiIW3BxU-s11-n1",
+          "text": "{{general/rally.webp}} to resources you needed then play and adapt to the game."
+        }
+      ]
+    }
+  ]
+}

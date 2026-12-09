@@ -1,0 +1,387 @@
+{
+  "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1",
+  "name": "Beasty's 2TC Song Opening [S5]",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "paleblood",
+  "source": "https://aoe4guides.com/builds/RMiYKv9BiOuDTmNMSHI1",
+  "description": "Very versatile. Check the video for extra tips regarding specifics like english counterplay, eco distribution, landmark and building placing, army comps etc.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s1-n1",
+          "text": "Queue up IO {{images/unit_chinese/imperial-official.webp}} and 2 vils.\n6 starting villagers {{images/unit_worker/villager-china.webp}} chop wood {{resources/wood.webp}} .\nBefore vils drop wood, after IO is created, make a mill {{images/building_economy/mill.webp}} (preferably next to berries) , dont shift click the vils!\nIO {{images/unit_chinese/imperial-official.webp}} supervises the mill while its being built so that the vils drop off wood immediately after they are done building and you get extra 20% from that wood.\nGather food {{resources/food.webp}} from sheep {{resources/sheep.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s2-n1",
+          "text": "Next vil {{images/unit_worker/villager-china.webp}} builds a village {{images/building_chinese/village.webp}} next to the mill. Then gathers food {{resources/food.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s3-n1",
+          "text": "Next vil {{images/unit_worker/villager-china.webp}} goes to straggler wood {{resources/wood.webp}} , gathers only 3 and force drops off. Then he builds gold mine {{images/building_economy/mining-camp.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s4-n1",
+          "text": "Next 2 vils {{images/unit_worker/villager-china.webp}} go to gold {{resources/gold.webp}} , you want 3 vils mining gold total."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s5-n1",
+          "text": "Next 3 vils {{images/unit_worker/villager-china.webp}} go to food {{resources/food.webp}} . Remember to gather tax from mill once it gets to 40, then keep supervising mill."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s6-n1",
+          "text": "Continue rallying {{general/rally.webp}} to food {{resources/food.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s7-n1",
+          "text": "Either {{general/build.webp}} Barbican {{images/landmark_chinese/barbican-of-the-sun.webp}} with 2 vils or Imp. Academy {{images/landmark_chinese/imperial-academy.webp}} with 3 vils. Use food vils. They return to food {{resources/food.webp}} once they are done."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s8-n1",
+          "text": "Once you have 10 vils on food, next 2 vils {{images/unit_worker/villager-china.webp}} go to straggler wood {{resources/wood.webp}} .\nKeep rallying {{general/rally.webp}} to straggler wood {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s9-n1",
+          "text": "{{general/build.webp}} the second feudal landmark ( {{images/landmark_chinese/imperial-academy.webp}} or {{images/landmark_chinese/barbican-of-the-sun.webp}} ) with 4 vils from food. They go to wood {{resources/wood.webp}} once they are done. You should leave 6 vils on food for now."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s10-n1",
+          "text": "Once you have 160 gold {{resources/gold.webp}} take all vils from gold to straggler wood {{resources/wood.webp}} . Research wheelbarrow {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s11-n1",
+          "text": "Make second IO {{images/unit_chinese/imperial-official.webp}} from Imp. Academy {{images/landmark_chinese/imperial-academy.webp}}\nOnce you have 14 vils {{images/unit_worker/villager-china.webp}} on wood {{resources/wood.webp}} start rallying {{general/rally.webp}} to stone.\n{{general/build.webp}} a lumber camp {{images/building_economy/lumber-camp.webp}} and supervise it with your IO {{images/unit_chinese/imperial-official.webp}} .\nUse 4 wood vils to {{general/build.webp}} eitther barracks {{images/building_military/barracks.webp}} or archery range {{images/building_military/archery-range.webp}} , they go mine stone {{resources/stone.webp}} after they are done, supervise the stone mine too with the second IO {{images/unit_chinese/imperial-official.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s12-n1",
+          "text": "Start producing up to 6-7 spearman/zhugenu {{images/unit_infantry/spearman-1.webp}} {{images/unit_chinese/zhuge-nu-2.webp}} .\nRemember to keep picking up tax constantly from all camps."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s13-n1",
+          "text": "Make third IO {{images/unit_chinese/imperial-official.webp}} .\nYou can start making some small walls {{images/building_defensive/palisade-wall.webp}} with a single vil from wood {{images/unit_worker/villager-china.webp}} or a tower {{images/building_defensive/outpost.webp}} to protect resources/gain vision. Dont spend too much wood or second TC is gonna get delayed."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s14-n1",
+          "text": "{{general/build.webp}} the second TC {{images/building_economy/town-center.webp}} , use vils from stone."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s15-n1",
+          "text": "Make the fourth IO {{images/unit_chinese/imperial-official.webp}} . Three supervise each resource and one gathers tax. Reorganize your economy according to your game plan."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s16",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s16-n1",
+          "text": "If you're going against an aggressive opponent : 15 vils on food {{resources/food.webp}} , 15 on wood {{resources/wood.webp}} , 6 on gold {{resources/gold.webp}} , rally {{general/rally.webp}} both TCs to food {{resources/food.webp}} and start producing a defensive army {{images/unit_infantry/spearman-1.webp}} {{images/unit_chinese/zhuge-nu-2.webp}} with its upgrades {{images/building_technology/blacksmith.webp}} . Gradually prepare a farm {{images/building_chinese/granary.webp}} {{images/building_economy/farm.webp}} transition. Eventually, when you have around 40 on food, you can start rallying to gold instead and you will \"naturally\" age up {{ages/age_3.webp}} . If opponent ages up, attack them and age up yourself."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s17",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s17-n1",
+          "text": "If youre going against a passive opponent: Just age up to castle. Assign 6 vils {{images/unit_worker/villager-china.webp}} to gold {{resources/gold.webp}} and move all but 6 vils from wood {{resources/wood.webp}} to food {{resources/food.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s18",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s18-n1",
+          "text": "If your opponent wasnt agressive, advance to castle with the Clocktower {{images/landmark_chinese/astronomical-clocktower.webp}} , use 8 vils to {{general/build.webp}} it."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s19",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-RMiYKv9BiOuDTmNMSHI1-s19-n1",
+          "text": "At this point start rallying {{general/rally.webp}} to gold {{resources/gold.webp}} until you have 15 vils {{images/unit_worker/villager-china.webp}} on it and research imperial examinations {{images/technology_chinese/imperial-examination.webp}} because you will need a lot for unit and blacksmith upgrades {{images/building_technology/blacksmith.webp}} , monks {{images/unit_religious/monk-3.webp}} and units. Create a stronger army {{images/unit_chinese/palace-guard-3.webp}} {{images/unit_infantry/crossbowman-3.webp}} with some nest of bees {{images/unit_chinese/nest-of-bees.webp}} and secure relics {{images/building_religious/monastery.webp}} {{resources/relics.webp}} if you can."
+        }
+      ]
+    }
+  ]
+}

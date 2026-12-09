@@ -1,0 +1,271 @@
+{
+  "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr",
+  "name": "拜占庭封建全力压制",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/gxkwxyBgSB1X9c5M5WHr",
+  "description": "利用竞技场早期压垮对手，在攻城槌 timing 靠雇佣兵滚起来。\n附攻略视频",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}}（{{general/rally.webp}} 补 {{images/unit_worker/villager.webp}} 到 7 个采 {{resources/sheep.webp}}）\n1 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} 和 {{images/building_economy/house.webp}}，建在城镇中心背对 {{resources/gold.webp}} 的一侧。之后这个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s2-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 直到 3 个采 {{resources/gold.webp}}，然后 {{general/rally.webp}} {{resources/sheep.webp}} 到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 133,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s3-n1",
+          "text": "交完资源，{{general/build.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}}，派 4 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}}，放在 {{images/building_byzantines/cistern-1.webp}} 影响范围内"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s4",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 146,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s4-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 去 {{resources/tree.webp}}，采到 8 个 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s5",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 236,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s5-n1",
+          "text": "排 {{images/unit_cavalry/horseman-1.webp}} 到 3-4 个，然后研究 {{images/technology_byzantines/expilatores-2.webp}}，之后继续排新的 {{images/unit_cavalry/horseman-1.webp}}。\n升时代——{{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/mill.webp}}，位置在 {{resources/berries.webp}} 边。\n1 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} 和 {{images/building_byzantines/aqueduct-1.webp}}，位置在两个 {{images/building_byzantines/cistern-1.webp}} 之间。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s6-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s7-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s8-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}} {{images/building_economy/house.webp}}，{{general/rally.webp}} {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}} 到约 18 个，然后再转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s9",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s9-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s10",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s10-n1",
+          "text": "{{images/building_military/archery-range.webp}}，然后全力出 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s11-n1",
+          "text": "{{images/building_byzantines/mercenary-house-2.webp}} -> 契约：怯薛很强，城堡时代的古拉姆能让投石车在野外就造出来。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s12-n1",
+          "text": "{{images/technology_economy/horticulture.webp}} {{images/technology_economy/forestry.webp}} + 怯薛"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s13-n1",
+          "text": "小技巧\n拜占庭早期把骑兵放出来，可以用 {{images/landmark_byzantines/imperial-hippodrome-1.webp}} 的凯旋快速抓掉对方村民。这个技能要多用，能提供伤害、移速和治疗。\n想的话弓箭手可以更早跟上，但最重要的是弓箭手一定要排在雇佣兵前面。先起雇佣兵营会亏太多节奏。我不喜欢长弓，太贵又慢，所以对手弓箭手多就出标枪兵，常规出怯薛。\n采浆果一定要优先于鹿，因为橄榄油能通过雇佣兵给你额外很多强度。\n打压制时经常能打出很多伤害，只打封建就够，但有时也必须升城堡才能结束比赛（1tc 打 tc 压制时尤其如此）\n城堡地标应该选 {{images/landmark_byzantines/golden-horn-tower-2.webp}}\n这套打 {{flags/rus.webp}} {{flags/mongols.webp}} 不行（塔爆）"
+        }
+      ]
+    }
+  ]
+}

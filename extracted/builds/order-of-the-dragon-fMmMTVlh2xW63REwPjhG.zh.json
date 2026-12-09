@@ -1,0 +1,225 @@
+{
+  "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG",
+  "name": "OOTD 速城堡圣物流",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/fMmMTVlh2xW63REwPjhG",
+  "description": "以鹿为基础的速城堡：用磨坊吃鹿并研究生存技术，只用一个建造者升时代；对手发育就选雷格尼茨大教堂抢圣物，对手有兵就选城伯宫殿。一马厩的镀金骑士护送你的教士去收圣物，之后转靶场和农田。怕对手在鹿点和金矿上长矛压制。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s1-n1",
+          "text": "5 {{images/unit_dragon/gilded-villager.webp}} -> {{resources/sheep.webp}}；{{images/unit_cavalry/scout.webp}} 在基地周围找 {{resources/sheep.webp}}，然后去对方基地"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s2-n1",
+          "text": "{{images/unit_cavalry/scout.webp}} 找到 {{resources/deer.webp}}：5 个全转 {{resources/deer.webp}}，{{general/build.webp}} {{images/building_economy/mill.webp}} -> {{images/technology_economy/survival-techniques.webp}}，除非他黑暗时代压制"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s3-n1",
+          "text": "接下来 3 个 {{images/unit_dragon/gilded-villager.webp}} -> {{resources/gold.webp}}，然后 {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s4-n1",
+          "text": "{{resources/sheep.webp}} 上 3 个，然后 1 个 -> {{resources/gold.webp}}（共 4 个）；{{general/build.webp}} {{ages/age_2.webp}}\n{{images/landmark_hre/meinwerk-palace.webp}} 让 1 个 {{images/unit_dragon/gilded-villager.webp}} 建；如果 {{images/landmark_hre/aachen-chapel.webp}} 能罩住 {{resources/gold.webp}}、{{resources/sheep.webp}} 和 {{resources/wood.webp}}，就改选它"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s5-n1",
+          "text": "2 {{images/unit_dragon/gilded-villager.webp}} -> {{resources/tree.webp}}；{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s6-n1",
+          "text": "1 个采 {{resources/food.webp}} 的 {{images/unit_dragon/gilded-villager.webp}} {{general/build.webp}} {{images/building_defensive/outpost.webp}} 在 {{resources/gold.webp}} 处，然后 -> {{resources/gold.webp}}（共 5 个）；按需 {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s7-n1",
+          "text": "{{images/landmark_hre/meinwerk-palace.webp}} 出的 {{images/unit_dragon/gilded-villager.webp}} -> {{resources/tree.webp}}（3 个）；{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s8-n1",
+          "text": "{{general/build.webp}} {{ages/age_3.webp}}：对手发育就选 {{images/landmark_hre/regnitz-cathedral.webp}}，对手出兵就选 {{images/landmark_hre/burgrave-palace.webp}}；保持 12 个采 {{resources/food.webp}} 的 {{images/unit_dragon/gilded-villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s9",
+      "age": 3,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} 出 2-3 个 {{images/unit_dragon/gilded-knight-3.webp}}；{{images/unit_hre/prelate.webp}} 从 {{images/landmark_hre/regnitz-cathedral.webp}} 出 -> {{resources/relics.webp}}\n选了 {{images/landmark_hre/burgrave-palace.webp}}：改 {{general/build.webp}} {{images/building_religious/monastery.webp}}，并用地标出兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s10",
+      "age": 3,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s10-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} 打到游戏结束，按需从 {{resources/wood.webp}} 抽人；护送 {{images/unit_hre/prelate.webp}} 时配 {{images/unit_dragon/gilded-knight-3.webp}} ，然后骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s11",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 13,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-fMmMTVlh2xW63REwPjhG-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} -> {{images/unit_dragon/gilded-archer-2.webp}} + {{images/unit_dragon/gilded-crossbowman-3.webp}} ；拿 {{resources/sacred_sites.webp}}\n持续出 {{images/unit_hre/prelate.webp}} 治疗，{{images/technology_hre/inspired-warriors.webp}} ，食物吃完时 {{general/build.webp}} {{images/building_economy/farm.webp}}"
+        }
+      ]
+    }
+  ]
+}

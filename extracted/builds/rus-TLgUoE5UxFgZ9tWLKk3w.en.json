@@ -1,0 +1,209 @@
+{
+  "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w",
+  "name": "RUS 2TC Stable Opener (updated 2025)",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/TLgUoE5UxFgZ9tWLKk3w",
+  "description": "This is the classic Stable Opener with the hunting cabin opener. This means you can make a decision in dark age whether you want to play Golden gate fast castle or Kremlin 2TC. Depends on opponent and map of course.\nI like this vs civs like Mongols and Malians.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s1-n1",
+          "text": "Queue up {{images/unit_worker/villager.webp}}\nSend 5 {{images/unit_worker/villager.webp}} to gather 50 {{resources/wood.webp}} from a {{resources/tree.webp}} then go to {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/building_economy/town-center.webp}} to {{resources/sheep.webp}}\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} on first woodline then {{images/building_economy/house.webp}} then goes to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s2-n1",
+          "text": "New {{images/unit_worker/villager.webp}} builds 2nd {{images/building_rus/hunting-cabin.webp}} on opposite woodline ( or to the side of the first one opposite the first {{images/building_rus/hunting-cabin.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s3-n1",
+          "text": "{{images/landmark_rus/kremlin.webp}} with 4 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s4-n1",
+          "text": "Remacro & {{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s5-n1",
+          "text": "{{general/rally.webp}} 3 to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s6-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s7",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s7-n1",
+          "text": "Upon ageup the 4 age-up vills will {{general/build.webp}} a {{images/building_military/stable.webp}} then {{images/building_economy/house.webp}} then {{images/building_economy/mining-camp.webp}} on {{resources/stone.webp}} . Rally {{resources/stone.webp}} with {{images/building_economy/town-center.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s8-n1",
+          "text": "queue {{images/unit_cavalry/knight-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s9",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s9-n1",
+          "text": "2nd {{images/building_economy/town-center.webp}} on {{resources/deer.webp}} or {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLgUoE5UxFgZ9tWLKk3w-s10-n1",
+          "text": "Now make a decision on whether or not you go Castle. feudal play is also fine, just keep wood villagers and remacro rest. You already have wood bonus from kremlin giving you 20% wood."
+        }
+      ]
+    }
+  ]
+}

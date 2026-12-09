@@ -1,0 +1,273 @@
+{
+  "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f",
+  "name": "[Swaggy Professor] 只造马厩直城",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "MattBigg",
+  "source": "https://aoe4guides.com/builds/6Lv3e49FunSOHdEC3r9f",
+  "description": "Swaggy Professor 改编自 MarineLord 在 RedBull Wololo 2026 的决赛（MarineLord 获胜）。陆地地图改编版。对骑兵或弓箭手弱势的文明效果不错",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s1-n1",
+          "text": "4 {{images/unit_worker/villager-abbasid.webp}} -> {{resources/berries.webp}}，2 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}}，然后去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s2-n1",
+          "text": "第 1 个 {{images/unit_worker/villager-abbasid.webp}} -> {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}}，第 2 个 {{images/unit_worker/villager-abbasid.webp}} -> {{images/building_economy/house.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s3-n1",
+          "text": "第 1 个 {{images/unit_worker/villager-abbasid.webp}} -> {{images/landmark_abbasid/house-of-wisdom.webp}} -> {{resources/sheep.webp}}，第 2 个 {{images/unit_worker/villager-abbasid.webp}} -> {{resources/sheep.webp}}，第 3 个 {{images/unit_worker/villager-abbasid.webp}} -> {{resources/gold.webp}}，第 4 个 {{images/unit_worker/villager-abbasid.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s4-n1",
+          "text": "{{images/technology_ayyubids/military-wing-reinforcement-1.webp}}，3 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/sheep.webp}} -> {{resources/wood.webp}} 错开前往，{{general/rally.webp}} 放 {{resources/wood.webp}} 错开"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s5-n1",
+          "text": "{{resources/wood.webp}} 够了之后，所有 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/wood.webp}} 的改去建 {{images/building_economy/lumber-camp.webp}}。1 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/house.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s6-n1",
+          "text": "升完时代，{{resources/gold.webp}} 够了 -> {{images/technology_economy/wheelbarrow.webp}}。{{general/rally.webp}} 放 {{resources/gold.webp}}，直到 5 {{images/unit_worker/villager-abbasid.webp}}。用 {{images/unit_ayyubids/desert-raider-2.webp}} 骚扰（别送掉）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s7-n1",
+          "text": "4 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/gold.webp}}，建 {{images/building_military/stable.webp}} -> {{resources/gold.webp}}。{{general/rally.webp}} 放 {{resources/food.webp}}\n套路：8 {{images/unit_ayyubids/desert-raider-2.webp}}，但要小心弓箭手，改用 {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s8-n1",
+          "text": "3 {{images/unit_worker/villager-abbasid.webp}} 建 3 {{images/building_economy/house.webp}} 激活黄金时代 1 级 -> {{resources/wood.webp}}。{{general/rally.webp}} 放"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 383,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s9-n1",
+          "text": "{{resources/wood.webp}} 够了之后，1 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/wood.webp}} 抽调去建 {{images/building_military/stable.webp}}\n{{resources/gold.webp}} 够了之后，{{images/technology_economy/double-broadaxe.webp}}、{{images/technology_economy/horticulture.webp}}\n{{general/rally.webp}} 放 {{resources/food.webp}} / {{resources/wood.webp}} /（均衡）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s10",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 9,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s10-n1",
+          "text": "1 {{images/unit_worker/villager-abbasid.webp}} 用 {{resources/wood.webp}} 建 {{images/building_technology/blacksmith.webp}} -> {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/fitted-leatherwork.webp}}\n然后第 3 个 {{images/building_military/stable.webp}}\n（此时可以考虑 {{images/unit_siege/battering-ram.webp}} 和 {{images/building_economy/town-center.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s11",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 525,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s11-n1",
+          "text": "继续骚扰\n或\n{{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s12",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 11,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 680,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s12-n1",
+          "text": "{{images/technology_ayyubids/culture-wing-logistics-1.webp}}，{{general/rally.webp}} 放 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s13",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 15,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 810,
+      "notes": [
+        {
+          "id": "preset-ayyubids-6Lv3e49FunSOHdEC3r9f-s13-n1",
+          "text": "{{resources/wood.webp}} 够了之后，{{general/build.webp}} 2 {{images/building_religious/mosque.webp}} -> {{resources/relics.webp}}、{{resources/sacred_sites.webp}}\n排队造 {{images/unit_ayyubids/camel-lancer-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+ "generatedAt": "2026-11-29T08:27:26.656003Z",
+ "source": "LocaleSimplifiedChinese.sga + aoemods/attrib racebps",
+ "count": 8,
+ "civs": {
+  "english": {
+   "name": "英格兰人",
+   "description": "优秀的早期步兵为英格兰提供了强大的作战力量，农田的食物生产为其提供可靠的后盾。",
+   "source": "racebps/english.json + cardinal.zh-hans.ucs"
+  },
+  "french": {
+   "name": "法兰西人",
+   "description": "法兰西人可部署强大的骑兵单位，在坚固的阵地上可提高生产量。敌人必须做好抵御强大的皇家骑士和其他装甲单位冲锋的准备。",
+   "source": "racebps/french.json + cardinal.zh-hans.ucs"
+  },
+  "hre": {
+   "name": "神圣罗马帝国",
+   "description": "高级教士可提升神圣罗马帝国的经济，其军队的核心由强大的步兵单位构成。他们在受到袭击后能够迅速恢复并发动强力反击，令敌人难以招架。",
+   "source": "racebps/hre.json + cardinal.zh-hans.ucs"
+  },
+  "abbasid": {
+   "name": "黑衣大食王朝",
+   "description": "黑衣大食王朝追求的是一个繁荣鼎盛的黄金时代，故将其建筑的重点围绕在智慧宫上，因而可解除重大经济优势。智慧宫亦推动着进入下一个时代的发展，让玩家可取得先进科技。阿拔斯骆驼单位是对抗敌方骑兵的专家。",
+   "source": "racebps/abbasid.json + cardinal.zh-hans.ucs"
+  },
+  "chinese": {
+   "name": "中国人",
+   "description": "中国人可以在多个时代间转移重心，部署各种独特的单位并迅速进行建设。敌人如果想要跟上其发展的速度，就必须要不断适应。",
+   "source": "racebps/chinese.json + cardinal.zh-hans.ucs"
+  },
+  "mongols": {
+   "name": "蒙古人",
+   "description": "蒙古人拥有高机动性，擅用骑兵作战，他们可以快速迁移营地，在石料露头附近建立据点，对敌方建筑发动突袭，从而获得经济利益。在战斗开始时，敌人就将面对他们的骑兵突击。",
+   "source": "racebps/mongol.json + cardinal.zh-hans.ucs"
+  },
+  "rus": {
+   "name": "罗斯人",
+   "description": "罗斯可从乡村获得巨大利益，更容易从狩猎和林业活动中采集资源，并能集结强大的作战单位。他们在游戏早期阶段可发展出强大的防御工事和多样化的经济体系，敌人很难将其击垮。",
+   "source": "racebps/rus.json + cardinal.zh-hans.ucs"
+  },
+  "delhi": {
+   "name": "德里苏丹国",
+   "description": "德里苏丹国凭借其庞大的学者人脉网将敌人远远甩在身后。他们充分认识到，可以利用令人生畏的战象将挡路的敌人统统踩在脚下。",
+   "source": "racebps/sultanate.json + cardinal.zh-hans.ucs"
+  }
+ }
+}

@@ -1,0 +1,192 @@
+{
+  "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT",
+  "name": "OOTD Fast castle - Vortix's Burg Build",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "taktaktab",
+  "source": "https://aoe4guides.com/builds/ARrUu1WyUPpYkpgSViXT",
+  "description": "This Order is from Vortix's Video on OOTD.\nPlease watch his Video for more info.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s1-n1",
+          "text": "All {{images/unit_dragon/gilded-villager.webp}} to {{resources/sheep.webp}} and look for {{resources/deer.webp}} with {{images/unit_cavalry/scout.webp}}\nonce {{resources/deer.webp}} is found move all {{images/unit_dragon/gilded-villager.webp}} to {{resources/deer.webp}}\n{{general/build.webp}} {{images/building_economy/mill.webp}} and get {{images/technology_economy/survival-techniques.webp}} right away\nset {{general/rally.webp}} to {{resources/gold.webp}} untill we have 3"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 23,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s2-n1",
+          "text": "First {{images/unit_dragon/gilded-villager.webp}} that goes to {{resources/gold.webp}} builds {{images/building_economy/house.webp}} and {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 69,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s3-n1",
+          "text": "Set {{general/rally.webp}} to {{resources/sheep.webp}} until age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s4-n1",
+          "text": "Age up with 2-3 {{resources/sheep.webp}} {{images/unit_dragon/gilded-villager.webp}} and {{general/build.webp}} {{images/landmark_hre/aachen-chapel.webp}}\nand set {{general/rally.webp}} to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 209,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s5-n1",
+          "text": "Once we have 3 {{images/unit_dragon/gilded-villager.webp}} on {{resources/wood.webp}} we set {{general/rally.webp}} back to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s6",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 262,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s6-n1",
+          "text": "once {{images/landmark_hre/aachen-chapel.webp}} is done, move 2 Builder {{images/unit_dragon/gilded-villager.webp}} to {{resources/gold.webp}} and 1 to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s7",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 382,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s7-n1",
+          "text": "Age up wiith 8 {{resources/sheep.webp}} {{images/unit_dragon/gilded-villager.webp}} and go for {{images/landmark_hre/burgrave-palace.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 429,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s8-n1",
+          "text": "Once we have 2 {{images/unit_dragon/gilded-villager.webp}} on {{resources/sheep.webp}} , set {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s9",
+      "age": 3,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 458,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-ARrUu1WyUPpYkpgSViXT-s9-n1",
+          "text": "Once aged up, 1 {{resources/sheep.webp}} {{images/unit_dragon/gilded-villager.webp}} will {{general/build.webp}} {{images/building_religious/monastery.webp}}\nGo for {{resources/relics.webp}} , make {{images/unit_dragon/gilded-spearman-1.webp}} and {{images/unit_dragon/gilded-man-at-arms-2.webp}} from {{images/landmark_hre/burgrave-palace.webp}}\nPlay the rest of the game and make sure to keep on macro-ing based on your needs.\nAlso add {{images/building_military/archery-range.webp}} and go for {{images/unit_dragon/gilded-archer-2.webp}} / {{images/unit_dragon/gilded-crossbowman-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc",
+  "name": "VortiX 的封建瓦兰吉卫队压制 - Hywan 强攻",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Birteet",
+  "source": "https://aoe4guides.com/builds/AhBLWhlwd3NBoRd8oWOc",
+  "description": "Vortix 的少量骑兵转瓦兰吉卫队爆兵 建序。用赛马场提供前期骑兵支援和地图控制，之后转为致命的步兵推进。适合针对双城镇中心开局。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} {{resources/food.webp}}，{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} {{resources/gold.webp}}，同时 {{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s2-n1",
+          "text": "接着 {{general/rally.webp}} {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}，直到 11 {{images/unit_worker/villager.webp}} {{resources/food.webp}} 时升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 142,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s3-n1",
+          "text": "{{ages/age_2.webp}} 时 4 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}}，之后回去采 {{resources/food.webp}}（之前先 {{general/build.webp}} 1 {{images/building_economy/house.webp}}）\n接着 {{general/rally.webp}} {{images/unit_worker/villager.webp}} 采 {{resources/wood.webp}}，把 1 {{images/unit_worker/villager.webp}} {{resources/food.webp}} 和 2 {{images/unit_worker/villager.webp}} {{resources/gold.webp}} 转去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s4",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 243,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s4-n1",
+          "text": "{{images/landmark_byzantines/imperial-hippodrome-1.webp}} 4:03 完工，升时代的村民回去采 {{resources/food.webp}}（之前先 {{general/build.webp}} 1 {{images/building_economy/house.webp}}）\n出 {{images/unit_cavalry/horseman-1.webp}} 到 3-4 个并压制"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s5-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 转去 {{resources/deer.webp}}，其中 1 个顺便 {{general/build.webp}} {{images/building_macedonian/varangian_stronghold.webp}}（防守用）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s6-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 转去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s7-n1",
+          "text": "造第 2 个 {{images/building_macedonian/varangian_stronghold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s8-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} 从 {{resources/food.webp}} 转去 {{resources/gold.webp}}，顺便 {{general/build.webp}} {{images/building_economy/house.webp}}\n黄金够了就研究 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s9",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s9-n1",
+          "text": "在 {{resources/gold.webp}} 附近 {{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}}\n然后开始爆 {{images/unit_byzantines/varangian-guard-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s10",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s10-n1",
+          "text": "有 200 {{resources/wood.webp}} 时，把 5 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 转去 {{resources/gold.webp}}\n造第 3 个 {{images/building_macedonian/varangian_stronghold.webp}}，先研究一级 {{images/technology_macedonian/butted-chainmail-2.webp}}，再研究一级 {{images/technology_macedonian/pattern-welding-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s11",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 490,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s11-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 转去 {{resources/berries.webp}}，并配上 {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s12",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s12-n1",
+          "text": "研究"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 590,
+      "notes": [
+        {
+          "id": "preset-macedonian-AhBLWhlwd3NBoRd8oWOc-s13-n1",
+          "text": "17 {{images/unit_byzantines/varangian-guard-3.webp}} + 4 {{images/unit_cavalry/horseman-1.webp}} + 精锐武士\n需要 {{images/unit_byzantines/cheirosiphon-3.webp}} 推进时研究 {{images/technology_military/siege-engineering.webp}}"
+        }
+      ]
+    }
+  ]
+}

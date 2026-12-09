@@ -1,0 +1,233 @@
+{
+  "id": "preset-jin-29Sk7zy6ty95t5mWvX53",
+  "name": "混合地图开局 - Beasty",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "daltor",
+  "source": "https://aoe4guides.com/builds/29Sk7zy6ty95t5mWvX53",
+  "description": "专门针对四湖",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s1-n1",
+          "text": "排 2 个 {{images/unit_jin/mounted-villager.webp}}，{{general/rally.webp}} 到 {{resources/wood.webp}}\n2 个 {{images/unit_jin/mounted-villager.webp}} 采木，1 个 {{images/unit_jin/mounted-villager.webp}} {{general/build.webp}} {{images/building_military/dock.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s2",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s2-n1",
+          "text": "排 {{images/unit_worker/villager-china.webp}}、{{images/unit_ship/fishing-boat.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s4-n1",
+          "text": "{{general/build.webp}} 第 2 个 {{images/building_military/dock.webp}}、{{images/building_economy/mining-camp.webp}}，位置在 {{resources/gold.webp}} 上，{{general/rally.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s5",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}；{{resources/gold.webp}} 上到 5 个后，{{general/rally.webp}} 到 {{resources/food.webp}}（这些村民留着升时代）"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s6",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s6-n1",
+          "text": "{{general/build.webp}} 第 3 个 {{images/building_military/dock.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s7",
+      "age": 1,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s7-n1",
+          "text": "4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{ages/age_2.webp}} {{images/landmark_jin/flower-pagoda.webp}}，{{general/rally.webp}} 到 {{resources/gold.webp}}\n排 2 个 {{images/unit_jin/mounted-villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s8",
+      "age": 1,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s9",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 25,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 435,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s9-n1",
+          "text": "升时代，升时代出的 {{images/unit_worker/villager-china.webp}} 去 {{resources/food.webp}}（驯鹿在城镇中心下）\n{{images/landmark_jin/flower-pagoda.webp}} 技能用在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s10",
+      "age": 2,
+      "villagerCount": 47,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 25,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s10-n1",
+          "text": "{{general/build.webp}} {{ages/age_3.webp}} {{images/landmark_jin/dragon-pavilion.webp}}，建在 {{resources/gold.webp}} 上\n研究 {{images/technology_economy/extended-lines.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s11",
+      "age": 3,
+      "villagerCount": 53,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 28,
+        "wood": 11,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-jin-29Sk7zy6ty95t5mWvX53-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_jin/war-stable.webp}} {{images/building_jin/grassland.webp}}，开始生产 {{images/unit_jin/iron-pagoda.webp}}\n排队 {{images/unit_jin/emissary.webp}} 并派去市场\n{{general/build.webp}} {{images/building_religious/monastery.webp}} 拿圣物\n黄金经济允许时，优先把 {{images/unit_jin/mounted-villager.webp}} 补满\n经济科技升级 {{images/technology_jin/draft-horses.webp}} {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/forestry.webp}} {{images/technology_economy/specialized-pick.webp}}，军事科技升级 {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S",
+  "name": "Standard GH Aggression Opener (DLC RELEASE VERSION)",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/9zJrWqTGcoGoCpxsLt2S",
+  "description": "My take on a standard for Golden Horde",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s1",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s1-n1",
+          "text": "Open 4 {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}} and 1 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_mongols/ovoo.webp}} -> {{images/landmark_golden_horde/golden_tent.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 37,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s2-n1",
+          "text": "2 new {{images/unit_worker/villager-mongols.webp}} go to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 76,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s3-n1",
+          "text": "2 {{images/unit_worker/villager-mongols.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 112,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s4-n1",
+          "text": "2 {{images/unit_worker/villager-mongols.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 175,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s5-n1",
+          "text": "Age up with {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} for FC or fast aggro. Age with Khan for standard feudal play or FC with torguuds to harass and prevent relics of FC opp."
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s6-n1",
+          "text": "Macro 8 on {{resources/wood.webp}} from {{resources/sheep.webp}} and 1 more to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s7-n1",
+          "text": "{{general/rally.webp}} to {{resources/sheep.webp}} and {{general/build.webp}} {{images/building_military/stable.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s8-n1",
+          "text": "{{images/building_mongols/ovoo.webp}} on 2nd {{resources/stone.webp}} & queue {{images/unit_golden_horde/khan.webp}} & {{images/unit_golden_horde/torguud.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s9-n1",
+          "text": "{{images/building_mongols/ger.webp}} on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s10-n1",
+          "text": "{{images/building_military/archery-range.webp}} / {{images/building_military/barracks.webp}} depending on opponent counter. (if cav-archer or spears you go archer, if enemy cav either go more cav or spear to compliment your keshik torguud comp)"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s11-n1",
+          "text": "Now you go either long feudal and play for {{ages/age_3.webp}} Yasak Muscovy if you kept Keshiks alive. This age up gives u 200 wood per min so it helps with farms when {{resources/deer.webp}} / {{resources/boar.webp}} runs out. Add the {{images/building_golden_horde/stockyard.webp}} when you are left with {{resources/berries.webp}} . The other age up is a long game style I'd use for FC into Age 3. {{images/technology_golden_horde/golden_tent_relic_ovoos_age3.webp}} will give you plenty of stone to make age 4: {{images/technology_golden_horde/golden_tent_stone_armies_age4.webp}} extremely potent, so you can use that as well. It all depends on how the feudal age played out :)"
+        }
+      ]
+    }
+  ]
+}

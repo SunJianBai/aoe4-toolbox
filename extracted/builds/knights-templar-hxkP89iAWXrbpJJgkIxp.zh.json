@@ -1,0 +1,192 @@
+{
+  "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp",
+  "name": "1TC 压制",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Spoonman",
+  "source": "https://aoe4guides.com/builds/hxkP89iAWXrbpJJgkIxp",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s1",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}}，{{images/building_economy/house.webp}} ------ {{general/rally.webp}} {{resources/gold.webp}} 直到 2 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} 直到升时代。升时代前 13 个村民 {{images/civilization_flag/hos.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s3-n1",
+          "text": "<--- 重新分配村民 ---> 3 个 {{resources/food.webp}}，其余去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s4-n1",
+          "text": "排 {{images/technology_templar/safepassage.webp}}，然后 2 个 {{images/unit_worker/villager.webp}}，然后"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}} 用来研究 {{images/technology_economy/horticulture.webp}} {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s6-n1",
+          "text": "造 {{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s7-n1",
+          "text": "生产 {{images/unit_infantry/spearman-1.webp}} {{images/unit_infantry/archer-2.webp}} 和少量 {{images/unit_templar/hospitaller_knight_age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s8-n1",
+          "text": "拿到 {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-knights-templar-hxkP89iAWXrbpJJgkIxp-s9-n1",
+          "text": "封建时代 all in，或升 {{ages/age_3.webp}} 用 3 个马厩出 {{images/unit_templar/templar_brother_age_3.webp}}\n{{images/building_military/stable.webp}} {{images/building_military/stable.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    }
+  ]
+}

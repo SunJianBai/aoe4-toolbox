@@ -1,0 +1,139 @@
+{
+ "tournamentId": 873,
+ "name": "EGC Masters Winter - Season 2",
+ "startDate": "2026-11-14",
+ "endDate": "2026-12-06",
+ "participants": 31,
+ "generatedAt": "2026-11-29T09:24:48.159Z",
+ "source": "aoe4world games + Liquipedia participants",
+ "games": 38,
+ "civCount": 18,
+ "civs": [
+  {
+   "civ": "french",
+   "games": 6,
+   "wins": 6,
+   "winRate": 100,
+   "shrunkWinRate": 68.75
+  },
+  {
+   "civ": "vikings",
+   "games": 12,
+   "wins": 10,
+   "winRate": 83.33333333333334,
+   "shrunkWinRate": 68.18181818181817
+  },
+  {
+   "civ": "house_of_lancaster",
+   "games": 4,
+   "wins": 4,
+   "winRate": 100,
+   "shrunkWinRate": 64.28571428571429
+  },
+  {
+   "civ": "malians",
+   "games": 2,
+   "wins": 2,
+   "winRate": 100,
+   "shrunkWinRate": 58.333333333333336
+  },
+  {
+   "civ": "ottomans",
+   "games": 6,
+   "wins": 4,
+   "winRate": 66.66666666666666,
+   "shrunkWinRate": 56.25
+  },
+  {
+   "civ": "jin_dynasty",
+   "games": 4,
+   "wins": 2,
+   "winRate": 50,
+   "shrunkWinRate": 50
+  },
+  {
+   "civ": "chinese",
+   "games": 4,
+   "wins": 2,
+   "winRate": 50,
+   "shrunkWinRate": 50
+  },
+  {
+   "civ": "order_of_the_dragon",
+   "games": 4,
+   "wins": 2,
+   "winRate": 50,
+   "shrunkWinRate": 50
+  },
+  {
+   "civ": "ayyubids",
+   "games": 4,
+   "wins": 2,
+   "winRate": 50,
+   "shrunkWinRate": 50
+  },
+  {
+   "civ": "english",
+   "games": 6,
+   "wins": 2,
+   "winRate": 33.33333333333333,
+   "shrunkWinRate": 43.75
+  },
+  {
+   "civ": "tughlaq_dynasty",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  },
+  {
+   "civ": "rus",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  },
+  {
+   "civ": "sengoku_daimyo",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  },
+  {
+   "civ": "japanese",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  },
+  {
+   "civ": "mongols",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  },
+  {
+   "civ": "abbasid_dynasty",
+   "games": 2,
+   "wins": 0,
+   "winRate": 0,
+   "shrunkWinRate": 41.66666666666667
+  },
+  {
+   "civ": "holy_roman_empire",
+   "games": 12,
+   "wins": 4,
+   "winRate": 33.33333333333333,
+   "shrunkWinRate": 40.909090909090914
+  },
+  {
+   "civ": "scots",
+   "games": 8,
+   "wins": 2,
+   "winRate": 25,
+   "shrunkWinRate": 38.88888888888889
+  }
+ ]
+}

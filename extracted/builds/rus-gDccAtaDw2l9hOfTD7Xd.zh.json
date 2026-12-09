@@ -1,0 +1,479 @@
+{
+  "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd",
+  "name": "1TC FC 克里姆林宫",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Ehounds",
+  "source": "https://aoe4guides.com/builds/gDccAtaDw2l9hOfTD7Xd",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}} ，{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s2-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} 各 {{general/build.webp}} 一个 {{images/building_rus/hunting-cabin.webp}} ，1 {{images/unit_worker/villager.webp}} 造一个 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s3-n1",
+          "text": "需要时 {{general/build.webp}} 第二个 {{images/unit_cavalry/scout.webp}} （从 {{images/building_rus/hunting-cabin.webp}} ）。为放置 {{images/landmark_rus/kremlin.webp}} 侦查鹿群位置。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s4-n1",
+          "text": "用 5 {{images/unit_worker/villager.webp}} 采 {{resources/deer.webp}} 升时代。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s5-n1",
+          "text": "除 4 {{images/unit_worker/villager.webp}} 外全部拉去 {{resources/tree.webp}} ，然后 {{general/rally.webp}} {{resources/tree.webp}} 直到 8 个。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s6-n1",
+          "text": "当有 8 {{images/unit_worker/villager.webp}} 采 {{resources/tree.webp}} 时，{{general/rally.webp}} {{resources/food.webp}} （城镇中心旁的羊）。\n升时代的 5 {{images/unit_worker/villager.webp}} 立刻 {{general/build.webp}} {{images/building_military/stable.webp}} ，然后去 {{resources/deer.webp}} 。试着把 {{resources/deer.webp}} 往 {{images/landmark_rus/kremlin.webp}} 方向赶，用你的 {{images/unit_cavalry/scout.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 1,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s7-n1",
+          "text": "当 8 {{images/unit_worker/villager.webp}} {{resources/tree.webp}} 把那 3 处 {{resources/tree.webp}} 采完后，除 1 个外全部调去 {{resources/gold.webp}} 。剩下的那个在克里姆林宫影响范围内 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 1,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s8-n1",
+          "text": "造 {{images/unit_cavalry/knight-2.webp}} （根据对局 1-4 个不等），有机会就点 {{images/technology_economy/survival-techniques.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s9",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 1,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s9-n1",
+          "text": "在升城堡时代期间用 {{images/unit_cavalry/knight-2.webp}} 骚扰对手。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s10",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 7,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s10-n1",
+          "text": "{{general/build.webp}} {{images/landmark_rus/abbey-of-the-trinity.webp}} ，用 8-12 个 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}} ，数量取决于你多快要拿到 {{resources/relics.webp}} 。之后调去 {{resources/wood.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s11",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s11-n1",
+          "text": "把 5 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{resources/wood.webp}} ，之后全程 {{general/rally.webp}} {{resources/wood.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s12-n1",
+          "text": "点 {{images/technology_economy/double-broadaxe.webp}} 和 {{images/technology_economy/wheelbarrow.webp}} 。设置 {{general/rally.webp}} ，让 {{images/landmark_rus/abbey-of-the-trinity.webp}} 去拿 {{resources/relics.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s13",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 19,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 530,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s13-n1",
+          "text": "立刻排队出 {{images/unit_rus/warrior-monk.webp}} 去拿 {{resources/relics.webp}} 。继续造 {{images/unit_cavalry/knight-2.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s14",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 18,
+        "gold": 6,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s14-n1",
+          "text": "造 {{images/building_technology/blacksmith.webp}} 。{{general/build.webp}} 3x {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s15",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s15-n1",
+          "text": "把 8 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 调去食物来源，比如 {{resources/deer.webp}} 。{{general/build.webp}} 一个 {{images/building_rus/wooden-fortress.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s16",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 13,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s16-n1",
+          "text": "如果对手 {{images/unit_infantry/spearman-1.webp}} 多，就造 {{images/unit_infantry/archer-2.webp}} 。如果对手 {{images/unit_cavalry/knight-2.webp}} 或 {{images/unit_infantry/man-at-arms-1.webp}} 多，就造 {{images/unit_infantry/crossbowman-3.webp}} 。需要机动性且准备好微操就造 {{images/unit_rus/horse-archer-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s17",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s17-n1",
+          "text": "持续出 {{images/unit_rus/warrior-monk.webp}} ！始终保持至少 5 个，用来增益部队和占领圣地。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s18",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s18-n1",
+          "text": "用 {{images/unit_cavalry/knight-2.webp}} 持续骚扰，同时爆 {{images/unit_infantry/archer-2.webp}} / {{images/unit_rus/horse-archer-3.webp}} / {{images/unit_infantry/crossbowman-3.webp}} ，并点满经济科技升级和 {{images/building_technology/blacksmith.webp}} 科技升级。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s19",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 13,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s19-n1",
+          "text": "当 {{resources/wood.webp}} 富余到 300 左右时，把一些村民调去 {{resources/food.webp}} 来源。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s20",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 13,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s20-n1",
+          "text": "始终保持 10-15 个采 {{resources/wood.webp}} ，多出来的调去 {{resources/food.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s21",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 13,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s21-n1",
+          "text": "点 {{images/technology_rus/improved-blessing.webp}} 和 {{images/technology_rus/blessing-duration.webp}} ，都在 {{images/landmark_rus/abbey-of-the-trinity.webp}} 里。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s22",
+      "age": 3,
+      "villagerCount": 47,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 29,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 900,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s22-n1",
+          "text": "拿完所有 {{resources/relics.webp}} 并占下 {{resources/sacred_sites.webp}} 后，把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 全部调去 {{resources/food.webp}} 或 {{resources/wood.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s23",
+      "age": 3,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 20,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s23-n1",
+          "text": "{{general/build.webp}} 很多额外的 {{images/building_economy/house.webp}} ，让克里姆林宫民兵能出来"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s24",
+      "age": 3,
+      "villagerCount": 44,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 20,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 950,
+      "notes": [
+        {
+          "id": "preset-rus-gDccAtaDw2l9hOfTD7Xd-s24-n1",
+          "text": "用 {{images/landmark_rus/kremlin.webp}} 的征召全部民兵，然后对敌方打 timing 进攻。"
+        }
+      ]
+    }
+  ]
+}

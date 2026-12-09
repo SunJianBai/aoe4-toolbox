@@ -1,0 +1,444 @@
+{
+  "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX",
+  "name": "Knights Templar | Feudal all-in",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/3zDTNY0CFvLUA8dZ0UnX",
+  "description": "Basic opening for a strong Feudal Age all-in with chevalier confrere and archers.\nVery similar to a French all-in, but with a stronger economy and more reliance on archers rather than knights.\nMy other Knights Templar orders:\n- 2TC: https://aoe4guides.com/builds/4eHSzSzuResmbfKsdVCV\n- Dark Age tower rush: https://aoe4guides.com/builds/txlg20KyI99bVIoPSWXs",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}}\n{{general/rally.webp}} -> {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}} (2)"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s2-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} (7)"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s3-n1",
+          "text": "{{general/rally.webp}} -> {{resources/tree.webp}} (8)\n2 to closest {{resources/tree.webp}} to {{resources/sheep.webp}} ; they will go gather {{resources/sheep.webp}} after they fully chop it\n2 to closest {{resources/tree.webp}} to {{resources/gold.webp}} ; they will go gather {{resources/gold.webp}} after they fully chop it\nThe rest to main {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s4-n1",
+          "text": "Move 3 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s5-n1",
+          "text": "{{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s6-n1",
+          "text": "{{images/civilization_flag/kof.webp}} : The best option for this strategy. Heavy cavalry in {{ages/age_2.webp}} are super strong and the bonus unit production speed allows you to outproduce most civilizations in the game. Additionally, you will force the enemy to make {{images/unit_infantry/spearman-1.webp}} , which you will counter with {{images/unit_infantry/archer-2.webp}} .\n{{images/unit_templar/chevalier_confrere_age_2.webp}} are discounted feudal knights, decent for early raids and harassing opponents, but they are worse in direct combats. Still, once you group a large amount they can overwhelm enemy archers.\n{{images/civilization_flag/hos.webp}} : vs {{flags/abbasid.webp}} or {{flags/ayyubids.webp}} (they can very easily counter cavalry).\n{{images/unit_templar/hospitaller_knight_age_2.webp}} are decently tanky in {{ages/age_2.webp}} and, with good micro, you can save units from dying during the early game, even while diving the enemy static defenses. They don't scale very well into {{ages/age_3.webp}} , but they become considerably tanky in {{ages/age_4.webp}} .\n{{images/civilization_flag/ant.webp}} : Is better for tempo/scaling strategies. Still, they are the best option vs {{flags/french.webp}} and {{flags/jeanne-darc.webp}} , since they have {{images/unit_french/royal-knight-2.webp}} which destroy {{images/unit_templar/chevalier_confrere_age_2.webp}} and {{images/unit_templar/hospitaller_knight_age_2.webp}} .\n{{images/unit_templar/serjeant_age_2.webp}} are a great unit to mass in Feudal Age, but way too expensive and are soft-countered by {{images/unit_infantry/archer-2.webp}} and static defenses. This makes all-ins with this unit very difficult."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s7-n1",
+          "text": "TL;DR: {{images/civilization_flag/kof.webp}} > {{images/civilization_flag/hos.webp}} > {{images/civilization_flag/ant.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s8-n1",
+          "text": "The {{resources/tree.webp}} {{images/unit_worker/villager.webp}} should be close to finishing chopping their respective tree and then moving 2 to {{resources/sheep.webp}} and 2 to {{resources/gold.webp}}\nPay attention so that they don't go chop more trees."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s9",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s9-n1",
+          "text": "{{images/building_economy/town-center.webp}} -> {{images/technology_templar/safepassage.webp}}\n{{general/rally.webp}} -> {{resources/wood.webp}} (16)\nHaving 4 {{images/unit_worker/villager.webp}} on {{resources/gold.webp}} will secure enough income to produce {{images/unit_templar/chevalier_confrere_age_2.webp}} without relying on pilgrims, which can be denied easily by our opponent."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s10",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s10-n1",
+          "text": "1 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_military/stable.webp}}\nProduce {{images/unit_templar/chevalier_confrere_age_2.webp}} until you have 5 and use them to raid. Make sure they take as little damage as possible, forcing idle time is good enough and we need a large amount of them for the all-in."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s11",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s11-n1",
+          "text": "1 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_technology/blacksmith.webp}} -> {{general/build.webp}} {{images/building_economy/house.webp}}\nOrder of upgrades: {{images/technology_military/iron-undermesh.webp}} -> {{images/technology_military/steeled-arrow.webp}} -> {{images/technology_military/siege-engineering.webp}}\nYou can research {{images/technology_military/bloomery.webp}} first for {{images/unit_worker/villager.webp}} kill breakpoint on {{images/unit_templar/chevalier_confrere_age_2.webp}} (charge + 3 normal attacks instead of 4), but this will delay your all-in timing. Do it only if you are confident on your micro or if you want to punish enemy {{images/unit_worker/villager.webp}} on {{resources/deer.webp}} .\nOne pilgrim generates 130 {{resources/gold.webp}} per minute, which coincides perfectly with {{images/building_technology/blacksmith.webp}} upgrades."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s12",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s12-n1",
+          "text": "{{general/build.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} 2nd {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s13",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s13-n1",
+          "text": "1 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_military/archery-range.webp}}\nProduce {{images/unit_infantry/archer-2.webp}} nonstop\nIf you ever lack {{resources/food.webp}} to produce units, prioritize {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s14",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s14-n1",
+          "text": "{{general/build.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} second {{images/building_military/archery-range.webp}} or {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s15",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s15-n1",
+          "text": "If you {{general/build.webp}} {{images/building_military/barracks.webp}} , move 4 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} -> {{resources/food.webp}} ; otherwise move only 2.\nEither way, pause {{images/unit_templar/chevalier_confrere_age_2.webp}} production until you have enough {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s16",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 16,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s16-n1",
+          "text": "{{general/rally.webp}} -> {{resources/food.webp}} (14)\nNow should be a good time to resume {{images/unit_templar/chevalier_confrere_age_2.webp}} production."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s17",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s17-n1",
+          "text": "Move {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{resources/deer.webp}} or {{resources/boar.webp}} if you have map control. This will spike your unit production significantly, therefore you should {{general/build.webp}} more military buildings to spend the resources."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s18",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s18-n1",
+          "text": "Once you have over 10 {{images/unit_infantry/archer-2.webp}} , if you lack {{resources/food.webp}} but have too much {{resources/wood.webp}} , make {{images/unit_siege/battering-ram.webp}}\nOtherwise research {{images/technology_templar/sanctuary.webp}} put 1 or 2 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} on {{images/building_economy/farm.webp}}\n2 {{images/unit_siege/battering-ram.webp}} is enough to destroy secondary {{images/building_economy/town-center.webp}} , but don't move for the main {{images/building_economy/town-center.webp}} until you have at least 4."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s19",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s19-n1",
+          "text": "If you float too much {{resources/gold.webp}} , you can {{general/build.webp}} {{images/building_economy/market.webp}} to buy other resources or another {{images/building_military/stable.webp}} for more {{images/unit_templar/chevalier_confrere_age_2.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s20",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s20-n1",
+          "text": "If the game is not finished after a while and you want to change your strategy, age up to {{ages/age_3.webp}} to upgrade your army and deal the final blow."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s21",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s21-n1",
+          "text": "{{images/civilization_flag/ang.webp}} : {{images/unit_templar/heavy_spearman_age_3.webp}} are amazing against {{ages/age_2.webp}} armies that rely on cavalry. Going for these will allow you to close up the game in early {{ages/age_3.webp}} against civilizations like {{flags/french.webp}} , {{flags/jeanne-darc.webp}} and {{flags/rus.webp}} , since their {{images/unit_infantry/archer-2.webp}} will become useless and they will have no way to protect their {{images/unit_cavalry/knight-2.webp}} .\n{{images/civilization_flag/gen.webp}} : {{images/unit_templar/genoese_crossbowman_age_3.webp}} are very strong against pretty much any unit, but are specially strong against melee infantry (most noticeably, {{images/unit_infantry/spearman-1.webp}} ). Their biggest counter are {{images/unit_cavalry/horseman-1.webp}} and {{images/unit_infantry/archer-2.webp}} , but both can be dealt with our {{ages/age_2.webp}} unique unit ( {{images/unit_templar/chevalier_confrere_age_2.webp}} , {{images/unit_templar/hospitaller_knight_age_2.webp}} or {{images/unit_templar/serjeant_age_2.webp}} ).\n{{images/civilization_flag/koc.webp}} : {{images/unit_templar/genitour_age_3.webp}} are ultra specific counter units. Good choice against {{flags/ayyubids.webp}} {{flags/abbasid.webp}} {{flags/rus.webp}} {{flags/mongols.webp}} if they are doing mounted cavalry units, but since we have been playing aggressive all this time, we should not wait to see what our opponent does after aging up, we want to have the upper hand by going {{ages/age_3.webp}} first."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s22",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-3zDTNY0CFvLUA8dZ0UnX-s22-n1",
+          "text": "TL;DR: {{images/civilization_flag/ang.webp}} > {{images/civilization_flag/gen.webp}}"
+        }
+      ]
+    }
+  ]
+}

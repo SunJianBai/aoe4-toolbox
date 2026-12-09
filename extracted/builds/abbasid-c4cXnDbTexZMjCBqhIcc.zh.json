@@ -1,0 +1,153 @@
+{
+  "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc",
+  "name": "Beasty 的单城镇中心行政翼",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Kaylx3",
+  "source": "https://aoe4guides.com/builds/c4cXnDbTexZMjCBqhIcc",
+  "description": "我从春天开始玩帝国4，想主玩阿拔斯（目前白金）\n以我这个水平，遇到更凶的派系很难打，因为我大多数 都是按 2 城镇中心做的。要是临时改打 1 城镇中心（比如对朱熹），最后只能挨打还落后。\n所以为了多学 ，我把它写在这里，方便记熟之后再在上面临场发挥。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s1-n1",
+          "text": "5 个采 {{resources/berries.webp}}\n1 个村民 shift 点 {{general/build.webp}} {{images/building_economy/house.webp}}，再 {{images/landmark_abbasid/house-of-wisdom.webp}}，然后去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s2-n1",
+          "text": "{{general/rally.webp}} 设 {{resources/berries.webp}} 直到 7 个 {{images/unit_worker/villager-abbasid.webp}}\n{{general/rally.webp}} 2 个 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/gold.webp}}，然后调回食物直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s3-n1",
+          "text": "升时代用 {{images/landmark_abbasid/trade-wing.webp}}（行政翼）\n把 5 个 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/berries.webp}} 拉到 {{resources/wood.webp}}\n{{general/rally.webp}} 在 {{resources/food.webp}} 与…之间平衡"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s4",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s4-n1",
+          "text": "升时代完成 → 点 {{images/technology_abbasid/fresh-foodstuffs.webp}} {{images/technology_economy/double-broadaxe.webp}}\n有余力就建 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s5",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s5-n1",
+          "text": "{{images/technology_economy/horticulture.webp}}，8 个 {{images/unit_worker/villager-abbasid.webp}} 先留在 {{resources/wood.webp}}（{{general/rally.webp}} 设 {{resources/food.webp}}）\n开始产 {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s6",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s6-n1",
+          "text": "再补 2 个军事建筑（多一个 {{images/building_military/stable.webp}}，或 {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}}）\n黄金时代 1 级 {{images/technology_economy/wheelbarrow.webp}}，从此木材上不要超过 10-12 个 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s7",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s7-n1",
+          "text": "{{images/building_technology/blacksmith.webp}}，升你需要的科技然后狠狠打（常备几个弓箭手和骆驼骑兵）\n要升时代就把 15 个 {{images/unit_worker/villager-abbasid.webp}} 放到 {{resources/gold.webp}} 上（从木材调）\n终局阵容示例 {{images/unit_abbasid/ghulam-3.webp}} {{images/unit_cavalry/lancer-3.webp}} {{images/unit_infantry/archer-2.webp}}（永远带 1-2 个骆驼单位）"
+        }
+      ]
+    }
+  ]
+}

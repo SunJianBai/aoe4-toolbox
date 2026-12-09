@@ -1,0 +1,173 @@
+{
+  "id": "preset-delhi-A9HNZar6pRJJuWqnkBly",
+  "name": "信仰穹顶节奏建序",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/A9HNZar6pRJJuWqnkBly",
+  "description": "极强的滚雪球能带来夸张的兵力规模和/或科技 timing。可以当封建战术用：要么全押，要么找节奏优势转城堡。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s1-n1",
+          "text": "5 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/tree.webp}}。1 {{images/unit_worker/villager-delhi.webp}} 去 {{general/build.webp}} {{images/building_religious/mosque.webp}}，然后去 {{resources/berries.webp}}（连接 {{images/building_economy/mill.webp}} 和 {{images/building_economy/town-center.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s2-n1",
+          "text": "2 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/gold.webp}} + {{general/build.webp}} {{images/building_economy/house.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s3-n1",
+          "text": "{{general/rally.webp}} 2 个新 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/berries.webp}}，其余全去 {{resources/sheep.webp}} 直到升时代。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s4",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s4-n1",
+          "text": "{{images/landmark_delhi/dome-of-the-faith.webp}} 用 4 个采 {{resources/berries.webp}} 的 {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s5-n1",
+          "text": "把 {{resources/sheep.webp}} 的村民调去 {{resources/tree.webp}}，然后建 {{images/building_economy/lumber-camp.webp}}。{{general/rally.webp}} 保持 {{resources/wood.webp}} 到 10-11 个左右"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 251,
+      "notes": [
+        {
+          "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s6-n1",
+          "text": "{{ages/age_2.webp}}：把升时代的 {{images/unit_worker/villager-delhi.webp}} 派回 {{resources/berries.webp}}。别忘了排队所有科技升级，铁匠铺升级见下文。\n{{images/unit_delhi/scholar.webp}} 从 {{images/landmark_delhi/dome-of-the-faith.webp}} 排队，集结点设到 {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}，对面是前期压制骑兵文明就改成 {{images/building_military/barracks.webp}}。需要快速出兵时把 {{images/unit_delhi/scholar.webp}} 放进生产建筑。（仅限对面压制时）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-delhi-A9HNZar6pRJJuWqnkBly-s8-n1",
+          "text": "第二栋建筑。"
+        }
+      ]
+    }
+  ]
+}

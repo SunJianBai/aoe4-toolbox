@@ -1,0 +1,151 @@
+{
+  "id": "preset-french-WTb8ufQnXZH0jJTjGJ04",
+  "name": "French feudal aggression",
+  "civilization": "french",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/WTb8ufQnXZH0jJTjGJ04",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s1-n1",
+          "text": "Send all {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}\nRally next 3 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_economy/house.webp}} and {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\nFind at least 2 {{resources/sheep.webp}} with {{images/unit_cavalry/scout.webp}} and send back to {{images/building_economy/town-center.webp}}\nRally to {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s2-n1",
+          "text": "At 15 total pop, (14 {{images/unit_worker/villager.webp}} ) go {{ages/age_2.webp}} with 5 {{resources/food.webp}} {{images/unit_worker/villager.webp}}\n{{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}} at good place for future {{images/building_defensive/keep.webp}} - 4 prod building on each side of it\nKeep {{general/rally.webp}} {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} until 12 {{resources/food.webp}} {{images/unit_worker/villager.webp}}\nMake sure to scout enemy base for exposed {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s3",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s3-n1",
+          "text": "2 {{images/landmark_french/school-of-cavalry.webp}} {{images/unit_worker/villager.webp}} go to {{resources/gold.webp}}\n3 {{images/landmark_french/school-of-cavalry.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} then go to {{resources/tree.webp}}\nAlways make {{images/unit_french/royal-knight-2.webp}} at {{images/landmark_french/school-of-cavalry.webp}} and send to harass enemy {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s4",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s4-n1",
+          "text": "When you make 1st {{images/unit_french/royal-knight-2.webp}} , send 8 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} to {{images/building_economy/mill.webp}} {{resources/deer.webp}}\nIf desired, use 1 {{images/unit_french/royal-knight-2.webp}} to defend {{resources/deer.webp}}\nWhen 12 {{resources/food.webp}} {{images/unit_worker/villager.webp}} , Rally {{images/unit_worker/villager.webp}} to {{resources/tree.webp}} (and {{resources/gold.webp}} if needed)\nGet {{images/technology_economy/survival-techniques.webp}} -> {{images/technology_economy/specialized-pick.webp}} -> {{images/technology_economy/wheelbarrow.webp}} -> {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s5",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s5-n1",
+          "text": "If your opponent has many {{images/unit_infantry/spearman-1.webp}} , {{general/build.webp}} {{images/building_military/archery-range.webp}} and make {{images/unit_infantry/archer-2.webp}}\nOtherwise, first {{general/build.webp}} {{images/building_military/stable.webp}} , then {{general/build.webp}} {{images/building_military/archery-range.webp}}\nNow, continue making {{images/unit_french/royal-knight-2.webp}} and {{images/unit_infantry/archer-2.webp}} to attack your opponent\nWhen you want to Age-Up transfer all {{resources/wood.webp}} {{images/unit_worker/villager.webp}} to {{resources/food.webp}} and {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s6",
+      "age": 2,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 4,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s6-n1",
+          "text": "12 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_french/guild-hall.webp}} or {{images/landmark_french/royal-institute.webp}}\n{{general/build.webp}} a {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s7",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 6,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 830,
+      "notes": [
+        {
+          "id": "preset-french-WTb8ufQnXZH0jJTjGJ04-s7-n1",
+          "text": "Immediately upgrade your {{images/unit_french/royal-knight-2.webp}} and {{images/unit_infantry/archer-2.webp}}\nSend ~10 {{images/unit_worker/villager.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}}\nWhen you have 900 {{resources/stone.webp}} , all {{resources/stone.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_defensive/keep.webp}} around your Military buildings"
+        }
+      ]
+    }
+  ]
+}

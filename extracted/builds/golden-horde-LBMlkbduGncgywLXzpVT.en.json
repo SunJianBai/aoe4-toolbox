@@ -1,0 +1,162 @@
+{
+  "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT",
+  "name": "What to do with golden Horde (remix)",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "KingJWEn",
+  "source": "https://aoe4guides.com/builds/LBMlkbduGncgywLXzpVT",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s1-n1",
+          "text": "{{images/building_mongols/ovoo.webp}} {{images/landmark_golden_horde/golden_tent.webp}} {{images/building_mongols/ger.webp}} {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/food.webp}}\n8th {{images/unit_worker/villager-mongols.webp}} {{resources/food.webp}} send {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s2-n1",
+          "text": "240 wood needed. 150, production, 40 units, 50 ger, keep 200 food. Get stables. Skip ovoo till age up\n2 gold vills make tent and gold till age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 177,
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s3-n1",
+          "text": "{{images/landmark_golden_horde/golden_tent.webp}} Golden Tent Khan Age2\nMove 8 {{images/unit_worker/villager-mongols.webp}} {{resources/tree.webp}}\nbefore age up send {{images/unit_worker/villager-mongols.webp}} for 2nd {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s4",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": []
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s5-n1",
+          "text": "If against other : {{images/unit_mongols/keshik-2.webp}} + {{images/unit_infantry/archer-2.webp}} + {{images/unit_golden_horde/khan.webp}} + {{images/unit_golden_horde/torguud.webp}} -> Put pressure\nIf against knight civ : {{images/unit_infantry/spearman-1.webp}} + {{images/unit_infantry/archer-2.webp}} {{images/building_golden_horde/fortified_outpost.webp}} on {{resources/gold.webp}}\ngo 12 {{resources/wood.webp}} to be able to {{images/building_golden_horde/stockyard.webp}}\nAlways have {{images/unit_golden_horde/kharash.webp}} on army\n{{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s6",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}\n{{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}}\nDeny Gold {{images/technology_military/iron-undermesh.webp}}\nPull {{resources/wood.webp}} to {{resources/gold.webp}} {{resources/food.webp}} for {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s7-n1",
+          "text": "{{images/technology_golden_horde/golden_tent_lumber_shields_age3.webp}} for if close up in {{ages/age_3.webp}} shortly with army from {{ages/age_2.webp}} or survive push in {{ages/age_3.webp}} , help {{images/building_golden_horde/stockyard.webp}} transition\n{{images/technology_golden_horde/golden_tent_relic_ovoos_age3.webp}} for eco bonus with {{images/technology_golden_horde/ovoo-tithe-4.webp}} ( {{ages/age_4.webp}} ) More Risky"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s8",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-LBMlkbduGncgywLXzpVT-s8-n1",
+          "text": "{{images/technology_golden_horde/golden_tent_stone_armies_age4.webp}} Allow to spend {{resources/stone.webp}} for Army\n{{images/technology_golden_horde/golden_tent_yam_network_trade_age4.webp}} Great {{resources/gold.webp}} Generation + {{images/ability_golden_horde/stockyard_edict.webp}}\nBut usually {{images/ability_golden_horde/kharash_edict.webp}} is best over {{images/ability_golden_horde/stockyard_edict.webp}}"
+        }
+      ]
+    }
+  ]
+}

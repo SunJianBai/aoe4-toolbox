@@ -1,0 +1,225 @@
+{
+  "id": "preset-tughluqid-B3WvtWxctd2skek8SWce",
+  "name": "图格鲁克堡垒发育转劫掠战象",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/B3WvtWxctd2skek8SWce",
+  "description": "食物堡垒 ：2:10 用信仰穹顶升时代，把图格鲁卡巴德堡垒放在黄金上，周围用房屋围一圈，换来巨额食物收入和封建时代打不穿的基地。发育的同时用劫掠战象骚扰，然后用苏丹宫殿升帝王，享受 5 秒精英科技升级。怕黑暗时代断你石料或黄金的一波。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager-delhi.webp}} → {{resources/berries.webp}}；造 2 个 {{images/unit_tughluq/worker_elephant.webp}}，1 个侦察兵在 {{resources/gold.webp}} 附近找 {{resources/sheep.webp}}，另一个走大范围侦察路线"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s2-n1",
+          "text": "下一个 {{images/unit_worker/villager-delhi.webp}} → {{resources/berries.webp}}（7 个）；再 3 个用 {{general/rally.webp}} 到 {{resources/gold.webp}}，第 1 个 {{general/build.webp}} {{images/building_economy/house.webp}} 在城镇中心范围内"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s3-n1",
+          "text": "接下来 3 个用 {{general/rally.webp}} 到 {{resources/sheep.webp}}；升 {{ages/age_2.webp}} 用 {{images/landmark_delhi/dome-of-the-faith.webp}}，配 3 个 {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 0,
+        "stone": 7,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s4-n1",
+          "text": "4 个采 {{resources/berries.webp}} 的 + 3 个采 {{resources/sheep.webp}} 的 → {{resources/stone.webp}}（7 个），带上 {{images/unit_tughluq/worker_elephant.webp}}；{{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s5",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 0,
+        "stone": 7,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s5-n1",
+          "text": "1 个 {{images/landmark_delhi/dome-of-the-faith.webp}} 的 {{images/unit_worker/villager-delhi.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}，然后 3 个全部 {{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}} 在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s6-n1",
+          "text": "{{resources/stone.webp}} 到 300 时，7 个全部 → {{resources/berries.webp}}（10 个）；4 个 → {{resources/gold.webp}}；{{general/build.webp}} {{images/building_economy/house.webp}} 在堡垒周围围成方阵"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} → 用 {{images/unit_tughluq/elephant_raider_age2.webp}} 骚扰；{{general/build.webp}} {{images/building_military/archery-range.webp}} 应对 {{images/unit_infantry/spearman-1.webp}}；大象经济 1"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s8",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 12,
+        "stone": 0,
+        "builder": 11
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}；造 {{images/unit_tughluq/healer_elephant.webp}} 或 {{images/unit_abbasid/imam.webp}} 拿 {{resources/relics.webp}}\n所有 {{resources/wood.webp}} → {{resources/gold.webp}} + {{resources/food.webp}}；11 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 升 {{ages/age_3.webp}} 用 {{images/landmark_delhi/house-of-learning.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s9",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s9-n1",
+          "text": "{{images/technology_delhi/mahouts.webp}} + {{images/technology_tughluq/elephant_caretakers.webp}}；拿 {{resources/relics.webp}} 交给 {{images/unit_abbasid/imam.webp}}，用 {{images/unit_tughluq/elephant_raider_age2.webp}} 骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s10",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 7,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s10-n1",
+          "text": "爆 {{images/unit_infantry/crossbowman-3.webp}} + 1-2 个 {{images/unit_delhi/war-elephant.webp}}，把基地围上城墙；升 {{ages/age_4.webp}} 用 {{images/landmark_delhi/palace-of-the-sultan.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s11",
+      "age": 4,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 7,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-B3WvtWxctd2skek8SWce-s11-n1",
+          "text": "把所有东西 {{images/technology_tughluq/upgrade-to-elite.webp}}，加上经济和 {{images/building_technology/blacksmith.webp}} 科技；{{general/build.webp}} {{images/building_technology/madrasa.webp}} → {{images/technology_military/incendiary-arrows.webp}}"
+        }
+      ]
+    }
+  ]
+}

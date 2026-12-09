@@ -1,0 +1,146 @@
+{
+  "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320",
+  "name": "The fastest 3:35 2TC Build in AOE4! - Beasty",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "SideboardP",
+  "source": "https://aoe4guides.com/builds/6yNmNcHfYw6sInUCF320",
+  "description": "Aim for a 3:35 2nd TC start time. Check out the attached video by Beasty for TC placements and further details.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s1-n1",
+          "text": "5 {{images/unit_worker/villager-abbasid.webp}} to {{resources/sheep.webp}} & 1 {{images/unit_worker/villager-abbasid.webp}} builds {{images/landmark_abbasid/house-of-wisdom.webp}} + {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}} on {{resources/stone.webp}} (goes to {{resources/stone.webp}} after)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s2-n1",
+          "text": "{{general/rally.webp}} first 2 {{images/unit_worker/villager-abbasid.webp}} to different {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s3-n1",
+          "text": "{{general/rally.webp}} next 3 {{images/unit_worker/villager-abbasid.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s4-n1",
+          "text": "Age up with {{images/landmark_abbasid/culture-wing.webp}} (Advancement) & send 1 {{images/unit_worker/villager-abbasid.webp}} from {{resources/sheep.webp}} to {{resources/tree.webp}} after producing another {{images/unit_worker/villager-abbasid.webp}} (to make sure there is no gap in {{images/unit_worker/villager-abbasid.webp}} production) & {{general/rally.webp}} next 4 {{images/unit_worker/villager-abbasid.webp}} to third {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s5",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s5-n1",
+          "text": "Once {{resources/stone.webp}} is at 900 all {{images/unit_worker/villager-abbasid.webp}} force drop off & {{general/rally.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s6",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s6-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} with all 4 {{images/unit_worker/villager-abbasid.webp}} from {{resources/stone.webp}} + 5 {{images/unit_worker/villager-abbasid.webp}} from {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-6yNmNcHfYw6sInUCF320-s7-n1",
+          "text": "Start building {{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/stable.webp}} & {{images/building_technology/blacksmith.webp}} OR transition into {{ages/age_3.webp}}"
+        }
+      ]
+    }
+  ]
+}

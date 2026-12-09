@@ -1,0 +1,431 @@
+{
+  "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv",
+  "name": "Beastyqt 的龙之骑士团进攻打法",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "RMSeba13",
+  "source": "https://aoe4guides.com/builds/tUCfXCJ273kE0SJ3wDYv",
+  "description": "这套 流程的思路是前期就压对手，利用龙之骑士团更强的单位，同时平衡好资源以支撑高昂的部队成本。你能出两种单位来克制对手，需要时再切换成别的类型。\n这套 流程由 Beastyqt 编写。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s1-n1",
+          "text": "把全部 5 个 {{images/unit_worker/villager.webp}} 派去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s2-n1",
+          "text": "下一个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}，然后采 {{resources/gold.webp}}。再下一个 {{images/unit_worker/villager.webp}} 也去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s3-n1",
+          "text": "{{images/unit_worker/villager.webp}} 集结点放 {{resources/sheep.webp}}，直到 9 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s4-n1",
+          "text": "派 2 个 {{images/unit_worker/villager.webp}}，从 {{resources/sheep.webp}} 去 {{general/build.webp}} {{images/landmark_hre/meinwerk-palace.webp}}，升到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s5-n1",
+          "text": "派 3 个 {{images/unit_worker/villager.webp}}，从 {{resources/sheep.webp}} 去附近的 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s6-n1",
+          "text": "{{images/unit_worker/villager.webp}} 集结点放 {{resources/wood.webp}}，直到 6 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s7",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s7-n1",
+          "text": "派 1 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 去 {{general/build.webp}} {{images/building_economy/mill.webp}}，然后去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}，让 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 去建"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s9-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s10",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s10-n1",
+          "text": "{{images/unit_worker/villager.webp}} 集结点放 {{resources/sheep.webp}}，直到 12 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s11",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s11-n1",
+          "text": "那个 {{images/unit_worker/villager.webp}}（也就是建 {{images/landmark_hre/meinwerk-palace.webp}} 的）去 {{general/build.webp}} {{images/building_military/stable.webp}}，然后去 {{resources/sheep.webp}}。马厩一建好就立刻开始产 {{images/unit_dragon/gilded-horseman-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s12",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s13",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s13-n1",
+          "text": "用第一个 {{images/unit_dragon/gilded-horseman-2.webp}} 去骚扰敌方 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s14",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s14-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}}，建好后开始产 {{images/unit_dragon/gilded-archer-2.webp}}。如果对面出骑兵，就改 {{general/build.webp}} {{images/building_military/barracks.webp}}，产 {{images/unit_dragon/gilded-spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s15",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s15-n1",
+          "text": "研究 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s16",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s16-n1",
+          "text": "接下来 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}。然后集结点转 {{resources/food.webp}}，直到 14 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s17",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s17-n1",
+          "text": "根据对手的部队构成，研究 {{images/technology_military/iron-undermesh.webp}} / {{images/technology_military/fitted-leatherwork.webp}} / {{images/technology_military/steeled-arrow.webp}} / {{images/technology_military/bloomery.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s18",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s18-n1",
+          "text": "从现在起盯紧人口上限，因为 {{flags/order-of-the-dragon.webp}} 的军事单位占 2 人口。需要时 {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s19",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s19-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} / {{images/building_military/barracks.webp}}，持续产 {{images/unit_dragon/gilded-archer-2.webp}} / {{images/unit_dragon/gilded-spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s20",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s20-n1",
+          "text": "食物采完时，安全的话可以转 {{resources/boar.webp}} 或 {{resources/deer.webp}}，同时研究 {{images/technology_economy/survival-techniques.webp}}。慢慢 {{general/build.webp}} {{images/building_economy/farm.webp}}，赶在食物来源耗尽前转过去，并研究 {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s21",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s21-n1",
+          "text": "{{images/unit_worker/villager.webp}} 集结点放 {{resources/wood.webp}}，直到 15 个。然后集结点再转回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s22",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 15,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-tUCfXCJ273kE0SJ3wDYv-s22-n1",
+          "text": "从现在起，对局怎么打取决于对手的应对和部队构成。研究 {{images/technology_military/iron-undermesh.webp}} / {{images/technology_military/fitted-leatherwork.webp}} / {{images/technology_military/steeled-arrow.webp}} / {{images/technology_military/bloomery.webp}}，多 {{general/build.webp}} {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}}，研究 {{images/technology_military/siege-engineering.webp}} 并带着部队 {{general/build.webp}} {{images/unit_siege/battering-ram.webp}}，攒资源升 {{ages/age_3.webp}}，再派更多 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}} 产 {{images/unit_dragon/gilded-knight-3.webp}} / {{images/unit_dragon/gilded-crossbowman-3.webp}}，或者按你觉得这局最需要的来"
+        }
+      ]
+    }
+  ]
+}

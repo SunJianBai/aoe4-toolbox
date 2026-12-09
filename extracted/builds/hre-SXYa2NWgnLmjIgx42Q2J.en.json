@@ -1,0 +1,146 @@
+{
+  "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J",
+  "name": "New Player Guide to HRE",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Shaada",
+  "source": "https://aoe4guides.com/builds/SXYa2NWgnLmjIgx42Q2J",
+  "description": "Very basic, no-frills HRE order for new players. Video below!\nThe goal is to a balanced army (1-1-1) in the Feudal Age and attack. This can be played on any land map against any civilisation allowing you to get a foothold in any game and then diverge from there. Also works in team games!\nThere are 2 recommended choices once you complete the below :\n1. Go all-in with aggression! Add more production, make MAA, and get siege engineering from the Meinwerk so you can make rams with your infantry, and keep your food villagers working by adding farms or putting them on deer or berries.\n2. Go Castle Age! Put a few more villagers to gold and age up with the Burgrave Palace. Once up, upgrade your existing units and overwhelm your opponent with super-upgraded MAA (+2 ranged armour, Two-Handed Weapons, Heavy Maces and +50% charge damage from the Burgrave itself!)\nOnce you're feeling comfortable with this , look for more advanced and optimal orders. HRE are very versatile and can be played pretty much every way, particularly having a very strong Fast Castle. Try Aachen Chapel and/or Regnitz Cathedral landmarks - they're a bit harder to use but very strong and a lot of fun. I recommend checking out a recent order guide video from a pro player. Two good options are Beastyqt and Valdemar.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s1-n1",
+          "text": "Rally {{resources/sheep.webp}} until age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s2-n1",
+          "text": "{{general/build.webp}} {{images/landmark_hre/meinwerk-palace.webp}} with 3 {{resources/food.webp}} {{images/unit_worker/villager.webp}} (they'll go back to {{resources/food.webp}} once done)"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s3-n1",
+          "text": "Rally on {{resources/wood.webp}} until 10 {{images/unit_worker/villager.webp}} , mixing in a {{images/unit_hre/prelate.webp}} when you get 100 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s4",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s4-n1",
+          "text": "1 {{images/landmark_hre/meinwerk-palace.webp}} {{images/unit_worker/villager.webp}} makes {{images/building_military/stable.webp}} > {{images/building_military/archery-range.webp}} > {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s5",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s5-n1",
+          "text": "Train {{images/unit_cavalry/horseman-1.webp}} , {{images/unit_infantry/archer-2.webp}} , {{images/unit_infantry/spearman-1.webp}} as you can. Get {{images/technology_hre/awl-pike.webp}} , {{images/technology_military/iron-undermesh.webp}} , {{images/technology_military/steeled-arrow.webp}} as you can."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s6-n1",
+          "text": "When {{resources/sheep.webp}} run out, move up to 10 {{images/unit_worker/villager.webp}} to {{resources/deer.webp}} or {{resources/berries.webp}} . Rally on to {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s7",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-SXYa2NWgnLmjIgx42Q2J-s7-n1",
+          "text": "Spend excess {{resources/wood.webp}} on {{images/building_economy/farm.webp}} and excess {{resources/gold.webp}} on 1-2 {{images/unit_hre/prelate.webp}} , {{images/unit_infantry/man-at-arms-1.webp}} , and upgrade e.g. {{images/technology_economy/wheelbarrow.webp}} , {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    }
+  ]
+}

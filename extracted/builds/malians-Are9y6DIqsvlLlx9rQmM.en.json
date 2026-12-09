@@ -1,0 +1,309 @@
+{
+  "id": "preset-malians-Are9y6DIqsvlLlx9rQmM",
+  "name": "Malian Cow Boom / fast Castle against aggro Civs",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Nobu",
+  "source": "https://aoe4guides.com/builds/Are9y6DIqsvlLlx9rQmM",
+  "description": "Cow boom but with infantry defence against aggro Civs like JD, French or English",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s1-n1",
+          "text": "1 Image not found. Please make sure that you do not copy and past images from other sources. to {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} + 6 Image not found. Please make sure that you do not copy and past images from other sources. / 5 Image not found. Please make sure that you do not copy and past images from other sources. to one straggler tree"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s2-n1",
+          "text": "Image not found. Please make sure that you do not copy and past images from other sources. new Image not found. Please make sure that you do not copy and past images from other sources. to Image not found. Please make sure that you do not copy and past images from other sources."
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s3-n1",
+          "text": "When 150 Image not found. Please make sure that you do not copy and past images from other sources. take all 5 Image not found. Please make sure that you do not copy and past images from other sources. from straggler tree to Image not found. Please make sure that you do not copy and past images from other sources."
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s4-n1",
+          "text": "4 Image not found. Please make sure that you do not copy and past images from other sources. {{general/build.webp}} {{images/landmark_malians/mansa-quarry-2.webp}} Image not found. Please make sure that you do not copy and past images from other sources.\n6 {{images/unit_worker/villager-malians.webp}} go to {{resources/wood.webp}} (straggler)\n4 stay on {{resources/food.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s5-n1",
+          "text": "1 {{images/unit_worker/villager-malians.webp}} starts building a {{images/building_military/barracks.webp}} for {{images/unit_malians/donso-1.webp}} against cav\nSCOUT!\nNOTE: If the opponent makes early MAA just {{general/build.webp}} some {{images/unit_malians/musofadi-warrior-2.webp}} to kill em\nNOTE: If the opponent is passive suddenly, attack with {{images/unit_malians/javelin-thrower-2.webp}} {{images/unit_malians/warrior-scout-2.webp}} and deny his {{resources/gold.webp}} {{resources/food.webp}} {{resources/wood.webp}}\n{{general/rally.webp}} another {{images/unit_worker/villager-malians.webp}} to {{resources/gold.webp}} to {{general/build.webp}} a {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s6-n1",
+          "text": "Meanwhile {{general/build.webp}} a {{images/building_economy/lumber-camp.webp}} on your closest {{resources/wood.webp}} with the {{images/unit_worker/villager-malians.webp}} that are on stragglers\n{{general/rally.webp}} to last straggler {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s7-n1",
+          "text": "1 {{images/unit_worker/villager-malians.webp}} from {{resources/food.webp}} builds a {{images/building_economy/mill.webp}} next to the {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 258,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s8-n1",
+          "text": "Send 1 {{images/landmark_malians/mansa-quarry-2.webp}} {{images/unit_worker/villager-malians.webp}} to {{resources/gold.webp}}\nSend 3 {{images/landmark_malians/mansa-quarry-2.webp}} {{images/unit_worker/villager-malians.webp}} to {{resources/food.webp}} {{resources/sheep.webp}}\nKeep {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 272,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s9-n1",
+          "text": "1 {{images/unit_worker/villager-malians.webp}} builds {{images/building_military/stable.webp}} to produce {{images/unit_malians/warrior-scout-2.webp}} for harras\nGet {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 7,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s10-n1",
+          "text": "if {{resources/sheep.webp}} runs out send {{images/unit_worker/villager-malians.webp}} to {{resources/gold.webp}} if they idle\nGet upgrade for {{images/unit_malians/warrior-scout-2.webp}} , {{images/technology_economy/wheelbarrow.webp}} and {{images/technology_economy/specialized-pick.webp}}\nProduce another {{images/unit_malians/warrior-scout-2.webp}} and HARRASS!"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 7,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 327,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s11-n1",
+          "text": "1 {{images/unit_worker/villager-malians.webp}} builds another {{images/building_economy/mill.webp}} on the other side of the {{images/building_economy/town-center.webp}}\n1 {{images/unit_worker/villager-malians.webp}} start building {{images/building_malians/cattle-ranch-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s12-n1",
+          "text": "Start building {{resources/cattle.webp}} and keep up building {{images/building_malians/cattle-ranch-2.webp}} until 7"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s13-n1",
+          "text": "{{general/build.webp}} another {{images/building_malians/pit-mine-1.webp}} on the big {{resources/gold.webp}} if the opponent is passive"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s14",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 12,
+        "gold": 11,
+        "stone": 0,
+        "builder": 12
+      },
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s14-n1",
+          "text": "11 {{resources/food.webp}} {{images/unit_worker/villager-malians.webp}} start {{images/landmark_malians/grand-fulani-corral-2.webp}} {{ages/age_3.webp}}\n1 {{resources/food.webp}} {{images/unit_worker/villager-malians.webp}} builds 2 {{images/building_military/stable.webp}} start producing {{images/unit_malians/sofa-2.webp}}\nSecond {{images/building_military/stable.webp}} produces another {{images/unit_malians/sofa-2.webp}}\n1 {{resources/wood.webp}} {{images/unit_worker/villager-malians.webp}} builds {{images/building_technology/blacksmith.webp}} for {{images/technology_malians/imported-armor-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s15",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 23,
+        "gold": 11,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s15-n1",
+          "text": "Third {{images/building_military/stable.webp}} gets upgrade for {{images/unit_malians/sofa-2.webp}}\n1 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_religious/mosque.webp}} to get {{images/unit_religious/monk-3.webp}} and {{resources/relics.webp}}\nGet {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/wedge-rivets.webp}} {{images/technology_economy/lumber-preservation.webp}}\nKeep producing {{images/unit_malians/sofa-2.webp}} and a few more {{images/unit_malians/warrior-scout-2.webp}} ATTACK and control the game\nAdd {{images/building_malians/pit-mine-1.webp}} and {{images/building_economy/house.webp}} to another {{resources/gold.webp}}"
+        }
+      ]
+    }
+  ]
+}

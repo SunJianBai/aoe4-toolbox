@@ -1,0 +1,260 @@
+{
+  "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL",
+  "name": "最快 4:20 升封建 + 4 屋台 + 2 个经济升级 [by betelgeuse]",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "betelgeuse",
+  "source": "https://aoe4guides.com/builds/n8HOBGpvHrpbDQZ0c0FL",
+  "description": "最佳条件：这套 最适合开局黄金安全（离你的城镇中心近）的地图，或者你处在安全的团队位置（pocket）。\n为什么？\n- 祭典是你的主要经济建筑，会建在黄金上。位置一旦不好，敌人会早期来打，切断你的黄金和屋台，经济就崩了。\n难度：新手偏难。前几分钟需要大量快速操作（比如强制交资源），同时还要控侦察兵等等。\n我之后会发一套更简单的 （时间更慢，但简单得多），点这里：[ 链接之后再补，我懒得弄 ]\n*时间是在 Highwoods 地图测试的",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s1-n1",
+          "text": "排队 [ 1 ] 个{{images/unit_worker/villager-japanese.webp}}村民（用城镇中心{{images/building_economy/town-center.webp}}）\n派 [ 6 ] 个{{images/unit_worker/villager-japanese.webp}}村民去杀{{resources/sheep.webp}}羊（或者直接采{{resources/gold.webp}}，如果它离你城镇中心{{images/building_economy/town-center.webp}}很近）\n移动你的{{images/unit_cavalry/scout.webp}}侦察兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s2-n1",
+          "text": "派 [ 2 ] 个{{images/unit_worker/villager-japanese.webp}}村民去{{resources/tree.webp}}砍一棵散树（或者木材离黄金近时，就选未来祭典旁边那棵树）\n派 [ 1 ] 个{{images/unit_worker/villager-japanese.webp}}村民（{{general/build.webp}}）去{{general/build.webp}}{{images/building_sengoku/matsuri.webp}}祭典，位置在黄金附近（能同时靠着木材更好）\n建完后用 Shift 排队让他去采黄金。\n派 [ 3 ] 个{{images/unit_worker/villager-japanese.webp}}村民去采{{resources/gold.webp}}，就在{{images/building_sengoku/matsuri.webp}}祭典附近\n继续排村民\n{{general/rally.webp}}把集结点设到你{{images/building_economy/town-center.webp}}城镇中心的{{resources/sheep.webp}}羊上。\n{{general/rally.webp}}把{{images/building_sengoku/matsuri.webp}}祭典的集结点设到第 1 个屋台点（通常是{{resources/boar.webp}}野猪，或者野猪加别的资源，以拿到最高收益）\n***\n祭典选址建议：\n完美：建在黄金和一处林线上，位置安全，方便快速交资源\n不错：建在黄金和你城镇中心附近的散树之间\n***"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s3-n1",
+          "text": "[ 3 ] 个{{images/unit_worker/villager-japanese.webp}}村民会在祭典建好前采完黄金。用这 [ 3 ] 个{{general/build.webp}}一起帮忙把建筑完成\n--->> 交 [ 30 ] {{resources/gold.webp}}黄金\n--->> 买{{resources/wood.webp}}木材（在{{images/building_sengoku/matsuri.webp}}祭典里），买第 1 个屋台{{images/unit_sengoku/yatai.webp}}\n--->> 留 [ 4 ] 个村民继续采{{resources/gold.webp}}黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s4-n1",
+          "text": "{{images/unit_sengoku/yatai.webp}} 第 1 个屋台完成：确认它去了正确的位置\n{{general/rally.webp}} {{images/building_sengoku/matsuri.webp}} 把祭典的集结点设到第 2 个屋台点（通常是{{resources/deer.webp}}鹿，或者鹿加其他资源）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s5-n1",
+          "text": "{{images/unit_worker/villager-japanese.webp}} {{images/unit_worker/villager-japanese.webp}} {{images/unit_worker/villager-japanese.webp}} 继续排村民！一有 [ 50 ] 食物就排第 10 和第 11 个村民。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s6-n1",
+          "text": "当你有 [ 120 ] {{resources/gold.webp}}黄金，且采金村民身上有 [ 10 ] 黄金时 --->> 强制交资源 --->> 买第 2 个屋台{{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s7",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s7-n1",
+          "text": "集结点给第 12 个村民{{images/unit_worker/villager-japanese.webp}}\n第 2 个屋台{{images/unit_sengoku/yatai.webp}}完成：确认它去了正确的位置。\n{{general/rally.webp}} {{images/building_sengoku/matsuri.webp}} 把祭典的集结点设到第 3 个屋台点（通常在本方基地的{{resources/berries.webp}}浆果和{{resources/sheep.webp}}羊之间）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s8",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s8-n1",
+          "text": "当你的{{resources/tree.webp}}树只剩 [ 50 ] 木材时（或者有 [ 50 ] {{resources/wood.webp}}木材，也就是拿到第 2 个屋台{{images/unit_sengoku/yatai.webp}}之后）\n--->> 调 [ 1 ] 个伐木工去{{resources/sheep.webp}}羊，再调 [ 1 ] 个伐木工去{{resources/gold.webp}}黄金。\n这时你该有 [ 40 ] {{resources/gold.webp}}黄金。强制交采金村民{{images/unit_worker/villager-japanese.webp}}的{{resources/gold.webp}}凑到 [ 50 ]，在{{images/building_japanese/farmhouse-1.webp}}房屋里研究「俵」{{images/technology_japanese/towara-1.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s9",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s9-n1",
+          "text": "当{{resources/food.webp}}食物上有 [ 6 ] 人时 --->> 把下一个村民的{{general/rally.webp}}集结点设到{{resources/gold.webp}}黄金。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s10",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s10-n1",
+          "text": "强制交{{images/unit_worker/villager-japanese.webp}}的{{resources/gold.webp}}黄金凑到 [ 130 ] --->> 买木材 --->> 买第 3 个屋台{{images/unit_sengoku/yatai.webp}}\n{{resources/gold.webp}}黄金上的 [ 6 ] 人 --> {{general/rally.webp}}集结点改到{{resources/food.webp}}食物，直到 [ 8 ] 人"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s11",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s11-n1",
+          "text": "提前组好 [ 7 ] 个{{images/unit_worker/villager-japanese.webp}}村民（3 个来自{{resources/gold.webp}}黄金，4 个来自食物）准备升时代\n{{general/rally.webp}}把新{{images/unit_worker/villager-japanese.webp}}村民的集结点设在{{resources/wood.webp}}木材上（优先砍没砍完的{{resources/tree.webp}}树）\n第 3 个{{images/unit_sengoku/yatai.webp}}屋台完成：确认它去了正确的位置\n{{general/rally.webp}}把{{images/building_sengoku/matsuri.webp}}祭典的集结点设到第 4 个屋台点{{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s12",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s12-n1",
+          "text": "开始建旅馆{{images/landmark_sengoku/ryokan.webp}}，用准备好的 [ 7 ] 个{{images/unit_worker/villager-japanese.webp}}村民（[ 4 ] 个来自{{resources/food.webp}}食物，[ 3 ] 个来自黄金）\n把剩下采食物的{{images/unit_worker/villager-japanese.webp}}村民全调到{{resources/tree.webp}}木材上（这期间屋台会提供足够食物，让你不停排新村民）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s13-n1",
+          "text": "旅馆{{images/landmark_sengoku/ryokan.webp}}一建好，你的资源就该够研究第 2 个经济升级{{images/technology_japanese/takezaiku-2.webp}}（在{{images/building_japanese/farmhouse-1.webp}}房屋里），并马上买第 4 个屋台{{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    }
+  ]
+}

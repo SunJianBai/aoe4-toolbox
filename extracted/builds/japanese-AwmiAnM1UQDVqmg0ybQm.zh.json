@@ -1,0 +1,329 @@
+{
+  "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm",
+  "name": "快速马旗本转快城，再接双城镇中心",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/AwmiAnM1UQDVqmg0ybQm",
+  "description": "现代化快城",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s1-n1",
+          "text": "按分配把前 6 个 {{images/unit_worker/villager-japanese.webp}} 拆开（2 个 {{resources/stone.webp}}、1 个 {{resources/gold.webp}}、3 个 {{resources/food.webp}}），之后用 {{general/rally.webp}} 把新 {{images/unit_worker/villager-japanese.webp}} 拉到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s2-n1",
+          "text": "拉 4 个 {{images/unit_worker/villager-japanese.webp}} 朝树林方向 {{general/build.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 1,
+        "stone": 2,
+        "builder": 4
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s3-n1",
+          "text": "从 {{resources/food.webp}} 拉 3 个放到 {{resources/tree.webp}} 上，砍 2 棵 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s4-n1",
+          "text": "{{resources/stone.webp}} 到 225 时，把那 2 个采 {{resources/stone.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 拉去砍那 2 棵 {{resources/tree.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s5-n1",
+          "text": "{{images/technology_japanese/daimyo-manor-1.webp}}，{{general/rally.webp}} 继续设在 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s6",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s6-n1",
+          "text": "4 个升时代的 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s7-n1",
+          "text": "拉 2 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/building_military/stable.webp}}，然后 {{images/building_japanese/farmhouse-1.webp}}，同时排 {{images/unit_japanese/uma-bannerman-2.webp}} 去骚扰和防守（别让他白掉血，你要他活着）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 304,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s8-n1",
+          "text": "{{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s9-n1",
+          "text": "{{resources/food.webp}} 上到 16 个后，{{general/rally.webp}} 新 {{images/unit_worker/villager-japanese.webp}} 到 {{resources/gold.webp}}，直到 {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s10-n1",
+          "text": "{{images/technology_defensive/arrow-slits.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s11-n1",
+          "text": "{{images/landmark_japanese/floating-gate-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s12",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s12-n1",
+          "text": "为依代准备好兵营，以应对封建时代以及其他需求，比如城墙之类"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s13",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s13-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/wood.webp}} 和 {{resources/food.webp}}。爆 {{images/unit_japanese/mounted-samurai-3.webp}} 抢地图控制和 {{resources/relics.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s14",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s14-n1",
+          "text": "{{images/building_japanese/shinto-shrine-3.webp}} 拿 {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s15",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 13,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s15-n1",
+          "text": "该出第二个 {{images/building_economy/town-center.webp}} 了"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s16",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-AwmiAnM1UQDVqmg0ybQm-s16-n1",
+          "text": "之后开始准备兵营，用爆 {{images/unit_japanese/onna-bugeisha-2.webp}} 来对付敌方长矛兵/弩手组合。（别忘了给她们升满近战攻击科技）\n否则，你可以选择在这里打长局或短局。再说一次，要灵活应变，如果对手想一波打死你，或者你没有控制权，就别开第二个城镇中心。动脑子打 :P"
+        }
+      ]
+    }
+  ]
+}

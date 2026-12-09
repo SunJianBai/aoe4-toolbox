@@ -1,0 +1,311 @@
+{
+  "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA",
+  "name": "4:55 2TC Mongol",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/5QQeAZI06xD1qz6tB6WA",
+  "description": "2TC mongol. Pretty strong against civs you cant trush like Rus, Ayyubid, English etc.\nWin condition: Outscale and out eco",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s1-n1",
+          "text": "Pop \"\"Maneuver Arrow\",\n5 {{images/unit_worker/villager-mongols.webp}} on {{resources/food.webp}} and place {{images/building_mongols/ger.webp}} on {{resources/gold.webp}} .\n1 {{images/unit_worker/villager-mongols.webp}} to {{general/build.webp}} {{images/building_mongols/ovoo.webp}} on {{resources/stone.webp}} then {{resources/food.webp}}\n{{images/building_economy/town-center.webp}} unpacked at {{resources/wood.webp}} ( {{general/rally.webp}} starting {{resources/sheep.webp}} to {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 15,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} 2 {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 55,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s4-n1",
+          "text": "Take {{resources/gold.webp}} {{images/unit_worker/villager-mongols.webp}} to {{resources/wood.webp}} when 3900/4000 {{resources/gold.webp}} vein"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 143,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s5-n1",
+          "text": "{{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}} with 2 {{images/unit_worker/villager-mongols.webp}} and remacro {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 149,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} until {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 13,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s7-n1",
+          "text": "Age-up {{images/unit_worker/villager-mongols.webp}} go to {{resources/sheep.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s8-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} up against the main {{images/building_economy/town-center.webp}} with 15 {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 329,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s9-n1",
+          "text": "Remacro for proscouts. {{general/rally.webp}} {{resources/food.webp}} with both {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s10",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s10-n1",
+          "text": "{{images/technology_economy/professional-scouts.webp}} from {{images/building_mongols/ger.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s11",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s11-n1",
+          "text": "{{images/building_military/stable.webp}} on {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s12",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s12-n1",
+          "text": "Remacro and queue 2x {{images/unit_cavalry/scout.webp}} (double produce) and start taking deer home"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s13",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 25,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s13-n1",
+          "text": "{{images/landmark_mongols/steppe-redoubt.webp}} with 8 {{images/unit_worker/villager-mongols.webp}} and remacro for {{images/building_military/barracks.webp}} {{images/building_military/archery-range.webp}} and {{images/building_mongols/prayer-tent.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s14",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 13,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s14-n1",
+          "text": "macro to the left"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s15",
+      "age": 3,
+      "villagerCount": 47,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 16,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-mongols-5QQeAZI06xD1qz6tB6WA-s15-n1",
+          "text": "Now play castle for relics. Use {{images/unit_infantry/crossbowman-3.webp}} and {{images/unit_infantry/spearman-1.webp}} to defend and secure relics with. {{general/build.webp}} towers and pastures to scale economy."
+        }
+      ]
+    }
+  ]
+}

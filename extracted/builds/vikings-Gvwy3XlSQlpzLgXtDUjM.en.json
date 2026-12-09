@@ -1,0 +1,433 @@
+{
+  "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM",
+  "name": "Valdy's 2TC+Valdemar Castle - Copy for me to understand series",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/Gvwy3XlSQlpzLgXtDUjM",
+  "description": "The wanted of Valdemar's Valdemar Castle :) - Timings calculated with Valdemar says (not the exact ones on the video)",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s1-n1",
+          "text": "6 to {{resources/food.webp}} , with 1 {{general/build.webp}} {{images/building_vikings/longhouse.webp}} on {{resources/berries.webp}}\n{{general/rally.webp}} 2 to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s2-n1",
+          "text": "Make 2x {{images/unit_vikings/bondi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 66,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s3-n1",
+          "text": "Now {{general/rally.webp}} {{resources/gold.webp}} until 4"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 88,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s4-n1",
+          "text": "Having 50 {{resources/wood.webp}} , send them to {{resources/gold.webp}} too."
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s5-n1",
+          "text": "Now {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 138,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s6-n1",
+          "text": "At 200 {{resources/gold.webp}} (3900 left on deposit), those 4 go to {{resources/stone.webp}}\n5 {{resources/food.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 153,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s7-n1",
+          "text": "Start {{ages/age_2.webp}} {{images/landmark_vikings/konungr-hall.webp}} with 2 from {{resources/food.webp}} and back to {{resources/food.webp}}\nSend all (2) {{resources/food.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s8",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 1,
+        "builder": 2
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s8-n1",
+          "text": "Having 400 {{resources/wood.webp}} , move 9 vils on {{resources/deer.webp}} to be ready building {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s9",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s9-n1",
+          "text": "All (4) {{resources/stone.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 298,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s10-n1",
+          "text": "{{images/landmark_vikings/konungr-hall.webp}} finishes at 4:58\n{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} with 9"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s11-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_vikings/longhouse.webp}} with 5"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s12-n1",
+          "text": "2nd {{images/building_economy/town-center.webp}} finishes, which {{general/rally.webp}} {{resources/deer.webp}} other {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s13",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s13-n1",
+          "text": "3 {{resources/wood.webp}} to {{resources/gold.webp}} with {{general/build.webp}} {{images/building_military/barracks.webp}} , make some {{images/unit_vikings/bondi.webp}} , get uprade for them"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s14-n1",
+          "text": "3 {{resources/wood.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s15",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s15-n1",
+          "text": "{{general/build.webp}} 3rd {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s16",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s16-n1",
+          "text": "Make {{images/unit_vikings/shield-maiden.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s17",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 7,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s17-n1",
+          "text": "Make {{images/technology_vikings/pasture-and-loom.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s18",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s18-n1",
+          "text": "4 {{resources/wood.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s19",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 3,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s19-n1",
+          "text": "{{general/build.webp}} 4th {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s20",
+      "age": 2,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 12,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 560,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s20-n1",
+          "text": "Start {{ages/age_3.webp}} {{images/landmark_vikings/valdemar-castle.webp}} with 8 from {{resources/food.webp}} and back to\n7 {{resources/food.webp}} to {{resources/wood.webp}} , Research {{images/technology_economy/double-broadaxe.webp}} when possible\nCan make {{images/building_military/archery-range.webp}} for {{images/unit_infantry/crossbowman-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s21",
+      "age": 3,
+      "villagerCount": 47,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 26,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s21-n1",
+          "text": "{{images/landmark_vikings/valdemar-castle.webp}} finishes at 10:30,\nMake the villager distrubution something like that as the BO get mixed up who get where at this point xd"
+        }
+      ]
+    }
+  ]
+}

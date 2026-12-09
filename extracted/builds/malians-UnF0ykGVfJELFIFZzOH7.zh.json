@@ -1,0 +1,185 @@
+{
+  "id": "preset-malians-UnF0ykGVfJELFIFZzOH7",
+  "name": "马里基础建序 - ChillyEmpire",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Skill",
+  "source": "https://aoe4guides.com/builds/UnF0ykGVfJELFIFZzOH7",
+  "description": "ChillyEmpire 制作的马里简易 顺序，已按第 9 赛季改动调整。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s1-n1",
+          "text": "排队 {{images/unit_worker/villager-malians.webp}} ， {{general/rally.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s2-n1",
+          "text": "5 个 {{images/unit_worker/villager-malians.webp}} 去 {{resources/tree.webp}} ，然后 Shift 点 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager-malians.webp}} 去 {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} ，并在它周围建 6 个 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s3-n1",
+          "text": "{{images/unit_worker/villager-malians.webp}} 建完 {{images/building_economy/house.webp}} 后去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s4-n1",
+          "text": "目标 10 个 {{images/unit_worker/villager-malians.webp}} 在 {{resources/sheep.webp}} ，然后把集结点改到另一处 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s5-n1",
+          "text": "4 个 {{images/unit_worker/villager-malians.webp}} 从 {{resources/sheep.webp}} 调出， {{general/build.webp}} {{images/landmark_malians/mansa-quarry-2.webp}} 升时代。"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s6-n1",
+          "text": "所有 {{images/unit_worker/villager-malians.webp}} 除留 4 个外，从 {{resources/sheep.webp}} 转去 {{images/building_economy/lumber-camp.webp}} 采 {{resources/wood.webp}} （木材不够就先砍 {{resources/tree.webp}} ，再补 {{images/building_economy/lumber-camp.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s7-n1",
+          "text": "{{general/build.webp}} 2 个 {{images/building_economy/mill.webp}} （1 个在城镇中心旁，1 个在浆果旁），并在中间空出 4x4 的区域周围建 6 个 {{images/building_malians/cattle-ranch-2.webp}} 。\n持续生产 {{resources/cattle.webp}} ，直到把所有 {{images/building_malians/cattle-ranch-2.webp}} 都装满（共 18 头）。\n需要时 {{general/rally.webp}} 到 {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s8-n1",
+          "text": "派 10-12 个 {{images/unit_worker/villager-malians.webp}} 用 {{images/landmark_malians/grand-fulani-corral-2.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s9",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-UnF0ykGVfJELFIFZzOH7-s9-n1",
+          "text": "大量生产 {{images/unit_malians/sofa-2.webp}} 和 {{images/unit_infantry/archer-2.webp}} 。 {{general/build.webp}} 一座 {{images/building_religious/mosque.webp}} ，开始捡 {{resources/relics.webp}}\n此时还应该 {{general/build.webp}} 另一个 {{images/building_malians/pit-mine-1.webp}} 。"
+        }
+      ]
+    }
+  ]
+}

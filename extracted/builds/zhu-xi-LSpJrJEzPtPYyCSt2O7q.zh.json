@@ -1,0 +1,151 @@
+{
+  "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q",
+  "name": "朱熹封建压制 - Beastyqt",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "Krayt",
+  "source": "https://aoe4guides.com/builds/LSpJrJEzPtPYyCSt2O7q",
+  "description": "https://www.youtube.com/watch?v=krRp71V0lDE",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s1-n1",
+          "text": "4 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} | {{images/unit_chinese/imperial-official.webp}} 监督 {{images/building_economy/mill.webp}} | 送 {{resources/sheep.webp}}\n1 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_chinese/village.webp}}，然后去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s2-n1",
+          "text": "+1 {{images/unit_worker/villager-china.webp}} 去 {{resources/gold.webp}} | {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s3-n1",
+          "text": "+2 {{images/unit_worker/villager-china.webp}} 去 {{resources/sheep.webp}}\n+2 {{images/unit_worker/villager-china.webp}} 去 {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s4-n1",
+          "text": "采 {{resources/gold.webp}} 的 1 个 {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s5-n1",
+          "text": "留 4 {{images/unit_worker/villager-china.webp}} 在 {{resources/food.webp}}，其余去 {{resources/tree.webp}}\n{{general/build.webp}} {{images/building_economy/lumber-camp.webp}} 并 {{general/rally.webp}} 到 {{resources/wood.webp}}，直到 10 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s6-n1",
+          "text": "补 1 个 {{images/unit_chinese/imperial-official.webp}} 监督 {{images/building_economy/lumber-camp.webp}}\n{{general/rally.webp}} {{resources/food.webp}}\n在 {{images/landmark_zhuxi/jiangnan-tower-2.webp}} 附近 {{general/build.webp}} 2 个 {{images/building_military/archery-range.webp}} 和 1 个 {{images/building_military/barracks.webp}} 或 {{images/building_military/stable.webp}}（看对面是什么文明）"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-LSpJrJEzPtPYyCSt2O7q-s7-n1",
+          "text": "继续出 {{images/unit_chinese/zhuge-nu-2.webp}} 等兵，村民数量保持平衡\n从 {{images/building_economy/mill.webp}} 和 {{images/building_economy/lumber-camp.webp}} 收取 {{resources/gold.webp}}"
+        }
+      ]
+    }
+  ]
+}

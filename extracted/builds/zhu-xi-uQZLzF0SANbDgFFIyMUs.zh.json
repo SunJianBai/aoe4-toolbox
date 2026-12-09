@@ -1,0 +1,467 @@
+{
+  "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs",
+  "name": "VortiX 朱熹建序",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "Ceset",
+  "source": "https://aoe4guides.com/builds/uQZLzF0SANbDgFFIyMUs",
+  "description": "GOAT VortiX 的完美 顺序，助你上分。别忘了看视频了解更多进阶技巧。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s1-n1",
+          "text": "5 {{images/unit_worker/villager-china.webp}} {{images/building_economy/mill.webp}} 收所有 {{resources/sheep.webp}}，还有 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s2-n1",
+          "text": "第 1 个 {{images/unit_worker/villager-china.webp}} -> {{images/building_chinese/village.webp}}，然后"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s3-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-china.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": []
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s5-n1",
+          "text": "把 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} 拉去 {{images/landmark_zhuxi/mount-lu-academy-1.webp}} 和 {{resources/gold.webp}} / {{general/rally.webp}} {{resources/wood.webp}} 一段时间"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s6-n1",
+          "text": "出 {{images/unit_chinese/imperial-official.webp}} 监督 {{images/building_economy/lumber-camp.webp}} / 城镇中心旁第一棵树砍完后，派 {{resources/wood.webp}} {{images/unit_worker/villager-china.webp}} 去建 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s7",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} / 把 {{images/unit_chinese/imperial-official.webp}} 从 {{images/building_economy/mill.webp}} 调到 {{resources/gold.webp}}，让村民交资源，再回磨坊一次。别忘了手动收税。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s8",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s8-n1",
+          "text": "{{resources/wood.webp}} {{general/rally.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s9-n1",
+          "text": "点 {{images/technology_economy/professional-scouts.webp}}，造 {{images/building_military/stable.webp}}，2 个 {{images/unit_worker/villager-china.webp}} 从 {{resources/wood.webp}} 过来。别忘了让 {{images/unit_chinese/imperial-official.webp}} 监督 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s10",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s10-n1",
+          "text": "2 {{images/unit_worker/villager-china.webp}} 继续建 {{images/building_military/stable.webp}} / 出第 3 个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s11",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s11-n1",
+          "text": "出 5 {{images/unit_cavalry/scout.webp}}，开始采 {{resources/deer.webp}} 送到 {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s12",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s12-n1",
+          "text": "继续 {{general/rally.webp}} {{images/unit_worker/villager-china.webp}} 采 {{resources/wood.webp}} 到 10 / 研究 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s13-n1",
+          "text": "根据对局出 {{images/building_military/barracks.webp}} 或 {{images/building_military/archery-range.webp}} 或 {{images/building_military/stable.webp}}。基本就是狂拍产兵建筑。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s14",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s14-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-china.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s15",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s15-n1",
+          "text": "研究 {{images/technology_economy/double-broadaxe.webp}} 后开始暴兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s16",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s16-n1",
+          "text": "之后就是持续出兵。压制并骚扰。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s17",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s17-n1",
+          "text": "别忘了用你的 {{images/ability_zhuxi/ability-provincial-levy.webp}} / 继续吃 {{resources/deer.webp}} 并保护你的 {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s18",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 560,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s18-n1",
+          "text": "造 {{images/building_technology/blacksmith.webp}} 研究 {{images/technology_military/steeled-arrow.webp}} 和"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s19",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s19-n1",
+          "text": "别忘了出第 4 个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s20",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s20-n1",
+          "text": "觉得伤害打够了就可以推进。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s21",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 10,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 710,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s21-n1",
+          "text": "{{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s22",
+      "age": 3,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 11,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 750,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s22-n1",
+          "text": "{{general/build.webp}} {{images/building_religious/monastery.webp}} 并收集 {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s23",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s23-n1",
+          "text": "出 {{images/unit_cavalry/lancer-3.webp}} 和 {{images/unit_chinese/zhuge-nu-2.webp}}，或其他克制对手的配兵。拿到城堡时代军事升级 {{images/technology_military/platecutter-point.webp}} {{images/technology_military/angled-surfaces.webp}}。暴兵取胜。"
+        }
+      ]
+    }
+  ]
+}

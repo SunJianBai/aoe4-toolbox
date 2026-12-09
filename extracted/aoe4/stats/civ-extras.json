@@ -1,0 +1,26 @@
+{
+ "generatedAt": "2026-11-29T17:30:09.368Z",
+ "source": "Age of Empires IV Attrib.sga (chinese/dynasty upgrades)",
+ "dynasties": [
+  {
+   "id": "player_dynasty0_chi",
+   "name": "唐朝",
+   "icon": "/aoe4/images/game_ability_chinese_historic/tang_swap.webp"
+  },
+  {
+   "id": "player_dynasty1_chi",
+   "name": "宋朝",
+   "icon": "/aoe4/images/game_ability_chinese_historic/song_swap.webp"
+  },
+  {
+   "id": "player_dynasty2_chi",
+   "name": "元朝",
+   "icon": "/aoe4/images/game_ability_chinese_historic/yuan_swap.webp"
+  },
+  {
+   "id": "player_dynasty3_chi",
+   "name": "明朝",
+   "icon": "/aoe4/images/game_ability_chinese_historic/ming_swap.webp"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2",
+  "name": "2TC (2026) - copy",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "rrrrrrrrr",
+  "source": "https://aoe4guides.com/builds/KjwXPTgiEsS3OwGnMBI2",
+  "description": "See linked video for the guide",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 23,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} (when 200 move gold to wood)"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 69,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s3-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 126,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s4-n1",
+          "text": "Start aging up with 2 {{images/unit_worker/villager.webp}} on {{images/landmark_hre/aachen-chapel.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s5-n1",
+          "text": "Macro 4 {{images/unit_worker/villager.webp}} to {{resources/stone.webp}} , 4 on {{resources/food.webp}} and {{general/rally.webp}} {{resources/wood.webp}} until 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 4,
+        "builder": 1
+      },
+      "timeSeconds": 188,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s6-n1",
+          "text": "Take 1 {{images/unit_worker/villager.webp}} from landmark to {{resources/wood.webp}} when chapel is 50% done."
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s7",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s7-n1",
+          "text": "Drop the 2nd {{images/building_economy/town-center.webp}} immediately with 8+ vills."
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-KjwXPTgiEsS3OwGnMBI2-s8-n1",
+          "text": "See guide for additional steps for 2tc defense and 2tc fc"
+        }
+      ]
+    }
+  ]
+}

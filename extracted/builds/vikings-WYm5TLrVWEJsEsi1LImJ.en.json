@@ -1,0 +1,93 @@
+{
+  "id": "preset-vikings-WYm5TLrVWEJsEsi1LImJ",
+  "name": "The Only VIKINGS Build You'll Need To Get Conqueror - Swaggy Professor",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/WYm5TLrVWEJsEsi1LImJ",
+  "description": "The Only VIKINGS You'll Need To Get Conqueror by Swaggy Professor. This is a Boom 2 TC to take advantage of Viking automatically training Villagers for free.\nNote: I made this version of the to be as accurate as possible to the original as shown in the video. This may make it a bit harder to fully grasp at first.\nFor a more simpler version, please check out murtuk's version here: https://aoe4guides.com/builds/eDD62wG5UJ5InP5OygNR\nCheers!",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-WYm5TLrVWEJsEsi1LImJ-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-WYm5TLrVWEJsEsi1LImJ-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}\nRally 3 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} (also {{general/build.webp}} {{images/building_economy/mining-camp.webp}} )\n1 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} builds {{images/building_vikings/longhouse.webp}} on corner of {{images/building_economy/town-center.webp}} away from {{resources/wood.webp}}\nRally new {{images/unit_worker/villager.webp}} to {{resources/tree.webp}}\nWhen there is 3900 Gold left in {{resources/gold.webp}} vein, send 3 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-WYm5TLrVWEJsEsi1LImJ-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-vikings-WYm5TLrVWEJsEsi1LImJ-s2-n1",
+          "text": "2 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_vikings/konungr-hall.webp}} (or {{images/landmark_vikings/baugr-fort.webp}} if preferred)\nAll other {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} go to {{resources/tree.webp}}\nRally 2 new {{images/unit_worker/villager.webp}} to {{resources/stone.webp}} (also {{general/build.webp}} {{images/building_economy/mining-camp.webp}} )\nSend 3 {{resources/tree.webp}} {{images/unit_worker/villager.webp}} also to {{resources/stone.webp}}\nThen Rally new {{images/unit_worker/villager.webp}} back to {{resources/tree.webp}}\nWhen 8 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} , Rally new {{images/unit_worker/villager.webp}} to {{general/build.webp}} Landmark"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-WYm5TLrVWEJsEsi1LImJ-s3",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 5,
+        "builder": 3
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-vikings-WYm5TLrVWEJsEsi1LImJ-s3-n1",
+          "text": "When there is 900 {{resources/stone.webp}} left in {{resources/stone.webp}} vein:\n9 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} near {{resources/wood.webp}}\nSend all {{resources/stone.webp}} and Landmark {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} near 2nd {{images/building_economy/town-center.webp}}\nWhen 2nd {{images/building_economy/town-center.webp}} finishes, 9 builder {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-WYm5TLrVWEJsEsi1LImJ-s4",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 20,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-vikings-WYm5TLrVWEJsEsi1LImJ-s4-n1",
+          "text": "[If your opponent is planning to attack you]\nPut {{images/unit_worker/villager.webp}} equally between {{resources/food.webp}} / {{resources/wood.webp}} / {{resources/gold.webp}} to make {{images/unit_vikings/bondi.webp}} and {{images/unit_vikings/shield-maiden.webp}}\n[If opponent is not planning to attack you]\nPut all {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}\nUpgrade 2 {{images/building_vikings/longhouse.webp}} with {{images/technology_vikings/bee-skeps.webp}}\n{{general/build.webp}} more {{images/building_vikings/longhouse.webp}} and upgrade with {{images/technology_vikings/smithy.webp}} -> {{images/technology_vikings/pasture-and-loom.webp}}\nMake sure to make {{images/unit_vikings/volur.webp}} and {{general/build.webp}} {{images/building_vikings/sacred-grove.webp}} on {{resources/relics.webp}}"
+        }
+      ]
+    }
+  ]
+}

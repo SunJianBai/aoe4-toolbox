@@ -1,0 +1,148 @@
+{
+  "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz",
+  "name": "金帐汗国 6 分钟最佳 2TC",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Skimsh",
+  "source": "https://aoe4guides.com/builds/HVKBR95daLKot8GKK5Hz",
+  "description": "这是金帐汗国最快的第 2 个城镇中心，用可汗和秃儿忽特开始骚扰或防守。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s1-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}}，然后 2 个 {{images/unit_worker/villager-mongols.webp}} 采 {{resources/sheep.webp}}，1 个 {{general/build.webp}} {{images/building_mongols/ovoo.webp}}，1 个 {{general/build.webp}} {{images/building_mongols/ger.webp}}，1 个 {{general/build.webp}} {{images/landmark_golden_horde/golden_tent.webp}}，之后 3 个建造者都去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s2-n1",
+          "text": "有 200 {{resources/gold.webp}} 时把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 转去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s3-n1",
+          "text": "{{resources/food.webp}} 上有 11 个时，{{general/rally.webp}} 到 {{resources/tree.webp}}（村民分散到不同树）"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s4-n1",
+          "text": "用 {{images/technology_golden_horde/khan-and-torguuds.webp}} 或 {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} 升时代（排完下一批村民后再把 6 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 转去 {{resources/wood.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s5-n1",
+          "text": "升时代后排队造 {{images/unit_golden_horde/khan.webp}} 和 {{images/unit_golden_horde/torguud.webp}}\n升时代会在你凑够 {{resources/wood.webp}} 前就完成，继续采集，\n用 {{images/unit_golden_horde/khan.webp}} 和 {{images/unit_golden_horde/torguud.webp}} 防守或骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s6",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 16
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s6-n1",
+          "text": "{{resources/wood.webp}} 够了就 {{general/build.webp}} 第 2 个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-HVKBR95daLKot8GKK5Hz-s7-n1",
+          "text": "重新调配，然后按局势调整。"
+        }
+      ]
+    }
+  ]
+}

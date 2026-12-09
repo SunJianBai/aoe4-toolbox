@@ -1,0 +1,151 @@
+{
+  "id": "preset-french-GAKqft1V1H4m6iA6oTqq",
+  "name": "Beasty's Wheelbarrow opener",
+  "civilization": "french",
+  "matchup": "",
+  "author": "Kwts",
+  "source": "https://aoe4guides.com/builds/GAKqft1V1H4m6iA6oTqq",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s1-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} + {{images/building_economy/house.webp}} , {{general/rally.webp}} on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 35,
+      "notes": [
+        {
+          "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s2-n1",
+          "text": "As soon as {{images/building_economy/mill.webp}} is done research {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s3",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s3-n1",
+          "text": "Age up with 4 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}} , 3 {{images/unit_worker/villager.webp}} go to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s4-n1",
+          "text": "{{general/rally.webp}} 2 on {{resources/food.webp}} , 3 on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s5-n1",
+          "text": "{{images/unit_french/royal-knight-2.webp}} + {{images/technology_economy/specialized-pick.webp}} , research {{images/technology_economy/horticulture.webp}} or {{images/technology_economy/survival-techniques.webp}} as soon as possible and eventually {{images/technology_economy/double-broadaxe.webp}} , {{general/rally.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s6",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 6,
+        "gold": 6,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} or {{images/building_military/stable.webp}} depending on situation. Maintain 8-10 vils on {{resources/gold.webp}} if you are going full {{images/unit_french/royal-knight-2.webp}} , else switch to wood to produce {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s7",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-french-GAKqft1V1H4m6iA6oTqq-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}} and research {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    }
+  ]
+}

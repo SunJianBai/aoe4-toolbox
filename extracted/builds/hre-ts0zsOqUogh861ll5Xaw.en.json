@@ -1,0 +1,263 @@
+{
+  "id": "preset-hre-ts0zsOqUogh861ll5Xaw",
+  "name": "Beasty fast imp",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "daltor",
+  "source": "https://aoe4guides.com/builds/ts0zsOqUogh861ll5Xaw",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s1-n1",
+          "text": "{{images/unit_hre/prelate.webp}} pushes deer into mill\n1st {{images/unit_worker/villager.webp}} {{general/rally.webp}} {{resources/deer.webp}}\n2nd {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} on top of TC then {{general/build.webp}} {{images/building_economy/mining-camp.webp}} on {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} till 2"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s3-n1",
+          "text": "2 {{general/build.webp}} {{images/landmark_hre/meinwerk-palace.webp}} on top of gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} after 2 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s5",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s5-n1",
+          "text": "still {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s6",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": []
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s7-n1",
+          "text": "{{general/build.webp}} {{images/landmark_hre/regnitz-cathedral.webp}} with 8 from deer or sheep + remacro\nsend {{images/unit_hre/prelate.webp}} to relic\nMake extra {{images/unit_hre/prelate.webp}} from TC for relic pickup\n{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s8",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s8-n1",
+          "text": "remacro after {{images/landmark_hre/regnitz-cathedral.webp}} done, queue {{images/unit_hre/prelate.webp}} immediately after finishing from regnitz\nwant 4 prelates minimum"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s9",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": []
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s10",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 32,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s10-n1",
+          "text": "move all {{images/unit_worker/villager.webp}} to food @ 950 gold, relics will get you the rest"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s11",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 17
+      },
+      "timeSeconds": 580,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s11-n1",
+          "text": "drop {{images/landmark_hre/palace-of-swabia.webp}} on woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s12",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 0,
+        "stone": 10,
+        "builder": 0
+      },
+      "timeSeconds": 660,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_defensive/outpost.webp}} and place relics for defense\n{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s13",
+      "age": 2,
+      "villagerCount": 65,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 43,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 840,
+      "notes": [
+        {
+          "id": "preset-hre-ts0zsOqUogh861ll5Xaw-s13-n1",
+          "text": "after stone for all towers, move to gold\nstart {{images/building_religious/monastery.webp}} {{images/building_economy/farm.webp}} and {{general/build.webp}} {{images/building_military/barracks.webp}} {{images/building_military/stable.webp}} for {{images/unit_infantry/man-at-arms-1.webp}} {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    }
+  ]
+}

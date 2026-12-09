@@ -1,0 +1,251 @@
+{
+  "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf",
+  "name": "(2026) Fast Keshik + Torguuds Into Aggro/FC",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/InVCf1SztRCvgzi1gEFf",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s1-n1",
+          "text": "4 {{images/unit_worker/villager-mongols.webp}} to {{resources/sheep.webp}} & 1 {{images/unit_worker/villager-mongols.webp}} to {{general/build.webp}} {{images/building_mongols/ovoo.webp}} -> {{images/landmark_golden_horde/golden_tent.webp}} -> {{images/building_mongols/ger.webp}} on {{resources/gold.webp}} and gather with that vill"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 37,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s2-n1",
+          "text": "Go up to 7 {{images/unit_worker/villager-mongols.webp}} on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 76,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s3-n1",
+          "text": "then 2 on {{resources/gold.webp}} (including {{images/building_mongols/ger.webp}} villager)"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 112,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s4-n1",
+          "text": "{{general/rally.webp}} back to {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 171,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s5-n1",
+          "text": "Khan age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s6-n1",
+          "text": "Split {{images/unit_worker/villager-mongols.webp}} & {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s7",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s7-n1",
+          "text": "Premove {{resources/wood.webp}} {{images/unit_worker/villager-mongols.webp}} to 2nd stone for {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 277,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_mongols/ovoo.webp}} & {{images/building_military/stable.webp}} immediately and queue up {{images/unit_golden_horde/khan.webp}} & {{images/unit_golden_horde/torguud.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 316,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s9-n1",
+          "text": "Queue up {{images/unit_mongols/keshik-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s10-n1",
+          "text": "When 2 keshiks 2 torguuds and khan start harassing"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s11-n1",
+          "text": "Take {{resources/deer.webp}} with 5 {{images/unit_worker/villager-mongols.webp}} and {{general/build.webp}} {{images/building_golden_horde/fortified_outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-InVCf1SztRCvgzi1gEFf-s12-n1",
+          "text": "Play game out your way. If opp makes units in feudal and u can fight, then play feudal. If they go castle go units, deny res, then castle after them.\nAlways go {{images/technology_golden_horde/golden_tent_lumber_shields_age3.webp}} for 200w/pm and+2 armor. In age 4 both landmarks are good"
+        }
+      ]
+    }
+  ]
+}

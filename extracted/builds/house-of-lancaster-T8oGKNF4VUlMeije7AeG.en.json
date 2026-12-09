@@ -1,0 +1,165 @@
+{
+  "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG",
+  "name": "Swaggy Professor's House of Lancaster 2TC Build into Castle",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "Bane",
+  "source": "https://aoe4guides.com/builds/T8oGKNF4VUlMeije7AeG",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s1-n1",
+          "text": "All {{images/unit_worker/villager.webp}} on food, rally on {{resources/gold.webp}} and {{general/build.webp}} {{images/building_economy/house.webp}} next to gold (make sure not to block where you will put your {{images/landmark_lancaster/lancaster_castle.webp}} and {{images/building_lancaster/manor.webp}} !!)"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s2-n1",
+          "text": "Use {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/landmark_lancaster/lancaster_castle.webp}} on top of {{resources/gold.webp}} and whatever resources you have near {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s3-n1",
+          "text": "Rearrange your {{images/unit_worker/villager.webp}} to go to {{resources/stone.webp}} and {{resources/wood.webp}} , and rally on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s4",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s4-n1",
+          "text": "Once {{ages/age_2.webp}} is done, take age up {{images/unit_worker/villager.webp}} to construct {{images/building_lancaster/manor.webp}} wherever its radius hits the most resources, ideally {{resources/gold.webp}} and {{resources/sheep.webp}} worst case"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s5",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 9,
+        "gold": 0,
+        "stone": 4,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s5-n1",
+          "text": "Once you hit 8 {{images/unit_worker/villager.webp}} , rally to {{resources/tree.webp}} outside of {{images/building_economy/town-center.webp}} (or hit the Woodline where the {{images/unit_worker/villager.webp}} will be in the {{images/building_lancaster/manor.webp}} radius)"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s6",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 9
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s6-n1",
+          "text": "When you hit 400 {{resources/wood.webp}} and 300 {{resources/stone.webp}} , take 8-10 {{images/unit_worker/villager.webp}} and go {{general/build.webp}} your 2nd {{images/building_economy/town-center.webp}} , (on top of {{resources/berries.webp}} and/or {{images/building_lancaster/manor.webp}} ) rally both {{images/building_economy/town-center.webp}} on sheep and take 8 more {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} (If opponent is trying to rush, reposition your {{images/building_economy/town-center.webp}} to where it can be safe and construct {{images/building_military/barracks.webp}} and {{images/unit_infantry/spearman-1.webp}} or whatever is applicable to the situation)"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s7",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s7-n1",
+          "text": "Once {{images/building_economy/town-center.webp}} construction is complete, take all construction {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s8",
+      "age": 1,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-T8oGKNF4VUlMeije7AeG-s8-n1",
+          "text": "When applicable, go drop {{images/landmark_english/the-white-tower.webp}} right next to your {{images/building_economy/town-center.webp}} or wherever it can protect your area"
+        }
+      ]
+    }
+  ]
+}

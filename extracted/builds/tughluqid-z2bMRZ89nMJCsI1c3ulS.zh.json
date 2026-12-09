@@ -1,0 +1,112 @@
+{
+  "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS",
+  "name": "图格鲁克治疗象 2 时代进攻",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Siro",
+  "source": "https://aoe4guides.com/builds/z2bMRZ89nMJCsI1c3ulS",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s1",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager-delhi.webp}} -> {{resources/berries.webp}}\n训练 2 个 {{images/unit_tughluq/worker_elephant.webp}} ，1 个去 {{resources/gold.webp}} / 1 个探图找 {{resources/sheep.webp}}\n{{general/rally.webp}} 到 2 个 {{images/unit_worker/villager-delhi.webp}} 采 {{resources/gold.webp}} ，然后 {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 137,
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s2-n1",
+          "text": "{{general/build.webp}} {{images/landmark_delhi/dome-of-the-faith.webp}} ：2 个 {{images/unit_worker/villager-delhi.webp}} 采 {{resources/berries.webp}} 加 2 个 {{images/unit_worker/villager-delhi.webp}} 采 {{resources/sheep.webp}}\n2 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/sheep.webp}} -> {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} 到 2 个 {{images/unit_worker/villager-delhi.webp}} （侦察 {{images/unit_tughluq/worker_elephant.webp}} -> {{resources/wood.webp}} ）\n{{images/unit_worker/villager-delhi.webp}} 采 {{resources/sheep.webp}} -> {{images/building_economy/house.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s3",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s3-n1",
+          "text": "立刻 -> {{images/unit_tughluq/healer_elephant.webp}} -> 大象经济 1 -> {{images/unit_tughluq/healer_elephant.webp}} -> {{images/unit_tughluq/healer_elephant.webp}} -> {{images/unit_tughluq/healer_elephant.webp}} -> {{images/unit_tughluq/healer_elephant.webp}}\n4 个 {{images/unit_worker/villager-delhi.webp}} 2 时代建造工 -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s4",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 276,
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s4-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} -> {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} （ {{images/building_military/stable.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s5",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s5-n1",
+          "text": "不停造 {{images/unit_tughluq/healer_elephant.webp}} ！"
+        }
+      ]
+    }
+  ]
+}

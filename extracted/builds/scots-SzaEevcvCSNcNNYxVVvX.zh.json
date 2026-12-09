@@ -1,0 +1,208 @@
+{
+  "id": "preset-scots-SzaEevcvCSNcNNYxVVvX",
+  "name": "Swaggy 的重装步兵阴招 - 供我理解这套系列的副本",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/SzaEevcvCSNcNNYxVVvX",
+  "description": "史上第一个苏格兰阴招（带重装步兵） ，出自 Swaggy Professor",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s1-n1",
+          "text": "2 名 {{resources/food.webp}} + 3 名 {{resources/wood.webp}} （只跑 1 趟 -30），+1 头 {{images/unit_scots/highland-cattle.webp}} 去 {{resources/berries.webp}}\n1 名 {{general/build.webp}} 去 {{resources/gold.webp}} ，用 {{images/building_scots/tower-house.webp}} + {{images/building_economy/mining-camp.webp}} 建在黄金上\n再 {{general/rally.webp}} 2 名到 {{resources/gold.webp}} 帮建造，之后这 3 名留在 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s2-n1",
+          "text": "跑完 1 趟后，3 名 {{resources/wood.webp}} 转 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s3-n1",
+          "text": "现在 {{general/rally.webp}} 设 {{resources/food.webp}} 直到升时代\n再出 3 头 {{images/unit_scots/highland-cattle.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s4-n1",
+          "text": "{{images/building_scots/tower-house.webp}} 建好\n出 5 头 {{images/unit_scots/highland-cattle.webp}} ，从 {{images/building_scots/tower-house.webp}} 出，各放到 {{resources/berries.webp}} 附近"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": []
+    },
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 175,
+      "notes": [
+        {
+          "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s6-n1",
+          "text": "开始升 {{ages/age_2.webp}} {{images/landmark_scots/abbey-of-the-isles.webp}} ，用 3 名采 {{resources/food.webp}} 的村民（建完回 {{resources/food.webp}} ）\n5 名 {{resources/food.webp}} 转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/barracks.webp}} + {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 292,
+      "notes": [
+        {
+          "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s8-n1",
+          "text": "{{ages/age_2.webp}} 在 4:52 完成，出 10 个 {{images/unit_infantry/man-at-arms-1.webp}}\n把地标的 {{images/ability_scots/ability-move-saints-relic.webp}} 放进 {{images/building_military/barracks.webp}}\n派一名采 {{resources/food.webp}} 的村民去敌方基地附近 {{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s9",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s9-n1",
+          "text": "当矿点只剩 3500 {{resources/gold.webp}} 时，把 3 名 {{resources/gold.webp}} 转 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s10",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-scots-SzaEevcvCSNcNNYxVVvX-s10-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} 建好，研发 {{images/technology_military/iron-undermesh.webp}}\n把地标的 {{images/ability_scots/ability-move-saints-relic.webp}} 放进 {{images/building_technology/blacksmith.webp}} ，加快研发还能回血\n出完 10 个 {{images/unit_infantry/man-at-arms-1.webp}} 后出 {{images/unit_scots/cateran.webp}} ，需要时 {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh",
+  "name": "快速城堡沙漠掠夺者",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Samsteroni",
+  "source": "https://aoe4guides.com/builds/GC1dWyNvNDwbri91TTuh",
+  "description": "Beasty 团队局快速城堡沙漠掠夺者（见 50 分钟处）",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s1-n1",
+          "text": "前 7 个 {{images/unit_worker/villager-abbasid.webp}} -> {{images/landmark_abbasid/house-of-wisdom.webp}} {{images/building_economy/mill.webp}} {{images/building_economy/house.webp}} {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s2-n1",
+          "text": "{{general/rally.webp}} 到 {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}，直到 3 个 {{images/unit_worker/villager-abbasid.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s3-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/sheep.webp}}，直到 {{ages/age_2.webp}} {{images/technology_ayyubids/culture-wing-logistics-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s4-n1",
+          "text": "把 3 个 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/sheep.webp}} 移到 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s5",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s5-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s6-n1",
+          "text": "{{images/building_economy/house.webp}} 之后，把 3 个 {{images/unit_worker/villager-abbasid.webp}} 从 {{resources/tree.webp}} 移到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s7",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s7-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s8",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 2,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s8-n1",
+          "text": "{{general/rally.webp}} 至 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s9",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s9-n1",
+          "text": "从 {{resources/food.webp}} 拉人去 {{resources/gold.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s10",
+      "age": 1,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 19,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-GC1dWyNvNDwbri91TTuh-s10-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/wood.webp}} -> 补 {{images/building_military/stable.webp}} 和 {{images/building_technology/blacksmith.webp}} + 升经济科技 {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    }
+  ]
+}

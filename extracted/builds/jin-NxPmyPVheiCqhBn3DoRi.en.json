@@ -1,0 +1,219 @@
+{
+  "id": "preset-jin-NxPmyPVheiCqhBn3DoRi",
+  "name": "BeastyqtSC2 timing attack build.",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "Zubatch",
+  "source": "https://aoe4guides.com/builds/NxPmyPVheiCqhBn3DoRi",
+  "description": "Agro based on BeastyqtSC2 video",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s1-n1",
+          "text": "{{images/unit_jin/mounted-villager.webp}} {{general/build.webp}} house and mining camp {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s2-n1",
+          "text": "{{images/unit_jin/mounted-villager.webp}} {{general/build.webp}} only"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s4-n1",
+          "text": "2x {{images/unit_jin/mounted-villager.webp}} : {{images/landmark_jin/great-pasture.webp}} start 2:30 end 3:55 and the 2x {{images/unit_jin/mounted-villager.webp}} goes to sheep"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s5",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s6",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s7",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s7-n1",
+          "text": "Constant make {{images/unit_jin/iron-pagoda.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s8-n1",
+          "text": "add a {{images/building_military/stable.webp}} and contiue on wood until 6\nif u are against a infrantary civ makes {{images/unit_jin/iron-pagoda.webp}} and {{images/unit_jin/mohe-tribesman.webp}} play agressive. 6 on wood is ok to spam 2x {{images/unit_jin/mohe-tribesman.webp}}\nIf u are against horse civ makes only {{images/unit_jin/iron-pagoda.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s10",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s11",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s11-n1",
+          "text": "for now and then u can change the distribuition between {{resources/gold.webp}} and {{resources/wood.webp}} {{general/build.webp}} a {{images/building_technology/blacksmith.webp}} and research the upgrades"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s12",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-jin-NxPmyPVheiCqhBn3DoRi-s12-n1",
+          "text": "10x {{images/unit_jin/mohe-tribesman.webp}} and 6 to 8 {{images/unit_jin/iron-pagoda.webp}} also {{images/technology_military/iron-undermesh.webp}} and {{images/technology_economy/double-broadaxe.webp}} . Goes for a Deer pack or a boar u should have {{resources/wood.webp}} and make a {{images/building_defensive/outpost.webp}} to protect 5x {{images/unit_jin/mounted-villager.webp}}"
+        }
+      ]
+    }
+  ]
+}

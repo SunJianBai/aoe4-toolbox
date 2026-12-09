@@ -1,0 +1,252 @@
+{
+  "id": "preset-hre-x71Xkppo7oPJIgAP5JdR",
+  "name": "HRE 快速城堡",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Whorrified",
+  "source": "https://aoe4guides.com/builds/x71Xkppo7oPJIgAP5JdR",
+  "description": "亚琛教堂的摆放位置看 VortiX 的视频",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 1,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s1-n1",
+          "text": "3 {{resources/food.webp}} 3 {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/food.webp}} 直到 9"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 61,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s2-n1",
+          "text": "{{images/unit_hre/prelate.webp}} 去给 {{resources/gold.webp}} 上所有 {{images/unit_worker/villager.webp}} 激励一次\n把 {{images/unit_hre/prelate.webp}} 送回去激励 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 121,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} 直到 3"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 151,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s4-n1",
+          "text": "{{images/landmark_hre/aachen-chapel.webp}}，3 个 {{resources/food.webp}} 3 个 {{resources/gold.webp}}\n建造的村民去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 181,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} 直到 15"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 6,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 241,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s6-n1",
+          "text": "3 个 {{resources/food.webp}} 转 {{resources/stone.webp}} 只采 1 趟，不建 {{images/building_economy/mining-camp.webp}}（为了 {{images/technology_defensive/arrow-slits.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 1,
+        "gold": 6,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 281,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s7-n1",
+          "text": "2 个 {{resources/wood.webp}} 去建 {{images/building_defensive/outpost.webp}}，放在 {{resources/gold.webp}} 上\n升级 {{images/technology_defensive/arrow-slits.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 361,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s8-n1",
+          "text": "{{images/landmark_hre/regnitz-cathedral.webp}}，10 个 {{resources/food.webp}}\n{{general/rally.webp}} {{resources/wood.webp}}，此时 15 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s9",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 361,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s9-n1",
+          "text": "{{images/unit_hre/prelate.webp}} {{images/unit_hre/prelate.webp}} 去 {{resources/relics.webp}}\n{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 6,
+        "stone": 0,
+        "builder": 11
+      },
+      "timeSeconds": 391,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s10-n1",
+          "text": "1 个 {{resources/wood.webp}} 去建 {{images/building_military/stable.webp}}\n{{images/unit_cavalry/knight-2.webp}} 用来骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s11",
+      "age": 3,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 441,
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s11-n1",
+          "text": "3 个 {{resources/relics.webp}} 放进 {{images/landmark_hre/regnitz-cathedral.webp}}\n多出来的 {{resources/relics.webp}} 放进 {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s12",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-x71Xkppo7oPJIgAP5JdR-s12-n1",
+          "text": "研究 {{images/technology_hre/devoutness.webp}} （{{images/landmark_hre/regnitz-cathedral.webp}}）\n{{images/building_economy/market.webp}} 按需用 {{resources/gold.webp}} 换其他资源"
+        }
+      ]
+    }
+  ]
+}

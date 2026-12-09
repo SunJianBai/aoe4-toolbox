@@ -1,0 +1,212 @@
+{
+  "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY",
+  "name": "马其顿 - 团队战",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "LaMclong",
+  "source": "https://aoe4guides.com/builds/p3cTARbuTUKgAzsYqEKY",
+  "description": "前期控图 + 爆兵",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s1-n1",
+          "text": "6 个采食物 - 侦察兵探图收羊、找鹿点 + 排队村民"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s2-n1",
+          "text": "3 个集结点设黄金 + 其中 1 个 {{general/build.webp}} 房屋 + 采矿场（不是战营）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s3-n1",
+          "text": "集结点设食物（羊，很重要），一直升时代 + 研究猎鹿的生存技巧（升时代时目标共 15 个）{{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s4-n1",
+          "text": "羊上的 3 个去 {{general/build.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}} 竞技场，建在基地附近，其余的集结点设木材散树，准备造军事建筑"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s5",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s5-n1",
+          "text": "{{ages/age_2.webp}} 升时代，建造者转黄金，木材转食物，优先食物。\n（如果被压制，{{general/build.webp}} 瓦兰吉要塞 {{images/building_macedonian/varangian_stronghold.webp}}，并做升级 + 从竞技场出骑兵 + Champions）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s6",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 9,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s6-n1",
+          "text": "{{images/landmark_byzantines/golden-horn-tower-2.webp}} 用羊/鹿上的村民（8 个）开始升时代，地标放在地图中路的资源点/圣地；被压制时改放能保护后续资源的防守位"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s7",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 9,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s7-n1",
+          "text": "新村民集结点设木材，为升时代前后造瓦兰吉要塞做准备\n开始造铁匠铺，研究防守升级 / 剑 /"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s8",
+      "age": 1,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s8-n1",
+          "text": "{{ages/age_3.webp}} 用塔升时代，开始扫周边资源。多派村民去木材，保证木材稳定供给来 {{general/build.webp}} 生产建筑。开始排队出兵做保护。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s9-n1",
+          "text": "从要塞攒兵，按需要倾斜，优先 MAA / Riddari / 弓箭手组合，混入长矛兵。合理用塔送的免费弩手加强部队。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s10",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 900,
+      "notes": [
+        {
+          "id": "preset-macedonian-p3cTARbuTUKgAzsYqEKY-s10-n1",
+          "text": "{{ages/age_4.webp}} 考虑升时代，转向铁甲骑兵和相关升级，必要时靠骚扰和攻城收尾。{{images/unit_byzantines/cataphract-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

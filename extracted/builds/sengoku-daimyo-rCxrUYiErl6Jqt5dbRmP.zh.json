@@ -1,0 +1,108 @@
+{
+  "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP",
+  "name": "3 屋台 + 2TC + 2 次磨坊升级",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "Skimsh",
+  "source": "https://aoe4guides.com/builds/rCxrUYiErl6Jqt5dbRmP",
+  "description": "这是战国大名的 建序。偏发育的 ，喜欢 FC 或时机进攻的话很适合团队战。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s1-n1",
+          "text": "1 个 {{images/unit_worker/villager-japanese.webp}} 在黄金旁 {{general/build.webp}} {{images/building_sengoku/matsuri.webp}} 祭典，然后采黄金；2 个 {{images/unit_worker/villager-japanese.webp}} 去黄金一侧的 1 棵 {{resources/tree.webp}}；3 个 {{images/unit_worker/villager-japanese.webp}} 开始采黄金。（买木材，先凑够 3 个屋台）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s2-n1",
+          "text": "第 1 个出来的 {{images/unit_worker/villager-japanese.webp}} 在浆果旁 {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}}，然后采羊或浆果。\n集结点设 {{resources/food.webp}}，直到升时代。\n1 棵 {{resources/tree.webp}} 采完后，把 {{resources/wood.webp}} 上的 1 个 {{images/unit_worker/villager-japanese.webp}} 转到黄金（另一个继续采木造房屋）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s3-n1",
+          "text": "凑到 3 个屋台后，额外采 150 黄金研究 {{images/technology_japanese/towara-1.webp}}，然后把黄金上的 {{images/unit_worker/villager-japanese.webp}} 全部转到 {{resources/stone.webp}}，资源备齐就升时代。"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s4",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s4-n1",
+          "text": "研究 {{images/technology_japanese/towara-1.webp}} 后，4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/landmark_sengoku/ryokan.webp}} 或 {{images/landmark_japanese/koka-township-1.webp}}（自己选），其余采 {{resources/food.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 转到 {{resources/wood.webp}}，集结点设 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s5",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 12,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-rCxrUYiErl6Jqt5dbRmP-s5-n1",
+          "text": "研究 {{images/technology_japanese/takezaiku-2.webp}}，然后继续攒资源造第 2 个 {{images/building_economy/town-center.webp}}。"
+        }
+      ]
+    }
+  ]
+}

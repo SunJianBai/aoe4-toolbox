@@ -1,0 +1,149 @@
+{
+  "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq",
+  "name": "朱熹封建压制",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/d1L88fs2lQzvm8QqfMEq",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s1-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}} 并 {{images/ability_chinese/supervise.webp}} {{images/unit_chinese/imperial-official.webp}}，5 个农民一开始都在 {{images/building_economy/mill.webp}} 采 {{resources/sheep.webp}} 或 {{resources/deer.webp}}（近的话）"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s2-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/gold.webp}}，{{general/build.webp}} {{images/building_chinese/village.webp}} + {{images/building_economy/mining-camp.webp}}，{{general/rally.webp}} 一直放这直到 2 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s3-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/food.webp}}，是 {{resources/deer.webp}} 就到 7 个、{{resources/sheep.webp}} 就到 8 个，然后 {{general/rally.webp}} 到 {{resources/tree.webp}}，直到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s4-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} 交掉 {{resources/gold.webp}}，用 1 个农民升 {{ages/age_2.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}}，留 1 个在 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s5-n1",
+          "text": "留 4 个采 {{resources/food.webp}}，其余去 {{resources/tree.webp}}，直到建 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}} 并 {{images/ability_chinese/supervise.webp}} {{images/unit_chinese/imperial-official.webp}}，{{resources/wood.webp}} 到 8 个时，{{general/rally.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s7-n1",
+          "text": "{{ages/age_2.webp}} 时 {{general/build.webp}} {{images/building_military/archery-range.webp}} 和 {{images/building_military/barracks.webp}} / {{images/building_military/stable.webp}} ，研究 {{images/technology_economy/wheelbarrow.webp}} ，并出第 2 个 {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    }
+  ]
+}

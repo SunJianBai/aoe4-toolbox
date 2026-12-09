@@ -1,0 +1,1152 @@
+{
+  "id": "preset-malians-iklQOOtczDBstDmJOIht",
+  "name": "第 9 赛季全新双城镇中心开局！",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "ßlàçk",
+  "source": "https://aoe4guides.com/builds/iklQOOtczDBstDmJOIht",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 5,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s1-n1",
+          "text": "5 个：{{images/unit_worker/villager-malians.webp}} -> {{resources/tree.webp}} 只砍一棵树 [150] {{resources/wood.webp}}\n1 个：{{images/unit_worker/villager-malians.webp}} -> {{images/building_malians/pit-mine-1.webp}} 慢慢补 4 个 {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s2-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} 直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 45,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s4-n1",
+          "text": "调 5 个：{{images/unit_worker/villager-malians.webp}} 从 {{resources/tree.webp}} -> {{resources/sheep.webp}}，木材到 [150] {{resources/wood.webp}} 时"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 85,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s6-n1",
+          "text": "你的 {{images/building_malians/pit-mine-1.webp}} 应该每分钟采 {81} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s8",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s9",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s10",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s10-n1",
+          "text": "4 个升时代：{{images/unit_worker/villager-malians.webp}} -> {{images/landmark_malians/mansa-quarry-2.webp}}\n调 5 个：{{images/unit_worker/villager-malians.webp}} 从 {{resources/sheep.webp}} -> {{resources/tree.webp}} 采 [50] {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s11",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s11-n1",
+          "text": "{{general/rally.webp}} -> {{images/building_economy/lumber-camp.webp}} -> {{resources/wood.webp}} 拉到 15~16 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s12",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 205,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s13",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 225,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s14",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 245,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s15",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 265,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s16",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 14,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s16-n1",
+          "text": "调 4 个：{{images/unit_worker/villager-malians.webp}} 从 {{images/landmark_malians/mansa-quarry-2.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s17",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 15,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s18",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 1,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s18-n1",
+          "text": "调 6 个：{{images/unit_worker/villager-malians.webp}} 从 {{resources/wood.webp}} -> {{general/build.webp}} 第二个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s19",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s19-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} 共 10 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s20",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s20-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}}\n加 3 个 {{images/building_economy/house.webp}} 到你的 {{images/building_malians/pit-mine-1.webp}}，做到每分钟 {108} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s21",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s21-n1",
+          "text": "{{general/rally.webp}} -> {{images/building_economy/mill.webp}} 靠近 {{resources/berries.webp}} 或 {{resources/deer.webp}}\n{{general/build.webp}} {{images/building_military/barracks.webp}}，好后开始出 {{images/unit_malians/donso-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s22",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 365,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s22-n1",
+          "text": "{{general/rally.webp}} -> {{resources/food.webp}} 拉到 30 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s23",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s23-n1",
+          "text": "第二个 {{images/building_economy/town-center.webp}} 最迟要在 6:25 前造好\n调 6 个：{{images/unit_worker/villager-malians.webp}} -> {{resources/food.webp}}\n研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s24",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s24-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}}，好后开始出 {{images/unit_malians/javelin-thrower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s25",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 425,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s25-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}} 并拿 {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s26",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 445,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s26-n1",
+          "text": "拿 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s27",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 485,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s27-n1",
+          "text": "开始造第二个 {{images/building_malians/pit-mine-1.webp}} 和 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s28",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 505,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s28-n1",
+          "text": "{{resources/gold.webp}} 有富余就开始出 {{resources/cattle.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s29",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 525,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s30",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 28,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 545,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s31",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 565,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s31-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}} 拉到 30 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s32",
+      "age": 2,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 585,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s32-n1",
+          "text": "{{general/build.webp}} 再来一组 {{images/building_military/barracks.webp}} - {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s33",
+      "age": 2,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 605,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s33-n1",
+          "text": "再补 1-2 个 {{images/building_malians/cattle-ranch-2.webp}}，{{resources/wood.webp}} 有富余的话"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s34",
+      "age": 2,
+      "villagerCount": 47,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 625,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s34-n1",
+          "text": "拿 {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s35",
+      "age": 2,
+      "villagerCount": 49,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 645,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s36",
+      "age": 2,
+      "villagerCount": 51,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 665,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s37",
+      "age": 2,
+      "villagerCount": 53,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 685,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s38",
+      "age": 2,
+      "villagerCount": 55,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 725,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s38-n1",
+          "text": "准备 {{ages/age_3.webp}} 升时代！"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s39",
+      "age": 2,
+      "villagerCount": 57,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 17,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 745,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s39-n1",
+          "text": "用 {{images/landmark_malians/farimba-garrison-2.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s40",
+      "age": 2,
+      "villagerCount": 59,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 19,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 765,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s40-n1",
+          "text": "造 {{images/building_military/barracks.webp}}，看 {{resources/wood.webp}} 有多少来定量"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s41",
+      "age": 2,
+      "villagerCount": 61,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 21,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 785,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s41-n1",
+          "text": "{{resources/food.webp}} 快见底时把 {{images/unit_worker/villager-malians.webp}} 拉到 {{resources/cattle.webp}} 上\n在城镇中心旁造 {{images/building_economy/mill.webp}}，提高 {{resources/cattle.webp}} 产量"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s42",
+      "age": 2,
+      "villagerCount": 63,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 23,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 805,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s42-n1",
+          "text": "补一些 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s43",
+      "age": 3,
+      "villagerCount": 65,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 25,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 825,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s43-n1",
+          "text": "{{general/build.webp}} {{images/building_religious/mosque.webp}} -> {{images/unit_religious/monk-3.webp}} 去拿 {{resources/relics.webp}}\n解锁 {{images/unit_malians/freeborn-mansa.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s44",
+      "age": 3,
+      "villagerCount": 67,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 27,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 845,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s44-n1",
+          "text": "在城镇中心旁再补一个 {{images/building_economy/mill.webp}}，提高 {{resources/cattle.webp}} 产量\n开始造第三个 {{images/building_malians/pit-mine-1.webp}} 和 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s45",
+      "age": 3,
+      "villagerCount": 69,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 29,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 865,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s45-n1",
+          "text": "有余力就多补 {{images/building_military/barracks.webp}} - {{images/building_military/barracks.webp}}\n多余 {{resources/gold.webp}} 用来升 {{images/technology_economy/fertilization.webp}} - {{images/technology_economy/lumber-preservation.webp}} - {{images/technology_military/insulated-helm.webp}} - {{images/technology_military/wedge-rivets.webp}} - {{images/technology_military/decarbonization.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s46",
+      "age": 3,
+      "villagerCount": 71,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 30,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 885,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s46-n1",
+          "text": "{{general/rally.webp}} -> {{resources/stone.webp}} 拉到 15 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s47",
+      "age": 3,
+      "villagerCount": 73,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 30,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 905,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s47-n1",
+          "text": "{{general/build.webp}} {{images/building_military/siege-workshop.webp}} -> {{images/unit_siege/mangonel-3.webp}} - {{images/unit_siege/springald.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s48",
+      "age": 3,
+      "villagerCount": 75,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 30,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 925,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s49",
+      "age": 3,
+      "villagerCount": 77,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 30,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 945,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s50",
+      "age": 3,
+      "villagerCount": 79,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 30,
+        "stone": 9,
+        "builder": 0
+      },
+      "timeSeconds": 965,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s51",
+      "age": 3,
+      "villagerCount": 81,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 30,
+        "stone": 11,
+        "builder": 0
+      },
+      "timeSeconds": 985,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s52",
+      "age": 3,
+      "villagerCount": 83,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 30,
+        "stone": 13,
+        "builder": 0
+      },
+      "timeSeconds": 1005,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s53",
+      "age": 3,
+      "villagerCount": 85,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 10,
+        "gold": 30,
+        "stone": 15,
+        "builder": 0
+      },
+      "timeSeconds": 1025,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s53-n1",
+          "text": "我们很依赖 {{resources/gold.webp}}，开始造 {{images/building_defensive/keep.webp}} 守住它们"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s54",
+      "age": 3,
+      "villagerCount": 87,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 12,
+        "gold": 30,
+        "stone": 15,
+        "builder": 0
+      },
+      "timeSeconds": 1045,
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s54-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} 拉到 15 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s55",
+      "age": 3,
+      "villagerCount": 89,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 14,
+        "gold": 30,
+        "stone": 15,
+        "builder": 0
+      },
+      "timeSeconds": 1065,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s56",
+      "age": 3,
+      "villagerCount": 90,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 30,
+        "wood": 15,
+        "gold": 30,
+        "stone": 15,
+        "builder": 0
+      },
+      "timeSeconds": 1085,
+      "notes": []
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s57",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s57-n1",
+          "text": "准备 {{ages/age_4.webp}} 升时代！"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s58",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s58-n1",
+          "text": "用 {{images/landmark_malians/fort-of-the-huntress-3.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s59",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s59-n1",
+          "text": "多调 {{images/unit_worker/villager-malians.webp}} 到 {{resources/gold.webp}}，用来升科技"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s60",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s60-n1",
+          "text": "解锁 {{images/unit_malians/musofadi-mansa.webp}} 以及 {{images/unit_malians/freeborn-mansa.webp}} 的精锐升级 - {{images/unit_malians/musofadi-mansa.webp}} - {{images/unit_malians/donso-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s61",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s61-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/madrasa.webp}} 换 {{images/technology_military/elite-army-tactics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s62",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s62-n1",
+          "text": "出 {{images/technology_military/angled-surfaces.webp}} {{images/technology_military/master-smiths.webp}} {{images/technology_military/damascus-steel.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-iklQOOtczDBstDmJOIht-s63",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-iklQOOtczDBstDmJOIht-s63-n1",
+          "text": "出 {{images/technology_economy/precision-cross-breeding.webp}}"
+        }
+      ]
+    }
+  ]
+}

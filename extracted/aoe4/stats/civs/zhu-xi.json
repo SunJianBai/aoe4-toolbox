@@ -1,0 +1,1958 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-06T09:16:06.827Z",
+ "source": "public/aoe4/stats/{units,buildings,technologies,civ-zh}.json",
+ "id": "zhu-xi",
+ "code": "zx",
+ "name": "Zhu Xi's Legacy",
+ "nameZh": "朱熹的遗产",
+ "variantOf": "chinese",
+ "tagline": "以朝代折扣与命官经济发展，地标和独有科技开启新的军队选择。",
+ "focus": [
+  "朝代",
+  "命官",
+  "独有科技"
+ ],
+ "bonuses": [
+  "以唐朝开局，地标费用 -15%，并解锁村庄。",
+  "同一时代双地标建成后进入新朝代，解锁特殊加成与建筑。",
+  "训练单位、研究科技和交存资源产生可由朝廷命官收取的税金。",
+  "独有科技可强化命官、解锁新单位并增强军队。",
+  "封建时代可生产早期皇宫卫兵。",
+  "诸葛弩手和掷弹兵不要求进入特定朝代。",
+  "村民建造防御建筑速度 +50%，其他建筑速度 +100%。",
+  "黑暗时代免费获得化学，城镇中心、城堡和哨站使用火铳垛口。",
+  "码头工作速度 +10%。"
+ ],
+ "features": [
+  {
+   "title": "朝代更替",
+   "text": "唐朝：地标费用 -15%，解锁村庄。宋朝：经济和人口建筑木材费用 -30%，解锁谷仓。元朝：所有单位费用 -10%，解锁宝塔。明朝：特色单位伤害 +20%。建成同一时代双地标进入新朝代。"
+  },
+  {
+   "title": "命官与税收",
+   "text": "训练、研究和资源交存产生税金；朝廷命官监督研究与军事建筑时工作速度 +150%，监督经济建筑时村民交存资源 +20%。不能监督地标、城镇中心或码头。"
+  },
+  {
+   "title": "朝代军队",
+   "text": "诸葛弩手与掷弹兵不要求特定朝代；早期皇宫卫兵在封建时代可用。少林寺解锁少林僧侣；帝王时代（IV）在朱熹书院研究王朝守护者后，解锁元朝掠夺者与帝国卫队。"
+  },
+  {
+   "title": "火药与营造",
+   "text": "开局免费获得化学，防御建筑使用火铳垛口；村民建造防御建筑速度 +50%，其他建筑速度 +100%；码头工作速度 +10%。"
+  }
+ ],
+ "counts": {
+  "units": 44,
+  "buildings": 33,
+  "techs": 72,
+  "uniqueUnits": 17,
+  "uniqueBuildings": 10,
+  "uniqueTechs": 15,
+  "landmarks": 6,
+  "wonders": 1
+ },
+ "units": [
+  {
+   "id": "imperial-official-1",
+   "baseId": "imperial-official",
+   "name": "Imperial Official",
+   "nameZh": "朝廷命官",
+   "age": 1,
+   "icon": "images/unit_chinese/imperial-official.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "scout-1",
+   "baseId": "scout",
+   "name": "Scout",
+   "nameZh": "侦察兵",
+   "age": 1,
+   "icon": "images/unit_cavalry/scout.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "spearman-1",
+   "baseId": "spearman",
+   "name": "Spearman",
+   "nameZh": "长矛兵",
+   "age": 1,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "villager-1",
+   "baseId": "villager",
+   "name": "Villager",
+   "nameZh": "村民",
+   "age": 1,
+   "icon": "images/unit_worker/villager.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "battering-ram-2",
+   "baseId": "battering-ram",
+   "name": "Battering Ram",
+   "nameZh": "攻城锤",
+   "age": 2,
+   "icon": "images/unit_siege/battering-ram.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "city-guard-2",
+   "baseId": "city-guard",
+   "name": "City Guard",
+   "nameZh": "城市护卫",
+   "age": 2,
+   "icon": "images/unit_zhuxi/city-guard.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "jiangnan-tower"
+   ]
+  },
+  {
+   "id": "palace-guard-2",
+   "baseId": "palace-guard",
+   "name": "Early Palace Guard",
+   "nameZh": "早期皇宫卫兵",
+   "age": 2,
+   "icon": "images/unit_chinese/palace-guard-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "explosive-junk-2",
+   "baseId": "explosive-junk",
+   "name": "Explosive Junk",
+   "nameZh": "爆破帆船",
+   "age": 2,
+   "icon": "images/aoe4world/explosive-junk-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fishing-boat-2",
+   "baseId": "fishing-boat",
+   "name": "Fishing Boat",
+   "nameZh": "渔船",
+   "age": 2,
+   "icon": "images/unit_ship/fishing-boat.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "spearman-2",
+   "baseId": "spearman",
+   "name": "Hardened Spearman",
+   "nameZh": "强化长矛兵",
+   "age": 2,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "horseman-2",
+   "baseId": "horseman",
+   "name": "Horseman",
+   "nameZh": "骑手",
+   "age": 2,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "junk-2",
+   "baseId": "junk",
+   "name": "Junk",
+   "nameZh": "帆船",
+   "age": 2,
+   "icon": "images/aoe4world/junk-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "provincial-levy-2",
+   "baseId": "provincial-levy",
+   "name": "Provincial Levy",
+   "nameZh": "州府征兵",
+   "age": 2,
+   "icon": "images/unit_zhuxi/provincial-levy.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "jiangnan-tower"
+   ]
+  },
+  {
+   "id": "siege-tower-2",
+   "baseId": "siege-tower",
+   "name": "Siege Tower",
+   "nameZh": "攻城塔",
+   "age": 2,
+   "icon": "images/unit_siege/siege-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "crossbowman",
+    "grenadier",
+    "imperial-official",
+    "zhuge-nu"
+   ]
+  },
+  {
+   "id": "trade-ship-2",
+   "baseId": "trade-ship",
+   "name": "Trade Ship",
+   "nameZh": "商船",
+   "age": 2,
+   "icon": "images/unit_ship/trade-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "trader-2",
+   "baseId": "trader",
+   "name": "Trader",
+   "nameZh": "商人",
+   "age": 2,
+   "icon": "images/unit_worker/trader.webp",
+   "tags": [],
+   "producedBy": [
+    "market"
+   ]
+  },
+  {
+   "id": "transport-ship-2",
+   "baseId": "transport-ship",
+   "name": "Transport Ship",
+   "nameZh": "运输船",
+   "age": 2,
+   "icon": "images/unit_ship/transport-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "zhuge-nu-2",
+   "baseId": "zhuge-nu",
+   "name": "Zhuge Nu",
+   "nameZh": "诸葛弩手",
+   "age": 2,
+   "icon": "images/unit_chinese/zhuge-nu-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "counterweight-trebuchet-3",
+   "baseId": "counterweight-trebuchet",
+   "name": "Counterweight Trebuchet",
+   "nameZh": "配重式巨型投石机",
+   "age": 3,
+   "icon": "images/unit_siege/trebuchet.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "crossbowman-3",
+   "baseId": "crossbowman",
+   "name": "Crossbowman",
+   "nameZh": "弩手",
+   "age": 3,
+   "icon": "images/unit_infantry/crossbowman-3.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "grenadier-3",
+   "baseId": "grenadier",
+   "name": "Early Grenadier",
+   "nameZh": "早期掷弹兵",
+   "age": 3,
+   "icon": "images/unit_chinese/grenadier-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "lancer-3",
+   "baseId": "lancer",
+   "name": "Lancer",
+   "nameZh": "长矛骑兵",
+   "age": 3,
+   "icon": "images/unit_cavalry/lancer-3.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "monk-3",
+   "baseId": "monk",
+   "name": "Monk",
+   "nameZh": "僧侣",
+   "age": 3,
+   "icon": "images/unit_religious/monk-3.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery"
+   ]
+  },
+  {
+   "id": "nest-of-bees-3",
+   "baseId": "nest-of-bees",
+   "name": "Nest of Bees",
+   "nameZh": "一窝蜂",
+   "age": 3,
+   "icon": "images/unit_chinese/nest-of-bees.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "palace-guard-3",
+   "baseId": "palace-guard",
+   "name": "Palace Guard",
+   "nameZh": "皇宫卫兵",
+   "age": 3,
+   "icon": "images/unit_chinese/palace-guard-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "ranged-specialists-3",
+   "baseId": "ranged-specialists",
+   "name": "Ranged Specialists",
+   "nameZh": "远程专家",
+   "age": 3,
+   "icon": "images/unit_zhuxi/ranged-specialists.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "jiangnan-tower"
+   ]
+  },
+  {
+   "id": "shaolin-monk-3",
+   "baseId": "shaolin-monk",
+   "name": "Shaolin Monk",
+   "nameZh": "少林僧侣",
+   "age": 3,
+   "icon": "images/unit_zhuxi/shaolin-monk-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "pagoda",
+    "shaolin-monastery"
+   ]
+  },
+  {
+   "id": "springald-3",
+   "baseId": "springald",
+   "name": "Springald",
+   "nameZh": "扭力弩炮",
+   "age": 3,
+   "icon": "images/unit_siege/springald.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "horseman-3",
+   "baseId": "horseman",
+   "name": "Veteran Horseman",
+   "nameZh": "老练骑手",
+   "age": 3,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "spearman-3",
+   "baseId": "spearman",
+   "name": "Veteran Spearman",
+   "nameZh": "老练长矛兵",
+   "age": 3,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "zhuge-nu-3",
+   "baseId": "zhuge-nu",
+   "name": "Veteran Zhuge Nu",
+   "nameZh": "老练诸葛弩手",
+   "age": 3,
+   "icon": "images/unit_chinese/zhuge-nu-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "war-junk-3",
+   "baseId": "war-junk",
+   "name": "War Junk",
+   "nameZh": "战舰",
+   "age": 3,
+   "icon": "images/aoe4world/war-junk-2.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "baochuan-4",
+   "baseId": "baochuan",
+   "name": "Baochuan",
+   "nameZh": "宝船",
+   "age": 4,
+   "icon": "images/aoe4world/baochuan-4.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "bombard-4",
+   "baseId": "bombard",
+   "name": "Bombard",
+   "nameZh": "手推炮",
+   "age": 4,
+   "icon": "images/unit_siege/bombard.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "crossbowman-4",
+   "baseId": "crossbowman",
+   "name": "Elite Crossbowman",
+   "nameZh": "精锐弩手",
+   "age": 4,
+   "icon": "images/unit_infantry/crossbowman-3.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "horseman-4",
+   "baseId": "horseman",
+   "name": "Elite Horseman",
+   "nameZh": "精锐骑手",
+   "age": 4,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "lancer-4",
+   "baseId": "lancer",
+   "name": "Elite Lancer",
+   "nameZh": "精锐长矛骑兵",
+   "age": 4,
+   "icon": "images/unit_cavalry/lancer-3.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "palace-guard-4",
+   "baseId": "palace-guard",
+   "name": "Elite Palace Guard",
+   "nameZh": "精锐皇宫卫兵",
+   "age": 4,
+   "icon": "images/unit_chinese/palace-guard-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "spearman-4",
+   "baseId": "spearman",
+   "name": "Elite Spearman",
+   "nameZh": "精锐长矛兵",
+   "age": 4,
+   "icon": "images/unit_infantry/spearman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "barracks"
+   ]
+  },
+  {
+   "id": "zhuge-nu-4",
+   "baseId": "zhuge-nu",
+   "name": "Elite Zhuge Nu",
+   "nameZh": "精锐诸葛弩手",
+   "age": 4,
+   "icon": "images/unit_chinese/zhuge-nu-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "grenadier-4",
+   "baseId": "grenadier",
+   "name": "Grenadier",
+   "nameZh": "掷弹兵",
+   "age": 4,
+   "icon": "images/unit_chinese/grenadier-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "imperial-guard-4",
+   "baseId": "imperial-guard",
+   "name": "Imperial Guard",
+   "nameZh": "帝国卫队",
+   "age": 4,
+   "icon": "images/unit_zhuxi/imperial-guard-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "imperial-retinue-4",
+   "baseId": "imperial-retinue",
+   "name": "Imperial Retinue",
+   "nameZh": "御前侍卫",
+   "age": 4,
+   "icon": "images/unit_zhuxi/imperial-retinue.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "jiangnan-tower"
+   ]
+  },
+  {
+   "id": "yuan-raider-4",
+   "baseId": "yuan-raider",
+   "name": "Yuan Raider",
+   "nameZh": "元朝掠夺者",
+   "age": 4,
+   "icon": "images/unit_zhuxi/yuan-raider-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "stable"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "barracks-1",
+   "baseId": "barracks",
+   "name": "Barracks",
+   "nameZh": "兵营",
+   "age": 1,
+   "icon": "images/building_military/barracks.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "capital-town-center-1",
+   "baseId": "capital-town-center",
+   "name": "Capital Town Center",
+   "nameZh": "首都城镇中心",
+   "age": 1,
+   "icon": "images/aoe4world/capital-town-center.png",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "dock-1",
+   "baseId": "dock",
+   "name": "Dock",
+   "nameZh": "码头",
+   "age": 1,
+   "icon": "images/building_military/dock.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "farm-1",
+   "baseId": "farm",
+   "name": "Farm",
+   "nameZh": "农田",
+   "age": 1,
+   "icon": "images/building_economy/farm.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "granary-1",
+   "baseId": "granary",
+   "name": "Granary",
+   "nameZh": "谷仓",
+   "age": 1,
+   "icon": "images/building_chinese/granary.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "house-1",
+   "baseId": "house",
+   "name": "House",
+   "nameZh": "房屋",
+   "age": 1,
+   "icon": "images/building_economy/house.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "jiangnan-tower-1",
+   "baseId": "jiangnan-tower",
+   "name": "Jiangnan Tower",
+   "nameZh": "江南塔",
+   "age": 1,
+   "icon": "images/landmark_zhuxi/jiangnan-tower-2.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "lumber-camp-1",
+   "baseId": "lumber-camp",
+   "name": "Lumber Camp",
+   "nameZh": "伐木场",
+   "age": 1,
+   "icon": "images/building_economy/lumber-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "meditation-gardens-1",
+   "baseId": "meditation-gardens",
+   "name": "Meditation Gardens",
+   "nameZh": "冥想花园",
+   "age": 1,
+   "icon": "images/landmark_zhuxi/meditation-gardens-1.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mill-1",
+   "baseId": "mill",
+   "name": "Mill",
+   "nameZh": "磨坊",
+   "age": 1,
+   "icon": "images/building_economy/mill.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mining-camp-1",
+   "baseId": "mining-camp",
+   "name": "Mining Camp",
+   "nameZh": "采矿场",
+   "age": 1,
+   "icon": "images/building_economy/mining-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "outpost-1",
+   "baseId": "outpost",
+   "name": "Outpost",
+   "nameZh": "哨站",
+   "age": 1,
+   "icon": "images/building_defensive/outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "pagoda-1",
+   "baseId": "pagoda",
+   "name": "Pagoda",
+   "nameZh": "宝塔",
+   "age": 1,
+   "icon": "images/building_chinese/pagoda.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-1",
+   "baseId": "palisade",
+   "name": "Palisade",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-gate-1",
+   "baseId": "palisade-gate",
+   "name": "Palisade Gate",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "town-center-1",
+   "baseId": "town-center",
+   "name": "Town Center",
+   "nameZh": "城镇中心",
+   "age": 1,
+   "icon": "images/building_economy/town-center.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "village-1",
+   "baseId": "village",
+   "name": "Village",
+   "nameZh": "村庄",
+   "age": 1,
+   "icon": "images/building_chinese/village.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "archery-range-2",
+   "baseId": "archery-range",
+   "name": "Archery Range",
+   "nameZh": "靶场",
+   "age": 2,
+   "icon": "images/building_military/archery-range.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "blacksmith-2",
+   "baseId": "blacksmith",
+   "name": "Blacksmith",
+   "nameZh": "铁匠铺",
+   "age": 2,
+   "icon": "images/building_technology/blacksmith.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "market-2",
+   "baseId": "market",
+   "name": "Market",
+   "nameZh": "市场",
+   "age": 2,
+   "icon": "images/building_economy/market.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mount-lu-academy-2",
+   "baseId": "mount-lu-academy",
+   "name": "Mount Lu Academy",
+   "nameZh": "白鹿洞书院",
+   "age": 2,
+   "icon": "images/landmark_zhuxi/mount-lu-academy-1.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "shaolin-monastery-2",
+   "baseId": "shaolin-monastery",
+   "name": "Shaolin Monastery",
+   "nameZh": "少林寺",
+   "age": 2,
+   "icon": "images/landmark_zhuxi/shaolin-monastery-2.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stable-2",
+   "baseId": "stable",
+   "name": "Stable",
+   "nameZh": "马厩",
+   "age": 2,
+   "icon": "images/building_military/stable.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-2",
+   "baseId": "stone-wall",
+   "name": "Stone Wall",
+   "nameZh": "石墙",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-gate-2",
+   "baseId": "stone-wall-gate",
+   "name": "Stone Wall Gate",
+   "nameZh": "石墙城门",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-tower-2",
+   "baseId": "stone-wall-tower",
+   "name": "Stone Wall Tower",
+   "nameZh": "石墙塔",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "keep-3",
+   "baseId": "keep",
+   "name": "Keep",
+   "nameZh": "城堡",
+   "age": 3,
+   "icon": "images/building_defensive/keep.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "monastery-3",
+   "baseId": "monastery",
+   "name": "Monastery",
+   "nameZh": "修道院",
+   "age": 3,
+   "icon": "images/building_religious/monastery.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "siege-workshop-3",
+   "baseId": "siege-workshop",
+   "name": "Siege Workshop",
+   "nameZh": "攻城武器厂",
+   "age": 3,
+   "icon": "images/building_military/siege-workshop.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "temple-of-the-sun-3",
+   "baseId": "temple-of-the-sun",
+   "name": "Temple of the Sun",
+   "nameZh": "孙武祠",
+   "age": 3,
+   "icon": "images/landmark_zhuxi/temple-of-the-sun-3.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "zhu-xis-library-3",
+   "baseId": "zhu-xis-library",
+   "name": "Zhu Xi's Library",
+   "nameZh": "朱熹书院",
+   "age": 3,
+   "icon": "images/landmark_zhuxi/zhu-xis-library-3.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "enclave-of-the-emperor-4",
+   "baseId": "enclave-of-the-emperor",
+   "name": "Enclave of the Emperor",
+   "nameZh": "帝王飞地",
+   "age": 4,
+   "icon": "images/landmark_chinese/enclave-of-the-emperor.webp",
+   "tags": [
+    "unique",
+    "wonder"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "university-4",
+   "baseId": "university",
+   "name": "University",
+   "nameZh": "大学",
+   "age": 4,
+   "icon": "images/building_technology/university.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  }
+ ],
+ "techs": [
+  {
+   "id": "forestry-1",
+   "baseId": "forestry",
+   "name": "Forestry",
+   "nameZh": "林业",
+   "age": 1,
+   "icon": "images/technology_economy/forestry.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "military-affairs-bureau-1",
+   "baseId": "military-affairs-bureau",
+   "name": "Military Affairs Bureau",
+   "nameZh": "枢密院",
+   "age": 1,
+   "icon": "images/technology_zhuxi/military-affairs-bureau-1.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "mount-lu-academy"
+   ]
+  },
+  {
+   "id": "regional-inspection-1",
+   "baseId": "regional-inspection",
+   "name": "Regional Inspection",
+   "nameZh": "地方巡查",
+   "age": 1,
+   "icon": "images/technology_zhuxi/regional-inspection.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "mount-lu-academy"
+   ]
+  },
+  {
+   "id": "single-whip-reform-1",
+   "baseId": "single-whip-reform",
+   "name": "Single Whip Reform",
+   "nameZh": "一条鞭法",
+   "age": 1,
+   "icon": "images/technology_zhuxi/single-whip-reform.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "mount-lu-academy"
+   ]
+  },
+  {
+   "id": "survival-techniques-1",
+   "baseId": "survival-techniques",
+   "name": "Survival Techniques",
+   "nameZh": "生存技术",
+   "age": 1,
+   "icon": "images/technology_economy/survival-techniques.webp",
+   "tags": [],
+   "producedBy": [
+    "granary",
+    "mill"
+   ]
+  },
+  {
+   "id": "wheelbarrow-1",
+   "baseId": "wheelbarrow",
+   "name": "Wheelbarrow",
+   "nameZh": "独轮推车",
+   "age": 1,
+   "icon": "images/technology_economy/wheelbarrow.webp",
+   "tags": [],
+   "producedBy": [
+    "granary",
+    "mill"
+   ]
+  },
+  {
+   "id": "bloomery-2",
+   "baseId": "bloomery",
+   "name": "Bloomery",
+   "nameZh": "熟铁块吹炼法",
+   "age": 2,
+   "icon": "images/technology_military/bloomery.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "dali-horses-2",
+   "baseId": "dali-horses",
+   "name": "Dali Horses",
+   "nameZh": "大理马",
+   "age": 2,
+   "icon": "images/technology_zhuxi/dali-horses.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "double-broadax-2",
+   "baseId": "double-broadax",
+   "name": "Double Broadax",
+   "nameZh": "双阔斧",
+   "age": 2,
+   "icon": "images/technology_economy/double-broadaxe.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "extended-lines-2",
+   "baseId": "extended-lines",
+   "name": "Extended Lines",
+   "nameZh": "延绳钓",
+   "age": 2,
+   "icon": "images/technology_economy/extended-lines.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fitted-leatherwork-2",
+   "baseId": "fitted-leatherwork",
+   "name": "Fitted Leatherwork",
+   "nameZh": "合身皮具",
+   "age": 2,
+   "icon": "images/technology_military/fitted-leatherwork.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "fortify-outpost-2",
+   "baseId": "fortify-outpost",
+   "name": "Fortify Outpost",
+   "nameZh": "强化哨站",
+   "age": 2,
+   "icon": "images/technology_defensive/fortify-outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "handcannon-slits-2",
+   "baseId": "handcannon-slits",
+   "name": "Handcannon Slits",
+   "nameZh": "手铳射击槽",
+   "age": 2,
+   "icon": "images/technology_chinese/handcannon-slits.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "horticulture-2",
+   "baseId": "horticulture",
+   "name": "Horticulture",
+   "nameZh": "园艺学",
+   "age": 2,
+   "icon": "images/technology_economy/horticulture.webp",
+   "tags": [],
+   "producedBy": [
+    "granary",
+    "mill"
+   ]
+  },
+  {
+   "id": "iron-undermesh-2",
+   "baseId": "iron-undermesh",
+   "name": "Iron Undermesh",
+   "nameZh": "铁制底网",
+   "age": 2,
+   "icon": "images/technology_military/iron-undermesh.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "naval-arrowslits-2",
+   "baseId": "naval-arrowslits",
+   "name": "Naval Arrowslits",
+   "nameZh": "海军射箭槽",
+   "age": 2,
+   "icon": "images/technology_naval/naval-arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "professional-scouts-2",
+   "baseId": "professional-scouts",
+   "name": "Professional Scouts",
+   "nameZh": "专业侦察兵",
+   "age": 2,
+   "icon": "images/technology_economy/professional-scouts.webp",
+   "tags": [],
+   "producedBy": [
+    "granary",
+    "mill"
+   ]
+  },
+  {
+   "id": "siege-engineering-2",
+   "baseId": "siege-engineering",
+   "name": "Siege Engineering",
+   "nameZh": "攻城工程学",
+   "age": 2,
+   "icon": "images/technology_military/siege-engineering.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "specialized-pick-2",
+   "baseId": "specialized-pick",
+   "name": "Specialized Pick",
+   "nameZh": "特制矿锄",
+   "age": 2,
+   "icon": "images/technology_economy/specialized-pick.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "steeled-arrow-2",
+   "baseId": "steeled-arrow",
+   "name": "Steeled Arrow",
+   "nameZh": "钢制箭头",
+   "age": 2,
+   "icon": "images/technology_military/steeled-arrow.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "textiles-2",
+   "baseId": "textiles",
+   "name": "Textiles",
+   "nameZh": "纺织品",
+   "age": 2,
+   "icon": "images/technology_economy/textiles.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "armored-hull-3",
+   "baseId": "armored-hull",
+   "name": "Armored Hull",
+   "nameZh": "装甲船身",
+   "age": 3,
+   "icon": "images/technology_naval/armored-hull.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "balanced-projectiles-3",
+   "baseId": "balanced-projectiles",
+   "name": "Balanced Projectiles",
+   "nameZh": "平衡炮弹",
+   "age": 3,
+   "icon": "images/technology_military/balanced-projectiles.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "boiling-oil-3",
+   "baseId": "boiling-oil",
+   "name": "Boiling Oil",
+   "nameZh": "沸油",
+   "age": 3,
+   "icon": "images/technology_defensive/boiling-oil.webp",
+   "tags": [],
+   "producedBy": [
+    "keep"
+   ]
+  },
+  {
+   "id": "bolt-magazines-3",
+   "baseId": "bolt-magazines",
+   "name": "Bolt Magazines",
+   "nameZh": "弩箭匣",
+   "age": 3,
+   "icon": "images/technology_zhuxi/bolt-magazines.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "decarbonization-3",
+   "baseId": "decarbonization",
+   "name": "Decarbonization",
+   "nameZh": "脱碳",
+   "age": 3,
+   "icon": "images/technology_military/decarbonization.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "drift-nets-3",
+   "baseId": "drift-nets",
+   "name": "Drift Nets",
+   "nameZh": "流刺网",
+   "age": 3,
+   "icon": "images/technology_economy/drift-nets.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "extra-hammocks-3",
+   "baseId": "extra-hammocks",
+   "name": "Extra Hammocks",
+   "nameZh": "额外吊床",
+   "age": 3,
+   "icon": "images/technology_chinese/extra-hammocks.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fertilization-3",
+   "baseId": "fertilization",
+   "name": "Fertilization",
+   "nameZh": "施肥",
+   "age": 3,
+   "icon": "images/technology_economy/fertilization.webp",
+   "tags": [],
+   "producedBy": [
+    "granary",
+    "mill"
+   ]
+  },
+  {
+   "id": "greased-axles-3",
+   "baseId": "greased-axles",
+   "name": "Greased Axles",
+   "nameZh": "润滑轮轴",
+   "age": 3,
+   "icon": "images/technology_military/greased-axles.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "hard-cased-bombs-3",
+   "baseId": "hard-cased-bombs",
+   "name": "Hard Cased Bombs",
+   "nameZh": "硬壳炸弹",
+   "age": 3,
+   "icon": "images/technology_zhuxi/hard-cased-bombs.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "herbal-medicine-3",
+   "baseId": "herbal-medicine",
+   "name": "Herbal Medicine",
+   "nameZh": "草药",
+   "age": 3,
+   "icon": "images/technology_religious/herbal-medicine.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery",
+    "shaolin-monastery"
+   ]
+  },
+  {
+   "id": "imperial-red-seals-3",
+   "baseId": "imperial-red-seals",
+   "name": "Imperial Red Seals",
+   "nameZh": "帝王红玺",
+   "age": 3,
+   "icon": "images/technology_zhuxi/imperial-red-seals-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "mount-lu-academy"
+   ]
+  },
+  {
+   "id": "incendiaries-3",
+   "baseId": "incendiaries",
+   "name": "Incendiaries",
+   "nameZh": "燃烧弹",
+   "age": 3,
+   "icon": "images/technology_naval/incendiaries-3.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "insulated-helm-3",
+   "baseId": "insulated-helm",
+   "name": "Insulated Helm",
+   "nameZh": "绝缘头盔",
+   "age": 3,
+   "icon": "images/technology_military/insulated-helm.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "lumber-preservation-3",
+   "baseId": "lumber-preservation",
+   "name": "Lumber Preservation",
+   "nameZh": "木材保存",
+   "age": 3,
+   "icon": "images/technology_economy/lumber-preservation.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "military-academy-3",
+   "baseId": "military-academy",
+   "name": "Military Academy",
+   "nameZh": "军事学院",
+   "age": 3,
+   "icon": "images/technology_military/military-academy.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "shaft-mining-3",
+   "baseId": "shaft-mining",
+   "name": "Shaft Mining",
+   "nameZh": "竖井开采",
+   "age": 3,
+   "icon": "images/technology_economy/shaft-mining.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "springald-crews-3",
+   "baseId": "springald-crews",
+   "name": "Springald Crews",
+   "nameZh": "扭力弩炮队",
+   "age": 3,
+   "icon": "images/technology_naval/springald-crews-3.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "springald-emplacement-3",
+   "baseId": "springald-emplacement",
+   "name": "Springald Emplacement",
+   "nameZh": "扭力弩炮炮台",
+   "age": 3,
+   "icon": "images/technology_defensive/springald-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "keep"
+   ]
+  },
+  {
+   "id": "wedge-rivets-3",
+   "baseId": "wedge-rivets",
+   "name": "Wedge Rivets",
+   "nameZh": "楔形铆钉",
+   "age": 3,
+   "icon": "images/technology_military/wedge-rivets.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "10000-bolts-4",
+   "baseId": "10000-bolts",
+   "name": "10000 Bolts",
+   "nameZh": "万弩箭",
+   "age": 4,
+   "icon": "images/technology_zhuxi/10000-bolts-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "zhu-xis-library"
+   ]
+  },
+  {
+   "id": "additional-barrels-4",
+   "baseId": "additional-barrels",
+   "name": "Additional Barrels",
+   "nameZh": "加装炮管",
+   "age": 4,
+   "icon": "images/technology_chinese/additional-barrels.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "advanced-administration-4",
+   "baseId": "advanced-administration",
+   "name": "Advanced Administration",
+   "nameZh": "高级管理",
+   "age": 4,
+   "icon": "images/technology_zhuxi/advanced-administration-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "zhu-xis-library"
+   ]
+  },
+  {
+   "id": "angled-surfaces-4",
+   "baseId": "angled-surfaces",
+   "name": "Angled Surfaces",
+   "nameZh": "斜面",
+   "age": 4,
+   "icon": "images/technology_military/angled-surfaces.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "biology-4",
+   "baseId": "biology",
+   "name": "Biology",
+   "nameZh": "生物学",
+   "age": 4,
+   "icon": "images/technology_military/biology.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "cannon-emplacement-4",
+   "baseId": "cannon-emplacement",
+   "name": "Cannon Emplacement",
+   "nameZh": "加农炮炮台",
+   "age": 4,
+   "icon": "images/technology_defensive/cannon-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "keep"
+   ]
+  },
+  {
+   "id": "chemistry-4",
+   "baseId": "chemistry",
+   "name": "Chemistry",
+   "nameZh": "化学",
+   "age": 4,
+   "icon": "images/technology_military/chemistry.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "cloud-of-terror-4",
+   "baseId": "cloud-of-terror",
+   "name": "Cloud of Terror",
+   "nameZh": "恐怖之云",
+   "age": 4,
+   "icon": "images/technology_zhuxi/cloud-of-terror-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "zhu-xis-library"
+   ]
+  },
+  {
+   "id": "court-architects-4",
+   "baseId": "court-architects",
+   "name": "Court Architects",
+   "nameZh": "宫廷建筑师",
+   "age": 4,
+   "icon": "images/technology_defensive/court-architects.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "crosscut-saw-4",
+   "baseId": "crosscut-saw",
+   "name": "Crosscut Saw",
+   "nameZh": "横切锯",
+   "age": 4,
+   "icon": "images/technology_economy/crosscut-saw.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "cupellation-4",
+   "baseId": "cupellation",
+   "name": "Cupellation",
+   "nameZh": "灰吹法",
+   "age": 4,
+   "icon": "images/technology_economy/cupellation.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "damascus-steel-4",
+   "baseId": "damascus-steel",
+   "name": "Damascus Steel",
+   "nameZh": "大马士革钢",
+   "age": 4,
+   "icon": "images/technology_military/damascus-steel.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "dynastic-protectors-4",
+   "baseId": "dynastic-protectors",
+   "name": "Dynastic Protectors",
+   "nameZh": "王朝守护者",
+   "age": 4,
+   "icon": "images/technology_zhuxi/dynastic-protectors-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "zhu-xis-library"
+   ]
+  },
+  {
+   "id": "elite-army-tactics-4",
+   "baseId": "elite-army-tactics",
+   "name": "Elite Army Tactics",
+   "nameZh": "精锐军队战术",
+   "age": 4,
+   "icon": "images/technology_military/elite-army-tactics.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "explosives-4",
+   "baseId": "explosives",
+   "name": "Explosives",
+   "nameZh": "炸药",
+   "age": 4,
+   "icon": "images/technology_japanese/explosives-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "geometry-4",
+   "baseId": "geometry",
+   "name": "Geometry",
+   "nameZh": "几何学",
+   "age": 4,
+   "icon": "images/technology_military/geometry.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "heated-shot-4",
+   "baseId": "heated-shot",
+   "name": "Heated Shot",
+   "nameZh": "加热射击",
+   "age": 4,
+   "icon": "images/technology_japanese/heated-shot-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "incendiary-arrows-4",
+   "baseId": "incendiary-arrows",
+   "name": "Incendiary Arrows",
+   "nameZh": "燃烧箭",
+   "age": 4,
+   "icon": "images/technology_military/incendiary-arrows.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "lightweight-beams-4",
+   "baseId": "lightweight-beams",
+   "name": "Lightweight Beams",
+   "nameZh": "轻质横梁",
+   "age": 4,
+   "icon": "images/technology_units/lightweight-beams-4.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "master-smiths-4",
+   "baseId": "master-smiths",
+   "name": "Master Smiths",
+   "nameZh": "铁匠大师",
+   "age": 4,
+   "icon": "images/technology_military/master-smiths.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "piety-4",
+   "baseId": "piety",
+   "name": "Piety",
+   "nameZh": "虔诚",
+   "age": 4,
+   "icon": "images/technology_religious/piety.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery",
+    "shaolin-monastery"
+   ]
+  },
+  {
+   "id": "platecutter-point-4",
+   "baseId": "platecutter-point",
+   "name": "Platecutter Point",
+   "nameZh": "箭头穿孔板甲",
+   "age": 4,
+   "icon": "images/technology_military/platecutter-point.webp",
+   "tags": [],
+   "producedBy": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "precision-cross-breeding-4",
+   "baseId": "precision-cross-breeding",
+   "name": "Precision Cross-Breeding",
+   "nameZh": "精准杂交育种",
+   "age": 4,
+   "icon": "images/technology_economy/precision-cross-breeding.webp",
+   "tags": [],
+   "producedBy": [
+    "granary",
+    "mill"
+   ]
+  },
+  {
+   "id": "roar-of-the-dragon-4",
+   "baseId": "roar-of-the-dragon",
+   "name": "Roar of the Dragon",
+   "nameZh": "龙之咆哮",
+   "age": 4,
+   "icon": "images/technology_zhuxi/roar-of-the-dragon-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "zhu-xis-library"
+   ]
+  },
+  {
+   "id": "roller-shutter-triggers-4",
+   "baseId": "roller-shutter-triggers",
+   "name": "Roller Shutter Triggers",
+   "nameZh": "卷帘式触发器",
+   "age": 4,
+   "icon": "images/technology_units/roller-shutter-triggers.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "shipwrights-4",
+   "baseId": "shipwrights",
+   "name": "Shipwrights",
+   "nameZh": "造船工",
+   "age": 4,
+   "icon": "images/technology_naval/shipwrights-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "siege-works-4",
+   "baseId": "siege-works",
+   "name": "Siege Works",
+   "nameZh": "攻城武器",
+   "age": 4,
+   "icon": "images/technology_military/siege-works.webp",
+   "tags": [],
+   "producedBy": [
+    "university"
+   ]
+  },
+  {
+   "id": "spyglass-4",
+   "baseId": "spyglass",
+   "name": "Spyglass",
+   "nameZh": "小型望远镜",
+   "age": 4,
+   "icon": "images/technology_units/spyglass-4.webp",
+   "tags": [],
+   "producedBy": [
+    "stable"
+   ]
+  },
+  {
+   "id": "swivel-cannon-4",
+   "baseId": "swivel-cannon",
+   "name": "Swivel Cannon",
+   "nameZh": "旋转加农炮",
+   "age": 4,
+   "icon": "images/technology_japanese/swivel-cannon-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "thunderclap-bombs-4",
+   "baseId": "thunderclap-bombs",
+   "name": "Thunderclap Bombs",
+   "nameZh": "霹雳弹",
+   "age": 4,
+   "icon": "images/technology_chinese/thunderclap-bombs-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "tithe-barns-4",
+   "baseId": "tithe-barns",
+   "name": "Tithe Barns",
+   "nameZh": "什一税仓库",
+   "age": 4,
+   "icon": "images/technology_religious/tithe-barns.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery",
+    "shaolin-monastery"
+   ]
+  }
+ ]
+}

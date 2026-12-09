@@ -1,0 +1,232 @@
+{
+  "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S",
+  "name": "标准金帐汗国压制开局（DLC 发布版本）",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/9zJrWqTGcoGoCpxsLt2S",
+  "description": "我对金帐汗国标准 的理解",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s1",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s1-n1",
+          "text": "开局 4 个 {{images/unit_worker/villager.webp}} 吃 {{resources/sheep.webp}}，1 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} 建造 {{images/building_mongols/ovoo.webp}} -> {{images/landmark_golden_horde/golden_tent.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 37,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s2-n1",
+          "text": "2 个新 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 76,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s3-n1",
+          "text": "2 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 112,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s4-n1",
+          "text": "2 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 175,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s5-n1",
+          "text": "用 {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} 升时代，走 FC 或快速压制。标准封建打法就用可汗升时代，或者用 torguud 走 FC，去骚扰并阻止想 FC 的对手拿圣物。"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s6-n1",
+          "text": "调配 8 个到 {{resources/wood.webp}}，从 {{resources/sheep.webp}} 抽，再 1 个去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s7-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/sheep.webp}}，然后 {{general/build.webp}} 建造 {{images/building_military/stable.webp}}，放在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s8-n1",
+          "text": "{{images/building_mongols/ovoo.webp}} 建在第二处 {{resources/stone.webp}} 上，并排队 {{images/unit_golden_horde/khan.webp}} 和 {{images/unit_golden_horde/torguud.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s9-n1",
+          "text": "{{images/building_mongols/ger.webp}} 建在 {{resources/wood.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s10-n1",
+          "text": "看对面怎么克制，选 {{images/building_military/archery-range.webp}} / {{images/building_military/barracks.webp}}。（对面出骑射或长矛就出弓箭手；对面出骑兵就多出骑兵，或用长矛补你的怯薛 + torguud 组合）"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-9zJrWqTGcoGoCpxsLt2S-s11-n1",
+          "text": "接下来要么打长封建，如果怯薛还活着就走 {{ages/age_3.webp}} 的 Yasak Muscovy。这个升时代每分钟给 200 木材，所以在 {{resources/deer.webp}} / {{resources/boar.webp}} 采完后对铺田很有帮助。加 {{images/building_golden_horde/stockyard.webp}}，等 {{resources/berries.webp}} 吃完时用。另一种升时代是我走 FC 进三本时的长局打法。{{images/technology_golden_horde/golden_tent_relic_ovoos_age3.webp}} 会给你大量石料，让四本的 {{images/technology_golden_horde/golden_tent_stone_armies_age4.webp}} 极其强力，所以也能用。全看封建怎么打 :)"
+        }
+      ]
+    }
+  ]
+}

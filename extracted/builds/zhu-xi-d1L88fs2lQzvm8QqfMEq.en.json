@@ -1,0 +1,149 @@
+{
+  "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq",
+  "name": "Zhu Xi feudal aggression",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/d1L88fs2lQzvm8QqfMEq",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s1-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}} and {{images/ability_chinese/supervise.webp}} {{images/unit_chinese/imperial-official.webp}} , all 5 start on {{images/building_economy/mill.webp}} {{resources/sheep.webp}} or {{resources/deer.webp}} if close"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} and {{general/build.webp}} {{images/building_chinese/village.webp}} + {{images/building_economy/mining-camp.webp}} , {{general/rally.webp}} until 2"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until 7 if {{resources/deer.webp}} or 8 if {{resources/sheep.webp}} then {{general/rally.webp}} {{resources/tree.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s4-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} drop off {{resources/gold.webp}} and {{ages/age_2.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}} with 1 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s5-n1",
+          "text": "Leave 4 {{resources/food.webp}} , rest go {{resources/tree.webp}} until {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}} and {{images/ability_chinese/supervise.webp}} {{images/unit_chinese/imperial-official.webp}} , at 8 {{resources/wood.webp}} , {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-d1L88fs2lQzvm8QqfMEq-s7-n1",
+          "text": "At {{ages/age_2.webp}} {{general/build.webp}} {{images/building_military/archery-range.webp}} and {{images/building_military/barracks.webp}} / {{images/building_military/stable.webp}} , do {{images/technology_economy/wheelbarrow.webp}} and 2nd {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    }
+  ]
+}

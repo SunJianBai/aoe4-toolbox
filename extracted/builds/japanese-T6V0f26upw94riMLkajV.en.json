@@ -1,0 +1,171 @@
+{
+  "id": "preset-japanese-T6V0f26upw94riMLkajV",
+  "name": "Fast Bannerman Into Horsemen/Yumi",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Ehounds",
+  "source": "https://aoe4guides.com/builds/T6V0f26upw94riMLkajV",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-T6V0f26upw94riMLkajV-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-T6V0f26upw94riMLkajV-s1-n1",
+          "text": "Split your first 6 {{images/unit_worker/villager-japanese.webp}} according to tab. (2 {{resources/stone.webp}} , 1 {{resources/gold.webp}} , 3 {{resources/food.webp}} ) and then {{general/rally.webp}} new {{images/unit_worker/villager-japanese.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-T6V0f26upw94riMLkajV-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-japanese-T6V0f26upw94riMLkajV-s2-n1",
+          "text": "Take 4 {{images/unit_worker/villager-japanese.webp}} and {{general/build.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}} towards woodline."
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-T6V0f26upw94riMLkajV-s3",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 1,
+        "stone": 2,
+        "builder": 4
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-japanese-T6V0f26upw94riMLkajV-s3-n1",
+          "text": "Take all but 4 {{resources/food.webp}} and put them on {{resources/wood.webp}} , {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-T6V0f26upw94riMLkajV-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-japanese-T6V0f26upw94riMLkajV-s4-n1",
+          "text": "When 175 {{resources/stone.webp}} pull your 2 {{resources/stone.webp}} {{images/unit_worker/villager-japanese.webp}} and put them on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-T6V0f26upw94riMLkajV-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-japanese-T6V0f26upw94riMLkajV-s5-n1",
+          "text": "{{images/technology_japanese/daimyo-manor-1.webp}} & keep {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-T6V0f26upw94riMLkajV-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-japanese-T6V0f26upw94riMLkajV-s6-n1",
+          "text": "4 age up {{images/unit_worker/villager-japanese.webp}} go to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-T6V0f26upw94riMLkajV-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-T6V0f26upw94riMLkajV-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} to make {{images/unit_japanese/uma-bannerman-2.webp}} , and {{images/building_military/archery-range.webp}} to make yumi"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-T6V0f26upw94riMLkajV-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-T6V0f26upw94riMLkajV-s8-n1",
+          "text": "Once 12 {{images/unit_worker/villager-japanese.webp}} on {{resources/wood.webp}} , {{general/rally.webp}} {{resources/food.webp}} for more horsemen."
+        }
+      ]
+    }
+  ]
+}

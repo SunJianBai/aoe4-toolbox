@@ -1,0 +1,191 @@
+{
+  "id": "preset-delhi-1XSFHsmxss25etyV8XSC",
+  "name": "Delhi Fast Ghazi Style",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/1XSFHsmxss25etyV8XSC",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s1-n1",
+          "text": "5 starting {{images/unit_worker/villager-delhi.webp}} to {{resources/tree.webp}} to chop 50 {{resources/wood.webp}} then {{general/build.webp}} {{images/building_economy/mill.webp}} on {{resources/berries.webp}}\n1 {{images/unit_worker/villager-delhi.webp}} builds {{images/building_religious/mosque.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s2-n1",
+          "text": "new {{images/unit_worker/villager-delhi.webp}} builds {{images/building_economy/house.webp}} then {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s3-n1",
+          "text": "1 new {{images/unit_worker/villager-delhi.webp}} to {{resources/food.webp}} (8 total)"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s4-n1",
+          "text": "3 new {{images/unit_worker/villager-delhi.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s5-n1",
+          "text": "2 new {{images/unit_worker/villager-delhi.webp}} to chopped {{resources/tree.webp}} , then 1 new {{images/unit_worker/villager-delhi.webp}} to {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} at woodline (pull the 2 {{images/unit_worker/villager-delhi.webp}} from straggler when 50 {{resources/wood.webp}} )\nKeep rallying to {{resources/wood.webp}} until 5"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s6-n1",
+          "text": "{{images/landmark_delhi/dome-of-the-faith.webp}} on {{resources/berries.webp}} with 4 {{resources/berries.webp}} {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s7-n1",
+          "text": "when 5 on {{resources/wood.webp}} you {{general/rally.webp}} back to {{resources/sheep.webp}} until 14. Then {{resources/wood.webp}} again"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s8-n1",
+          "text": "Queue all feudal upgrades\n2 {{images/unit_worker/villager-delhi.webp}} from {{resources/wood.webp}} {{general/build.webp}} {{images/building_military/stable.webp}} ( put {{images/unit_delhi/scholar.webp}} inside {{images/building_military/stable.webp}} and pump {{images/unit_delhi/ghazi-raider-2.webp}} nonstop )"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s9",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-delhi-1XSFHsmxss25etyV8XSC-s9-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} then {{images/building_military/archery-range.webp}} and {{images/building_military/barracks.webp}} (if tricomp from opp)"
+        }
+      ]
+    }
+  ]
+}

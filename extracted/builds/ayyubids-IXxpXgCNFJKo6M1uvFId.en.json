@@ -1,0 +1,232 @@
+{
+  "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId",
+  "name": "2TC Growth Eco Wing",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/IXxpXgCNFJKo6M1uvFId",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s1",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} to {{resources/berries.webp}} , 2 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s2-n1",
+          "text": "New {{images/unit_worker/villager-abbasid.webp}} builds {{images/building_economy/house.webp}} to connect {{images/building_economy/mill.webp}} with {{images/building_economy/town-center.webp}} then goes to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s3-n1",
+          "text": "Add 4 New {{images/unit_worker/villager-abbasid.webp}} to {{resources/gold.webp}} . 1st {{images/unit_worker/villager-abbasid.webp}} builds {{images/building_economy/mining-camp.webp}} , 2nd {{images/landmark_abbasid/house-of-wisdom.webp}} close to the {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s4-n1",
+          "text": "1 New {{images/unit_worker/villager-abbasid.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s5-n1",
+          "text": "{{images/technology_ayyubids/economic-wing-growth-1.webp}} {{images/landmark_abbasid/culture-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s6-n1",
+          "text": "Take 3 {{resources/gold.webp}} {{images/unit_worker/villager-abbasid.webp}} and send to {{resources/stone.webp}} . Leave 4 {{images/unit_worker/villager-abbasid.webp}} on {{resources/berries.webp}} & rest go to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s7-n1",
+          "text": "{{images/building_economy/mining-camp.webp}} on {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s8-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}} with all 8 {{resources/wood.webp}} {{images/unit_worker/villager-abbasid.webp}} .\n{{general/build.webp}} {{images/building_economy/house.webp}}\n{{general/rally.webp}} {{resources/food.webp}} until 6 {{images/unit_worker/villager-abbasid.webp}} then {{general/rally.webp}} {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s9-n1",
+          "text": "3 {{images/technology_ayyubids/economic-wing-growth-1.webp}} to {{resources/gold.webp}} for Upgrades. Keep them there unless needed for production."
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s10-n1",
+          "text": "{{general/build.webp}} a {{images/building_military/stable.webp}} + multiple {{images/building_economy/house.webp}} for Golden Age Tier 1 . {{general/build.webp}} Horsemen"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 14,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s11-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    }
+  ]
+}

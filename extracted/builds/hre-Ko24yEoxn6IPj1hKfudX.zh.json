@@ -1,0 +1,244 @@
+{
+  "id": "preset-hre-Ko24yEoxn6IPj1hKfudX",
+  "name": "HRE Burgrave 压制 - 来自 RTS_Papercut 视频",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Blondeyboy",
+  "source": "https://aoe4guides.com/builds/Ko24yEoxn6IPj1hKfudX",
+  "description": "神圣罗马帝国借城主宫殿时间点进攻，由大神本人带来——YouTube 上的 RTS_Papercut！\n（另外，这是我的第一份 建序，还在完善中！欢迎任何建议和想法！）",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s1-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}} - 3 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s2-n1",
+          "text": "1 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}，然后 {{general/rally.webp}} 设到 {{resources/sheep.webp}} 直到升时代。把 {{resources/sheep.webp}} 移到 {{images/building_economy/town-center.webp}} 靠 {{resources/gold.webp}} 的一侧"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s3-n1",
+          "text": "让 {{images/unit_hre/prelate.webp}} 去 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 处激励 1-2 次。{{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 按需 {{general/build.webp}} {{images/building_economy/house.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s4-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_hre/aachen-chapel.webp}}，靠近树林和黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s5-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/wood.webp}}，直到有约 250-300 {{resources/wood.webp}}（够 2 个 {{images/building_economy/house.webp}} 和 1 个 {{images/building_defensive/outpost.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s6-n1",
+          "text": "3 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 去采 1 趟 {{resources/stone.webp}}，供塔的 {{images/technology_defensive/arrow-slits.webp}}（对阵 {{flags/french.webp}}、{{flags/rus.webp}} 等骑士文明时，多采些 {{resources/stone.webp}} 升级 {{images/building_defensive/outpost.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_defensive/outpost.webp}} 放到 {{resources/gold.webp}} 上。塔建好后留 5 个 {{images/unit_worker/villager.webp}} 在 {{resources/gold.webp}} 上。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s8-n1",
+          "text": "升时代完成前先出 1 个 {{images/unit_hre/prelate.webp}}（{{images/building_economy/town-center.webp}} 出）！他会进驻 {{images/landmark_hre/aachen-chapel.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s9-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/food.webp}} 直到升时代！"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 6,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s10-n1",
+          "text": "6 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_hre/burgrave-palace.webp}}。至少留 8 个 {{images/unit_worker/villager.webp}} 在 {{resources/food.webp}} 上，其余 {{images/unit_worker/villager.webp}} 转去亚琛的 {{resources/wood.webp}}。{{general/rally.webp}} 设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s11-n1",
+          "text": "6 个 {{images/unit_worker/villager.webp}} 建 {{images/landmark_hre/burgrave-palace.webp}}，建好后转去 {{resources/food.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s12",
+      "age": 3,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 8,
+        "stone": 2,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-Ko24yEoxn6IPj1hKfudX-s12-n1",
+          "text": "升时代后马上——{{general/build.webp}} {{images/building_religious/monastery.webp}} 和 {{images/building_technology/blacksmith.webp}}，并在基地周围拉 {{images/building_defensive/palisade-wall.webp}} / {{images/building_defensive/stone-wall.webp}}。"
+        }
+      ]
+    }
+  ]
+}

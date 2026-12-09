@@ -1,0 +1,349 @@
+{
+  "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP",
+  "name": "ABBs-ACID 弓箭手海“直城”",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "ßlàçk",
+  "source": "https://aoe4guides.com/builds/rAseJg4j7bGt9uFZi1KP",
+  "description": "我们其实不是真的冲城堡，目标是在进攻前拿到“复合弓”。第 8 赛季依然好用",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 5,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s1-n1",
+          "text": "6 个：{{images/unit_worker/villager-abbasid.webp}} ->{{general/build.webp}} {{images/building_economy/mill.webp}}，建在 {{resources/berries.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s2-n1",
+          "text": "{{general/rally.webp}} ->{{general/build.webp}} {{images/landmark_abbasid/house-of-wisdom.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s3-n1",
+          "text": "{{general/rally.webp}} -> {{images/building_economy/house.webp}} -> {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s4-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s5-n1",
+          "text": "{{general/rally.webp}} -> {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s6-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s7-n1",
+          "text": "{{general/rally.webp}} -> {{resources/tree.webp}}，最多 12 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s8-n1",
+          "text": "升时代选 {{images/landmark_abbasid/culture-wing.webp}} 文化翼，为的是 {{images/technology_abbasid/preservation-of-knowledge.webp}} 知识保存"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s9-n1",
+          "text": "调 4 个 {{images/unit_worker/villager-abbasid.webp}}：从 {{resources/food.webp}} 转 {{resources/wood.webp}}，{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s10",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} -> {{resources/wood.webp}} 至 12 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s11",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s11-n1",
+          "text": "按此顺序拿科技升级\n{{images/technology_abbasid/preservation-of-knowledge.webp}} -> {{images/technology_abbasid/fresh-foodstuffs.webp}} -> {{images/technology_economy/wheelbarrow.webp}} -> {{images/technology_economy/double-broadaxe.webp}} -> {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s12",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s12-n1",
+          "text": "{{general/build.webp}} 按此顺序：{{images/building_military/archery-range.webp}} -> {{images/building_military/barracks.webp}} -> {{images/building_military/archery-range.webp}} -> {{images/building_technology/blacksmith.webp}}\n出 {{images/unit_infantry/archer-2.webp}} + {{images/unit_infantry/spearman-1.webp}}，等 {{images/technology_abbasid/fresh-foodstuffs.webp}} 完成后开始\n拿 {{images/technology_military/steeled-arrow.webp}}\n尽量解锁黄金时代一级，额外 +15% 采集"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s13",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s13-n1",
+          "text": "{{general/rally.webp}} -> {{resources/food.webp}} 至 18"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s14",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s14-n1",
+          "text": "{{general/rally.webp}} -> {{resources/gold.webp}} 至 6"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s15",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s15-n1",
+          "text": "{{general/rally.webp}} -> {{resources/food.webp}}，备着之后转 {{images/unit_abbasid/ghulam-3.webp}} 古拉姆，升 {{ages/age_3.webp}} 时用"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s16",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 12,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s16-n1",
+          "text": "升时代选 {{images/landmark_abbasid/military-wing.webp}} 军事翼"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s17",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 12,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-rAseJg4j7bGt9uFZi1KP-s17-n1",
+          "text": "拿 {{images/technology_abbasid/composite-bows.webp}} 复合弓 -> {{images/technology_abbasid/boot-camp.webp}} -> {{images/technology_military/balanced-projectiles.webp}}\n配合步兵出 {{images/unit_siege/mangonel-3.webp}} + {{images/unit_siege/battering-ram.webp}} + {{images/unit_siege/springald.webp}}"
+        }
+      ]
+    }
+  ]
+}

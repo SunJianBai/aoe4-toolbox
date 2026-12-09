@@ -1,0 +1,170 @@
+{
+  "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC",
+  "name": "Best Macedonian Dynasty BO [Beasty] (remix)",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "GAMREEP",
+  "source": "https://aoe4guides.com/builds/4uJ2iU656lf56fDDbgwC",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} sur {{resources/sheep.webp}} | 1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}} , pas trop près de TC (pour les fermes) puis envoyer à {{resources/sheep.webp}} | {{general/rally.webp}} {{images/unit_worker/villager.webp}} sur {{resources/gold.webp}} jusqu'à 2 alors {{general/rally.webp}} sur {{resources/food.webp}} jusqu'à {{ages/age_2.webp}}\nSi scout {{resources/deer.webp}} immédiatement, foncez avec 7 {{images/unit_worker/villager.webp}} (alors vous évitez d'être à court d'informations {{resources/sheep.webp}} ), faites-le surtout contre la civilisation lente, puis envoyez un 3ème {{images/unit_worker/villager.webp}} sur {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s2-n1",
+          "text": "Aller {{ages/age_2.webp}} avec 4 {{images/unit_worker/villager.webp}} de {{resources/food.webp}} puis retour à {{resources/food.webp}} ( {{images/landmark_byzantines/imperial-hippodrome-1.webp}} )| Envoyer 2 {{images/unit_worker/villager.webp}} de {{resources/food.webp}} à {{resources/wood.webp}} ( {{images/building_economy/lumber-camp.webp}} ) + {{general/rally.webp}} {{images/unit_worker/villager.webp}} sur {{resources/wood.webp}} jusqu'à 6 alors {{general/rally.webp}} {{resources/food.webp}} | {{general/build.webp}} {{images/building_economy/house.webp}} | {{general/build.webp}} {{images/building_defensive/outpost.webp}} à {{resources/gold.webp}} lorsque cela est possible"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s3",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s3-n1",
+          "text": "File d'attente {{images/unit_cavalry/horseman-1.webp}} immédiatement\nNombre de {{images/unit_cavalry/horseman-1.webp}} selon le matchup :\n-Si vous ne pouvez pas faire de dégâts, produisez-en simplement 1\n-Si tu sens que tu peux en tuer {{images/unit_worker/villager.webp}} , optez pour 2-3\n-Si vous voulez mettre beaucoup plus de pression, optez pour 5-6\n-Si vous ne savez pas, optez pour 2"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s4",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 5,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s4-n1",
+          "text": "Dès le 2ème {{images/unit_cavalry/horseman-1.webp}} est en file d'attente, envoyez 5 {{images/unit_worker/villager.webp}} de {{resources/wood.webp}} à {{resources/stone.webp}} jusqu'à 50 ans {{resources/stone.webp}} (Non {{images/building_economy/mining-camp.webp}} ) alors {{resources/food.webp}} | quand 150 {{resources/wood.webp}} , dernier {{images/unit_worker/villager.webp}} du bois {{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}} + {{images/building_economy/house.webp}} | Mouvement 2 {{images/unit_worker/villager.webp}} à {{resources/gold.webp}} et le reste à {{resources/food.webp}} (laisser 2 allumé {{resources/wood.webp}} si vous en voulez plus {{images/unit_cavalry/horseman-1.webp}} jusqu'à ce que le nombre soit atteint)\nUne fois 50 {{resources/stone.webp}} , mise à niveau {{images/technology_defensive/arrow-slits.webp}}\nCommencer à harceler"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s5",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s5-n1",
+          "text": "Une fois {{images/building_macedonian/varangian_arsenal.webp}} c'est fait, fais-toi {{images/technology_macedonian/scale-barding-2.webp}} DÈS QUE POSSIBLE | Jardinier {{general/rally.webp}} {{images/unit_worker/villager.webp}} sur {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s6",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s6-n1",
+          "text": "Quand c'est proche de suffisamment {{resources/gold.webp}} à {{ages/age_3.webp}} (environ 450 {{resources/gold.webp}} ), mouvement 5 {{images/unit_worker/villager.webp}} de {{resources/food.webp}} à {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s7-n1",
+          "text": "Âge jusqu'à {{ages/age_3.webp}} Dès que possible, envoyéez 8 (10-12 {{images/unit_worker/villager.webp}} si sur vous pousse) {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_byzantines/golden-horn-tower-2.webp}} autour de ressources comme {{resources/gold.webp}} , {{resources/deer.webp}} ou {{resources/berries.webp}}\nQuand c'est suffisant {{resources/silver.webp}} aller verser {{images/technology_macedonian/blade-inlaying-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-4uJ2iU656lf56fDDbgwC-s8-n1",
+          "text": "Une fois {{ages/age_3.webp}} , juste en train de se détendre,\nMacro {{images/unit_worker/villager.webp}} à {{resources/gold.webp}} et {{resources/wood.webp}} + {{general/rally.webp}} sur {{resources/food.webp}}\nObtenez les améliorations militaires et écologiques dès que possible\nCommencer à produire {{images/unit_macedonian/riddari-3.webp}} avec {{images/landmark_byzantines/imperial-hippodrome-1.webp}} | Ensemble {{images/building_macedonian/varangian_warcamp.webp}} sur {{images/unit_macedonian/riddari-3.webp}}\nInterpréter {{images/building_religious/monastery.webp}} Dès que possible et va chercher {{resources/relics.webp}} (protégé {{resources/relics.webp}} avec {{images/unit_macedonian/riddari-3.webp}} si nécessaire)\nUne fois {{resources/sheep.webp}} terminé, concentré-vous sur {{resources/berries.webp}} et {{resources/boar.webp}} ou commence lentement la transition vers {{images/building_economy/farm.webp}} si vous luttez contre la civilisation mobile (comme une civilisation cav)\nPlus tard, vous pourrez ajouter {{images/building_military/stable.webp}} {{images/building_macedonian/varangian_stronghold.webp}} produit plus {{images/unit_macedonian/riddari-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

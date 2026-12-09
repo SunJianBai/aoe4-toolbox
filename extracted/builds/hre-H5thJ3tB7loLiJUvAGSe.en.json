@@ -1,0 +1,222 @@
+{
+  "id": "preset-hre-H5thJ3tB7loLiJUvAGSe",
+  "name": "HRE Burgrave – Deer pack opening",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "SeekNDstroy",
+  "source": "https://aoe4guides.com/builds/H5thJ3tB7loLiJUvAGSe",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s1-n1",
+          "text": "Deer pack dichtbij (Hill and Dale, Sunken Lands, Atacama): alle 6 {{images/unit_worker/villager.webp}} + {{images/unit_hre/prelate.webp}} naar {{resources/deer.webp}}\n{{images/unit_hre/prelate.webp}} inspireert +35% gather"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s2-n1",
+          "text": "Eerste 4 {{images/unit_worker/villager.webp}} uit de {{images/building_economy/town-center.webp}} naar {{resources/gold.webp}} ; één daarvan bouwt een {{images/building_economy/house.webp}}\nDaarna {{images/building_economy/town-center.webp}} {{general/rally.webp}} naar {{resources/deer.webp}} tot de age-up"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s3-n1",
+          "text": "{{ages/age_2.webp}} Age up met {{images/landmark_hre/aachen-chapel.webp}} : 2 {{images/unit_worker/villager.webp}} van {{resources/food.webp}} bouwen hem op je woodline\nAlle {{resources/sheep.webp}} naar de {{images/landmark_hre/aachen-chapel.webp}} -kant van de {{images/building_economy/town-center.webp}} (binnen influence)\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} naar {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s4-n1",
+          "text": "{{resources/wood.webp}} tot 200-300 op {{resources/tree.webp}}\nDaarmee: 2 {{images/building_economy/house.webp}} + 1-2 {{images/building_defensive/outpost.webp}}\nNormaal 1 {{images/building_defensive/outpost.webp}} bij {{resources/gold.webp}} ; 2 als je {{resources/gold.webp}} open ligt of tegen {{flags/english.webp}} ( {{images/unit_english/longbowman-2.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 4,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s5-n1",
+          "text": "Vlak voor {{ages/age_2.webp}} : 3 {{images/unit_worker/villager.webp}} één ronde {{resources/stone.webp}} voor {{images/technology_defensive/arrow-slits.webp}} op de {{images/building_defensive/outpost.webp}}\nKleine map of {{images/unit_cavalry/knight-2.webp}} -civ: meer {{resources/stone.webp}} voor Stone Fortifications (goedkoper voor HRE)"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s6",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s6-n1",
+          "text": "{{ages/age_2.webp}} 5 {{images/unit_worker/villager.webp}} op {{resources/gold.webp}} na de {{images/building_defensive/outpost.webp}} (6-8 als je veel druk verwacht)\nMaak een 2e {{images/unit_hre/prelate.webp}} zodat al je {{images/unit_worker/villager.webp}} geïnspireerd zijn\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} naar {{resources/food.webp}} tot de {{ages/age_3.webp}} -indicator\nBlijf op {{resources/deer.webp}} tot de tegenstander units stuurt; scout zodat je maximaal greedy kunt zijn"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s7-n1",
+          "text": "Blijf {{general/rally.webp}} naar {{resources/food.webp}} : eerst {{resources/deer.webp}} , daarna {{resources/sheep.webp}} binnen de {{images/landmark_hre/aachen-chapel.webp}} -influence\nZie je units komen: terug naar de {{resources/sheep.webp}} bij je {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s8-n1",
+          "text": "{{ages/age_3.webp}} Age up met {{images/landmark_hre/burgrave-palace.webp}} : 6 {{images/unit_worker/villager.webp}} van {{resources/food.webp}} bouwen\n8 {{images/unit_worker/villager.webp}} blijven op {{resources/food.webp}} , de rest naar {{resources/wood.webp}}\n{{images/building_economy/town-center.webp}} {{general/rally.webp}} naar {{resources/wood.webp}} tijdens de hele age-up; bouwers daarna terug naar {{resources/food.webp}}\nScout de tegenstander terwijl de {{images/landmark_hre/burgrave-palace.webp}} bouwt\nTegen Fast Castle / 2 {{images/building_economy/town-center.webp}} : stuur je {{images/unit_hre/prelate.webp}} vooraf richting {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s9",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s9-n1",
+          "text": "{{ages/age_3.webp}} Pak direct {{resources/relics.webp}} met de voorgezette {{images/unit_hre/prelate.webp}} (in een {{images/building_defensive/outpost.webp}} of op de grond)\nEerste gebouw: {{images/building_religious/monastery.webp}} voor de {{resources/relics.webp}} (tegen Fast Castle eventueel eerst {{images/building_technology/blacksmith.webp}} voor ranged armor)\nDaarna {{images/building_defensive/palisade-wall.webp}} / {{images/building_defensive/stone-wall.webp}} rond je base en productie voor counters"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s10",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s10-n1",
+          "text": "{{images/landmark_hre/burgrave-palace.webp}} (≈ 4 {{images/building_military/barracks.webp}} ): tegen een Feudal {{images/unit_cavalry/knight-2.webp}} -civ {{images/unit_infantry/spearman-1.webp}} , anders {{images/unit_infantry/man-at-arms-1.webp}} upgraden en massen\nForceer gevechten en dives; {{images/unit_infantry/man-at-arms-1.webp}} hebben charge-damage: inrennen, schade, wegrennen\nPak {{resources/relics.webp}} (~400 {{resources/gold.webp}} /min) en {{resources/sacred_sites.webp}} (100 {{resources/gold.webp}} /min per stuk)\nTegen mass {{images/unit_infantry/crossbowman-3.webp}} : eerst {{images/unit_cavalry/horseman-1.webp}} als counter"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s11",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-H5thJ3tB7loLiJUvAGSe-s11-n1",
+          "text": "Map- {{resources/deer.webp}} pakken terwijl de tegenstander thuis blijft, daarna pas {{images/building_economy/farm.webp}}\nResearch {{images/technology_hre/cistercian-churches.webp}} in de {{images/building_religious/monastery.webp}} en bouw {{images/building_religious/monastery.webp}} met {{images/unit_hre/prelate.webp}} op je resources\nVergeet {{images/technology_hre/inspired-warriors.webp}} niet: +10% damage en +1 armor voor units binnen een halve tile\nSleeper cell: verstop een paar {{images/unit_infantry/man-at-arms-1.webp}} in hun base en val de {{resources/food.webp}} - {{images/unit_worker/villager.webp}} aan tijdens je volgende push"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId",
+  "name": "2TC 发育经济翼",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/IXxpXgCNFJKo6M1uvFId",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s1",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/berries.webp}} ，2 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s2-n1",
+          "text": "新出的 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/house.webp}} 把 {{images/building_economy/mill.webp}} 和 {{images/building_economy/town-center.webp}} 连起来，然后去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s3-n1",
+          "text": "加 4 个新 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}} 。第 1 个 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/mining-camp.webp}} ，第 2 个建 {{images/landmark_abbasid/house-of-wisdom.webp}} ，靠近 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s4-n1",
+          "text": "1 个新 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s5-n1",
+          "text": "{{images/technology_ayyubids/economic-wing-growth-1.webp}} {{images/landmark_abbasid/culture-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s6-n1",
+          "text": "把 3 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 调去 {{resources/stone.webp}}。留 4 个 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/berries.webp}}，其余去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s7-n1",
+          "text": "{{images/building_economy/mining-camp.webp}} 建在 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s8-n1",
+          "text": "用全部 8 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-abbasid.webp}} 建 {{images/building_economy/lumber-camp.webp}}。\n{{general/build.webp}} {{images/building_economy/house.webp}}\n{{general/rally.webp}} {{resources/food.webp}} 到 6 个 {{images/unit_worker/villager-abbasid.webp}}，然后 {{general/rally.webp}} {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s9-n1",
+          "text": "3 个 {{images/technology_ayyubids/economic-wing-growth-1.webp}} 去 {{resources/gold.webp}} 采金用于升级。除非需要出兵，否则让他们留在那。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s10-n1",
+          "text": "{{general/build.webp}} 一个 {{images/building_military/stable.webp}} + 多个 {{images/building_economy/house.webp}} 冲黄金时代 1 级。{{general/build.webp}} 骑兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 14,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-ayyubids-IXxpXgCNFJKo6M1uvFId-s11-n1",
+          "text": "{{general/build.webp}} 第二个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "id": "preset-macedonian-p6VECTGo59ypWGO3snRb",
+  "name": "Macedonian Dynasty - Fast Castle",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "BAD CAT IRL",
+  "source": "https://aoe4guides.com/builds/p6VECTGo59ypWGO3snRb",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s1-n1",
+          "text": "Start with 5 {{images/unit_worker/villager-japanese.webp}} on {{resources/tree.webp}} for 50 {{resources/wood.webp}} , send the last {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s2-n1",
+          "text": "Next 2 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} , make 2 {{images/building_economy/farm.webp}} on the side of your {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s3-n1",
+          "text": "Next 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s4-n1",
+          "text": "Next 5 {{images/unit_worker/villager.webp}} on the {{resources/tree.webp}} already chopped down, {{general/build.webp}} a {{images/building_economy/lumber-camp.webp}} and a house once it's done"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s5-n1",
+          "text": "Click {{ages/age_2.webp}} with 4 {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} and {{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}} on {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s6-n1",
+          "text": "Next 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s7-n1",
+          "text": "Next 6 {{images/unit_worker/villager.webp}} to {{resources/food.webp}} until 14"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s8",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s8-n1",
+          "text": "Use {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to {{general/build.webp}} a {{images/building_macedonian/varangian_stronghold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s9-n1",
+          "text": "Use {{resources/gold.webp}} {{images/unit_worker/villager.webp}} to {{general/build.webp}} a {{images/building_macedonian/varangian_arsenal.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s10-n1",
+          "text": "Next 10 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} until 14"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s11",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 9,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s11-n1",
+          "text": "Click {{ages/age_3.webp}} with 8 {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} and {{general/build.webp}} {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s12",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s12-n1",
+          "text": "Next 11 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} until 16, produce 3 {{images/unit_religious/monk-3.webp}} and 10 {{images/unit_macedonian/riddari-3.webp}} , and use your {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}} on 2 {{images/building_economy/farm.webp}} , 1 {{images/building_economy/mining-camp.webp}} and {{images/building_macedonian/varangian_stronghold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s13",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-macedonian-p6VECTGo59ypWGO3snRb-s13-n1",
+          "text": "Add {{images/unit_macedonian/bogmadr-2.webp}} to your composition and start upgrading them"
+        }
+      ]
+    }
+  ]
+}

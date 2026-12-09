@@ -1,0 +1,313 @@
+{
+  "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9",
+  "name": "新手向 Vortix 长矛 + 速城堡",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "taktaktab",
+  "source": "https://aoe4guides.com/builds/U5G4mEQHLzUfXBQp7dB9",
+  "description": "这套 建序受 Vortix 的压制+速城堡 建序启发，但做了改动让新手更容易上手（所以更好跟，不过多半不如原版 ）。\n主要区别是 Tawara 升级一完成我们就转去浆果，这样能把羊留作安全食物来源，应对骚扰文明。\n提醒：受村民到资源的走路距离等影响，实战时间点可能有偏差。\n附：按需求已把 Vortix 原版的 建序视频放到本页。请注意视频里的 建序会和本页的 建序不同。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s1-n1",
+          "text": "1 个村民造 {{images/building_military/barracks.webp}} 兵营，2 个村民去 {{resources/sheep.webp}} 吃羊，2 个村民去 {{resources/wood.webp}} 伐木\n{{general/rally.webp}} 设到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 44,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s2-n1",
+          "text": "{{images/building_japanese/farmhouse-1.webp}} 农舍紧挨 {{resources/berries.webp}} 浆果；{{images/building_military/barracks.webp}} 兵营建好后，用建 {{images/building_military/barracks.webp}} 兵营的村民去拍。\n2 个 {{images/unit_infantry/spearman-1.webp}} 长矛兵从 {{images/building_military/barracks.webp}} 兵营出（有需要可出 3 个 {{images/unit_infantry/spearman-1.webp}} *）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 98,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s3-n1",
+          "text": "木材 {{resources/wood.webp}} 到 75 就研究 {{images/technology_japanese/towara-1.webp}} ，再从 {{resources/wood.webp}} 抽 1 个村民去 {{general/build.webp}} 锻炉 {{images/building_japanese/forge-1.webp}} ，位置在 {{resources/gold.webp}} 黄金旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 118,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s4-n1",
+          "text": "锻炉 {{images/building_japanese/forge-1.webp}} 完成后，让建造村民去 {{resources/gold.webp}} 采黄金，再从 {{resources/sheep.webp}} 羊调 2 个村民去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 128,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s5-n1",
+          "text": "{{images/technology_japanese/towara-1.webp}} 完成后，把采羊的村民全转去 {{resources/berries.webp}} 浆果\n{{general/rally.webp}} 保持设在 {{resources/sheep.webp}} 羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 181,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s6-n1",
+          "text": "木材 {{resources/wood.webp}} 到 50 时，把伐木的 {{resources/wood.webp}} 村民调去 {{general/build.webp}} 一个 {{images/building_japanese/farmhouse-1.webp}} 农舍，就在 {{resources/berries.webp}} 浆果旁\n{{images/building_japanese/farmhouse-1.webp}} 农舍建完后，这个村民就去采 {{resources/berries.webp}} 浆果"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s7-n1",
+          "text": "用 2 个采羊村民 {{resources/sheep.webp}} 在木线旁拍 {{images/landmark_japanese/kura-storehouse-1.webp}} 仓房升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s8",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s8-n1",
+          "text": "再调 2 个采羊 {{resources/sheep.webp}} 村民去 {{resources/gold.webp}} 采金，凑到 5 个\n注意：尽量留住 2-3 个 {{images/unit_infantry/spearman-1.webp}} 长矛兵，挡住来骚扰 {{resources/gold.webp}} 黄金的骑兵。真做不到，就抽 1-2 个采金 {{resources/gold.webp}} 的村民去 {{resources/wood.webp}} 木材，看对手造什么来补 {{images/building_defensive/outpost.webp}} 哨站或更多 {{images/unit_infantry/spearman-1.webp}} 长矛兵。\n（本攻略后续默认不用把村民调去 {{resources/wood.webp}} 木材）*"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s9",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s9-n1",
+          "text": "{{resources/berries.webp}} 浆果采完后，把采浆果的村民 {{resources/berries.webp}} 调去 {{resources/sheep.webp}} 羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s10",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s10-n1",
+          "text": "{{images/landmark_japanese/kura-storehouse-1.webp}} 仓房完成后，把 2 个建造村民调去 {{resources/gold.webp}} 采黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s11-n1",
+          "text": "用 8 个采羊村民 {{resources/sheep.webp}} 升时代，并 {{general/build.webp}} {{images/landmark_japanese/floating-gate-2.webp}} 浮门"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s12",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 13
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s12-n1",
+          "text": "调 5 个采羊村民 {{resources/sheep.webp}} 去 {{resources/tree.webp}} 树林\n（要 200 {{resources/wood.webp}} 木材造一个 {{images/building_japanese/farmhouse-1.webp}} 农舍，然后再造 {{images/building_military/stable.webp}} 马厩）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s13",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 425,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s13-n1",
+          "text": "1 个采羊村民 {{resources/sheep.webp}} 尽快造 {{images/building_japanese/farmhouse-1.webp}} 农舍\n{{images/technology_japanese/daimyo-manor-1.webp}} 大名庄园在 {{images/building_economy/town-center.webp}} 城镇中心排队"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s14",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 490,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s14-n1",
+          "text": "升完时代，5 个 {{images/landmark_japanese/floating-gate-2.webp}} 建造村民去造 {{images/building_military/stable.webp}} 马厩，然后转去 {{resources/gold.webp}} 采黄金。\n剩下 3 个 {{images/landmark_japanese/floating-gate-2.webp}} 建造村民调去 {{images/landmark_japanese/kura-storehouse-1.webp}} 仓房的 {{images/building_economy/farm.webp}} 农田。\n注意：之后采羊村民 {{resources/sheep.webp}} 一空出来，就继续调去 {{images/landmark_japanese/kura-storehouse-1.webp}} 仓房的 {{images/building_economy/farm.webp}} 农田"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s15",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 520,
+      "notes": [
+        {
+          "id": "preset-japanese-U5G4mEQHLzUfXBQp7dB9-s15-n1",
+          "text": "{{images/building_military/stable.webp}} 马厩完成后，把 {{images/ability_japanese/ability-place-yorishiro.webp}} 依代放进 {{images/building_military/stable.webp}} 马厩，然后出 {{images/unit_japanese/uma-bannerman-2.webp}} 骑马旗本 / {{images/unit_japanese/mounted-samurai-3.webp}} 骑马武士\n去捡 {{resources/relics.webp}} 圣物；若对手被动（你控图），拿下 {{images/technology_military/iron-undermesh.webp}} 并用 {{images/unit_japanese/uma-bannerman-2.webp}} 骑马旗本 / {{images/unit_japanese/mounted-samurai-3.webp}} 骑马武士去骚扰\n之后照常打，按需要运营：\n（例：出 {{images/unit_japanese/yumi-ashigaru-2.webp}} 弓足轻就多砍木）"
+        }
+      ]
+    }
+  ]
+}

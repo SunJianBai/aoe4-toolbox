@@ -1,0 +1,148 @@
+{
+  "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG",
+  "name": "[Edited for simplicity] Dark Age Aggression - Wam01",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/pf7ftLdvzfuZrQNT2fnG",
+  "description": "My personal edit of Wam01's Dark Age Aggression BO. Original BO uploaded by snoasis: https://aoe4guides.com/builds/f0od4hPXT5qQI7qhFBik\nCovered in Farm Man Official's Apr 26, 2024's cast: https://www.youtube.com/embed/aquoicETlvc\nDirect link to Wam's POV: https://www.twitch.tv/videos/2128694536?t=3536s",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s1",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s1-n1",
+          "text": "4 {{images/unit_worker/villager-abbasid.webp}} to {{resources/sheep.webp}}\n1 {{images/unit_worker/villager-abbasid.webp}} builds {{images/building_military/barracks.webp}} then to {{resources/tree.webp}}\nImmediately queue 1 {{images/unit_dragon/gilded-spearman-1.webp}} and harass\n{{images/unit_cavalry/scout.webp}} returns at least 1 {{resources/sheep.webp}}\nFirst {{images/unit_worker/villager-abbasid.webp}} to {{resources/tree.webp}}\n{{general/rally.webp}} {{resources/food.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s2-n1",
+          "text": "{{resources/wood.webp}} {{images/unit_worker/villager.webp}} builds {{images/building_economy/house.webp}} then to {{resources/food.webp}}\nMove 2 {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}\nKeep {{general/rally.webp}} on {{resources/food.webp}} (Control group 2 {{resources/food.webp}} {{images/unit_worker/villager.webp}} for {{ages/age_2.webp}} {{general/build.webp}} )\nWhen 50 {{resources/wood.webp}} , Move {{resources/wood.webp}} {{images/unit_worker/villager.webp}} s to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 191,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s3-n1",
+          "text": "2 {{resources/food.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{ages/age_2.webp}} {{images/landmark_hre/meinwerk-palace.webp}}\nMove 2 {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}\n{{general/rally.webp}} one {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/food.webp}} until 6\n{{general/rally.webp}} one {{images/unit_worker/villager.webp}} to {{ages/age_2.webp}} {{general/build.webp}} , then to {{resources/wood.webp}} , then to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s4",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 298,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s4-n1",
+          "text": "{{ages/age_2.webp}} {{general/build.webp}} to {{resources/food.webp}}\nKeep {{images/building_economy/town-center.webp}} {{general/rally.webp}} on {{resources/food.webp}} until 14\nProduce some {{images/unit_dragon/gilded-man-at-arms-2.webp}} and harass"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s5",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} until 5\n1 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_military/archery-range.webp}} and return to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s6",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 7,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s6-n1",
+          "text": "7 {{resources/food.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{ages/age_3.webp}} {{images/landmark_hre/regnitz-cathedral.webp}}\nMove 2 {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} until 4, then {{general/rally.webp}} {{resources/food.webp}}\n{{ages/age_3.webp}} {{general/build.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s7",
+      "age": 3,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 4,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-pf7ftLdvzfuZrQNT2fnG-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} and {{images/unit_dragon/gilded-knight-3.webp}} to support\nProduce {{images/unit_hre/prelate.webp}} and grab {{resources/relics.webp}}\nGo all-in to finish game in castle or go to {{ages/age_4.webp}} with Swabia {{images/landmark_hre/palace-of-swabia.webp}}"
+        }
+      ]
+    }
+  ]
+}

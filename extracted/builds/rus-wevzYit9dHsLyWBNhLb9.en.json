@@ -1,0 +1,369 @@
+{
+  "id": "preset-rus-wevzYit9dHsLyWBNhLb9",
+  "name": "RUS Fast Castle (updated 2025)",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/wevzYit9dHsLyWBNhLb9",
+  "description": "This is a pro scout \nStandard to go FC into units, 2tc or imperial.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s1-n1",
+          "text": "Queue up {{images/unit_worker/villager.webp}}\nSend 5 {{images/unit_worker/villager.webp}} to gather 50 {{resources/wood.webp}} from a {{resources/tree.webp}} then go to {{resources/sheep.webp}}\n{{general/rally.webp}} {{images/building_economy/town-center.webp}} to {{resources/sheep.webp}}\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_rus/hunting-cabin.webp}} on first woodline then {{images/building_economy/house.webp}} then goes to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s2-n1",
+          "text": "New {{images/unit_worker/villager.webp}} builds 2nd {{images/building_rus/hunting-cabin.webp}} on opposite woodline ( or to the side of the first one opposite the first {{images/building_rus/hunting-cabin.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s3-n1",
+          "text": "When first {{images/building_rus/hunting-cabin.webp}} is finished you queue up a {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s4-n1",
+          "text": "{{images/landmark_rus/the-golden-gate.webp}} with 4 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s5-n1",
+          "text": "Remacro 5 {{images/unit_worker/villager.webp}} onto {{resources/tree.webp}} & {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s6-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s7",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s7-n1",
+          "text": "Sell 100 {{resources/food.webp}} for {{images/technology_economy/professional-scouts.webp}} & queue up 2 {{images/unit_cavalry/scout.webp}} from {{images/building_rus/hunting-cabin.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s8-n1",
+          "text": "{{images/building_rus/wooden-fortress.webp}} on {{images/building_rus/hunting-cabin.webp}} + {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s9-n1",
+          "text": "Sell 100 {{resources/food.webp}} from {{images/landmark_rus/the-golden-gate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s10-n1",
+          "text": "Sell another 100 {{resources/food.webp}} from {{images/landmark_rus/the-golden-gate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s11",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s11-n1",
+          "text": "Sell 100 {{resources/wood.webp}} from {{images/landmark_rus/the-golden-gate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s12",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s12-n1",
+          "text": "Time to age up and remacro. Age up with {{images/landmark_rus/high-trade-house.webp}} on {{resources/wood.webp}} close to base for safety."
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s13",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s13-n1",
+          "text": "Remacro and {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s14-n1",
+          "text": "{{images/building_military/archery-range.webp}} -> {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s15",
+      "age": 3,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 485,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s15-n1",
+          "text": "Remacro and {{general/build.webp}} {{images/building_religious/monastery.webp}} . make a few {{images/unit_rus/horse-archer-3.webp}} for {{resources/relics.webp}} collection"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s16",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s16-n1",
+          "text": "{{images/building_military/barracks.webp}} and run {{images/unit_infantry/spearman-1.webp}} / {{images/unit_infantry/crossbowman-3.webp}} (rerally wood)"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s17",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 14,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 530,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s17-n1",
+          "text": "Here you can go 2TC. I like to get 50 {{resources/stone.webp}} with 5 vills long distance gather. Then buy 300 {{resources/stone.webp}} from {{images/landmark_rus/the-golden-gate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s18",
+      "age": 3,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 565,
+      "notes": [
+        {
+          "id": "preset-rus-wevzYit9dHsLyWBNhLb9-s18-n1",
+          "text": "Take 10 wood- {{images/unit_worker/villager.webp}} and {{general/build.webp}} {{images/building_economy/town-center.webp}} ."
+        }
+      ]
+    }
+  ]
+}

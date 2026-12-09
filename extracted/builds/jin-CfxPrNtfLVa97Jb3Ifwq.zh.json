@@ -1,0 +1,152 @@
+{
+  "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq",
+  "name": "[金朝] 骑士开局 - Valdemar",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/CfxPrNtfLVa97Jb3Ifwq",
+  "description": "[金朝] 后期 ，作者 Valdemar。\n警告：根据此前用这个文明打的对局，它前期偏弱，但后期非常强。上手和精通可能也有点进阶。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s1-n1",
+          "text": "1 {{images/unit_jin/mounted-villager.webp}} 去 Elk {{resources/deer.webp}}\n2 {{images/unit_jin/mounted-villager.webp}} 去 {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\n集结点拉 4 {{images/unit_jin/mounted-villager.webp}} 到 Elk {{resources/deer.webp}} -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s2-n1",
+          "text": "1 {{images/unit_jin/mounted-villager.webp}} 从 {{resources/sheep.webp}} 出发，建 {{images/landmark_jin/great-pasture.webp}}，放在 {{resources/gold.webp}} 和 {{images/building_economy/town-center.webp}} 之间\n派 2 {{images/unit_jin/mounted-villager.webp}} 从 {{resources/sheep.webp}} 去 {{images/building_economy/lumber-camp.webp}} {{resources/wood.webp}}，并 {{general/build.webp}} {{images/building_economy/house.webp}}\n集结点拉 1 {{images/unit_jin/mounted-villager.webp}} 到 {{resources/gold.webp}} ，然后集结点改到 {{resources/sheep.webp}}\n如果安全，派 3 {{images/unit_jin/mounted-villager.webp}} 从 {{resources/sheep.webp}} 去 {{images/building_economy/mill.webp}} {{resources/deer.webp}}（并 {{general/build.webp}} {{images/building_defensive/outpost.webp}} ）\n{{resources/sheep.webp}} 采完后，把 {{images/unit_jin/mounted-villager.webp}} 派到其他 {{resources/food.webp}} 来源（那里也 {{general/build.webp}} {{images/building_defensive/outpost.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s3",
+      "age": 2,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s3-n1",
+          "text": "拿 {{images/technology_jin/mohe-ancestry.webp}} 升级，在 {{images/building_economy/mill.webp}}\n用 {{images/landmark_jin/great-pasture.webp}} 出约 6-8 个 {{images/unit_jin/iron-pagoda.webp}}\n{{general/build.webp}} {{images/building_jin/grassland.webp}} ，放在 {{images/landmark_jin/great-pasture.webp}} 附近\n当有 4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-china.webp}} 时，集结点拉 2 {{images/unit_jin/mounted-villager.webp}} 到 {{resources/wood.webp}} 、2 个到 {{resources/gold.webp}}\n{{general/build.webp}} {{images/building_military/stable.webp}} ，放在 {{images/building_jin/grassland.webp}} 附近，也从那里出 {{images/unit_jin/iron-pagoda.webp}}\n用骑兵去杀对手的 {{images/unit_worker/villager-china.webp}} ，或者保护自己的"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s4",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s4-n1",
+          "text": "集结点拉 1 {{images/unit_jin/mounted-villager.webp}} 到 {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}}\n然后 {{general/rally.webp}} {{images/unit_jin/mounted-villager.webp}} 到 {{resources/food.webp}}\n如果对手出 {{images/unit_infantry/spearman-1.webp}} ，就出约 10 个 {{images/unit_jin/mohe-tribesman.webp}} ，在 {{images/landmark_jin/great-pasture.webp}} + {{images/building_military/stable.webp}}\n用 {{resources/stone.webp}} 拿 {{images/technology_chinese/handcannon-slits.webp}} + {{images/building_defensive/stone-wall-tower.webp}} ，在 {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s5",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s5-n1",
+          "text": "[感觉安全可以升时代时]\n打了一波好仗后，把 {{images/unit_worker/villager-china.webp}} 全从 {{resources/wood.webp}} 转去 {{resources/food.webp}} 和 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s6",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 0,
+        "gold": 11,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s6-n1",
+          "text": "6 个马背和 2 个普通 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_jin/dragon-pavilion.webp}} ，放在前方 {{resources/gold.webp}} 矿脉附近"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s7",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 9,
+        "gold": 7,
+        "stone": 1,
+        "builder": 8
+      },
+      "timeSeconds": 860,
+      "notes": [
+        {
+          "id": "preset-jin-CfxPrNtfLVa97Jb3Ifwq-s7-n1",
+          "text": "{{images/landmark_jin/dragon-pavilion.webp}} 的 {{images/unit_worker/villager-china.webp}} 全去附近的 {{resources/gold.webp}}\n派 {{images/unit_jin/emissary.webp}} 从 {{images/landmark_jin/dragon-pavilion.webp}} 去中立贸易站\n升级单位，并 {{general/build.webp}} {{images/building_technology/blacksmith.webp}}\n拿 {{images/technology_economy/wheelbarrow.webp}}\n尽量保持 {{resources/food.webp}} | {{resources/wood.webp}} | {{resources/gold.webp}} 比例 2 | 3 | 1"
+        }
+      ]
+    }
+  ]
+}

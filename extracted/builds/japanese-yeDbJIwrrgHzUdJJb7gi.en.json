@@ -1,0 +1,252 @@
+{
+  "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi",
+  "name": "Fast Castle (2026)",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/yeDbJIwrrgHzUdJJb7gi",
+  "description": "See video link for guide",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s1-n1",
+          "text": "5 to {{resources/sheep.webp}} and 1 {{images/unit_worker/villager-japanese.webp}} to {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} (get {{images/technology_japanese/towara-1.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s2-n1",
+          "text": "{{general/rally.webp}} 3 {{images/unit_worker/villager-japanese.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 62,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s3-n1",
+          "text": "Pull {{resources/sheep.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/berries.webp}} when {{images/technology_japanese/towara-1.webp}} completes"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s4-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s5-n1",
+          "text": "{{general/build.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}} with 1 {{images/unit_worker/villager-japanese.webp}} from {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 154,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s6-n1",
+          "text": "Macro 3 {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}} for {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_defensive/outpost.webp}} on gold and upgrade this with {{images/technology_defensive/arrow-slits.webp}} {{images/technology_defensive/fortify-outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s8-n1",
+          "text": "Keep macroing {{resources/food.webp}} and 1 more to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 341,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s9-n1",
+          "text": "Aged up"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s10",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 394,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s10-n1",
+          "text": "Age up to {{ages/age_3.webp}} with {{images/landmark_japanese/floating-gate-2.webp}} with 8 {{images/unit_worker/villager-japanese.webp}} from {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s11",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s11-n1",
+          "text": "Macro 5-8 on {{resources/wood.webp}} depending on if u need {{images/building_military/barracks.webp}} or {{images/building_military/stable.webp}} (rax if getting all inned by wood units, stable if enemy knights or no enemy pressure)"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s12",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-japanese-yeDbJIwrrgHzUdJJb7gi-s12-n1",
+          "text": "{{images/building_military/stable.webp}} and make {{images/unit_japanese/mounted-samurai-3.webp}} nonstop & take relics. Your go to comp is {{images/unit_japanese/yumi-ashigaru-2.webp}} & {{images/unit_japanese/mounted-samurai-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS",
+  "name": "Golden Horde - Building Carts",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "SeaBas",
+  "source": "https://aoe4guides.com/builds/ig8dZMNfOL1nIcjVzBBS",
+  "description": "Based on Bexderr Built Order",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s1-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}} and {{images/landmark_golden_horde/golden_tent.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s2-n1",
+          "text": "1 {{general/build.webp}} {{images/building_mongols/ger.webp}} on {{resources/gold.webp}} , 2 on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s3-n1",
+          "text": "Age up with {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} - gather 100 food before {{images/unit_worker/villager-mongols.webp}} to"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s5",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s5-n1",
+          "text": "Age up complete: built {{images/building_military/stable.webp}} and {{images/building_military/archery-range.webp}} or {{images/building_military/stable.webp}} and {{images/building_military/barracks.webp}} if against a knight civBuild {{images/unit_golden_horde/khan.webp}} and send 5 {{images/unit_worker/villager-mongols.webp}} to built {{images/building_golden_horde/fortified_outpost.webp}} and {{images/building_mongols/ger.webp}}\nBuilt {{images/unit_mongols/keshik-2.webp}} {{images/unit_golden_horde/torguud.webp}} {{images/unit_infantry/archer-2.webp}} and harass"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s6",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s6-n1",
+          "text": "Built {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s7",
+      "age": 1,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 11,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s8",
+      "age": 1,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s8-n1",
+          "text": "Age up {{images/technology_golden_horde/golden_tent_relic_ovoos_age3.webp}} then built {{images/building_mongols/prayer-tent.webp}} with 3th building cart"
+        }
+      ]
+    }
+  ]
+}

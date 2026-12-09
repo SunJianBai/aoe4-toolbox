@@ -1,0 +1,332 @@
+{
+  "id": "preset-hre-gTs94J6tK1M8niCwMy8h",
+  "name": "HRE Feudal Aggression with farms",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/gTs94J6tK1M8niCwMy8h",
+  "description": "Mass unit production with farms.\nWin condition: All in or Castle Timing",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s1-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} ,\n3 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} ({{general/build.webp}} {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s2-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s3-n1",
+          "text": "Once buildings are completed and all {{resources/gold.webp}} {{images/unit_worker/villager.webp}} are gathering, you send your {{images/unit_hre/prelate.webp}} to inspire the 3 {{images/unit_worker/villager.webp}} ONCE, then back to {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s4-n1",
+          "text": "{{images/landmark_hre/aachen-chapel.webp}} with 4 {{resources/food.webp}} {{images/unit_worker/villager.webp}} all the way on with 2 tiles between {{resources/wood.webp}} & {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s5",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 131,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s5-n1",
+          "text": "{{general/rally.webp}} 6 {{images/unit_worker/villager.webp}} to {{resources/tree.webp}} & Take 1 {{images/unit_worker/villager.webp}} from {{resources/gold.webp}} to {{resources/tree.webp}} .\n(Gather A Whole {{resources/tree.webp}} then go to {{images/landmark_hre/aachen-chapel.webp}} woodline)"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 197,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s6-n1",
+          "text": "{{resources/tree.webp}} finishes and you go to woodline with the 6 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s7",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 218,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s7-n1",
+          "text": "{{ages/age_2.webp}} comes through and you remacro.\n{{images/unit_hre/prelate.webp}} inside of {{images/landmark_hre/aachen-chapel.webp}}\n{{general/build.webp}} {{images/building_military/barracks.webp}} + {{images/building_economy/house.webp}} with {{resources/gold.webp}} {{images/unit_worker/villager.webp}} .\n{{general/rally.webp}} on {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s8-n1",
+          "text": "Start making {{images/unit_infantry/man-at-arms-1.webp}} + {{images/unit_infantry/spearman-1.webp}} .\nAdd an {{images/building_military/archery-range.webp}}\nAfter add {{images/building_economy/mill.webp}} and get {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s9-n1",
+          "text": "Start adding in {{images/building_economy/farm.webp}} with surplus {{resources/wood.webp}} . {{general/build.webp}} these farms with {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} and keep 10 on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s10-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s11-n1",
+          "text": "Have 5 {{images/building_economy/farm.webp}} at 6 mins"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s12",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s12-n1",
+          "text": "Add {{images/building_military/barracks.webp}} or {{images/building_military/archery-range.webp}} as 3rd building."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s13",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s13-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 13,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s14-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} into {{images/building_military/archery-range.webp}} or reversed if you want upgrades later."
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s15",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 15,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s15-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s16",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-gTs94J6tK1M8niCwMy8h-s16-n1",
+          "text": "From here on out, just full produce at all times. Dont queue up more than 1 in each production buildingm, so that you can keep adding in farms. Vice versa, dont add in too many farms unless needed, because you sacrifice units for it.\nYou goal is 40 units at min 10."
+        }
+      ]
+    }
+  ]
+}

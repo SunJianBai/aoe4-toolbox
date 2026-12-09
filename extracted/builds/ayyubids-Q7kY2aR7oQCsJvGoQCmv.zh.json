@@ -1,0 +1,249 @@
+{
+  "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv",
+  "name": "阿尤布苦行僧封建压制转城堡时代时机",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/Q7kY2aR7oQCsJvGoQCmv",
+  "description": "高操作量的沙漠掠袭者封建压制，转军事侧厅城堡时代时机。应该能拿到 4-5 个圣物",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s1-n1",
+          "text": "2 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}}，4 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}}；前 2 个 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s3-n1",
+          "text": "{{general/rally.webp}} 2 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/sheep.webp}}；第一个 {{general/build.webp}} {{images/landmark_abbasid/house-of-wisdom.webp}} -> {{resources/sheep.webp}}（靠近 {{images/building_economy/mill.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s4-n1",
+          "text": "{{general/rally.webp}} 1 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}}，1 个新 {{images/unit_worker/villager-abbasid.webp}} {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s5-n1",
+          "text": "然后 {{general/rally.webp}} {{resources/tree.webp}} 散开采。采满 100 {{resources/gold.webp}} 后，强制交回食物和黄金来升 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s6-n1",
+          "text": "重新分配：5 人去 {{resources/berries.webp}}、5 人去 {{resources/gold.webp}}，其余 {{general/rally.webp}} {{resources/wood.webp}}\n直到 8 个 {{images/unit_worker/villager-abbasid.webp}} 在 {{resources/wood.webp}}，然后 {{general/rally.webp}} {{resources/sheep.webp}}，研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s7-n1",
+          "text": "5 个 {{resources/gold.webp}} 上的 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/building_military/stable.webp}}，派 {{images/unit_ayyubids/dervish-3.webp}} 跟着 {{images/unit_cavalry/scout.webp}}，或用 {{images/unit_ayyubids/dervish-3.webp}} 保村民挡早期 {{images/unit_cavalry/lancer-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s8",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 273,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s8-n1",
+          "text": "马厩一建好就排队生产 {{images/unit_ayyubids/desert-raider-2.webp}}，最多 4 个 {{images/unit_ayyubids/desert-raider-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s9",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s9-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}}，6 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/wood.webp}}，{{general/build.webp}} {{images/building_economy/house.webp}} 冲黄金时代一级"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s10",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s10-n1",
+          "text": "相应调配经济，某个时间点 {{general/build.webp}} 补 {{images/building_military/stable.webp}}。如果对面爆 {{images/unit_cavalry/horseman-1.webp}}，就出一些 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s11",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s11-n1",
+          "text": "排队 {{images/landmark_abbasid/military-wing.webp}} 升 {{ages/age_3.webp}}，重新分配为 12 {{resources/food.webp}} 10 {{resources/gold.webp}}，{{general/rally.webp}} {{resources/wood.webp}}，{{general/build.webp}} {{images/building_technology/blacksmith.webp}} 并研究 {{images/technology_military/iron-undermesh.webp}}\n继续生产 {{images/unit_ayyubids/desert-raider-2.webp}}，并 {{general/build.webp}} 第 3 个 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s12",
+      "age": 1,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 13,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 620,
+      "notes": [
+        {
+          "id": "preset-ayyubids-Q7kY2aR7oQCsJvGoQCmv-s12-n1",
+          "text": "研究精锐 {{images/unit_ayyubids/desert-raider-2.webp}}、{{images/technology_military/steeled-arrow.webp}}，并 {{general/build.webp}} {{images/unit_ayyubids/camel-lancer-3.webp}}\n{{general/build.webp}} {{images/building_religious/mosque.webp}} 放 {{resources/relics.webp}}，把 {{resources/relics.webp}} 先交到基地附近，如果 {{images/building_religious/mosque.webp}} 还没建好\n再排 1 个 {{images/unit_ayyubids/dervish-3.webp}} 用来拿全部 3 个 {{resources/sacred_sites.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "id": "preset-japanese-NPCkQiccctNmVObzl7M9",
+  "name": "速城堡（Valdy）",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Skol",
+  "source": "https://aoe4guides.com/builds/NPCkQiccctNmVObzl7M9",
+  "description": "出自 Valdy 的视频《How To Play Japanese In 2026 | AoE4》，链接见下。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 5,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s1-n1",
+          "text": "5 人去 {{resources/sheep.webp}}，1 {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 5,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s2-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} 1 {{images/unit_worker/villager-japanese.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s3-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} 3 {{images/unit_worker/villager-japanese.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s4-n1",
+          "text": "{{general/build.webp}} {{images/building_japanese/forge-1.webp}} 放在 {{resources/gold.webp}} 旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s5",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s5-n1",
+          "text": "{{images/building_japanese/farmhouse-1.webp}} 升级 {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 62,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s6-n1",
+          "text": "把采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 调去 {{resources/berries.webp}}，等 {{images/technology_japanese/towara-1.webp}} 完成"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s7",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 63,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s7-n1",
+          "text": "{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s8",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s8-n1",
+          "text": "1 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/landmark_japanese/kura-storehouse-1.webp}} 升 {{ages/age_2.webp}}（{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} 到 {{resources/gold.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s9",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s9-n1",
+          "text": "3 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 转 {{resources/wood.webp}}\n1 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 转 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s10",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s10-n1",
+          "text": "（≤ {{images/unit_worker/villager-japanese.webp}} 数量）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s11",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s11-n1",
+          "text": "@100 {{resources/wood.webp}} => {{general/build.webp}} {{images/building_defensive/outpost.webp}} 在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s12",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s12-n1",
+          "text": "@50 {{resources/wood.webp}}\n=> 3 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/sheep.webp}}\n=> 1 {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s13",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s13-n1",
+          "text": "CTRL+编队 8 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s14",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 341,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s14-n1",
+          "text": "{{images/building_defensive/outpost.webp}} 升级 {{images/technology_naval/naval-arrow-slits.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s15",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s15-n1",
+          "text": "8 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/landmark_japanese/floating-gate-2.webp}} 升 {{ages/age_3.webp}}（{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} 到 {{resources/sheep.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s16",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 391,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s16-n1",
+          "text": "8 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s17",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 435,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s17-n1",
+          "text": "@28/30 {{images/unit_worker/villager-japanese.webp}} => {{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s18",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 464,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s18-n1",
+          "text": "@150 {{resources/wood.webp}} => {{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s19",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 465,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s19-n1",
+          "text": "第 1 个 {{images/ability_japanese/ability-place-yorishiro.webp}} 放 {{images/building_military/stable.webp}}（第 2 个 {{images/ability_japanese/ability-place-yorishiro.webp}} 放 {{images/building_economy/town-center.webp}}，第 3 个 {{images/ability_japanese/ability-place-yorishiro.webp}} 放 {{images/building_japanese/farmhouse-1.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s20",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s20-n1",
+          "text": "派 5 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s21",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 515,
+      "notes": [
+        {
+          "id": "preset-japanese-NPCkQiccctNmVObzl7M9-s21-n1",
+          "text": "不停出 {{images/unit_japanese/mounted-samurai-3.webp}}\n{{images/building_economy/town-center.webp}} 点 {{images/technology_japanese/daimyo-manor-1.webp}}，{{resources/stone.webp}} 够就点\n抢 {{resources/relics.webp}} {{resources/relics.webp}} {{resources/relics.webp}}\n{{general/build.webp}} 3 座 {{images/building_military/archery-range.webp}} 和 1 座 {{images/building_military/barracks.webp}}（看阵容）\n{{images/building_japanese/forge-1.webp}} 铁匠铺升级：{{images/technology_military/iron-undermesh.webp}}\n{{general/build.webp}} {{images/building_japanese/shinto-shrine-3.webp}} 神社（放 {{resources/relics.webp}}）\n{{images/building_japanese/farmhouse-1.webp}} 点 {{images/technology_japanese/takezaiku-2.webp}}，{{images/landmark_japanese/kura-storehouse-1.webp}} 点 {{images/technology_economy/double-broadaxe.webp}}（想发育的话）\n{{images/building_japanese/forge-1.webp}} 铁匠铺升级：{{images/technology_japanese/tatara-1.webp}} {{images/technology_military/steeled-arrow.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    }
+  ]
+}

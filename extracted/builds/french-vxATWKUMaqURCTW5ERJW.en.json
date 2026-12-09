@@ -1,0 +1,353 @@
+{
+  "id": "preset-french-vxATWKUMaqURCTW5ERJW",
+  "name": "MacroMindGG - French Knight Rush (Feudal Royal Knights)",
+  "civilization": "french",
+  "matchup": "",
+  "author": "MicroMindGG",
+  "source": "https://aoe4guides.com/builds/vxATWKUMaqURCTW5ERJW",
+  "description": "Feudal Royal Knight pressure from the School of Cavalry, then Guild Hall into Castle. 6 on sheep, 3 on gold, age up at 14 villagers. Adapted from Swaggy Professor's video (JampiX's WTb8ufQnXZH0jJTjGJ04), re-timed and with the stable / archery range and deer steps written out. Made for the AoE4 Helper overlay.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s1-n1",
+          "text": "All 6 {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} . {{images/unit_cavalry/scout.webp}} : bring 2 {{resources/sheep.webp}} to the {{images/building_economy/town-center.webp}} , then scout the enemy base for exposed {{images/unit_worker/villager.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 17,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s2-n1",
+          "text": "{{images/unit_worker/villager.webp}} 7 to {{resources/sheep.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 33,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s3-n1",
+          "text": "{{images/unit_worker/villager.webp}} 8 builds a {{images/building_economy/house.webp}} , then a {{images/building_economy/mining-camp.webp}} at {{resources/gold.webp}} , then mines {{resources/gold.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 66,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s4-n1",
+          "text": "{{images/unit_worker/villager.webp}} 9-10 to {{resources/gold.webp}} : 3 on {{resources/gold.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 133,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s5-n1",
+          "text": "{{images/unit_worker/villager.webp}} 11-14 to {{resources/sheep.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s6-n1",
+          "text": "At 14 {{images/unit_worker/villager.webp}} (15 pop): 5 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} the {{images/landmark_french/school-of-cavalry.webp}} School of Cavalry (400 {{resources/food.webp}} , 200 {{resources/gold.webp}} )."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s7-n1",
+          "text": "Keep making {{images/unit_worker/villager.webp}} : 15-18 to {{resources/sheep.webp}} (the 18th pops right around Feudal). {{images/unit_cavalry/scout.webp}} the enemy {{resources/gold.webp}} for the first {{images/unit_french/royal-knight-2.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s8-n1",
+          "text": "{{ages/age_2.webp}} FEUDAL. Queue {{images/unit_french/royal-knight-2.webp}} nonstop at the {{images/landmark_french/school-of-cavalry.webp}} School of Cavalry (140 {{resources/food.webp}} , 100 {{resources/gold.webp}} ); send them to the enemy {{resources/gold.webp}} to harass {{images/unit_worker/villager.webp}} .\nThe 5 builders: 2 to {{resources/gold.webp}} , 3 {{general/build.webp}} a {{images/building_economy/house.webp}} + {{images/building_economy/lumber-camp.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s9-n1",
+          "text": "The 3 builders chop {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 266,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s10-n1",
+          "text": "{{images/unit_worker/villager.webp}} 19-20 to {{resources/sheep.webp}} : 12 on {{resources/food.webp}} .\nWhen the first {{images/unit_french/royal-knight-2.webp}} is queued: 8 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} a {{images/building_economy/mill.webp}} at the {{resources/deer.webp}} and hunt. One {{images/unit_french/royal-knight-2.webp}} can guard the {{resources/deer.webp}} if needed."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s11-n1",
+          "text": "Eco techs in this order, {{images/unit_french/royal-knight-2.webp}} first: {{images/technology_economy/survival-techniques.webp}} Survival Techniques ( {{images/building_economy/mill.webp}} ), {{images/technology_economy/specialized-pick.webp}} Specialized Pick ( {{images/building_economy/mining-camp.webp}} ), {{images/technology_economy/wheelbarrow.webp}} ( {{images/building_economy/mill.webp}} ), {{images/technology_economy/double-broadaxe.webp}} Double Broadaxe ( {{images/building_economy/lumber-camp.webp}} )."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s12",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 342,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s12-n1",
+          "text": "{{images/unit_worker/villager.webp}} 21-24 to {{resources/wood.webp}} . A {{resources/wood.webp}} {{images/unit_worker/villager.webp}} builds a {{images/building_economy/house.webp}} around 5:30."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s13",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 399,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s13-n1",
+          "text": "{{images/unit_worker/villager.webp}} 25-27 to {{resources/gold.webp}} .\n{{general/build.webp}} a {{images/building_military/stable.webp}} , then an {{images/building_military/archery-range.webp}} (range first if they have lots of spears). {{images/unit_french/royal-knight-2.webp}} + {{images/unit_infantry/archer-2.webp}} nonstop."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s14",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 7,
+        "gold": 16,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s14-n1",
+          "text": "{{images/unit_worker/villager.webp}} 28-39: {{resources/gold.webp}} , {{resources/gold.webp}} , {{resources/food.webp}} , repeat. A {{images/building_economy/house.webp}} every 10 pop. Keep attacking with {{images/unit_french/royal-knight-2.webp}} + {{images/unit_infantry/archer-2.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s15",
+      "age": 2,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 4,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s15-n1",
+          "text": "{{images/unit_worker/villager.webp}} 40-42 to {{resources/gold.webp}} . Move 3 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} off {{resources/wood.webp}} (2 to {{resources/food.webp}} , 1 to {{resources/gold.webp}} ): 18 {{resources/food.webp}} , 4 {{resources/wood.webp}} , 20 {{resources/gold.webp}} for the Castle age-up (1200 {{resources/food.webp}} , 600 {{resources/gold.webp}} )."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s16",
+      "age": 2,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 12
+      },
+      "timeSeconds": 790,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s16-n1",
+          "text": "12 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} the {{images/landmark_french/guild-hall.webp}} Guild Hall ( {{images/landmark_french/royal-institute.webp}} Royal Institute instead if you already have a big {{images/unit_french/royal-knight-2.webp}} army). {{general/build.webp}} a {{images/building_technology/blacksmith.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-french-vxATWKUMaqURCTW5ERJW-s17",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 6,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 830,
+      "notes": [
+        {
+          "id": "preset-french-vxATWKUMaqURCTW5ERJW-s17-n1",
+          "text": "{{ages/age_3.webp}} CASTLE. Builders back to work: 26 {{resources/food.webp}} , 6 {{resources/wood.webp}} , 13 {{resources/gold.webp}} . Upgrade {{images/unit_french/royal-knight-2.webp}} and {{images/unit_infantry/archer-2.webp}} at once, start {{images/building_technology/blacksmith.webp}} upgrades."
+        }
+      ]
+    }
+  ]
+}

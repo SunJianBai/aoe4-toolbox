@@ -1,0 +1,211 @@
+{
+  "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK",
+  "name": "快速 2TC + 图格鲁克堡打法（2026）",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/xpvxxr73hj7CwnbqB5AK",
+  "description": "看 视频，里面有很实用的建议",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s1-n1",
+          "text": "4 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/berries.webp}} ，带 {{images/unit_tughluq/worker_elephant.webp}} ；2 个去 {{resources/sheep.webp}} 。还要出第 2 个 {{images/unit_tughluq/worker_elephant.webp}} ，捡基地周围的羊，然后去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s2-n1",
+          "text": "新出的 2 个 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s3-n1",
+          "text": "{{general/rally.webp}} 收回 {{resources/sheep.webp}}，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s4-n1",
+          "text": "用 2 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 在 {{images/landmark_delhi/dome-of-the-faith.webp}} 上升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s5",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 2,
+        "builder": 2
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s5-n1",
+          "text": "把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-delhi.webp}} + {{images/unit_tughluq/worker_elephant.webp}} 拉去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s6-n1",
+          "text": "拉 4 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/tree.webp}} （确保 3 个都在）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/stone.webp}} 直到能 {{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}} + {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s8",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 9,
+        "builder": 0
+      },
+      "timeSeconds": 272,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s8-n1",
+          "text": "2 个升时代的 {{images/unit_worker/villager-delhi.webp}} 去 {{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}} ，放在 2 号城镇中心与主城镇中心之间，留 8 格距离。（摆放参考见视频）"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 11,
+        "builder": 2
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s9-n1",
+          "text": "{{resources/stone.webp}} 矿剩 470/1200 时，把采 {{resources/stone.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 全拉走，往 {{resources/gold.webp}} 走并 {{general/build.webp}} {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-xpvxxr73hj7CwnbqB5AK-s10-n1",
+          "text": "之后侦察对手，出部队；对面也发育就速升城堡。"
+        }
+      ]
+    }
+  ]
+}

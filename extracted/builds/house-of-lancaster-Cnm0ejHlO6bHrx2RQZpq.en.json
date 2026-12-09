@@ -1,0 +1,127 @@
+{
+  "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq",
+  "name": "Abbey + 3 Manors - Season 12",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "Ubercorndog",
+  "source": "https://aoe4guides.com/builds/Cnm0ejHlO6bHrx2RQZpq",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s1",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s1-n1",
+          "text": "6 starting vills on {{resources/food.webp}} , {{general/rally.webp}} {{resources/gold.webp}} until 3, then {{general/rally.webp}} {{resources/food.webp}} , 1st {{images/unit_worker/villager.webp}} {{resources/gold.webp}} builds {{images/building_economy/mining-camp.webp}} , 2nd {{images/unit_worker/villager.webp}} {{resources/gold.webp}} builds {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s2",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s2-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} {{resources/gold.webp}} on {{images/landmark_english/abbey-of-kings.webp}} , 5 {{images/unit_worker/villager.webp}} {{resources/food.webp}} to {{resources/wood.webp}} , {{general/rally.webp}} {{resources/stone.webp}} until 3, then {{general/rally.webp}} {{resources/wood.webp}} until 12"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s3",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s3-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} {{images/landmark_english/abbey-of-kings.webp}} to {{resources/gold.webp}} , {{general/rally.webp}} {{resources/wood.webp}} until 12 then {{general/rally.webp}} {{resources/food.webp}} until 10, make 2-3 {{images/unit_lancaster/lord_lancaster.webp}} asap"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s4",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s4-n1",
+          "text": "{{general/build.webp}} 3 x {{images/building_lancaster/manor.webp}} , 1st wood, 2nd berries/deer, 3rd gold using {{images/unit_worker/villager.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s5",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} until 6, {{general/rally.webp}} {{resources/food.webp}} . {{images/building_military/stable.webp}} {{images/building_military/archery-range.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s6",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s6-n1",
+          "text": "Harass with hobelars +yeoman (modify army comp as needed)"
+        }
+      ]
+    }
+  ]
+}

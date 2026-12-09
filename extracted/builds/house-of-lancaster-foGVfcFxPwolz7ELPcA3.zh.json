@@ -1,0 +1,172 @@
+{
+  "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3",
+  "name": "HOL 单庄园速升城堡",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "LMB",
+  "source": "https://aoe4guides.com/builds/foGVfcFxPwolz7ELPcA3",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s1-n1",
+          "text": "集结点拉 3 {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}；在 TC 范围里 {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s2-n1",
+          "text": "下一个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 1,
+        "builder": 5
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s3-n1",
+          "text": "200 {{resources/gold.webp}} -> 3 {{resources/gold.webp}} 2 {{resources/sheep.webp}} -> {{images/landmark_english/abbey-of-kings.webp}}\n1 {{resources/sheep.webp}} -> {{resources/wood.webp}}\n{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} 到 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 2,
+        "builder": 5
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s4-n1",
+          "text": "{{general/rally.webp}} 6 个 {{images/unit_worker/villager.webp}} 去 {{resources/tree.webp}}\n5 个 {{general/build.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}}\n100 {{resources/stone.webp}} -> 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}\n5 个 {{images/unit_worker/villager.webp}} 从 {{resources/tree.webp}} -> {{general/build.webp}} {{images/building_lancaster/manor.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s6-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} 到 13 人，再转 {{resources/gold.webp}} 到 10 人"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s7",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 9,
+        "gold": 1,
+        "stone": 0,
+        "builder": 13
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s7-n1",
+          "text": "全部 10 个 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} -> {{images/landmark_english/the-white-tower.webp}}\n9 个 {{resources/sheep.webp}} -> {{resources/wood.webp}}\n1 个 {{resources/sheep.webp}} -> {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s8",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 435,
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-foGVfcFxPwolz7ELPcA3-s8-n1",
+          "text": "10 个 {{images/landmark_english/the-white-tower.webp}} -> {{resources/gold.webp}}\n1 个 {{general/build.webp}} {{images/building_military/stable.webp}} 出 {{images/unit_cavalry/knight-2.webp}} 保护 {{images/unit_religious/monk-3.webp}}\n1 个 {{general/build.webp}} {{images/building_religious/monastery.webp}} 拿 {{resources/relics.webp}}\n{{images/building_economy/farm.webp}} 围着 {{images/building_lancaster/manor.webp}} 种，用多余 {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

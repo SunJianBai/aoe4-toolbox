@@ -1,0 +1,336 @@
+{
+  "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk",
+  "name": "拜占庭 1 TC 压制（Beasty）",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Sabrosito",
+  "source": "https://aoe4guides.com/builds/gOLSJhXBGPbbZd1LK1Kk",
+  "description": "对抗进攻型文明时用。若对手被动，就用 2 TC 那套。几点提示：\n1. 拿到 120 石料时记得尽快 蓄水池。\n2. 封建时代侦查对手并出兵克制很关键。\na. 若对手是侦察兵开局，出长矛兵 + 长弓，并抢掉鹿群。\nb. 若对手是弓箭手，出轻骑兵 + 长弓。\n3. 加农田前先把地图食物采光，尤其是浆果。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 1,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s1-n1",
+          "text": "{{images/building_economy/house.webp}} {{images/building_economy/mining-camp.webp}} 建在 {{resources/stone.webp}} ，{{images/building_economy/mining-camp.webp}} 建在黄金 {{resources/gold.webp}} 。{{general/rally.webp}} {{resources/sheep.webp}} 。采石村民留在那儿直到建成 5 座 {{images/building_byzantines/cistern-1.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 1,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s2-n1",
+          "text": "到 4 {{resources/food.webp}} 时，{{general/rally.webp}} 1 个去 {{resources/stone.webp}} ，然后 {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s3-n1",
+          "text": "第 1 座 {{images/building_byzantines/cistern-1.webp}} 最好能覆盖 {{resources/stone.webp}} {{resources/food.webp}} {{resources/gold.webp}} ，但 {{resources/stone.webp}} {{resources/food.webp}} 也可以。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s4-n1",
+          "text": "到 8 {{resources/food.webp}} 时，从 {{resources/stone.webp}} 调 1 个去 {{resources/gold.webp}} 直到 2 个。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s5-n1",
+          "text": "第 2 座 {{images/building_byzantines/cistern-1.webp}} 建在家里 {{resources/berries.webp}} 处，也就是你 {{images/landmark_byzantines/grand-winery-1.webp}} 要放的位置。把它设为加速研究。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 2,
+        "stone": 2,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s6-n1",
+          "text": "{{ages/age_2.webp}} 用 3 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} ，{{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}} 在 {{resources/berries.webp}} 处。其余全去 {{resources/wood.webp}} ，留 4 个在 {{resources/food.webp}} 。{{general/rally.webp}} {{resources/wood.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s7-n1",
+          "text": "记得补 {{images/building_byzantines/cistern-1.webp}} ：只要有 120 {{resources/stone.webp}} 就补一座。优先 {{resources/berries.webp}} ，但能拿多少资源就拿多少，注意安全。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s8-n1",
+          "text": "继续 {{general/rally.webp}} {{resources/wood.webp}} 。8 个够维持出兵，10 个可以慢慢加 {{images/building_economy/farm.webp}} ，9 个是不错的中庸选择。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 9,
+        "gold": 2,
+        "stone": 2,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s9-n1",
+          "text": "4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 和 3 个 {{general/build.webp}} 的 {{images/unit_worker/villager.webp}} 全去 {{resources/berries.webp}} ，共 7 个。{{general/rally.webp}} {{resources/berries.webp}} 出雇佣兵。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s10-n1",
+          "text": "尽快点 {{images/technology_economy/wheelbarrow.webp}} ，造 {{images/building_byzantines/mercenary-house-2.webp}} ，并根据侦查到的敌方情况再造一个军事建筑。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s11-n1",
+          "text": "别忘了其他科技 {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/horticulture.webp}} {{images/technology_economy/specialized-pick.webp}} ，以及重要的 {{images/building_technology/blacksmith.webp}} 科技。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s12-n1",
+          "text": "出一些兵，骚扰。判断敌方是否还想继续打。如果不想，就冲 {{ages/age_3.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s13",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s13-n1",
+          "text": "重新调整经济为 {{ages/age_3.webp}} 做准备。从 {{resources/wood.webp}} 抽 ~5 个去额外的 {{resources/berries.webp}} （在那里造 {{images/building_defensive/outpost.webp}} ）。把采 {{resources/stone.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{resources/gold.webp}} 。补 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}} 和 {{resources/gold.webp}} ，或者 {{general/rally.webp}} 到它们那儿。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s14",
+      "age": 2,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 10
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s14-n1",
+          "text": "~10-14 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 升 {{ages/age_3.webp}} ，地标用 {{images/landmark_byzantines/golden-horn-tower-2.webp}} {{images/landmark_byzantines/golden-horn-tower-2.webp}} 。{{images/landmark_byzantines/golden-horn-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s15",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s15-n1",
+          "text": "点 {{images/building_technology/blacksmith.webp}} 科技。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s16",
+      "age": 3,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 9,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s16-n1",
+          "text": "重新调整经济。留 9-10 个采 {{resources/wood.webp}} ，这样能慢慢加 {{images/building_economy/farm.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s17",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gOLSJhXBGPbbZd1LK1Kk-s17-n1",
+          "text": "此时可以 all in。别忘了 {{resources/relics.webp}} 。持续出兵施压。"
+        }
+      ]
+    }
+  ]
+}

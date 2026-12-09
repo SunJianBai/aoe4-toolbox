@@ -1,0 +1,364 @@
+{
+  "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS",
+  "name": "Zhu Xi Fast Castle into Lancers",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "cyberspacee",
+  "source": "https://aoe4guides.com/builds/imbfxmuHodr9uIwzh3RS",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s1-n1",
+          "text": "5 {{images/unit_worker/villager-china.webp}} on wood don't drop to TC create a mill and supervise it."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s2-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} supervise the {{images/building_economy/mill.webp}}\n1 from food builds {{images/building_chinese/village.webp}} and back to food"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s3-n1",
+          "text": "Next 4 {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s4-n1",
+          "text": "After that {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s5-n1",
+          "text": "Remember to pick up {{resources/gold.webp}} with {{images/unit_chinese/imperial-official.webp}} from {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s6-n1",
+          "text": "{{general/build.webp}} {{images/landmark_zhuxi/meditation-gardens-1.webp}} near {{resources/berries.webp}} and {{resources/gold.webp}} if possible with 3 from {{resources/food.webp}} and send 2 to {{resources/wood.webp}} , {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s8",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s8-n1",
+          "text": "After age up move {{images/unit_worker/villager-china.webp}} from {{resources/gold.webp}} to {{resources/wood.webp}} to get {{images/technology_economy/professional-scouts.webp}} , {{general/rally.webp}} {{resources/food.webp}} and queue {{images/unit_chinese/imperial-official.webp}} when possible to get taxes"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} or {{images/building_military/barracks.webp}} (depending on units) if enemy is denying {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s10-n1",
+          "text": "{{general/build.webp}} a {{images/building_military/stable.webp}} otherwise and queue 5-6 {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s11-n1",
+          "text": "Move 7 from {{resources/wood.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s12",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s12-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} and produce {{images/unit_cavalry/horseman-1.webp}} , {{images/unit_chinese/zhuge-nu-2.webp}} or {{images/unit_infantry/spearman-1.webp}} if needed"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s13",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s13-n1",
+          "text": "Add more production buildings if needed and supervise with {{images/unit_chinese/imperial-official.webp}} for fast produce"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s15",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s15-n1",
+          "text": "{{general/build.webp}} {{images/landmark_zhuxi/mount-lu-academy-1.webp}} with 7 from {{resources/food.webp}} and {{general/build.webp}} {{images/building_technology/blacksmith.webp}} with 1 from {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s16",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 7,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s16-n1",
+          "text": "Return {{images/unit_worker/villager-china.webp}} back to {{resources/food.webp}} after age up and {{general/rally.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s17",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s17-n1",
+          "text": "Queue up Regional Inspection from {{images/landmark_zhuxi/mount-lu-academy-1.webp}} instantly with {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s18",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 6,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s18-n1",
+          "text": "Supervise {{images/building_military/stable.webp}} with {{images/unit_chinese/imperial-official.webp}} and {{general/rally.webp}} {{images/unit_cavalry/lancer-3.webp}} to enemy base"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s19",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 6,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-imbfxmuHodr9uIwzh3RS-s19-n1",
+          "text": "{{general/build.webp}} {{images/building_religious/monastery.webp}} and get {{resources/relics.webp}} if game goes on and keep producing {{images/unit_cavalry/lancer-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

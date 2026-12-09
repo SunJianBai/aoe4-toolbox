@@ -1,0 +1,253 @@
+{
+  "id": "preset-japanese-STuZouR2YqaqffzRkKa6",
+  "name": "Japan Mass Onna-Bugeisha by Crackedy",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "CrackedyHere",
+  "source": "https://aoe4guides.com/builds/STuZouR2YqaqffzRkKa6",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s1-n1",
+          "text": "6 {{images/unit_worker/villager-japanese.webp}} on {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s2-n1",
+          "text": "7th {{images/unit_worker/villager-japanese.webp}} builds {{images/building_japanese/forge-1.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s3-n1",
+          "text": "8th {{images/unit_worker/villager-japanese.webp}} builds {{images/building_japanese/farmhouse-1.webp}} on {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s8",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 130,
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s9",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 140,
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s10",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s11",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s11-n1",
+          "text": "Research {{images/technology_japanese/tatara-1.webp}} from {{images/building_japanese/forge-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s12",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s12-n1",
+          "text": "{{images/unit_worker/villager-japanese.webp}} from {{resources/berries.webp}} builds a {{images/building_military/barracks.webp}} and {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s13",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 220,
+      "notes": []
+    },
+    {
+      "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s14",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-japanese-STuZouR2YqaqffzRkKa6-s14-n1",
+          "text": "3/4 {{images/unit_worker/villager-japanese.webp}} from {{images/landmark_japanese/kura-storehouse-1.webp}} to {{resources/wood.webp}}\n4th {{images/unit_worker/villager-japanese.webp}} to {{images/building_economy/farm.webp}}"
+        }
+      ]
+    }
+  ]
+}

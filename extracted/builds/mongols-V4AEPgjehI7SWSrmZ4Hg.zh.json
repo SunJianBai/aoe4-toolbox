@@ -1,0 +1,218 @@
+{
+  "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg",
+  "name": "黑暗时代轻骑兵转帝王时代蒙古突骑，团队局建序",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Gissa777",
+  "source": "https://aoe4guides.com/builds/V4AEPgjehI7SWSrmZ4Hg",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s1-n1",
+          "text": "{{images/building_mongols/ovoo.webp}} {{images/building_mongols/ger.webp}} 建在 {{resources/wood.webp}} 旁， {{general/rally.webp}} 木材 6 个， {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s2-n1",
+          "text": "{{images/building_military/stable.webp}} ， {{general/rally.webp}} {{resources/food.webp}} 11 个， {{general/rally.webp}} 3 个 {{resources/wood.webp}} ， {{general/rally.webp}} 3 个 {{resources/gold.webp}} ， {{images/technology_economy/survival-techniques.webp}} ， {{images/building_mongols/ger.webp}} 建在 {{resources/deer.webp}} 旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s3",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s3-n1",
+          "text": "持续出 {{images/unit_cavalry/horseman-1.webp}} 到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s4",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s4-n1",
+          "text": "{{images/landmark_mongols/deer-stones.webp}} {{images/building_military/barracks.webp}} ， {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s5",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s5-n1",
+          "text": "{{images/unit_infantry/spearman-1.webp}} 长矛升级 {{images/building_technology/blacksmith.webp}} ，持续出 {{images/unit_infantry/spearman-1.webp}} 到 9 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s6",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s6-n1",
+          "text": "{{images/technology_military/iron-undermesh.webp}} {{images/technology_mongols/superior-mobility.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/building_mongols/pasture.webp}} {{images/building_defensive/outpost.webp}} {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s7",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 4,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s7-n1",
+          "text": "{{images/landmark_mongols/kurultai.webp}} {{images/building_mongols/pasture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s8",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 12,
+        "gold": 16,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s8-n1",
+          "text": "{{images/building_mongols/prayer-tent.webp}} {{images/unit_mongols/shaman.webp}} {{images/building_mongols/pasture.webp}} {{images/building_mongols/pasture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s9",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 7,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s10",
+      "age": 3,
+      "villagerCount": 43,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s10-n1",
+          "text": "{{images/landmark_mongols/the-white-stupa.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/archery-range.webp}} {{images/building_military/archery-range.webp}} 升级蒙古突骑 {{images/technology_mongols/monastic-shrines.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s11",
+      "age": 4,
+      "villagerCount": 48,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 6,
+        "gold": 20,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-V4AEPgjehI7SWSrmZ4Hg-s11-n1",
+          "text": "{{images/technology_mongols/siha-bow-limbs.webp}} 老练蒙古突骑，{{images/technology_military/incendiary-arrows.webp}}"
+        }
+      ]
+    }
+  ]
+}

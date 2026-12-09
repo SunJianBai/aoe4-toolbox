@@ -1,0 +1,270 @@
+{
+  "id": "preset-delhi-cuoaFU7jsHTcEfw46e27",
+  "name": "标准 ToV 德里开局 - 城堡 / 封建压制",
+  "civilization": "delhi",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/cuoaFU7jsHTcEfw46e27",
+  "description": "德里文明的标准开局，走城堡时代或封建时代都行。\n这里不列科技，因为科技应该一直排着。视频里有讲解。\n参考所附视频",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s1-n1",
+          "text": "1 个 {{images/unit_worker/villager-delhi.webp}} 开始建 {{images/building_economy/mill.webp}}，然后去 {{general/build.webp}} {{images/building_religious/mosque.webp}} / 5 个 {{images/unit_worker/villager-delhi.webp}} 去砍散落的 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s2-n1",
+          "text": "1 个新 {{images/unit_worker/villager-delhi.webp}} 建 {{images/building_economy/house.webp}} / 砍 {{resources/wood.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 转 {{resources/food.webp}}（如果路程更近，就交到未建成的 {{images/building_economy/mill.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s3-n1",
+          "text": "1 个新 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/food.webp}}（8）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s4-n1",
+          "text": "3 个新 {{images/unit_worker/villager-delhi.webp}} 去 {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s5-n1",
+          "text": "2 个新 {{images/unit_worker/villager-delhi.webp}} 去砍已砍倒的散落 {{resources/wood.webp}}，然后 1 个新 {{images/unit_worker/villager-delhi.webp}} 去 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s6-n1",
+          "text": "4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-delhi.webp}} {{general/build.webp}} {{images/landmark_delhi/tower-of-victory.webp}}。{{general/rally.webp}} 继续放 {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s7",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s7-n1",
+          "text": "金矿剩 3770G 时把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 拉走 -> 排队 {{images/unit_delhi/scholar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s8",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s8-n1",
+          "text": "{{general/rally.webp}} 继续放 {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s9",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s9-n1",
+          "text": "金矿剩 3770G 时把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 拉去 {{resources/wood.webp}} -> 排队 {{images/unit_delhi/scholar.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 249,
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s10-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}（对手没有马上进攻就建 2 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s11-n1",
+          "text": "经济大约 50/50 平衡，用来 {{general/build.webp}} {{resources/food.webp}} + {{resources/wood.webp}} 为主的兵，并拉 {{images/building_defensive/palisade-wall.webp}} 围住 {{resources/sacred_sites.webp}}。{{images/unit_delhi/scholar.webp}} 用 {{resources/sacred_sites.webp}} 的 {{resources/gold.webp}} 出。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s12-n1",
+          "text": "接下来出兵。\n{{images/building_military/stable.webp}} + {{images/building_military/archery-range.webp}} 是标准开局，打 {{flags/english.webp}} {{flags/malians.webp}} {{flags/hre.webp}} {{flags/chinese.webp}}。\n{{images/building_military/barracks.webp}} + {{images/building_military/archery-range.webp}} 打 {{flags/abbasid.webp}} {{flags/delhi.webp}} {{flags/ottomans.webp}}。\n{{images/building_military/barracks.webp}} + {{images/building_military/stable.webp}} 打 {{flags/french.webp}} {{flags/rus.webp}} {{flags/mongols.webp}}。\n当然，要侦察对手，{{general/build.webp}} 能克制他的兵。这只是个参考。"
+        }
+      ]
+    },
+    {
+      "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-delhi-cuoaFU7jsHTcEfw46e27-s13-n1",
+          "text": "城堡时代一波流用 {{images/landmark_delhi/compound-of-the-defender.webp}}（对手已在城堡就不用）：{{general/build.webp}} 3-4 个 {{images/building_military/barracks.webp}}（算上学者一共），囤 {{images/unit_infantry/man-at-arms-1.webp}}。把升时代的村民送去 {{resources/stone.webp}}，推进时用 {{images/building_defensive/keep.webp}} 空投到对手基地。必要时转攻城，推不动就 {{general/build.webp}} 经济，靠 {{images/building_defensive/keep.webp}}。"
+        }
+      ]
+    }
+  ]
+}

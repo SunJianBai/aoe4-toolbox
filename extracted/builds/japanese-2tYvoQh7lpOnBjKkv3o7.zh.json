@@ -1,0 +1,206 @@
+{
+  "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7",
+  "name": "日本黑暗时代兵营转封建进攻",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "Ajom",
+  "source": "https://aoe4guides.com/builds/2tYvoQh7lpOnBjKkv3o7",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s1-n1",
+          "text": "1 {{images/unit_worker/villager-japanese.webp}} 建 {{images/building_military/barracks.webp}}，然后 {{images/building_japanese/farmhouse-1.webp}}，{{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s2-n1",
+          "text": "把 {{general/build.webp}} 转到 {{resources/food.webp}}，{{general/build.webp}} 2 {{images/unit_infantry/spearman-1.webp}} 去骚扰，可选：用 {{general/build.webp}} {{images/unit_worker/villager-japanese.webp}} 塔一波"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s3-n1",
+          "text": "把采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 转到 {{resources/gold.webp}}，{{general/build.webp}} {{images/building_japanese/forge-1.webp}}，{{general/rally.webp}} 2 个到 {{resources/food.webp}}，之后再转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s4-n1",
+          "text": "2 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 和 2 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 升 {{ages/age_2.webp}}，{{images/landmark_japanese/kura-storehouse-1.webp}} 放木线"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s5",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s5-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/wood.webp}}，研究 {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s6-n1",
+          "text": "一直采 {{resources/wood.webp}}，攒到 300 后 {{general/build.webp}} 2 {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s7-n1",
+          "text": "{{general/rally.webp}} 1 个到 {{resources/gold.webp}}，之后再转 {{resources/wood.webp}}。尽快开始出 {{images/unit_japanese/yumi-ashigaru-2.webp}} 和 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s8-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/gold.webp}}，研究 {{images/technology_military/steeled-arrow.webp}} 和 {{images/technology_military/iron-undermesh.webp}}，继续生产 {{images/unit_japanese/yumi-ashigaru-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s9",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s9-n1",
+          "text": "把采 {{resources/food.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 调到 {{images/landmark_japanese/kura-storehouse-1.webp}} 和 {{resources/berries.webp}} 附近的农田，研究 {{images/technology_japanese/takezaiku-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-2tYvoQh7lpOnBjKkv3o7-s10-n1",
+          "text": "升 {{ages/age_3.webp}} 用 {{images/landmark_japanese/floating-gate-2.webp}}，配约 10 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-japanese.webp}}"
+        }
+      ]
+    }
+  ]
+}

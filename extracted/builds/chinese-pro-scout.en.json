@@ -1,0 +1,442 @@
+{
+  "id": "preset-chinese-pro-scout",
+  "name": "Chinese Pro Scout Opening",
+  "civilization": "chinese",
+  "author": "nini",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/tsuBqQgTO7UBvmVlipGq",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "338bb5c3-1df3-4cd9-bc35-131db07229e3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "083ecec8-b83d-450b-b9a3-56a5b5c32c0c",
+          "text": "all {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}} close to the forum\n( {{resources/sheep.webp}} must be close to {{images/building_economy/mill.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "9e3e0cf7-f33b-4bc2-90b2-ca030015e85c",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "ea75929b-0c91-4e22-9afa-9340547d88ed",
+          "text": "then all {{images/unit_worker/villager-china.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "37e888ec-6871-4423-b88b-a95577254214",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "c1a12856-d1f2-4a90-8b5e-91c079b24814",
+          "text": "first NEW {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "61da2c90-5233-45d0-b677-e64595429a8a",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "2af8a1ef-6eab-4b84-a166-f16420260c65",
+          "text": "1 {{images/unit_worker/villager-china.webp}} from {{resources/food.webp}} {{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "a4137785-79d9-495d-b0ce-6f5e60c69dcb",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "767181d8-0d5a-4637-895e-d5fd7dde3790",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "8ea10445-8e5b-487b-aa97-523d2f2a2758",
+          "text": "after 2 {{images/unit_worker/villager-china.webp}} on {{resources/gold.webp}} set the {{general/rally.webp}} on {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "e7b2a3c7-4d20-4ea9-8dbc-67f1708b1401",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "73092870-fc20-49a0-bdcd-629c8686002f",
+          "text": "two {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_chinese/imperial-academy.webp}} close to the {{images/building_economy/mill.webp}} and the {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "70a2b91f-4aa0-480e-93ae-fcc0aad0a21a",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 155,
+      "notes": [
+        {
+          "id": "0718a585-3360-46c7-b1a4-7176ef0799aa",
+          "text": "take 5 {{images/unit_worker/villager-china.webp}} from {{resources/food.webp}} and go collect 50 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "aaa2bee6-ec59-4cb1-af87-73d55dd43df7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "0aa5109c-3140-4e04-9f74-f0a2c72e9175",
+          "text": "the 5 {{resources/wood.webp}} {{images/unit_worker/villager-china.webp}} go {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} in the area of {{images/landmark_chinese/imperial-academy.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "7fd60de7-84c5-40b9-8cca-74c11e8135f0",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "c43bea17-84ee-4e17-ad01-e383654558af",
+          "text": "set the {{general/rally.webp}} on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "9bcd2a5d-e430-48fc-99b4-9f24fa58251f",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "3cb7fa9b-e274-4eee-8f01-ab36e21023ce",
+          "text": "when {{ages/age_2.webp}} make an {{images/unit_chinese/imperial-official.webp}} from {{images/landmark_chinese/imperial-academy.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "64fd6cf0-df59-47e2-a2e5-554a935738fb",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "c04ddc1c-97c5-442a-bfd2-1047b57df491",
+          "text": "Set {{general/rally.webp}} on {{resources/food.webp}} when you have 8 {{resources/wood.webp}} {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "d2e36932-96b2-4e6b-baee-05b8d9d6eb74",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "4cefa70b-6e5a-4519-8bc3-fa4a4640bb28",
+          "text": "one {{resources/gold.webp}} {{images/unit_worker/villager-china.webp}} go {{general/build.webp}} a {{images/building_chinese/village.webp}} close to {{resources/gold.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "7420d6d8-ae5b-4207-9997-9f723def306e",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "3d7768c2-154f-4e82-9c4b-2cd78965e8ce",
+          "text": "the {{images/unit_chinese/imperial-official.webp}} collect Collect Tax taxe of {{images/building_economy/mill.webp}} and then boost it"
+        }
+      ]
+    },
+    {
+      "id": "93a99ed6-771b-48c5-b42c-9cc2ece82af3",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "5d1859a6-3a4c-41f3-b43b-4476f336d340",
+          "text": "make a second {{images/unit_chinese/imperial-official.webp}} in {{images/landmark_chinese/imperial-academy.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "0b170c9a-de93-41f1-906e-076755ccea76",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "024a87be-8d6c-401e-a7d5-88f65d0d2af1",
+          "text": "one {{resources/wood.webp}} {{images/unit_worker/villager-china.webp}} go {{general/build.webp}} a {{images/building_military/stable.webp}} for {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "46ba645c-9401-4ee2-97ca-54fa8c516f7a",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "d2bc81b3-a8b4-4512-bf5e-55721b64d967",
+          "text": "the Second {{images/unit_chinese/imperial-official.webp}} Collect Tax of the {{images/building_economy/mining-camp.webp}} and {{images/building_economy/lumber-camp.webp}} each"
+        }
+      ]
+    },
+    {
+      "id": "a388e64b-f9e5-4781-8915-aad688a92e0b",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "2371ffe9-6df9-4f8a-a20c-39c73ee83ae9",
+          "text": "make a third {{images/unit_chinese/imperial-official.webp}} in {{images/landmark_chinese/imperial-academy.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "53122594-3969-4d4d-bd38-988e8c4d2b3c",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "ea219821-fdfe-4e26-9898-6ae29df980a2",
+          "text": "make {{images/technology_economy/professional-scouts.webp}} upgrade"
+        }
+      ]
+    },
+    {
+      "id": "a99cf815-3917-4c1d-926e-f65003effe44",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "fb889162-1b0b-4be3-bd2e-82101aa5c4e2",
+          "text": "the third {{images/unit_chinese/imperial-official.webp}} boost the {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "f2d94a82-8801-4063-a169-bf1fd9eb0e1d",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "3ac9c947-e862-4362-9845-126cb1ab7a2d",
+          "text": "when you can do {{images/technology_economy/survival-techniques.webp}} and {{images/technology_chinese/imperial-examination.webp}}\nand also {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "15e5d936-03ae-416a-8443-0ec9a9b9ff3e",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 0,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "ac47dbfb-aba9-4a78-926e-4279dda7c6c6",
+          "text": "if fast {{ages/age_3.webp}} all {{resources/wood.webp}} {{images/unit_worker/villager-china.webp}} on {{resources/gold.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+
+# Preserve recovered evidence byte-for-byte, including original line endings.
+extracted/** -text -whitespace
+readable/** -text -whitespace

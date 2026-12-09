@@ -1,0 +1,108 @@
+{
+  "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd",
+  "name": "早期压制转 2TC",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "King Roar",
+  "source": "https://aoe4guides.com/builds/KNqZ75ZKJtzHLnsgjKGd",
+  "description": "受 Beasty 法国早期压制转 2TC 启发，我想做一套能跳过靶场、更快开出第二个城镇中心的打法。贞德走靶场路线，可以在你更早开 2TC 时支援骑士并骚扰，还能吃到贞德（JD）的所有好处。\n贞德（JD）是辅助单位，她死了基本不用买回来（除非后期黄金充裕）。就当正常法国打，用超模的贞德做支援。\n我在白金 / 钻石段位一直这么打，非常好玩，微操强度极高，但每局打完你都能感觉到胜负取决于自己的操作。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s1",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s1-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} {{general/build.webp}} 全部 -> {{images/building_economy/house.webp}} _ > {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}}\n村民集结点放 {{resources/sheep.webp}} 到 8 个，然后 4 个去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 1,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s2-n1",
+          "text": "第 4 个村民走向黄金时应该正好点升时代\n从 {{resources/sheep.webp}} 拉 3 个村民去 {{images/landmark_french/school-of-cavalry.webp}}（{{general/build.webp}} 在浆果附近）\n拉 {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 去 {{resources/berries.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}}，然后立刻去帮建 {{images/landmark_french/school-of-cavalry.webp}}\n{{images/building_economy/town-center.webp}} 新村民集结点放 {{resources/tree.webp}}\n35 木时（微操 1 个村民带 5 木回来）回去采散木 - {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s3",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s3-n1",
+          "text": "升时代后时间会变紧：\n你可以空闲城镇中心 / 强制食物交回 / 来让 {{images/unit_french/royal-knight-2.webp}} + {{images/unit_worker/villager.webp}} 排进队列（城镇中心尽量少空闲的情况下，两者各能保持 1 个在队列里）继续两个都排\n3 个 {{images/unit_worker/villager.webp}} 从 {{images/landmark_french/school-of-cavalry.webp}} 回去 {{resources/sheep.webp}}\n{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 在 50 木材时建造 {{images/building_economy/house.webp}} - 把她集结点拉回木材 - 从 {{resources/tree.webp}} 派 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}（现在 10 个采羊）\n现在留 2 个在 {{resources/tree.webp}}（加上贞德），接下来 2 个集结点设到 {{resources/sheep.webp}}\n{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 在下一个 50 木材时于木线上建造 {{images/building_economy/lumber-camp.webp}} - 让她留在木线（贞德 + 2 村民现在在木材 / 12 个采羊）\n{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 在下一个 50 木材时于 {{resources/stone.webp}} 上建造 {{images/building_economy/mining-camp.webp}} - 让她一直采石直到升级 - {{images/unit_jeanne/jeanne-darc-hunter-2.webp}}\n贞德转成弓形态时，你应该有 2-3 个骑士在外骚扰 - 把她带进来一起骚扰，杀掉他们造来克制你骑士的长矛兵\n别送掉你的骑士！对抗快速城堡文明尤其重要，能打出经济伤害就打，但如果打不出好伤害而对面已经到城堡，你需要它们全都活着；贞德死了通常不要买回，但至少尽量让她活到第一次圣化。\n{{images/ability_jeanne/ability-consecrate-1.webp}} > {{images/landmark_french/school-of-cavalry.webp}} > 主 {{images/building_economy/town-center.webp}} > 第二 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s4",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 4,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s4-n1",
+          "text": "{{images/building_economy/town-center.webp}} 把新 {{images/unit_worker/villager.webp}} 集结点设到 {{resources/wood.webp}}，直到 4 个\n然后 {{images/building_economy/town-center.webp}} 集结点设到 {{resources/stone.webp}}，直到 350 造第二城镇中心。\n把 {{resources/wood.webp}} 和 {{resources/stone.webp}} 上的 {{images/unit_worker/villager.webp}} 全拉去第二 {{images/building_economy/town-center.webp}}\n第二 {{images/building_economy/town-center.webp}} 放在 {{resources/deer.webp}} 上，最好是 {{resources/deer.webp}} / {{resources/gold.webp}} 的位置。这里位置可以贪一点，因为你有手推车而且应该拥有地图控制。（对 {{flags/delhi.webp}} / {{flags/rus.webp}} 或其他跑马文明当然要收敛）\n羊采完后把采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 移去 {{resources/berries.webp}}\n如果在鹿上放第二城镇中心，就点 {{images/technology_economy/survival-techniques.webp}}（有地图控制的话，附近另一片鹿/野猪也值得抢）"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s5",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 10,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-KNqZ75ZKJtzHLnsgjKGd-s5-n1",
+          "text": "根据局势重新调配 - 但你大概想用骑士保持地图控制，逼小规模交战，并用贞德点掉长矛兵\n加 {{images/building_military/archery-range.webp}} 和 {{images/building_technology/blacksmith.webp}}\n这会考验你的微操，同时后面要保持 2TC 发育。"
+        }
+      ]
+    }
+  ]
+}

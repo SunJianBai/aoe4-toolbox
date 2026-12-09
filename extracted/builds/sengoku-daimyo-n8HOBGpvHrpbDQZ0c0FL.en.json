@@ -1,0 +1,260 @@
+{
+  "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL",
+  "name": "FASTEST 4:20 Feudal + 4 Yatai + 2 eco upg [by betelgeuse]",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "betelgeuse",
+  "source": "https://aoe4guides.com/builds/n8HOBGpvHrpbDQZ0c0FL",
+  "description": "Best conditions: This works best on maps with safe starting gold (close to your TC) or if you are in a safe team position (pocket).\nWhy?\n- Your Matsuri is your main economy building and will be placed on gold. If it is in a bad spot, enemies will attack it early to cut off your gold and yatai which will ruin your economy.\nDifficulty: Hard for beginners. It requires many fast actions in the first minutes (like force-dropping resources) while also controlling your scout etc\nI am going to post an easier version of this (slower timings, but much simpler), click here: [ Link will be available later, i am lazyassss ]\n*Timings were tested on Highwoods map",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s1-n1",
+          "text": "Queue [ 1 ] villager {{images/unit_worker/villager-japanese.webp}} in your TC {{images/building_economy/town-center.webp}}\nSend [ 6 ] villagers {{images/unit_worker/villager-japanese.webp}} to kill sheep {{resources/sheep.webp}} (or direct to gold {{resources/gold.webp}} , if it is very close to your TC {{images/building_economy/town-center.webp}} )\nMove your scout {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s2-n1",
+          "text": "Send [ 2 ] {{images/unit_worker/villager-japanese.webp}} villagers to {{resources/tree.webp}} chop a straggler tree (OR pick a tree next to your future Matsuri if wood is close to gold)\nSend [ 1 ] {{images/unit_worker/villager-japanese.webp}} villager {{general/build.webp}} to {{general/build.webp}} the {{images/building_sengoku/matsuri.webp}} Matsuri near gold (and wood, if possible)\nShift-queue the builder to mine gold after building.\nSend [ 3 ] {{images/unit_worker/villager-japanese.webp}} villagers to mine gold {{resources/gold.webp}} near the Matsuri {{images/building_sengoku/matsuri.webp}}\nQueue more villagers\n{{general/rally.webp}} Rally your {{images/building_economy/town-center.webp}} TC to {{resources/sheep.webp}} sheep.\n{{general/rally.webp}} Rally your {{images/building_sengoku/matsuri.webp}} Matsuri to the 1st SPOT FOR YATAI (usually {{resources/boar.webp}} boar or boar+smth else to get maximum income)\n***\nMatsuri placement tips:\nPerfect: On gold and a woodline in a safe position for fast drop-offs\nGood: Between gold and a straggler tree near your TC\n***"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s3-n1",
+          "text": "[ 3 ] {{images/unit_worker/villager-japanese.webp}} villagers will finish mining gold before the Matsuri is built. Use all [ 3 ] {{general/build.webp}} to help finish the building\n--->> Drop [ 30 ] gold {{resources/gold.webp}}\n--->> Buy {{resources/wood.webp}} wood in the {{images/building_sengoku/matsuri.webp}} Matsuri and buy the 1st Yatai {{images/unit_sengoku/yatai.webp}}\n--->> Keep [ 4 ] villagers on gold {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s4-n1",
+          "text": "{{images/unit_sengoku/yatai.webp}} 1st Yatai finishes: Make sure it goes to the correct spot\n{{general/rally.webp}} {{images/building_sengoku/matsuri.webp}} Rally the Matsuri to the 2nd YATAI SPOT(usually {{resources/deer.webp}} deer or deer+smth)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s5-n1",
+          "text": "{{images/unit_worker/villager-japanese.webp}} {{images/unit_worker/villager-japanese.webp}} {{images/unit_worker/villager-japanese.webp}} Keep queuing villagers! Queue villagers #10 and #11 as soon as you have [ 50 ] food."
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s6-n1",
+          "text": "When you have [ 120 ] gold {{resources/gold.webp}} and your miners hold [ 10 ] gold --->> force-drop it --->> buy 2nd Yatai {{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s7",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s7-n1",
+          "text": "Rally villager #12 {{images/unit_worker/villager-japanese.webp}}\n2nd Yatai {{images/unit_sengoku/yatai.webp}} finishes: Make sure it goes to the correct spot.\n{{general/rally.webp}} {{images/building_sengoku/matsuri.webp}} Rally the Matsuri to the 3rd YATAI SPOT (usually on base between berry {{resources/berries.webp}} and {{resources/sheep.webp}} sheep)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s8",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s8-n1",
+          "text": "When your {{resources/tree.webp}} tree has [ 50 ] wood left (or you have [ 50 ] wood {{resources/wood.webp}} after getting 2nd yatai {{images/unit_sengoku/yatai.webp}} )\n--->> move [ 1 ] woodchopper to sheep {{resources/sheep.webp}} and [ 1 ] woodchopper to gold {{resources/gold.webp}} .\nAt this point, you should have [ 40 ] gold {{resources/gold.webp}} . Force-drop gold villagers {{images/unit_worker/villager-japanese.webp}} {{resources/gold.webp}} to get [ 50 ] and research the Tawara upgrade in the {{images/building_japanese/farmhouse-1.webp}} House {{images/technology_japanese/towara-1.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s9",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s9-n1",
+          "text": "When you have [ 6 ] on food {{resources/food.webp}} --->> {{general/rally.webp}} rally the next villager to gold {{resources/gold.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s10",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s10-n1",
+          "text": "Force-drop {{images/unit_worker/villager-japanese.webp}} {{resources/gold.webp}} gold to get [ 130 ] --->> buy wood --->>buy the 3rd Yatai {{images/unit_sengoku/yatai.webp}}\n[ 6 ] on gold {{resources/gold.webp}} --> {{general/rally.webp}} rally on food {{resources/food.webp}} until [ 8 ]"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s11",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s11-n1",
+          "text": "Create group of [ 7 ] villagers {{images/unit_worker/villager-japanese.webp}} ( 3 from gold {{resources/gold.webp}} , 4 from food) for age up in advance\n{{general/rally.webp}} Rally new {{images/unit_worker/villager-japanese.webp}} villagers on {{resources/wood.webp}} wood (unfinished {{resources/tree.webp}} tree first)\n3rd {{images/unit_sengoku/yatai.webp}} Yatai finishes: Make sure it goes to the correct spot\n{{general/rally.webp}} {{images/building_sengoku/matsuri.webp}} Rally the Matsuri to the 4rd YATAI SPOT {{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s12",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s12-n1",
+          "text": "Start building the Ryokan {{images/landmark_sengoku/ryokan.webp}} with your prepared group of [ 7 ] villagers {{images/unit_worker/villager-japanese.webp}} ([ 4 ] from food, [ 3 ] from gold)\nSend all remaining food villagers {{resources/food.webp}} {{images/unit_worker/villager-japanese.webp}} to wood {{resources/tree.webp}} (your Yatai will provide enough food to keep queuing new villagers non-stop meanwhile)"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-n8HOBGpvHrpbDQZ0c0FL-s13-n1",
+          "text": "As soon as the Ryokan {{images/landmark_sengoku/ryokan.webp}} is finished, you should have enough resources to research the 2nd economy upgrade {{images/technology_japanese/takezaiku-2.webp}} in the House {{images/building_japanese/farmhouse-1.webp}} and buy the 4th Yatai {{images/unit_sengoku/yatai.webp}} right away"
+        }
+      ]
+    }
+  ]
+}

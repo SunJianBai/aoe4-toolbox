@@ -1,0 +1,250 @@
+{
+  "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO",
+  "name": "Beastyqt - Grand winery",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Sharp'",
+  "source": "https://aoe4guides.com/builds/EutqekHz5CGUJt7PHxPO",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s1-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} {{resources/sheep.webp}}\n1 {{images/unit_worker/villager.webp}} {{resources/tree.webp}} , collect 10 {{resources/wood.webp}} then {{resources/sheep.webp}}\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}} (until 7 {{resources/food.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s2-n1",
+          "text": "{{general/build.webp}} 1 {{images/building_byzantines/olive-grove-1.webp}} next to {{images/building_economy/town-center.webp}}\n{{general/rally.webp}} {{resources/gold.webp}} (until 3)"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} and {{images/building_economy/mining-camp.webp}} with next {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s5-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_byzantines/grand-winery-1.webp}} with 4 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} on {{resources/berries.webp}}\nSend 2 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} to {{resources/tree.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} (until 10)"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s6-n1",
+          "text": "Send all {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{resources/berries.webp}}\n{{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} (+ connect {{images/building_byzantines/aqueduct-1.webp}} )\nResearch {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s7-n1",
+          "text": "{{general/build.webp}} production {{images/building_military/barracks.webp}} / {{images/building_military/stable.webp}} + {{images/building_byzantines/mercenary-house-2.webp}} when possible (see notes for production choices)\nAnd start making units"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s8-n1",
+          "text": "When 10 {{resources/wood.webp}} , {{general/rally.webp}} {{resources/sheep.webp}}\n{{general/build.webp}} {{images/building_byzantines/olive-grove-1.webp}} with extra {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s9-n1",
+          "text": "Research {{images/technology_economy/horticulture.webp}}\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s10-n1",
+          "text": "Harass enemy with your units and slowly {{general/build.webp}} up {{resources/food.webp}} {{resources/gold.webp}} for {{ages/age_3.webp}} if you it won't kill you"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s11-n1",
+          "text": "{{ages/age_3.webp}} with {{images/landmark_byzantines/golden-horn-tower-2.webp}}\n{{general/build.webp}} more {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s12",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-EutqekHz5CGUJt7PHxPO-s12-n1",
+          "text": "Research your upgrades\nSpam {{images/unit_byzantines/varangian-guard-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

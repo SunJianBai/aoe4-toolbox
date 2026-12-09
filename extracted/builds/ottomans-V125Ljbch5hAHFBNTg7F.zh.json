@@ -1,0 +1,371 @@
+{
+  "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F",
+  "name": "奥斯曼（2026）",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/V125Ljbch5hAHFBNTg7F",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-ottomans.webp}} 去采 50 {{resources/stone.webp}} （远距离采集），1 个 {{images/unit_worker/villager-ottomans.webp}} 去 {{general/build.webp}} 一座 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s3-n1",
+          "text": "交回 50 {{resources/stone.webp}} ，再采 50 {{resources/wood.webp}} （从 {{resources/tree.webp}} ），然后去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s4-n1",
+          "text": "{{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s5",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 55,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s5-n1",
+          "text": "{{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} 回去采 {{resources/food.webp}} ，直到 8 个。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s6",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 64,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s6-n1",
+          "text": "{{resources/food.webp}} 上有 8 个时，派 3 个去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s7",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s7-n1",
+          "text": "{{general/rally.webp}} 调回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s8-n1",
+          "text": "{{general/build.webp}} {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} ，用 4 {{resources/food.webp}} {{images/unit_worker/villager-ottomans.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s9",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s9-n1",
+          "text": "重新调配：把 {{resources/gold.webp}} {{images/unit_worker/villager-ottomans.webp}} 转去 {{resources/stone.webp}} 。拉 5 个 {{images/unit_worker/villager-ottomans.webp}} 去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s10",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s10-n1",
+          "text": "{{general/rally.webp}} 1 个 {{images/unit_worker/villager-ottomans.webp}} 去 {{resources/stone.webp}} （共 3 个）， {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 建在那里，等有 50 {{resources/wood.webp}} 时再动工"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s11",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s11-n1",
+          "text": "{{images/building_economy/house.webp}} & {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s12",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s12-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s13",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s13-n1",
+          "text": "4 个升时代用的 {{images/unit_worker/villager-ottomans.webp}} 去 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s14",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s14-n1",
+          "text": "{{images/building_military/stable.webp}} ，然后生产 {{images/unit_ottomans/sipahi-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s15",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s15-n1",
+          "text": "第二个 {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s16",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s16-n1",
+          "text": "再采 100 石料，然后转去木材。多出的 100 石料是留给 {{images/technology_ottomans/military-campus-1.webp}} 的"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s17",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 13,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s17-n1",
+          "text": "{{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s18",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-V125Ljbch5hAHFBNTg7F-s18-n1",
+          "text": "{{general/build.webp}} 顺序结束。现在决定是继续 {{general/build.webp}} 军队，还是升城堡时代抢圣物并开第二个城镇中心 / 打 timing。这些决定由你自己做 :)"
+        }
+      ]
+    }
+  ]
+}

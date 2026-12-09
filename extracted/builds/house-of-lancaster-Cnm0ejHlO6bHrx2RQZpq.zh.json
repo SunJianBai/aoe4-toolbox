@@ -1,0 +1,127 @@
+{
+  "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq",
+  "name": "修道院 + 3 座庄园 - 第 12 赛季",
+  "civilization": "house-of-lancaster",
+  "matchup": "",
+  "author": "Ubercorndog",
+  "source": "https://aoe4guides.com/builds/Cnm0ejHlO6bHrx2RQZpq",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s1",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s1-n1",
+          "text": "开局 6 个村民采 {{resources/food.webp}} ，{{general/rally.webp}} 到 {{resources/gold.webp}} 直到 3 个，然后 {{general/rally.webp}} 回 {{resources/food.webp}} ，第 1 个 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}} 建 {{images/building_economy/mining-camp.webp}} ，第 2 个 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}} 建 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s2",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s2-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}}，放在 {{images/landmark_english/abbey-of-kings.webp}}；5 {{images/unit_worker/villager.webp}} 采 {{resources/food.webp}} 后转 {{resources/wood.webp}}；{{general/rally.webp}} {{resources/stone.webp}} 到 3，然后 {{general/rally.webp}} {{resources/wood.webp}} 到 12"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s3",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s3-n1",
+          "text": "3 {{images/unit_worker/villager.webp}} 到 {{images/landmark_english/abbey-of-kings.webp}} 采 {{resources/gold.webp}}，{{general/rally.webp}} {{resources/wood.webp}} 到 12 个，然后 {{general/rally.webp}} {{resources/food.webp}} 到 10 个，尽快出 2-3 {{images/unit_lancaster/lord_lancaster.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s4",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s4-n1",
+          "text": "{{general/build.webp}} 3 座 {{images/building_lancaster/manor.webp}}：第 1 座在木材，第 2 座在浆果/鹿，第 3 座在黄金，用 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 调人"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s5",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/gold.webp}} 到 6 个，{{general/rally.webp}} {{resources/food.webp}}。{{images/building_military/stable.webp}} {{images/building_military/archery-range.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s6",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-house-of-lancaster-Cnm0ejHlO6bHrx2RQZpq-s6-n1",
+          "text": "用 hobelar + yeoman 骚扰（按需调整兵种组合）"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N",
+  "name": "Abbasid 1TC Feudal Aggression",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/kNzu6SXBKNZfM2sw0D3N",
+  "description": "A simple way to mass a lot of units as abbasid. Cheap vills and a sub 5-min golden age give you a significant eco boost early to push out more units.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} to {{resources/berries.webp}} ({{general/build.webp}} a {{images/building_economy/mill.webp}} + {{images/building_economy/house.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s2-n1",
+          "text": "Add 1 {{images/unit_worker/villager-abbasid.webp}} to {{resources/sheep.webp}} (construct a {{images/landmark_abbasid/house-of-wisdom.webp}} with this vill)"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s3-n1",
+          "text": "Add 3 new {{images/unit_worker/villager-abbasid.webp}} to {{resources/gold.webp}} ({{general/build.webp}} {{images/building_economy/mining-camp.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s4-n1",
+          "text": "Add new {{images/unit_worker/villager-abbasid.webp}} to {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s5-n1",
+          "text": "Click up with {{images/landmark_abbasid/military-wing.webp}} and remacro"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s6-n1",
+          "text": "Leave all vills on {{resources/berries.webp}} . Rest of {{resources/sheep.webp}} {{images/unit_worker/villager-abbasid.webp}} go to {{resources/tree.webp}} then woodline.\nPull 1 {{resources/gold.webp}} {{images/unit_worker/villager-abbasid.webp}} to {{resources/wood.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} until 11 {{images/unit_worker/villager-abbasid.webp}} on {{resources/wood.webp}} '(then rally food after)"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s7",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s7-n1",
+          "text": "{{images/building_economy/house.webp}} then {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s8",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s8-n1",
+          "text": "Send army units aggressive. {{general/build.webp}} {{images/building_military/stable.webp}} and add {{images/building_economy/house.webp}} until Goldenagetier1\nGet {{images/technology_abbasid/fresh-foodstuffs.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s9-n1",
+          "text": "Start producing {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s10",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s10-n1",
+          "text": "{{images/building_military/barracks.webp}} then {{images/building_military/archery-range.webp}} then {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-abbasid-kNzu6SXBKNZfM2sw0D3N-s11-n1",
+          "text": "Benchmark is 50 units at min 10:30-11mins\nglhf"
+        }
+      ]
+    }
+  ]
+}

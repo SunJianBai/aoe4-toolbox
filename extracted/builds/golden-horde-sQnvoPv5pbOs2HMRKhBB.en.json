@@ -1,0 +1,146 @@
+{
+  "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB",
+  "name": "Golden Horde Feudal All In",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "FireGoose",
+  "source": "https://aoe4guides.com/builds/sQnvoPv5pbOs2HMRKhBB",
+  "description": "Feudal All In",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s1-n1",
+          "text": "Start 5 {{images/unit_worker/villager-mongols.webp}} on sheep and 1 {{images/unit_worker/villager-mongols.webp}} to {{general/build.webp}} {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s2-n1",
+          "text": "Next {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ger.webp}} on {{resources/gold.webp}} and {{images/landmark_golden_horde/golden_tent.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s3-n1",
+          "text": "Rally 3 {{images/unit_worker/villager-mongols.webp}} to {{resources/gold.webp}} then back to {{resources/food.webp}} until age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s4-n1",
+          "text": "Age up to {{ages/age_2.webp}} with {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} in {{images/landmark_golden_horde/golden_tent.webp}} and leave 7 {{images/unit_worker/villager-mongols.webp}} on {{resources/food.webp}} and rally {{images/unit_worker/villager-mongols.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s5",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s5-n1",
+          "text": "Produce {{images/unit_golden_horde/khan.webp}} and harass enemy and use {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} to make {{images/building_military/archery-range.webp}} and {{images/building_military/stable.webp}} or {{images/building_military/barracks.webp}} (As needed)"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s6",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_mongols/ger.webp}} on {{resources/wood.webp}} and rally until 8-10 {{images/unit_worker/villager-mongols.webp}} then back to {{resources/food.webp}} (Remacro as needed)"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s7",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-sQnvoPv5pbOs2HMRKhBB-s7-n1",
+          "text": "{{general/build.webp}} 2nd {{images/building_mongols/ovoo.webp}} and produce {{images/unit_golden_horde/torguud.webp}} and {{images/unit_infantry/archer-2.webp}} continuously"
+        }
+      ]
+    }
+  ]
+}

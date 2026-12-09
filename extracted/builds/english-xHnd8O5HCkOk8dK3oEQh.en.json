@@ -1,0 +1,70 @@
+{
+  "id": "preset-english-xHnd8O5HCkOk8dK3oEQh",
+  "name": "Drongo's 2 TC Fast Castle - optimized for overlay",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Jargo",
+  "source": "https://aoe4guides.com/builds/xHnd8O5HCkOk8dK3oEQh",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s1",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s1-n1",
+          "text": "(5 {{resources/sheep.webp}} / 1 {{resources/gold.webp}} ) {{resources/gold.webp}} {{images/unit_worker/villager.webp}} builds {{images/building_economy/house.webp}} + {{images/building_economy/mining-camp.webp}}\n7th {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}}\n8th {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}\n{{general/rally.webp}} to {{resources/sheep.webp}} (until 9 {{resources/food.webp}} / 2 {{resources/gold.webp}} )\n{{general/rally.webp}} to {{resources/tree.webp}} (evenly chop all 3 trees near your TC)\nForce drop-off {{resources/food.webp}} / {{resources/gold.webp}} for age-up (2:10)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s2",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s2-n1",
+          "text": "2 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{ages/age_2.webp}} {{images/landmark_english/council-hall.webp}} (2:10)\n4 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} to {{resources/stone.webp}} / 2 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}\n2 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} to {{resources/tree.webp}}\n(6 {{resources/wood.webp}} ) next {{images/unit_worker/villager.webp}} to {{resources/stone.webp}}\n(3 {{resources/food.webp}} / 6 {{resources/wood.webp}} / 5 {{resources/stone.webp}} )\n{{general/rally.webp}} to {{resources/sheep.webp}} (until 8 {{resources/food.webp}} )\n{{resources/sheep.webp}} {{images/unit_worker/villager.webp}} builds {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s3",
+      "age": 2,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 28,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-xHnd8O5HCkOk8dK3oEQh-s3-n1",
+          "text": "(350 {{resources/stone.webp}} ) {{resources/gold.webp}} {{resources/stone.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/town-center.webp}} (4:45)\n{{resources/tree.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} {{resources/wood.webp}}\n(8 {{resources/food.webp}} ) next 2 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}\n5 {{general/build.webp}} {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} / 2 {{general/build.webp}} {{images/building_economy/mill.webp}} {{images/building_economy/farm.webp}}\n(8 {{resources/wood.webp}} / 5 {{resources/gold.webp}} )\n{{general/rally.webp}} both {{images/building_economy/town-center.webp}} to {{resources/food.webp}} / {{general/build.webp}} 16 {{images/building_economy/farm.webp}}\nAll {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_english/the-white-tower.webp}} {{images/landmark_english/kings-palace.webp}} {{ages/age_3.webp}} (8:45)"
+        }
+      ]
+    }
+  ]
+}

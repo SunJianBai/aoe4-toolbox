@@ -1,0 +1,193 @@
+{
+  "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G",
+  "name": "Mongols Keshik Trade Beasty",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Youmaycallme_V",
+  "source": "https://aoe4guides.com/builds/zP9qR0JChvmrVZXaKR6G",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s1-n1",
+          "text": "{{images/building_economy/town-center.webp}} goes on {{resources/wood.webp}} , 1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}} then to {{resources/food.webp}} . 5 to {{resources/wood.webp}} for 50 stack, then 5 to {{resources/food.webp}} , {{images/building_mongols/ger.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s2-n1",
+          "text": "8 on {{resources/food.webp}} , then 3 on {{resources/gold.webp}} , rally to {{resources/wood.webp}} after"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s3-n1",
+          "text": "4 {{images/unit_worker/villager-mongols.webp}} {{resources/food.webp}} {{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}} , rally 2 to {{resources/food.webp}} , then back to {{resources/wood.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s4",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s4-n1",
+          "text": "1 {{resources/food.webp}} {{images/unit_worker/villager-mongols.webp}} to {{general/build.webp}} Stable on Ovoo, Purchase {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s5",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s5-n1",
+          "text": "2x {{images/unit_mongols/keshik-2.webp}} , {{general/build.webp}} Market"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s6",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s6-n1",
+          "text": "2x {{images/unit_mongols/keshik-2.webp}} for last stone, stone will only be used for archers and tower from now on"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s7",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s7-n1",
+          "text": "{{general/build.webp}} Archery Range on Ovoo with {{resources/food.webp}} {{images/unit_worker/villager-mongols.webp}} , make {{images/unit_worker/trader.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s8",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s8-n1",
+          "text": "2x {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-mongols-zP9qR0JChvmrVZXaKR6G-s9-n1",
+          "text": "{{ages/age_3.webp}} with {{images/landmark_mongols/kurultai.webp}}"
+        }
+      ]
+    }
+  ]
+}

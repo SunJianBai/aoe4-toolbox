@@ -1,0 +1,298 @@
+{
+  "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE",
+  "name": "BO Écossais Fast Age 3 & rassemblement Jeando",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "spikountry",
+  "source": "https://aoe4guides.com/builds/DdkFFBg7BCiL0fRMQXeE",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} > {{resources/food.webp}} {{images/unit_scots/highland-cattle.webp}} > {{resources/berries.webp}}\nRally point > {{resources/gold.webp}} {{images/building_economy/mining-camp.webp}} (les 3 premiers {{images/unit_worker/villager.webp}} qui sortent) pour faire"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s2-n1",
+          "text": "Dès que les {{resources/deer.webp}} trouvé 5 {{images/unit_worker/villager.webp}} dessus 1 reste sur {{resources/sheep.webp}} et fait"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s3-n1",
+          "text": "Dès qu'on a 3 {{images/unit_worker/villager.webp}} {{resources/gold.webp}} rally point > {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s4-n1",
+          "text": "Mettre 1 {{images/unit_worker/villager.webp}} au {{resources/wood.webp}} pour {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s5-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} > {{images/landmark_scots/stone-of-destiny.webp}}\nRally point {{resources/wood.webp}} + tous les {{images/unit_worker/villager.webp}} {{resources/sheep.webp}} >"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s6-n1",
+          "text": "Faire 2 {{images/unit_scots/kirkman.webp}} pour {{images/building_scots/fishpond.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s7-n1",
+          "text": "7 {{images/unit_worker/villager.webp}} et 1 {{images/unit_scots/kirkman.webp}} sur les cerfs avec une {{images/building_scots/tower-house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s8-n1",
+          "text": "une fois les 3 {{resources/tree.webp}} du forum récolté tous le monde nourriture 4 vont faire une {{images/building_scots/tower-house.webp}} sur {{resources/gold.webp}} et vont à {{resources/gold.webp}} le reste >"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s9-n1",
+          "text": "Essayer le {{images/building_scots/fishpond.webp}} entre {{resources/gold.webp}} et"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s10-n1",
+          "text": "7 {{images/unit_worker/villager.webp}} > {{images/landmark_scots/snowdoun-gate.webp}}\n5 {{images/unit_worker/villager.webp}} de {{resources/food.webp}} vont faire {{images/building_economy/lumber-camp.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s11-n1",
+          "text": "Continuer a faire des {{images/unit_scots/kirkman.webp}} pour {{images/building_scots/fishpond.webp}} et {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s12-n1",
+          "text": "Si on se fait agresser"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s13",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s13-n1",
+          "text": "{{images/unit_scots/kirkman.webp}} > {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s14",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s14-n1",
+          "text": "Rassemblement > {{images/ability_scots/ability-muster-border-reivers.webp}} pour aider la prise de {{resources/relics.webp}} et contrôle carte"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-DdkFFBg7BCiL0fRMQXeE-s15-n1",
+          "text": "quand les {{resources/deer.webp}} fini go {{resources/wood.webp}} et ramener le {{images/unit_scots/kirkman.webp}} > {{images/building_scots/fishpond.webp}}"
+        }
+      ]
+    }
+  ]
+}

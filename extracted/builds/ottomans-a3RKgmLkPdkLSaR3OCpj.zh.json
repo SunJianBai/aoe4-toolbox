@@ -1,0 +1,298 @@
+{
+  "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj",
+  "name": "双城镇中心奥斯曼",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Swing",
+  "source": "https://aoe4guides.com/builds/a3RKgmLkPdkLSaR3OCpj",
+  "description": "双城镇中心奥斯曼 Beasty 攻略（2024 年 2 月）\n- 对任何文明都能打，胜负五五开\n对局：\n- 英格兰 - 最难 - 他们带着长弓兵推得太快，而且军事学校会产长矛兵\n- 朱熹和中国 - 难打",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s1-n1",
+          "text": "开局：5 名{{images/unit_worker/villager-ottomans.webp}} 采{{resources/stone.webp}}，1 名{{images/unit_worker/villager-ottomans.webp}} 采{{resources/sheep.webp}} {{resources/food.webp}}\n城镇中心集结点设在食物，直到 9 名{{images/unit_worker/villager-ottomans.webp}} 采{{resources/sheep.webp}} {{resources/food.webp}}\n目标是采到 50 石料（不建采矿场、采 1 趟 -> 够建军事学校）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s2-n1",
+          "text": "把 5 名{{images/unit_worker/villager-ottomans.webp}} 从{{resources/stone.webp}} 转去{{resources/wood.webp}}（采到 50 木材 = 5 名村民正好 1 趟）\n把 2 名{{images/unit_worker/villager-ottomans.webp}} 从{{resources/sheep.webp}} {{resources/food.webp}} 调去{{general/build.webp}} 建造{{images/building_ottomans/military-school-1.webp}}（军事建筑{{general/build.webp}} 在基地后方，被压制时也不至于丢掉）\n之后伐木的村民转去食物，建军事学校的村民也转去食物，其中 1 人建造房屋"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s3-n1",
+          "text": "把 5 名{{images/unit_worker/villager-ottomans.webp}} 从{{resources/wood.webp}} 转去{{resources/sheep.webp}} {{resources/food.webp}}\n军事学校完成后 -> 1 名{{images/unit_worker/villager-ottomans.webp}} 从{{images/building_ottomans/military-school-1.webp}} 出来后建造{{images/building_economy/house.webp}}（不要把房屋{{general/build.webp}} 在准备{{general/build.webp}} 军事建筑的位置，好让它们吃到铁匠铺加成范围）\n1 名{{images/unit_worker/villager-ottomans.webp}} 从{{images/building_economy/house.webp}} 出来后去{{resources/sheep.webp}} {{resources/food.webp}}（这样食物上会有 9 名村民）\n城镇中心集结点改到{{resources/gold.webp}}，直到 3 名{{images/unit_worker/villager-ottomans.webp}}\n这一阶段的目标是 9 名食物村民和 3 名黄金村民"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s4-n1",
+          "text": "当有 9 名{{images/unit_worker/villager-ottomans.webp}} 采{{resources/sheep.webp}} {{resources/food.webp}}、3 名{{images/unit_worker/villager-ottomans.webp}} 采{{resources/gold.webp}} 时（采到 200 黄金）\n城镇中心集结点设在食物，直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s5-n1",
+          "text": "当有 200 {{resources/gold.webp}} 时，把 3 名{{images/unit_worker/villager-ottomans.webp}} 从{{resources/gold.webp}} 转去{{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s6-n1",
+          "text": "用 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} 带 5 个 {{images/unit_worker/villager-ottomans.webp}} 从 {{resources/sheep.webp}} {{resources/food.webp}} 升时代\n- {{general/build.webp}} 双子宣礼塔要紧挨城镇中心，但别太靠近浆果，免得塔上的村民跑采浆果\n- 不要 {{general/build.webp}} 在你打算放军事建筑的位置\n双子宣礼塔可以容纳 5 个 {{images/unit_worker/villager-ottomans.webp}}\n研究 {{images/technology_economy/horticulture.webp}} 后减到 4 个 {{images/unit_worker/villager-ottomans.webp}}，研究 {{images/technology_economy/fertilization.webp}} 后减到 3 个 {{images/unit_worker/villager-ottomans.webp}}，或者干脆一直保持 4 个更省事"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s7-n1",
+          "text": "升时代期间，把 4 个 {{images/unit_worker/villager-ottomans.webp}} 从 {{resources/sheep.webp}} {{resources/food.webp}} 调到 {{resources/wood.webp}}，并 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}\n城镇中心集结点设到 {{resources/wood.webp}}，直到 8 个\n砍掉城镇中心旁的 2 个 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s8",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 6,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s8-n1",
+          "text": "1 个 {{images/unit_worker/villager-ottomans.webp}} 在 {{resources/wood.webp}} 建 {{images/building_economy/house.webp}}，然后去 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}，建在 {{resources/stone.webp}} 上\n砍完 2 棵树后，把 5 个 {{images/unit_worker/villager-ottomans.webp}} 从 {{resources/wood.webp}} 调到 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s9",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s9-n1",
+          "text": "升时代出来的 5 个 {{images/unit_worker/villager-ottomans.webp}} 留在 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}}（塔上村民的细节见上文）\n{{images/building_ottomans/military-school-1.webp}} 切换成西帕希并骚扰\n把 4 个 {{images/unit_worker/villager-ottomans.webp}} 从 {{resources/sheep.webp}} {{resources/food.webp}} 调到 {{resources/wood.webp}}\n城镇中心集结点设到 {{resources/stone.webp}}，攒 650 {{resources/stone.webp}} 做 2TC\n350 石料补给 2TC，300 石料补给军校"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 9,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s10-n1",
+          "text": "{{general/build.webp}} 2TC，8 个 {{images/unit_worker/villager-ottomans.webp}} 采 {{resources/gold.webp}}\n城镇中心集结点设到木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s11-n1",
+          "text": "攒到 650 {{resources/stone.webp}} 后，把 {{images/unit_worker/villager-ottomans.webp}} 从 {{resources/stone.webp}} 调到 {{resources/wood.webp}} 和 {{resources/sheep.webp}} {{resources/food.webp}}\n建 2TC 的村民转去 {{resources/gold.webp}}\n城镇中心集结点设到食物\n2TC 集结点设到黄金\n这一阶段的目标：木材 8 个、黄金 8 个，其余采食物，城镇中心集结点指向食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s12",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s12-n1",
+          "text": "1 个 {{images/unit_worker/villager-ottomans.webp}} 在 {{resources/wood.webp}} 建 {{images/building_ottomans/military-school-1.webp}} 和 {{images/building_technology/blacksmith.webp}}\n研究 {{images/technology_economy/wheelbarrow.webp}} 和 {{images/technology_economy/double-broadaxe.webp}}\n{{general/build.webp}} {{images/building_economy/house.webp}}\n然后研究 {{images/technology_economy/horticulture.webp}} 和 {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s13-n1",
+          "text": "接下来怎么走\n- 可以升城堡时代（带 8 个村民）\n或者\n- 马厩和骑士\n或者\n- 兵营、靶场和重装步兵（敌人有骑兵之前我们不想造苏丹亲兵）\n或者\n- 对手有骑兵的话就升时代并出苏丹亲兵\n或者\n- 拿圣物"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s14-n1",
+          "text": "维齐尔点数\n第一个维齐尔点数拿羊，这样可以把 2TC 放在黄金上，因为食物有保障\n第二个维齐尔点数拿 +1 军校"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-a3RKgmLkPdkLSaR3OCpj-s15-n1",
+          "text": "对阵某些文明\n{{flags/english.webp}} 打英格兰别那么早开军校，改成更快升时代\n{{flags/rus.webp}} 打罗斯可以用长矛兵去杀他的狼，断掉赏金\n{{flags/french.webp}} {{flags/jeanne-darc.webp}} 用长矛兵去骚扰他们的黄金\n{{flags/abbasid.webp}} 骚扰黄金和石料\n骑兵文明（ {{flags/jeanne-darc.webp}} {{flags/french.webp}} {{flags/rus.webp}} ）\n- 升时代后我们造兵营并升级长矛兵来防守"
+        }
+      ]
+    }
+  ]
+}

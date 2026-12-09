@@ -1,0 +1,213 @@
+{
+  "id": "preset-scots-csMtOxSj34hz7RldJzBs",
+  "name": "Swaggy 的苏格兰开局 - 供我理解该系列用的副本",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/csMtOxSj34hz7RldJzBs",
+  "description": "Swaggy Professor 的第一套苏格兰",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s1-n1",
+          "text": "2 个 {{resources/food.webp}} + 3 个 {{resources/wood.webp}}（只采一趟，30），+1 个 {{images/unit_scots/highland-cattle.webp}} 去 {{resources/berries.webp}}\n1 个 {{general/build.webp}} 去 {{resources/gold.webp}}，在黄金上建 {{images/building_scots/tower-house.webp}} + {{images/building_economy/mining-camp.webp}}\n再来 2 个 {{general/rally.webp}} 到 {{resources/gold.webp}} 帮建造"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s2-n1",
+          "text": "跑完 1 趟后，3 名 {{resources/wood.webp}} 转 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s3-n1",
+          "text": "现在 {{general/rally.webp}} 到 {{resources/food.webp}}，直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s4-n1",
+          "text": "{{images/building_scots/tower-house.webp}} 建好\n出 5 头 {{images/unit_scots/highland-cattle.webp}} ，从 {{images/building_scots/tower-house.webp}} 出，各放到 {{resources/berries.webp}} 附近"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s5-n1",
+          "text": "5 个农民开始升 {{ages/age_2.webp}} {{images/landmark_scots/stone-of-destiny.webp}}，从 {{resources/food.webp}} 抽人，建完回 {{resources/food.webp}}\n现在把 {{general/rally.webp}} 放 {{resources/wood.webp}}，其余（7 个）采 {{resources/food.webp}} 的全送去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s6",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s7-n1",
+          "text": "{{ages/age_2.webp}} 在 4:55 完成，出 2 个 {{images/unit_scots/kirkman.webp}}\n现在 {{general/rally.webp}} 到 {{resources/food.webp}}\n{{general/build.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s8",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s8-n1",
+          "text": "出 {{images/unit_scots/cateran.webp}}，{{general/build.webp}} {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s9",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 13,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s9-n1",
+          "text": "现在 {{general/rally.webp}} 到 {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_scots/fishpond.webp}}，让 {{images/unit_scots/kirkman.webp}} 在 {{resources/wood.webp}} + {{resources/sheep.webp}} 那边干活"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-csMtOxSj34hz7RldJzBs-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-scots-csMtOxSj34hz7RldJzBs-s10-n1",
+          "text": "{{images/building_scots/fishpond.webp}} 建成后，{{images/unit_scots/kirkman.webp}} 在那里当采 {{resources/gold.webp}} 的\n3 个采 {{resources/gold.webp}} 的村民去 {{general/build.webp}} 第二个 {{images/building_scots/tower-house.webp}}，位置在 {{resources/deer.webp}} 上\n{{general/build.webp}} {{images/building_scots/fishpond.webp}}，让 {{images/unit_scots/kirkman.webp}} 在 {{resources/deer.webp}} 上建"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs",
+  "name": "VortiX Zhu Xi Build Order",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "Ceset",
+  "source": "https://aoe4guides.com/builds/uQZLzF0SANbDgFFIyMUs",
+  "description": "The perfect order to climb from the GOAT VortiX. Do not forget to watch the video also for advance tips and tricks.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s1-n1",
+          "text": "5 {{images/unit_worker/villager-china.webp}} {{images/building_economy/mill.webp}} ALL {{resources/sheep.webp}} as well as {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s2-n1",
+          "text": "First {{images/unit_worker/villager-china.webp}} -> {{images/building_chinese/village.webp}} and"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s3-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-china.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": []
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s5-n1",
+          "text": "Take {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} to {{images/landmark_zhuxi/mount-lu-academy-1.webp}} and {{resources/gold.webp}} / {{general/rally.webp}} {{resources/wood.webp}} for a while"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s6-n1",
+          "text": "Produce {{images/unit_chinese/imperial-official.webp}} for {{images/building_economy/lumber-camp.webp}} / send {{resources/wood.webp}} {{images/unit_worker/villager-china.webp}} to make {{images/building_economy/lumber-camp.webp}} once they finished the first tree near TC"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s7",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s7-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} / take {{images/unit_chinese/imperial-official.webp}} from {{images/building_economy/mill.webp}} to {{resources/gold.webp}} and make the vills drop off and do the same to mill again. Do not forget to collect taxes manually."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s8",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s8-n1",
+          "text": "{{resources/wood.webp}} {{general/rally.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s9-n1",
+          "text": "Click {{images/technology_economy/professional-scouts.webp}} make {{images/building_military/stable.webp}} with 2 {{images/unit_worker/villager-china.webp}} from {{resources/wood.webp}} . Do not forget to {{images/unit_chinese/imperial-official.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s10",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s10-n1",
+          "text": "2 {{images/unit_worker/villager-china.webp}} on {{images/building_military/stable.webp}} / Produce 3rd {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s11",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s11-n1",
+          "text": "Produce 5 {{images/unit_cavalry/scout.webp}} and start gathering {{resources/deer.webp}} to {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s12",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s12-n1",
+          "text": "Still {{general/rally.webp}} {{images/unit_worker/villager-china.webp}} {{resources/wood.webp}} till 10 / Get {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s13-n1",
+          "text": "Make {{images/building_military/barracks.webp}} or {{images/building_military/archery-range.webp}} or {{images/building_military/stable.webp}} depends on the matchup. Basically spam production buildings."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s14",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s14-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-china.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s15",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s15-n1",
+          "text": "Get {{images/technology_economy/double-broadaxe.webp}} and start to spam units"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s16",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 500,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s16-n1",
+          "text": "From here on just keep making units. Apply pressure and raid."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s17",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s17-n1",
+          "text": "Don't forget your {{images/ability_zhuxi/ability-provincial-levy.webp}} on your / Keep grabbing {{resources/deer.webp}} and protect your {{images/unit_cavalry/scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s18",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 560,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s18-n1",
+          "text": "Make {{images/building_technology/blacksmith.webp}} to get {{images/technology_military/steeled-arrow.webp}} and"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s19",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s19-n1",
+          "text": "Don't forget to produce 4th {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s20",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s20-n1",
+          "text": "When you feel you did enough damage you can advance."
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s21",
+      "age": 2,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 9,
+        "gold": 10,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 710,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s21-n1",
+          "text": "{{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s22",
+      "age": 3,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 11,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 750,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s22-n1",
+          "text": "{{general/build.webp}} {{images/building_religious/monastery.webp}} and collect {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s23",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 12,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-uQZLzF0SANbDgFFIyMUs-s23-n1",
+          "text": "Produce {{images/unit_cavalry/lancer-3.webp}} and {{images/unit_chinese/zhuge-nu-2.webp}} or another composition to counter your opponent. Get Castle Age military ups {{images/technology_military/platecutter-point.webp}} {{images/technology_military/angled-surfaces.webp}} . Mass units and win."
+        }
+      ]
+    }
+  ]
+}

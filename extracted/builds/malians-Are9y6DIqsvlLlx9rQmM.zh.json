@@ -1,0 +1,309 @@
+{
+  "id": "preset-malians-Are9y6DIqsvlLlx9rQmM",
+  "name": "马里奶牛发育 / 快升城堡时代，对抗进攻型文明",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Nobu",
+  "source": "https://aoe4guides.com/builds/Are9y6DIqsvlLlx9rQmM",
+  "description": "奶牛发育，但用步兵防守，对抗 JD、法国、英格兰这类进攻型文明",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s1-n1",
+          "text": "1 图片未找到。请确保不要从其他来源复制粘贴图片。去 {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} + 6 图片未找到。请确保不要从其他来源复制粘贴图片。/ 5 图片未找到。请确保不要从其他来源复制粘贴图片。去一棵散树"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s2-n1",
+          "text": "图片未找到。请确保不要从其他来源复制粘贴图片。 新的 图片未找到。请确保不要从其他来源复制粘贴图片。 派去 图片未找到。请确保不要从其他来源复制粘贴图片。"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s3-n1",
+          "text": "当有 150 图片未找到。请确保不要从其他来源复制粘贴图片。 时，把散树上的 5 个 图片未找到。请确保不要从其他来源复制粘贴图片。 全转到 图片未找到。请确保不要从其他来源复制粘贴图片。"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s4-n1",
+          "text": "4 图片未找到。请确保不要从其他来源复制粘贴图片。 {{general/build.webp}} {{images/landmark_malians/mansa-quarry-2.webp}} 图片未找到。请确保不要从其他来源复制粘贴图片。\n6 {{images/unit_worker/villager-malians.webp}} 去 {{resources/wood.webp}}（散树）\n4 个留在 {{resources/food.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 1,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s5-n1",
+          "text": "1 {{images/unit_worker/villager-malians.webp}} 开始 {{images/building_military/barracks.webp}} 出 {{images/unit_malians/donso-1.webp}} 对抗骑兵\n侦察！\n注意：如果对手早早出重装步兵，就 {{general/build.webp}} 一些 {{images/unit_malians/musofadi-warrior-2.webp}} 干掉他们\n注意：如果对手突然变被动，就用 {{images/unit_malians/javelin-thrower-2.webp}} {{images/unit_malians/warrior-scout-2.webp}} 进攻，断掉他的 {{resources/gold.webp}} {{resources/food.webp}} {{resources/wood.webp}}\n{{general/rally.webp}} 再一个 {{images/unit_worker/villager-malians.webp}} 去 {{resources/gold.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s6-n1",
+          "text": "同时用采散树的 {{images/unit_worker/villager-malians.webp}} 在最近的 {{resources/wood.webp}} 上 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}\n{{general/rally.webp}} 到最后一处散树 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s7-n1",
+          "text": "1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-malians.webp}} 在 {{images/building_economy/town-center.webp}} 旁边 {{general/build.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 258,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s8-n1",
+          "text": "派 1 个 {{images/landmark_malians/mansa-quarry-2.webp}} {{images/unit_worker/villager-malians.webp}} 去 {{resources/gold.webp}}\n派 3 个 {{images/landmark_malians/mansa-quarry-2.webp}} {{images/unit_worker/villager-malians.webp}} 去 {{resources/food.webp}} {{resources/sheep.webp}}\n{{general/rally.webp}} 继续放在 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 272,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s9-n1",
+          "text": "1 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_military/stable.webp}}，出 {{images/unit_malians/warrior-scout-2.webp}} 骚扰\n拿 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 7,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s10-n1",
+          "text": "{{resources/sheep.webp}} 采完后，{{images/unit_worker/villager-malians.webp}} 闲置就派去 {{resources/gold.webp}}\n升级 {{images/unit_malians/warrior-scout-2.webp}}，以及 {{images/technology_economy/wheelbarrow.webp}} 和 {{images/technology_economy/specialized-pick.webp}}\n再造一个 {{images/unit_malians/warrior-scout-2.webp}} 并骚扰！"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 7,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 327,
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s11-n1",
+          "text": "1 {{images/unit_worker/villager-malians.webp}} 在 {{images/building_economy/town-center.webp}} 另一侧再 {{general/build.webp}} 一个 {{images/building_economy/mill.webp}}\n1 {{images/unit_worker/villager-malians.webp}} 开始 {{general/build.webp}} {{images/building_malians/cattle-ranch-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s12-n1",
+          "text": "开始养 {{resources/cattle.webp}}，并持续 {{general/build.webp}} {{images/building_malians/cattle-ranch-2.webp}} 直到 7 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s13",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s13-n1",
+          "text": "如果对手被动，就在大 {{resources/gold.webp}} 上再 {{general/build.webp}} 一个 {{images/building_malians/pit-mine-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s14",
+      "age": 2,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 12,
+        "gold": 11,
+        "stone": 0,
+        "builder": 12
+      },
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s14-n1",
+          "text": "11 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-malians.webp}} 开始 {{images/landmark_malians/grand-fulani-corral-2.webp}} 升 {{ages/age_3.webp}}\n1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} 2 个 {{images/building_military/stable.webp}}，开始出 {{images/unit_malians/sofa-2.webp}}\n第二个 {{images/building_military/stable.webp}} 再出 {{images/unit_malians/sofa-2.webp}}\n1 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_technology/blacksmith.webp}}，研究 {{images/technology_malians/imported-armor-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s15",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 23,
+        "gold": 11,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-malians-Are9y6DIqsvlLlx9rQmM-s15-n1",
+          "text": "第三个 {{images/building_military/stable.webp}} 升级 {{images/unit_malians/sofa-2.webp}}\n1 {{images/unit_worker/villager-malians.webp}} {{general/build.webp}} {{images/building_religious/mosque.webp}}，出 {{images/unit_religious/monk-3.webp}} 并拿 {{resources/relics.webp}}\n研究 {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/wedge-rivets.webp}} {{images/technology_economy/lumber-preservation.webp}}\n继续出 {{images/unit_malians/sofa-2.webp}} 和几个 {{images/unit_malians/warrior-scout-2.webp}}，进攻并控图\n在另一处 {{resources/gold.webp}} 补 {{images/building_malians/pit-mine-1.webp}} 和 {{images/building_economy/house.webp}}"
+        }
+      ]
+    }
+  ]
+}

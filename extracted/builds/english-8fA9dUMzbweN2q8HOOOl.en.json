@@ -1,0 +1,480 @@
+{
+  "id": "preset-english-8fA9dUMzbweN2q8HOOOl",
+  "name": "English | 2TC | Team Games",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/8fA9dUMzbweN2q8HOOOl",
+  "description": "Guide for playing team games (3v3 & 4v4).\nRush 2TC and then defend while you set up farms for an early Castle Age.\nMy other English orders:\n- Longbow Rush: https://aoe4guides.com/builds/vC5Syppv9hKEMxO9EIeQ\n- Fast Imperial: https://aoe4guides.com/edit/IZRppjnrT0v7yJ2OEEjq",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}}\n{{general/rally.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s2-n1",
+          "text": "Pick 1 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}}\nWhen it drops the {{resources/food.webp}} , send it to {{general/build.webp}} {{images/building_economy/house.webp}} and then mine {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s3-n1",
+          "text": "1st {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\n{{general/rally.webp}} -> {{resources/sheep.webp}} (10)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s4-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} (9)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s5-n1",
+          "text": "With just 1 {{images/unit_worker/villager.webp}} on queu, force drop {{resources/food.webp}} to age up earlier"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s6-n1",
+          "text": "2 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} -> {{images/landmark_english/council-hall.webp}} / {{images/landmark_english/abbey-of-kings.webp}} -> {{resources/gold.webp}}\nMove 4 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{resources/stone.webp}}\nMove 2 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 3,
+        "builder": 3
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} with 1 {{resources/stone.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s8",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s8-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} (8)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s9-n1",
+          "text": "After gathering 300 {{resources/stone.webp}} , move 4 {{resources/stone.webp}} {{images/unit_worker/villager.webp}} to the spot for the second {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s10-n1",
+          "text": "4 {{resources/stone.webp}} {{images/unit_worker/villager.webp}} + 4 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/town-center.webp}} -> {{resources/wood.webp}}\nOn deer if it's in a safe spot, otherwise {{general/build.webp}} it to protect {{resources/gold.webp}} and/or {{resources/wood.webp}}\nUse {{images/unit_english/king-2.webp}} to defend {{images/unit_worker/villager.webp}} vs {{flags/french.webp}} and {{flags/jeanne-darc.webp}} early {{images/unit_cavalry/knight-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 13,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s11-n1",
+          "text": "One {{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/wood.webp}}\nThe other {{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/gold.webp}} (8)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s12",
+      "age": 2,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 12
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s12-n1",
+          "text": "{{images/landmark_english/the-white-tower.webp}} protecting the {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s13",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s13-n1",
+          "text": "You will need at least 4 packs of {{images/building_economy/farm.webp}} to keep a good production of units, so get as much {{resources/wood.webp}} as possible."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s14",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s14-n1",
+          "text": "After researching economic upgrades, research {{images/technology_english/armor-clad.webp}} when you transition to {{images/unit_infantry/man-at-arms-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s15-n1",
+          "text": "Remember to {{general/build.webp}} {{images/building_defensive/outpost.webp}} before taking a fight"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s16",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s16-n1",
+          "text": "Remember to research {{images/technology_english/network-of-citadels.webp}} eventually at {{images/landmark_english/the-white-tower.webp}} . No need to rush it, making a big army first is more important."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s17",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s17-n1",
+          "text": "You can produce cavalry and siege units from {{images/landmark_english/the-white-tower.webp}} to support your army."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s18",
+      "age": 3,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 32,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s18-n1",
+          "text": "<- Eco should look like this"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s19",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s19-n1",
+          "text": "Production buildings:\n5 {{images/building_military/barracks.webp}} ; 5 {{images/building_military/archery-range.webp}} ; 2 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s20",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s20-n1",
+          "text": "{{images/landmark_english/wynguard-palace.webp}} : If your team has good map control.\n{{images/landmark_english/berkshire-palace.webp}} : To secure the resources in the middle of the map or to defend a narrow chokepoint."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s21",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s21-n1",
+          "text": "You should have 7 packs of {{images/building_economy/farm.webp}} to keep constant unit production."
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s22",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s22-n1",
+          "text": "Research {{images/technology_english/enclosures.webp}} ASAP\nThen upgrade {{images/unit_infantry/man-at-arms-1.webp}} and {{images/unit_english/longbowman-2.webp}}\n{{images/building_technology/madrasa.webp}} : {{images/technology_military/incendiary-arrows.webp}} -> {{images/technology_military/elite-army-tactics.webp}} -> {{images/technology_military/silk-bowstrings.webp}} -> {{images/technology_military/biology.webp}} -> {{images/technology_military/siege-works.webp}}\nIf you are making {{images/unit_english/longbowman-2.webp}} / {{images/unit_english/wynguard-ranger-4.webp}} , research {{images/technology_english/arrow-volley.webp}} at {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s23",
+      "age": 4,
+      "villagerCount": 106,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 56,
+        "wood": 30,
+        "gold": 10,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s23-n1",
+          "text": "<- Eco should look like this"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s24",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s24-n1",
+          "text": "Production buildings:\n10 {{images/building_military/barracks.webp}} ; 5 {{images/building_military/archery-range.webp}} ; 10 {{images/building_military/stable.webp}}"
+        }
+      ]
+    }
+  ]
+}

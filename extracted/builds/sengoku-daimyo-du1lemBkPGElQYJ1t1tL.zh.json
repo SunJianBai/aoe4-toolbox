@@ -1,0 +1,173 @@
+{
+  "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL",
+  "name": "2 TC 战国大名 - Yakov",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "yakov",
+  "source": "https://aoe4guides.com/builds/du1lemBkPGElQYJ1t1tL",
+  "description": "战国最佳 2 TC - 转大量骑马武士 / 长矛或 Yuumi。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s1-n1",
+          "text": "1 个 {{images/unit_worker/villager-japanese.webp}} 建 {{images/building_sengoku/matsuri.webp}} ，位置在 {{resources/gold.webp}} 处\n2 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/wood.webp}}\n3 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/gold.webp}}\n当这 3 个 {{images/unit_worker/villager-japanese.webp}} 采好 {{resources/gold.webp}} 返回 {{images/building_economy/town-center.webp}} 时，让他们建完 {{images/building_sengoku/matsuri.webp}} 并放下 {{resources/gold.webp}} ，然后买 {{resources/wood.webp}} 并买 1 个 {{images/unit_sengoku/yatai.webp}} 。\n{{general/rally.webp}} {{resources/sheep.webp}} 直到第二时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 56,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s2-n1",
+          "text": "{{images/unit_sengoku/yatai.webp}} 大约 56 秒后离开，把那 1 个派去 {{resources/boar.webp}} 或 {{resources/deer.webp}} 与 {{resources/berries.webp}} 同点的地方（只在 {{resources/deer.webp}} 和 {{resources/berries.webp}} 在一起时）\n第二个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 去建 {{images/building_japanese/farmhouse-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s3-n1",
+          "text": "{{images/building_japanese/farmhouse-1.webp}} 建好后，派 2 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/wood.webp}}，1 个去 {{resources/sheep.webp}}，另一个去 {{resources/gold.webp}}\n每攒到 130 {{resources/gold.webp}}，就去 {{images/building_sengoku/matsuri.webp}} 买 {{resources/wood.webp}}，然后再生产一个 {{images/unit_sengoku/yatai.webp}} ，总共最多 3 个 Yatai。\n2 个 {{images/unit_sengoku/yatai.webp}} 放到地图外采 {{resources/boar.webp}} ，1 个放安全处（靠近基地），第 3 个 {{images/unit_sengoku/yatai.webp}} 放进基地，吃 {{resources/sheep.webp}} 和 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 157,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s4-n1",
+          "text": "攒到 200 {{resources/gold.webp}} 后，把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 全部转去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s5-n1",
+          "text": "抽 2 个 {{images/unit_worker/villager-japanese.webp}} 从 {{resources/sheep.webp}} 升 {{ages/age_2.webp}} ，{{images/landmark_sengoku/ryokan.webp}} 建在 {{images/building_economy/town-center.webp}} 旁边\n再抽 5 个 {{images/unit_worker/villager-japanese.webp}} 从 {{resources/sheep.webp}} 去 {{resources/stone.webp}} ，并建 {{images/building_japanese/forge-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 8,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s6-n1",
+          "text": "只留 1 个 {{images/unit_worker/villager-japanese.webp}} 在 {{resources/sheep.webp}} ，其余全部派去 {{resources/wood.webp}}\n{{general/rally.webp}} 1 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/stone.webp}} ，直到 {{resources/stone.webp}} 上有 6 个，然后 {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s7",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 17,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s7-n1",
+          "text": "攒到 300 {{resources/stone.webp}} 后，把 {{images/unit_worker/villager-japanese.webp}} 全部转去 {{resources/wood.webp}} ，直到第二个 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s8",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-du1lemBkPGElQYJ1t1tL-s8-n1",
+          "text": "抽 9 个 {{images/unit_worker/villager-japanese.webp}} 去 {{resources/wood.webp}} ，建第二个 {{images/building_economy/town-center.webp}} ，升 {{ages/age_2.webp}} 的 {{images/unit_worker/villager-japanese.webp}} 转去 {{resources/food.webp}} ，到这一步你就是 2TC 封建开局"
+        }
+      ]
+    }
+  ]
+}

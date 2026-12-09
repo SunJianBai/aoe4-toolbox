@@ -1,0 +1,311 @@
+{
+  "id": "preset-chinese-5QobDDok5JRHubVrr5j6",
+  "name": "6:00 2TC Song Boom",
+  "civilization": "chinese",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/5QobDDok5JRHubVrr5j6",
+  "description": "Classic Chinese Song Dynasty Fast 2nd TC for Economy Play. Great vs other boom civs. Suffers vs aggression.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s1-n1",
+          "text": "Queue {{images/unit_chinese/imperial-official.webp}} from {{images/building_economy/town-center.webp}} then {{images/unit_worker/villager-china.webp}} . You are going to do a special drop off technique which can best be viewed in the video with the early 6 {{images/unit_worker/villager-china.webp}} collecting one full drop off from {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s2-n1",
+          "text": "{{images/unit_chinese/imperial-official.webp}} {{images/ability_chinese/supervise.webp}} the {{images/building_economy/mill.webp}} and {{images/unit_worker/villager-china.webp}} drop off and go to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s3-n1",
+          "text": "{{images/building_chinese/village.webp}} opposite side of the TC relative to the woodline. Builder goes to collect an additional 3 {{resources/wood.webp}} from previous {{resources/tree.webp}} . Then drop off and go back to food"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s4-n1",
+          "text": "8 on {{resources/food.webp}} . Now {{general/rally.webp}} 3 {{images/unit_worker/villager-china.webp}} to {{resources/gold.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s5-n1",
+          "text": "Collect Tax tax from {{images/building_economy/mill.webp}} with {{images/unit_chinese/imperial-official.webp}} then {{images/ability_chinese/supervise.webp}} again."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s6-n1",
+          "text": "Continue to {{general/rally.webp}} {{resources/food.webp}} after {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s7-n1",
+          "text": "{{images/landmark_chinese/imperial-academy.webp}} with 1 {{resources/food.webp}} {{images/unit_worker/villager-china.webp}} towards 1st woodline."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s8-n1",
+          "text": "During construction of {{images/landmark_chinese/imperial-academy.webp}} you just {{general/rally.webp}} on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s9-n1",
+          "text": "Collect Tax and drop off {{resources/gold.webp}} . Then {{general/build.webp}} {{images/landmark_chinese/barbican-of-the-sun.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s10",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s10-n1",
+          "text": "Remacro"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s11",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s11-n1",
+          "text": "Collect Tax and queue up {{images/unit_chinese/imperial-official.webp}} from {{images/landmark_chinese/imperial-academy.webp}} . {{general/rally.webp}} {{resources/stone.webp}} until 10."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s12",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 2,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s12-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s13",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 0,
+        "stone": 7,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s13-n1",
+          "text": "Send 3 {{images/unit_worker/villager-china.webp}} from {{images/landmark_chinese/barbican-of-the-sun.webp}} to {{resources/stone.webp}} when construction is done."
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s14",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 365,
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s14-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}} and {{general/rally.webp}} {{resources/food.webp}} with main {{images/building_economy/town-center.webp}} for {{images/unit_worker/villager-china.webp}} production (8 on f)"
+        }
+      ]
+    },
+    {
+      "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s15",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-chinese-5QobDDok5JRHubVrr5j6-s15-n1",
+          "text": "Game is now yours and you can do what you want. I recommend in most 2tc vs 2tc situations, that you just play straight FC and grab relics and start walling, play {{images/unit_chinese/nest-of-bees.webp}} {{images/unit_infantry/spearman-1.webp}} {{images/unit_infantry/crossbowman-3.webp}} for defense, then get map control (8K) gold and {{ages/age_4.webp}} with {{images/building_chinese/granary.webp}} transition"
+        }
+      ]
+    }
+  ]
+}

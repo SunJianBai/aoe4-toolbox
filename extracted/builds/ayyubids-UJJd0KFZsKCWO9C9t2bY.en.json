@@ -1,0 +1,131 @@
+{
+  "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY",
+  "name": "2 TC ayyubid \"the beasty build\"",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Patatasfritas",
+  "source": "https://aoe4guides.com/builds/UJJd0KFZsKCWO9C9t2bY",
+  "description": "2 TC ayyubid , beasty was bored so he cooked this BO",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s1-n1",
+          "text": "1 {{images/unit_worker/villager-abbasid.webp}} builds {{images/landmark_abbasid/house-of-wisdom.webp}} and {{images/building_economy/house.webp}} , 2 {{images/unit_worker/villager-abbasid.webp}} go to {{resources/sheep.webp}} and 3 {{images/unit_worker/villager-abbasid.webp}} go to {{resources/gold.webp}} (don't make a {{images/building_economy/mining-camp.webp}} , we need only 30 {{resources/gold.webp}} ) {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 91,
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s2-n1",
+          "text": "When you have resources go for {{images/technology_ayyubids/culture-wing-advancement-1.webp}} , 6 {{images/unit_worker/villager-abbasid.webp}} go to mine {{resources/stone.webp}} {{general/rally.webp}} {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s3-n1",
+          "text": "Once you have 350 {{resources/stone.webp}} all {{images/unit_worker/villager-abbasid.webp}} you had in {{resources/stone.webp}} go to {{resources/wood.webp}} {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s4-n1",
+          "text": "Once you have 350s and 400w {{general/build.webp}} a {{images/building_economy/town-center.webp}} near {{resources/wood.webp}} or {{resources/gold.webp}} (move 4 {{images/unit_worker/villager-abbasid.webp}} to {{resources/food.webp}} while building it for {{images/unit_worker/villager-abbasid.webp}} production)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s5-n1",
+          "text": "Here you need to {{general/build.webp}} military poroduction buildings, you need to respond to the rival. But most likely you go 2 {{images/building_military/archery-range.webp}} and 2 {{images/building_military/stable.webp}} then {{images/unit_cavalry/horseman-1.webp}} and {{images/unit_infantry/archer-2.webp}} (Make barracks if it's against knight civ)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 725,
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s6-n1",
+          "text": "Age up with {{images/technology_ayyubids/economic-wing-growth-1.webp}} (If you can don't use {{resources/berries.webp}} until age up is done)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ",
+  "name": "蒙古新手入门指南",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Shaada",
+  "source": "https://aoe4guides.com/builds/YOcdrRav7QTIlwa6QGrJ",
+  "description": "面向新手、尽可能基础的蒙古 建序。视频在下方！\n目标是从黑暗时代就直接进攻，塔压制接大量怯薛和弓箭手。或者你也可以不塔压制，改为快速牧场——各变体的细节看下方视频。\n总体而言蒙古的 建序没那么精细，因为不同出生点 + 黑暗时代压制让局面更混乱。把它当成你要达成的目标指引，而不是严格的 建序！细节还是看视频。\n祝好运！",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s1-n1",
+          "text": "把 {{images/building_economy/town-center.webp}} 城镇中心 放在 {{resources/wood.webp}} 旁，5 个 {{images/unit_worker/villager-mongols.webp}} 去最近的 {{resources/tree.webp}} 采木（{{images/building_mongols/ger.webp}} 旁），1 个 {{images/unit_worker/villager-mongols.webp}} 造 {{images/building_mongols/ovoo.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s2-n1",
+          "text": "{{resources/tree.webp}} 采完后，3 个 {{images/unit_worker/villager-mongols.webp}} 去 {{images/building_economy/town-center.webp}} 旁的树，另外 2 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/food.webp}} 。{{general/build.webp}} {{images/building_military/barracks.webp}} @ {{images/building_mongols/ovoo.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s3-n1",
+          "text": "双倍生产 {{images/unit_infantry/spearman-1.webp}} ，带一个 {{images/unit_worker/villager-mongols.webp}} 穿过地图去对方那里造 {{images/building_defensive/outpost.webp}} 在 {{resources/gold.webp}} 上（变体见视频）"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s4-n1",
+          "text": "再造 3 个 {{images/unit_infantry/spearman-1.webp}} （单次 + 双倍生产），集结点也同样设到地图对面"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s5-n1",
+          "text": "{{resources/wood.webp}} 够 5 个 {{images/unit_infantry/spearman-1.webp}} + {{images/building_defensive/outpost.webp}} 后，重新调配到 {{resources/food.webp}} / {{resources/gold.webp}} ，用 6 个 {{images/unit_worker/villager-mongols.webp}} 在 {{images/landmark_mongols/deer-stones.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s6",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s6-n1",
+          "text": "集结点设到 {{resources/wood.webp}} 直到共 7 个，然后回到 {{resources/food.webp}} 到 12 个。能点 {{images/technology_economy/wheelbarrow.webp}} 就点。"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s7",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} ，升级 {{images/technology_defensive/arrow-slits.webp}} 给 {{images/building_defensive/outpost.webp}} ，再升级 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s8-n1",
+          "text": "不停生产 {{images/unit_mongols/keshik-2.webp}} （1 次双倍生产）。补 {{images/building_military/archery-range.webp}} ，不停出 {{images/unit_infantry/archer-2.webp}} （能双倍就双倍）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s9",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s9-n1",
+          "text": "派 5 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/deer.webp}} 并研究 {{images/technology_economy/survival-techniques.webp}} （有余力补一个 {{images/building_defensive/outpost.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-YOcdrRav7QTIlwa6QGrJ-s10-n1",
+          "text": "有余力就补 {{images/building_technology/blacksmith.webp}}，研究 {{images/technology_military/steeled-arrow.webp}} + {{images/technology_military/iron-undermesh.webp}}。一边压制一边慢慢补 {{images/building_mongols/pasture.webp}}。"
+        }
+      ]
+    }
+  ]
+}

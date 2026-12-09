@@ -1,0 +1,153 @@
+{
+  "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy",
+  "name": "The ONLY Jin Dynasty Build You Need - Swaggy Professor",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/pj6ztHDSiVv9xpo1NsXy",
+  "description": "The ONLY Jin Dynasty You Need To Get Conqueror by Swaggy Professor.\nFor a more simple version of this , please check out murtuk's 'Copy for me to understand series' found here: https://aoe4guides.com/builds/tu8Z6S1y6myRbMBsEfWO",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s1-n1",
+          "text": "Send all 3 {{images/unit_jin/mounted-villager.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\nRally {{images/unit_jin/mounted-villager.webp}} to Reindeer {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s2-n1",
+          "text": "When you have 300 {{resources/gold.webp}} , 2 {{resources/gold.webp}} {{images/unit_jin/mounted-villager.webp}} go to {{resources/sheep.webp}}\n1 {{resources/gold.webp}} {{images/unit_jin/mounted-villager.webp}} builds {{images/building_economy/house.webp}} , then also goes to {{resources/sheep.webp}}\nUse your {{images/unit_cavalry/scout.webp}} to scout opponent's base"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s3-n1",
+          "text": "3 {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}} {{general/build.webp}} {{images/landmark_jin/great-pasture.webp}}\nSend 3 {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}}\nKeep {{general/rally.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/food.webp}}\n[If you are Tower Rushed]\nImmediately make a few {{images/unit_jin/mohe-tribesman.webp}} from {{images/landmark_jin/great-pasture.webp}} to defend"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s4",
+      "age": 2,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 235,
+      "notes": [
+        {
+          "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s4-n1",
+          "text": "Always train {{images/unit_jin/iron-pagoda.webp}} from {{images/landmark_jin/great-pasture.webp}} ( {{images/unit_jin/mohe-tribesman.webp}} if you are spear rushed)\nSend 1 {{images/landmark_jin/great-pasture.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}} and 2 {{images/landmark_jin/great-pasture.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/tree.webp}}\nWhen you have 100 {{resources/wood.webp}} , 1 {{resources/tree.webp}} {{images/unit_jin/mounted-villager.webp}} builds {{images/building_jin/grassland.webp}} near {{images/landmark_jin/great-pasture.webp}} , then goes to {{resources/gold.webp}}\nUse your {{images/unit_jin/iron-pagoda.webp}} to harass opponent's {{images/unit_worker/villager-china.webp}} or defend your own\nIf opponent makes many {{images/unit_infantry/spearman-1.webp}} , make a few {{images/unit_jin/mohe-tribesman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s5",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s5-n1",
+          "text": "When you have 8 {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}} , send them all to {{resources/deer.webp}} / {{resources/boar.webp}} and {{general/build.webp}} {{images/building_economy/mill.webp}}\nGet {{images/technology_jin/mohe-ancestry.webp}} -> {{images/technology_economy/wheelbarrow.webp}} at {{images/building_economy/mill.webp}}\n{{general/rally.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 615,
+      "notes": [
+        {
+          "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s6-n1",
+          "text": "Send 5-8 {{resources/gold.webp}} {{images/unit_jin/mounted-villager.webp}} to {{general/build.webp}} {{images/landmark_jin/dragon-pavilion.webp}} at forward {{resources/gold.webp}}\nSend all other {{resources/gold.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s7",
+      "age": 3,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 7,
+        "stone": 0,
+        "builder": 7
+      },
+      "timeSeconds": 670,
+      "notes": [
+        {
+          "id": "preset-jin-pj6ztHDSiVv9xpo1NsXy-s7-n1",
+          "text": "Send all {{images/landmark_jin/dragon-pavilion.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}}\nSend {{images/unit_jin/emissary.webp}} to nearby Trade Posts\n{{general/build.webp}} {{images/building_jin/grassland.webp}} near {{images/landmark_jin/dragon-pavilion.webp}}\nStart getting Eco Upgrades\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}} and {{images/building_religious/monastery.webp}}"
+        }
+      ]
+    }
+  ]
+}

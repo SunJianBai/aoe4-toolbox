@@ -1,0 +1,133 @@
+{
+  "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn",
+  "name": "诸葛弩海压制 - Beasty",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "Etherz",
+  "source": "https://aoe4guides.com/builds/4DmG1ebr5ddsu0mL3ojn",
+  "description": "Beasty 的诸葛弩海压制。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-china.webp}} 一直搬{{resources/wood.webp}}，直到 5-7 个采木的 -> {{images/building_economy/mill.webp}} 造在{{resources/berries.webp}}上（别把{{resources/wood.webp}}交到城镇中心）\n{{images/unit_chinese/imperial-official.webp}} 监督建造{{general/build.webp}} {{images/building_economy/mill.webp}}\n把{{resources/sheep.webp}}放到{{images/building_economy/mill.webp}}旁边\n第 1 个 {{images/unit_worker/villager-china.webp}} 造{{images/building_chinese/village.webp}}放在{{images/building_economy/mill.webp}}旁边 -> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s2-n1",
+          "text": "第 2 个 {{images/unit_worker/villager-china.webp}} 去{{resources/sheep.webp}}\n3 个 {{images/unit_worker/villager-china.webp}} 集结点到{{images/building_economy/mining-camp.webp}}采{{resources/gold.webp}}\n{{images/unit_worker/villager-china.webp}} 集结点到{{resources/sheep.webp}}，直到 8 个采{{resources/food.webp}}的{{images/unit_worker/villager-china.webp}}\n{{images/unit_worker/villager-china.webp}} 集结点到{{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s3-n1",
+          "text": "1 个采{{resources/food.webp}}的{{images/unit_worker/villager-china.webp}}造{{images/landmark_zhuxi/meditation-gardens-1.webp}}，放在{{resources/berries.webp}}尽量多的地方\n4 个采{{resources/food.webp}}的{{images/unit_worker/villager-china.webp}}去{{images/building_economy/lumber-camp.webp}}采{{resources/wood.webp}}，造 1 个{{images/unit_chinese/imperial-official.webp}}监督{{images/building_economy/lumber-camp.webp}}\n{{general/rally.webp}} 一直放在{{resources/wood.webp}}，出{{images/technology_economy/wheelbarrow.webp}} -> {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s4",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s4-n1",
+          "text": "1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager-china.webp}} 去 {{general/build.webp}} {{images/landmark_zhuxi/jiangnan-tower-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s5",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s5-n1",
+          "text": "有 9 个采{{resources/wood.webp}}的{{images/unit_worker/villager-china.webp}}时，集结点转到{{resources/food.webp}}，直到 8 个采{{resources/food.webp}}的{{images/unit_worker/villager-china.webp}}\n1 个采{{resources/wood.webp}}的{{images/unit_worker/villager-china.webp}}造 3 个{{images/building_military/archery-range.webp}}，等{{images/landmark_zhuxi/jiangnan-tower-2.webp}}完成后（如果对面出骑手，就造{{images/building_military/barracks.webp}} -> {{images/unit_infantry/spearman-1.webp}}）\n一直出{{images/unit_chinese/zhuge-nu-2.webp}}\n造 1-2 个{{images/building_military/barracks.webp}} -> {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-4DmG1ebr5ddsu0mL3ojn-s6-n1",
+          "text": "有 8 个采{{resources/food.webp}}的{{images/unit_worker/villager-china.webp}}时，集结点转到{{resources/wood.webp}}，直到 15 个采{{resources/wood.webp}}的{{images/unit_worker/villager-china.webp}}\n出{{images/technology_economy/horticulture.webp}}和第 3 个{{images/unit_chinese/imperial-official.webp}}（12 个采{{resources/wood.webp}}的{{images/unit_worker/villager-china.webp}}时）\n造{{images/building_technology/blacksmith.webp}}，出{{images/technology_military/steeled-arrow.webp}} -> {{images/technology_military/iron-undermesh.webp}} -> {{images/technology_military/siege-engineering.webp}}\n需要的话把更多{{images/unit_worker/villager-china.webp}}集结点放到{{resources/gold.webp}}"
+        }
+      ]
+    }
+  ]
+}

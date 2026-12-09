@@ -1,0 +1,233 @@
+{
+  "id": "preset-byzantines-C7fezED7QStFUtiOHtJf",
+  "name": "FAST AGE 3 BUILD ORDER (BY JEANDO)",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Xodus",
+  "source": "https://aoe4guides.com/builds/C7fezED7QStFUtiOHtJf",
+  "description": "Fast Age 3 order. DO NOT USE AGAINST AGGRESSIVE CIVILIZATIONS.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} {{general/build.webp}} a {{images/building_economy/mill.webp}} near the {{resources/berries.webp}} ; 1 {{images/unit_worker/villager.webp}} builds a {{images/building_economy/house.webp}} , then gathers from the {{resources/berries.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s2-n1",
+          "text": "{{general/rally.webp}} Send 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} . The first one builds a {{images/building_economy/mining-camp.webp}} . (After building the {{images/building_economy/mining-camp.webp}} , you should have 100 {{resources/stone.webp}} to {{general/build.webp}} a {{images/building_byzantines/cistern-1.webp}} with 1 {{images/unit_worker/villager.webp}} from the {{resources/berries.webp}} . Use the {{resources/berries.webp}} boost on {{resources/gold.webp}} or {{resources/berries.webp}} and {{resources/sheep.webp}} .)"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s3-n1",
+          "text": "{{general/rally.webp}} Send 2 {{images/unit_worker/villager.webp}} to the {{resources/berries.webp}} , then set the {{general/rally.webp}} point to {{resources/sheep.webp}} until you reach the next age."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s4-n1",
+          "text": "2 {{images/unit_worker/villager.webp}} from the {{resources/berries.webp}} {{general/build.webp}} the {{images/landmark_byzantines/imperial-hippodrome-1.webp}} . Set the {{general/rally.webp}} point to send 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} , then back to {{resources/sheep.webp}} . Send 5 {{images/unit_worker/villager.webp}} from the {{resources/sheep.webp}} to {{resources/wood.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s5-n1",
+          "text": "When you have 100 {{resources/wood.webp}} , one {{images/unit_worker/villager.webp}} from {{resources/gold.webp}} builds an {{images/building_defensive/outpost.webp}} near the {{resources/gold.webp}} . Then send 1 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} to {{resources/gold.webp}} , and send 2 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} to {{resources/sheep.webp}} . (Remember to {{general/build.webp}} a {{images/building_economy/house.webp}} .)"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s6-n1",
+          "text": "When you have 150 {{resources/wood.webp}} , {{general/build.webp}} a {{images/building_byzantines/mercenary-house-2.webp}} to produce ( {{images/technology_byzantines/eastern-mercenary-contract-1.webp}} {{images/unit_byzantines/keshik-2.webp}} )."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s7-n1",
+          "text": "{{general/rally.webp}} Keep the rally point on {{resources/sheep.webp}} . Produce 2 batches of {{images/unit_byzantines/keshik-2.webp}} using {{images/technology_byzantines/eastern-mercenary-contract-1.webp}} to apply pressure."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s8",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 1,
+        "gold": 5,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 435,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s8-n1",
+          "text": "8 {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} go to {{general/build.webp}} the {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}} (place it outside your base where you have a good cluster of resources). Connect your {{images/landmark_byzantines/cistern-of-the-first-hill-2.webp}} to the {{images/building_byzantines/cistern-1.webp}} using 1 {{images/unit_worker/villager.webp}} and an {{images/building_byzantines/aqueduct-1.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s9",
+      "age": 2,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 495,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s9-n1",
+          "text": "Send 5 {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} to {{resources/gold.webp}} . Send {{images/unit_worker/villager.webp}} from {{resources/sheep.webp}} to {{resources/wood.webp}} . You should have 6 on {{resources/food.webp}} and 5 on {{resources/wood.webp}} . Set the {{general/rally.webp}} point to {{resources/wood.webp}} (also research {{images/technology_economy/wheelbarrow.webp}} )."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s10",
+      "age": 3,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 6,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 515,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s10-n1",
+          "text": "Once you reach {{ages/age_3.webp}} , research {{images/technology_byzantines/veteran-mercenaries-3.webp}} at the {{images/building_byzantines/mercenary-house-2.webp}} . Then produce {{images/unit_byzantines/keshik-2.webp}} at the {{images/building_byzantines/mercenary-house-2.webp}} and {{images/unit_byzantines/cataphract-3.webp}} at the {{images/landmark_byzantines/imperial-hippodrome-1.webp}} . (Also research {{images/technology_economy/specialized-pick.webp}} .)"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s11",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 595,
+      "notes": [
+        {
+          "id": "preset-byzantines-C7fezED7QStFUtiOHtJf-s11-n1",
+          "text": "When you have 10 {{images/unit_worker/villager.webp}} on {{resources/wood.webp}} , move 5 {{images/unit_worker/villager.webp}} from {{resources/wood.webp}} to {{resources/gold.webp}} ."
+        }
+      ]
+    }
+  ]
+}

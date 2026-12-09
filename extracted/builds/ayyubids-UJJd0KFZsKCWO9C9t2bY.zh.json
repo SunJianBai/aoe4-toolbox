@@ -1,0 +1,131 @@
+{
+  "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY",
+  "name": "双城镇中心阿尤布 “beasty 建序”",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Patatasfritas",
+  "source": "https://aoe4guides.com/builds/UJJd0KFZsKCWO9C9t2bY",
+  "description": "双城镇中心阿尤布 ，beasty 闲得慌就鼓捣出了这套建序",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s1-n1",
+          "text": "1 个 {{images/unit_worker/villager-abbasid.webp}} 村民造 {{images/landmark_abbasid/house-of-wisdom.webp}} 智慧宫和 {{images/building_economy/house.webp}} 房屋，2 个 {{images/unit_worker/villager-abbasid.webp}} 村民去 {{resources/sheep.webp}} 吃羊，3 个 {{images/unit_worker/villager-abbasid.webp}} 村民去 {{resources/gold.webp}} 采黄金（不用造 {{images/building_economy/mining-camp.webp}} 采矿场，我们只要 30 {{resources/gold.webp}} 黄金）{{general/rally.webp}} 设到 {{resources/food.webp}} 食物"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 91,
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s2-n1",
+          "text": "有资源就点 {{images/technology_ayyubids/culture-wing-advancement-1.webp}} ，6 个 {{images/unit_worker/villager-abbasid.webp}} 村民去采 {{resources/stone.webp}} 石料，{{general/rally.webp}} 设到 {{resources/stone.webp}} 石料"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s3-n1",
+          "text": "{{resources/stone.webp}} 石料到 350 后，原来在 {{images/unit_worker/villager-abbasid.webp}} 采 {{resources/stone.webp}} 石料的村民全转去 {{resources/wood.webp}} 木材，{{general/rally.webp}} 设到 {{resources/wood.webp}} 木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 195,
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s4-n1",
+          "text": "有 350 石料和 400 木材时，{{general/build.webp}} 一座 {{images/building_economy/town-center.webp}} 城镇中心，放在 {{resources/wood.webp}} 木材或 {{resources/gold.webp}} 黄金旁（造的时候调 4 个 {{images/unit_worker/villager-abbasid.webp}} 村民去 {{resources/food.webp}} 食物，保证 {{images/unit_worker/villager-abbasid.webp}} 村民不断产）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s5-n1",
+          "text": "这里要 {{general/build.webp}} 军事生产建筑，得针对对手应对。多数情况是 2 个 {{images/building_military/archery-range.webp}} 靶场加 2 个 {{images/building_military/stable.webp}} 马厩，然后出 {{images/unit_cavalry/horseman-1.webp}} 骑手和 {{images/unit_infantry/archer-2.webp}} 弓箭手（打骑士文明就补兵营）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 725,
+      "notes": [
+        {
+          "id": "preset-ayyubids-UJJd0KFZsKCWO9C9t2bY-s6-n1",
+          "text": "用 {{images/technology_ayyubids/economic-wing-growth-1.webp}} 升时代（能不采 {{resources/berries.webp}} 浆果就留到升完再采）"
+        }
+      ]
+    }
+  ]
+}

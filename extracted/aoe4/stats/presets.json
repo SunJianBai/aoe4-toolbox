@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-01T00:00:00.000Z",
+  "source": "只内置法国的 3 条预设（用户要求：不给其他文明加内置预设）；用户自己「存为预设」的结果在浏览器 localStorage",
+  "presets": [
+    {
+      "id": "fr-knight-one",
+      "name": "法国 · 单 TC + 单马厩皇家骑士",
+      "civ": "french",
+      "default": true,
+      "production": {
+        "villager-1": 1,
+        "royal-knight-2": 1
+      }
+    },
+    {
+      "id": "fr-knight-two",
+      "name": "法国 · 单 TC + 双马厩皇家骑士",
+      "civ": "french",
+      "production": {
+        "villager-1": 1,
+        "royal-knight-2": 2
+      }
+    },
+    {
+      "id": "fr-knight-archer",
+      "name": "法国 · 皇家骑士 + 双靶场弓箭手",
+      "civ": "french",
+      "production": {
+        "villager-1": 1,
+        "royal-knight-2": 1,
+        "archer-2": 2
+      }
+    }
+  ]
+}

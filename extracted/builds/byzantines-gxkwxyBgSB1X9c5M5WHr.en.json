@@ -1,0 +1,271 @@
+{
+  "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr",
+  "name": "Byzantine Full Feudal Aggression",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/gxkwxyBgSB1X9c5M5WHr",
+  "description": "Make use of Hippodrome to overwhelm your opponent early and scale with mercenaries as you hit a ram timing.\nGuide video linked",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s1-n1",
+          "text": "5 {{images/unit_worker/villager.webp}} on {{resources/sheep.webp}} ( {{general/rally.webp}} {{images/unit_worker/villager.webp}} until 7 on {{resources/sheep.webp}} )\n1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} {{images/building_economy/house.webp}} on side of tc opposite {{resources/gold.webp}} . {{images/unit_worker/villager.webp}} goes to {{resources/gold.webp}} after"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s2-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} until 3 on {{resources/gold.webp}} then {{general/rally.webp}} {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 133,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s3-n1",
+          "text": "Drop off resources and {{general/build.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}} with 4 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} in the influence of {{images/building_byzantines/cistern-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s4",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 146,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s4-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} on {{resources/tree.webp}} until 8 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s5",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 236,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s5-n1",
+          "text": "Queue {{images/unit_cavalry/horseman-1.webp}} until 3-4 then {{images/technology_byzantines/expilatores-2.webp}} after keep queueing new {{images/unit_cavalry/horseman-1.webp}} .\nAge-up- {{images/unit_worker/villager.webp}} go to {{general/build.webp}} {{images/building_economy/mill.webp}} on {{resources/berries.webp}} .\n1 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} goes to {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} & {{images/building_byzantines/aqueduct-1.webp}} between 2 {{images/building_byzantines/cistern-1.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s6-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s7",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s7-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s8-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}} {{images/building_economy/house.webp}} & {{general/rally.webp}} {{images/unit_worker/villager.webp}} on {{resources/food.webp}} until ~18~ then to {{resources/wood.webp}} again"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s9",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s9-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s10",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s10-n1",
+          "text": "{{images/building_military/archery-range.webp}} then full {{images/unit_infantry/archer-2.webp}} production"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s11",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s11-n1",
+          "text": "{{images/building_byzantines/mercenary-house-2.webp}} -> Contract: Keshik is very strong & Ghulams in Castle allow for mangonels to be built in the field."
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s12-n1",
+          "text": "{{images/technology_economy/horticulture.webp}} {{images/technology_economy/forestry.webp}} + Keshik"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-gxkwxyBgSB1X9c5M5WHr-s13-n1",
+          "text": "TIPS\nFor the Byzantines, getting horsemen out early allows for quick early vill kills with Triumph from {{images/landmark_byzantines/imperial-hippodrome-1.webp}} . Use this ability often for dmg, movement speed and healing.\nArchers as a follow up can come faster if you want it to, but most importantly, Archers should always come before mercenaries. If you go Merc Camp first, you lose too much tempo. I dislike longbows as they cost too much and are slow, so go Javelins if opponent has lots of archers, and Keshiks as standard.\nAlways try to gather from berries before deer because the oil gives you a lot of extra power through Mercs.\nWhen playing aggro, you can often find a lot of damage and play only feudal, but sometimes you have to go Castle to finish a game (especially true for 1tc vs tc aggro)\nCastle LM should be {{images/landmark_byzantines/golden-horn-tower-2.webp}}\nThis doesnt work vs {{flags/rus.webp}} {{flags/mongols.webp}} (trush)"
+        }
+      ]
+    }
+  ]
+}

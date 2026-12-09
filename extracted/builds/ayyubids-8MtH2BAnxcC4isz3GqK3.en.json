@@ -1,0 +1,313 @@
+{
+  "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3",
+  "name": "Fast Castle Industry Tempo (2026)",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/8MtH2BAnxcC4isz3GqK3",
+  "description": "See video link for guide",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} to {{resources/berries.webp}} , 2 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s2-n1",
+          "text": "New {{images/unit_worker/villager-abbasid.webp}} builds {{images/building_economy/house.webp}} to connect {{images/building_economy/mill.webp}} with {{images/building_economy/town-center.webp}} then goes to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s3-n1",
+          "text": "Add 4 New {{images/unit_worker/villager-abbasid.webp}} to {{resources/gold.webp}} . 1st {{images/unit_worker/villager-abbasid.webp}} builds {{images/building_economy/mining-camp.webp}} , 2nd {{images/landmark_abbasid/house-of-wisdom.webp}} close to the {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s4-n1",
+          "text": "1 New {{images/unit_worker/villager-abbasid.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s5-n1",
+          "text": "{{ages/age_2.webp}} {{images/technology_ayyubids/culture-wing-logistics-1.webp}} (dervish wing)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s6-n1",
+          "text": "Take 4 {{resources/food.webp}} {{images/unit_worker/villager-abbasid.webp}} + 1 {{images/unit_worker/villager-abbasid.webp}} from {{images/building_economy/town-center.webp}} & send to {{resources/tree.webp}} . Gather 150 {{resources/wood.webp}} then go gather 50 {{resources/stone.webp}} (no mining camp)\nKeep {{general/rally.webp}} {{images/building_economy/town-center.webp}} on {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s7",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s7-n1",
+          "text": "1 {{images/unit_worker/villager-abbasid.webp}} {{resources/gold.webp}} {{general/build.webp}} {{images/building_defensive/outpost.webp}} (upgrade when 50 {{resources/stone.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s8-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s9-n1",
+          "text": "5 {{images/unit_worker/villager-abbasid.webp}} {{resources/stone.webp}} go to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s10-n1",
+          "text": "<--- Remacro and {{general/rally.webp}} to {{resources/food.webp}} until age 3"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 372,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s11-n1",
+          "text": "Drop off res and go {{ages/age_3.webp}} {{images/technology_ayyubids/economic-wing-industry-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s12",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s12-n1",
+          "text": "<--- Remacro. {{images/building_economy/town-center.webp}} {{general/rally.webp}} new {{images/unit_worker/villager-abbasid.webp}} to {{resources/gold.webp}} until 12"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s13",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s13-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s14",
+      "age": 3,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 505,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s14-n1",
+          "text": "Construct 2-3 {{images/building_military/stable.webp}} & 3 {{images/unit_infantry/archer-2.webp}} & {{images/building_religious/mosque.webp}}\n{{images/technology_economy/horticulture.webp}} (when possible)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s15",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-ayyubids-8MtH2BAnxcC4isz3GqK3-s15-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} (get {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/wedge-rivets.webp}} -> {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/balanced-projectiles.webp}} -> (sultans mamluks)"
+        }
+      ]
+    }
+  ]
+}

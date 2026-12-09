@@ -1,0 +1,232 @@
+{
+  "id": "preset-rus-TLVhxK9zxHk0ubbczbMX",
+  "name": "罗斯双城镇中心克里姆林宫 - 参考 Beasty",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "TyrusLunarspear",
+  "source": "https://aoe4guides.com/builds/TLVhxK9zxHk0ubbczbMX",
+  "description": "职业斥候被削之后，2TC 克里姆林宫又变得可用了。\n不过除了 Enlightened Horizons，其他图大概都不值得这么打；而且本来也不该在 Enlightened Horizons 上选罗斯\n这里的 顺序来自我链接的 Beasty 视频",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s1-n1",
+          "text": "排 {{images/unit_worker/villager.webp}}\n5 个 {{images/unit_worker/villager.webp}} 去采 50 {{resources/wood.webp}}（砍 {{resources/tree.webp}}），然后转去 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager.webp}} 去木材线，{{general/build.webp}} {{images/building_rus/hunting-cabin.webp}}，再造 {{images/building_economy/house.webp}}，然后去 {{resources/sheep.webp}}\n{{general/rally.webp}} 到木材线"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s2-n1",
+          "text": "第一个出来的 {{images/unit_worker/villager.webp}} 再造一个 {{images/building_rus/hunting-cabin.webp}} 罩住另一片树，然后去 {{resources/sheep.webp}}\n记得把 5 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 调去 {{resources/sheep.webp}}\n{{general/rally.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s3-n1",
+          "text": "排一个 {{images/unit_cavalry/scout.webp}}（第一个 {{images/building_rus/hunting-cabin.webp}} 一完成就排）\n集结点设到 {{resources/sheep.webp}}，直到升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s4-n1",
+          "text": "把集结点设到正在砍的 {{resources/tree.webp}}，直到 {{resources/wood.webp}} 上有 3 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 3,
+        "builder": 4
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s5-n1",
+          "text": "4 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/landmark_rus/kremlin.webp}}，尽量 {{general/build.webp}} 在 {{resources/deer.webp}} 和 {{resources/wood.webp}} 附近，能把鹿赶过去最好。赶不过去就放在 {{resources/stone.webp}} 上\n3 个采 {{resources/food.webp}} 的转去采 {{resources/stone.webp}}，并 {{general/build.webp}} 一个 {{images/building_economy/mining-camp.webp}}\n{{resources/wood.webp}} 上的 3 个 {{images/unit_worker/villager.webp}} 砍完 {{resources/tree.webp}} 后转去 {{resources/stone.webp}}，顺便 {{general/build.webp}} 一个 {{images/building_economy/house.webp}}\n{{general/rally.webp}} 到 {{resources/stone.webp}}，直到石料上有 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 7,
+        "builder": 4
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s6-n1",
+          "text": "这时能赶 {{resources/deer.webp}} 就开始赶（用 3 个 {{images/unit_cavalry/scout.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s7",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 8,
+        "builder": 4
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s7-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s8",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s8-n1",
+          "text": "升时代 {{images/unit_worker/villager.webp}} 去克里姆林宫附近的 {{resources/wood.webp}}，{{general/build.webp}} 一座 {{images/building_economy/lumber-camp.webp}}\n再把 {{resources/deer.webp}} 用 {{images/unit_cavalry/scout.webp}} 收掉"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s9",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s9-n1",
+          "text": "你的 {{resources/stone.webp}} 应该够了（350），重新调配去采 {{resources/wood.webp}} 直到攒到 400"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s10",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s10-n1",
+          "text": "你的 {{resources/wood.webp}} 应该够了，可以 {{general/build.webp}} 一座 {{images/building_economy/town-center.webp}}，建在 {{resources/deer.webp}} 处，用 8 个 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-rus-TLVhxK9zxHk0ubbczbMX-s11-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/gold.webp}} 直到 3 个"
+        }
+      ]
+    }
+  ]
+}

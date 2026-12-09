@@ -1,0 +1,209 @@
+{
+  "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn",
+  "name": "Macedonian Dynasty Feudal All In",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Edz",
+  "source": "https://aoe4guides.com/builds/U3cZfSj1FF5dv9KrYWbn",
+  "description": "Pressure opponent in Feudal age and win the game around 10 minutes mark",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s1-n1",
+          "text": "First 6 to sheep {{resources/sheep.webp}} , 1 {{general/build.webp}} Varangian War Camp {{images/building_macedonian/varangian_warcamp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s2-n1",
+          "text": "Next 3 goto gold {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s3-n1",
+          "text": "Next 3 go back to food {{resources/sheep.webp}} then at around 2:15 use 3 to {{general/build.webp}} Hyperdome {{images/landmark_byzantines/imperial-hippodrome-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s4-n1",
+          "text": "Move 1 more villager to gold then start rallying villagers to wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s5",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s5-n1",
+          "text": "Continue to distribute villagers to wood and gold. {{general/build.webp}} a Mill {{images/building_economy/mill.webp}} near berries and research Pro Scout {{images/technology_economy/professional-scouts.webp}} , start producing scout once Pro Scout Hyperdome {{images/landmark_byzantines/imperial-hippodrome-1.webp}} is complete. {{general/build.webp}} upto 5 scout (Include 1 free from Hyperdome)"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s6-n1",
+          "text": "{{general/build.webp}} house as needed, once Pro Scout {{images/technology_economy/professional-scouts.webp}} completed and start gathering Deer {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s7-n1",
+          "text": "Research Eco Tech in this order {{images/technology_economy/survival-techniques.webp}} {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s8-n1",
+          "text": "Once have 100 wood {{general/build.webp}} Varangian Arsenal {{images/building_macedonian/varangian_arsenal.webp}} then additional 200 wood {{general/build.webp}} Varangian Stronghold {{images/building_macedonian/varangian_stronghold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s9",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 495,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s9-n1",
+          "text": "Keep on building Varangian Stronghold {{images/building_macedonian/varangian_stronghold.webp}} when you have 200 wood and continue to {{general/build.webp}} Varangian Guard {{images/unit_macedonian/varangian-2.webp}} {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s10",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 5,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 585,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s10-n1",
+          "text": "Research {{images/technology_macedonian/butted-chainmail-2.webp}} {{images/technology_macedonian/pattern-welding-2.webp}} attack enemy at around 10 minutes mark with {{images/unit_macedonian/varangian-2.webp}} {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    }
+  ]
+}

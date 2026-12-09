@@ -1,0 +1,212 @@
+{
+  "id": "preset-hre-qtmw2DRbHitBJXK4kcrE",
+  "name": "HRE 直城建序 - 复制来帮我理解系列",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/qtmw2DRbHitBJXK4kcrE",
+  "description": "来自 Valdemar 的视频（第 11 赛季鼓舞被削，时间点可能略有变化）",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s1-n1",
+          "text": "3 个采 {{resources/sheep.webp}}，3 个采 {{resources/gold.webp}}（1 个 {{resources/gold.webp}} 先 {{general/build.webp}} {{images/building_economy/house.webp}}，另外 2 个先 {{images/building_economy/mining-camp.webp}}）\n{{images/unit_hre/prelate.webp}} 鼓舞，但采完 {{resources/gold.webp}} 后，优先 {{resources/sheep.webp}} 村民\n{{general/rally.webp}} 食物直到 {{ages/age_2.webp}} 和 {{ages/age_3.webp}}（约 17 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s2",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s2-n1",
+          "text": "开始 {{ages/age_2.webp}} {{images/landmark_hre/aachen-chapel.webp}}，用 {{resources/food.webp}} 的 4 个村民。之后集结点 2 个到 {{resources/gold.webp}}、2 个到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s3",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s3-n1",
+          "text": "{{images/landmark_hre/aachen-chapel.webp}} 3:50 完成，{{general/build.webp}} 第 2 个 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s4",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s4-n1",
+          "text": "开始 {{ages/age_3.webp}} {{images/landmark_hre/regnitz-cathedral.webp}}，用 {{resources/food.webp}} 的 8 个村民，排队 {{images/unit_hre/prelate.webp}}，升时代完成时要在 {{resources/relics.webp}} 附近以便拾取。"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s5",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s5-n1",
+          "text": "派 6 个 {{resources/food.webp}} 去 {{resources/wood.webp}}（留 3 个 {{resources/food.webp}}）\n{{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s6",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} + 第 3 个 {{images/building_economy/house.webp}} + 需要的话 {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s7",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 400,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s7-n1",
+          "text": "{{images/landmark_hre/regnitz-cathedral.webp}} 6:40 完成。尽量有 3-4 个 {{images/unit_hre/prelate.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s8",
+      "age": 3,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 410,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s8-n1",
+          "text": "立刻造 2 个 {{images/unit_cavalry/knight-2.webp}}，{{general/build.webp}} 第 3 个 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s9",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s9-n1",
+          "text": "现在可以把 {{resources/sheep.webp}} 的村民调去 {{resources/deer.webp}}，{{general/build.webp}} {{images/building_economy/mill.webp}} 并研究 {{images/technology_economy/survival-techniques.webp}}，同时安排一个 {{images/unit_hre/prelate.webp}} 跟着它们"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s10",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-hre-qtmw2DRbHitBJXK4kcrE-s10-n1",
+          "text": "需要的话 {{general/build.webp}} {{images/building_defensive/outpost.webp}} 放 {{resources/relics.webp}}\n可以用 {{images/landmark_hre/palace-of-swabia.webp}} + 12 个 {{images/unit_worker/villager.webp}}，获得类似 4TC 的产能，并能在 {{images/landmark_hre/aachen-chapel.webp}} 周边轻松转农田\n圣物方面：有 2 个 {{resources/relics.webp}} 就必须点 {{images/technology_religious/tithe-barns.webp}}\n有 4 个 {{resources/relics.webp}} 则可以腾出 {{resources/gold.webp}}\n经济科技也要点，例如 {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/specialized-pick.webp}} {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0",
+  "name": "Merltron's Fort + 2TC remix",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Merltron",
+  "source": "https://aoe4guides.com/builds/VM5Qdjinp5IERFpsebH0",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s1",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s1-n1",
+          "text": "Remember to spawn 2 {{images/unit_tughluq/worker_elephant.webp}} and {{general/rally.webp}} to {{resources/gold.webp}} .\n{{general/build.webp}} a {{images/building_economy/house.webp}} where you want to {{general/build.webp}} the fort."
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s2-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}} until {{ages/age_2.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 2,
+        "builder": 2
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s3-n1",
+          "text": "Take 2 {{images/unit_worker/villager-delhi.webp}} from {{resources/food.webp}} to {{general/build.webp}} {{images/landmark_delhi/dome-of-the-faith.webp}} .\nTake 5 {{images/unit_worker/villager-delhi.webp}} from {{resources/food.webp}} to {{resources/wood.webp}} .\nTake all {{images/unit_worker/villager-delhi.webp}} from {{resources/gold.webp}} to {{resources/stone.webp}} .\n{{general/rally.webp}} to {{resources/stone.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s4-n1",
+          "text": "Get 1 {{images/unit_worker/villager-delhi.webp}} from {{resources/wood.webp}} to buld a {{images/building_economy/house.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s5",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 8,
+        "builder": 2
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s5-n1",
+          "text": "2 {{images/unit_worker/villager-delhi.webp}} from {{images/landmark_delhi/dome-of-the-faith.webp}} to {{images/building_tughluq/tughluqabad_fort.webp}} then to 2nd {{images/building_economy/town-center.webp}} ."
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-VM5Qdjinp5IERFpsebH0-s6-n1",
+          "text": "Full deplete {{resources/stone.webp}} then grab another 5."
+        }
+      ]
+    }
+  ]
+}

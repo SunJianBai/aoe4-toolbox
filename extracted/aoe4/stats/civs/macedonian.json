@@ -1,0 +1,2321 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-06T09:16:06.834Z",
+ "source": "public/aoe4/stats/{units,buildings,technologies,civ-zh}.json",
+ "id": "macedonian",
+ "code": "mac",
+ "name": "Macedonian Dynasty",
+ "nameZh": "马其顿王朝",
+ "variantOf": "byzantines",
+ "tagline": "开采白银研究独有科技，瓦兰吉军队通过战斗与增援积累优势。",
+ "focus": [
+  "瓦兰吉",
+  "白银",
+  "科技"
+ ],
+ "bonuses": [
+  "村民从黄金和石料中提取白银，用于独有科技。",
+  "瓦兰吉兵工厂影响范围内的采矿场和城镇中心持续产生白银。",
+  "消耗白银在瓦兰吉兵工厂研究，可突破常规的 3 级军事科技。",
+  "封建时代（II）可生产早期瓦兰吉卫队。",
+  "瓦兰吉堡垒可生产所有瓦兰吉特色单位。",
+  "瓦兰吉单位拥有强化作战能力的独有技能。",
+  "瓦兰吉军营可为战死部队提供免费增援。",
+  "可部署使用多种希腊火攻击的单位。",
+  "运输船卸载单位时暂时提高其移动速度。"
+ ],
+ "features": [
+  {
+   "title": "方铅矿采集",
+   "text": "采集黄金和石料时获得额外白银，数量相当于所采黄金或石料的 40%。"
+  },
+  {
+   "title": "白银铸造影响",
+   "text": "瓦兰吉兵工厂影响范围内的采矿场和城镇中心可持续产银，收入与交存的白银有关。"
+  },
+  {
+   "title": "瓦兰吉锻造",
+   "text": "瓦兰吉兵工厂替代铁匠铺和大学，消耗白银研究军事独有科技；同类升级可超过常规 3 级。"
+  },
+  {
+   "title": "瓦兰吉堡垒",
+   "text": "可生产所有瓦兰吉单位，并用箭矢防守。"
+  },
+  {
+   "title": "军营增援",
+   "text": "在瓦兰吉军营选择增援；累计足够战士阵亡后，免费部队抵达补充损失。军营邻水时可选择舰船。"
+  },
+  {
+   "title": "符文石",
+   "text": "瓦兰吉单位击败足够敌人后可建立符文石，为附近瓦兰吉单位提供作战加成。"
+  },
+  {
+   "title": "希腊火",
+   "text": "基耶罗喷火筒，以及升级后的德罗蒙战舰、扭力弩炮和巨型投石机，可施放希腊火造成区域持续伤害。"
+  },
+  {
+   "title": "投石炮台",
+   "text": "哨站和城堡可升级轻型投石车炮台，石墙塔用投石炮台替代扭力弩炮台。"
+  }
+ ],
+ "counts": {
+  "units": 43,
+  "buildings": 31,
+  "techs": 95,
+  "uniqueUnits": 18,
+  "uniqueBuildings": 10,
+  "uniqueTechs": 58,
+  "landmarks": 6,
+  "wonders": 1
+ },
+ "units": [
+  {
+   "id": "atgeirmadr-1",
+   "baseId": "atgeirmadr",
+   "name": "Atgeirmaðr",
+   "nameZh": "戟兵",
+   "age": 1,
+   "icon": "images/aoe4world/atgeirmadr-1.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "hippodrome-horseman-1",
+   "baseId": "hippodrome-horseman",
+   "name": "Hippodrome Horseman",
+   "nameZh": "竞技场骑手",
+   "age": 1,
+   "icon": "images/unit_macedonian/hippodrome_horseman.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "imperial-hippodrome"
+   ]
+  },
+  {
+   "id": "hippodrome-riddari-1",
+   "baseId": "hippodrome-riddari",
+   "name": "Hippodrome Riddari",
+   "nameZh": "竞技场瑞塔利",
+   "age": 1,
+   "icon": "images/unit_macedonian/hippodrome_riddari.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "imperial-hippodrome"
+   ]
+  },
+  {
+   "id": "hippodrome-scout-1",
+   "baseId": "hippodrome-scout",
+   "name": "Hippodrome Scout",
+   "nameZh": "竞技场侦察兵",
+   "age": 1,
+   "icon": "images/unit_macedonian/hippodrome_scout.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "imperial-hippodrome"
+   ]
+  },
+  {
+   "id": "scout-1",
+   "baseId": "scout",
+   "name": "Scout",
+   "nameZh": "侦察兵",
+   "age": 1,
+   "icon": "images/unit_cavalry/scout.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "imperial-hippodrome",
+    "stable",
+    "town-center"
+   ]
+  },
+  {
+   "id": "villager-1",
+   "baseId": "villager",
+   "name": "Villager",
+   "nameZh": "村民",
+   "age": 1,
+   "icon": "images/unit_worker/villager.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "attack-ship-2",
+   "baseId": "attack-ship",
+   "name": "Attack Ship",
+   "nameZh": "攻击船",
+   "age": 2,
+   "icon": "images/unit_macedonian/attack-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "bogmadr-2",
+   "baseId": "bogmadr",
+   "name": "Bogmaðr",
+   "nameZh": "弓手",
+   "age": 2,
+   "icon": "images/unit_macedonian/bogmadr-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range",
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "demolition-ship-2",
+   "baseId": "demolition-ship",
+   "name": "Demolition Ship",
+   "nameZh": "爆破船",
+   "age": 2,
+   "icon": "images/unit_ship/explosive-dhow.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "dromon-2",
+   "baseId": "dromon",
+   "name": "Dromon",
+   "nameZh": "德罗蒙战舰",
+   "age": 2,
+   "icon": "images/unit_byzantines/dromon-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "varangian-guard-2",
+   "baseId": "varangian-guard",
+   "name": "Early Varangian Guard",
+   "nameZh": "早期瓦兰吉卫队",
+   "age": 2,
+   "icon": "images/unit_macedonian/varangian-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "fishing-boat-2",
+   "baseId": "fishing-boat",
+   "name": "Fishing Boat",
+   "nameZh": "渔船",
+   "age": 2,
+   "icon": "images/unit_ship/fishing-boat.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "galley-2",
+   "baseId": "galley",
+   "name": "Galley",
+   "nameZh": "箭船",
+   "age": 2,
+   "icon": "images/unit_ship/dhow.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "atgeirmadr-2",
+   "baseId": "atgeirmadr",
+   "name": "Hardened Atgeirmaðr",
+   "nameZh": "强化戟兵",
+   "age": 2,
+   "icon": "images/aoe4world/atgeirmadr-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "horseman-2",
+   "baseId": "horseman",
+   "name": "Horseman",
+   "nameZh": "骑手",
+   "age": 2,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "imperial-hippodrome",
+    "stable"
+   ]
+  },
+  {
+   "id": "siege-tower-2",
+   "baseId": "siege-tower",
+   "name": "Siege Tower",
+   "nameZh": "攻城塔",
+   "age": 2,
+   "icon": "images/unit_siege/siege-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "atgeirmadr",
+    "bogmadr",
+    "crossbowman",
+    "handcannoneer"
+   ]
+  },
+  {
+   "id": "trade-ship-2",
+   "baseId": "trade-ship",
+   "name": "Trade Ship",
+   "nameZh": "商船",
+   "age": 2,
+   "icon": "images/unit_ship/trade-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "trader-2",
+   "baseId": "trader",
+   "name": "Trader",
+   "nameZh": "商人",
+   "age": 2,
+   "icon": "images/unit_worker/trader.webp",
+   "tags": [],
+   "producedBy": [
+    "market"
+   ]
+  },
+  {
+   "id": "transport-ship-2",
+   "baseId": "transport-ship",
+   "name": "Transport Ship",
+   "nameZh": "运输船",
+   "age": 2,
+   "icon": "images/unit_ship/transport-ship.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "cheirosiphon-3",
+   "baseId": "cheirosiphon",
+   "name": "Cheirosiphon",
+   "nameZh": "希腊火喷射器",
+   "age": 3,
+   "icon": "images/unit_byzantines/cheirosiphon-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "counterweight-trebuchet-3",
+   "baseId": "counterweight-trebuchet",
+   "name": "Counterweight Trebuchet",
+   "nameZh": "配重式巨型投石机",
+   "age": 3,
+   "icon": "images/unit_siege/trebuchet.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "crossbowman-3",
+   "baseId": "crossbowman",
+   "name": "Crossbowman",
+   "nameZh": "弩手",
+   "age": 3,
+   "icon": "images/unit_infantry/crossbowman-3.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range",
+    "golden-horn-tower"
+   ]
+  },
+  {
+   "id": "mangonel-3",
+   "baseId": "mangonel",
+   "name": "Mangonel",
+   "nameZh": "轻型投石车",
+   "age": 3,
+   "icon": "images/unit_siege/mangonel-3.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "monk-3",
+   "baseId": "monk",
+   "name": "Monk",
+   "nameZh": "僧侣",
+   "age": 3,
+   "icon": "images/unit_religious/monk-3.webp",
+   "tags": [],
+   "producedBy": [
+    "grand-winery",
+    "monastery"
+   ]
+  },
+  {
+   "id": "nest-of-bees-3",
+   "baseId": "nest-of-bees",
+   "name": "Nest of Bees",
+   "nameZh": "一窝蜂",
+   "age": 3,
+   "icon": "images/unit_chinese/nest-of-bees.webp",
+   "tags": [],
+   "producedBy": [
+    "foreign-engineering-company"
+   ]
+  },
+  {
+   "id": "riddari-3",
+   "baseId": "riddari",
+   "name": "Riddari",
+   "nameZh": "瑞塔利",
+   "age": 3,
+   "icon": "images/unit_macedonian/riddari-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "imperial-hippodrome",
+    "stable",
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "springald-3",
+   "baseId": "springald",
+   "name": "Springald",
+   "nameZh": "扭力弩炮",
+   "age": 3,
+   "icon": "images/unit_siege/springald.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "varangian-guard-3",
+   "baseId": "varangian-guard",
+   "name": "Varangian Guard",
+   "nameZh": "瓦兰吉卫队",
+   "age": 3,
+   "icon": "images/unit_byzantines/varangian-guard-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "atgeirmadr-3",
+   "baseId": "atgeirmadr",
+   "name": "Veteran Atgeirmaðr",
+   "nameZh": "老练戟兵",
+   "age": 3,
+   "icon": "images/aoe4world/atgeirmadr-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "bogmadr-3",
+   "baseId": "bogmadr",
+   "name": "Veteran Bogmaðr",
+   "nameZh": "老练弓手",
+   "age": 3,
+   "icon": "images/unit_macedonian/bogmadr-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range",
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "horseman-3",
+   "baseId": "horseman",
+   "name": "Veteran Horseman",
+   "nameZh": "老练骑手",
+   "age": 3,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "imperial-hippodrome",
+    "stable"
+   ]
+  },
+  {
+   "id": "bombard-4",
+   "baseId": "bombard",
+   "name": "Bombard",
+   "nameZh": "手推炮",
+   "age": 4,
+   "icon": "images/unit_siege/bombard.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "cannon-4",
+   "baseId": "cannon",
+   "name": "Cannon",
+   "nameZh": "加农炮",
+   "age": 4,
+   "icon": "images/unit_french/cannon-4.webp",
+   "tags": [],
+   "producedBy": [
+    "foreign-engineering-company"
+   ]
+  },
+  {
+   "id": "atgeirmadr-4",
+   "baseId": "atgeirmadr",
+   "name": "Elite Atgeirmaðr",
+   "nameZh": "精锐戟兵",
+   "age": 4,
+   "icon": "images/aoe4world/atgeirmadr-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "bogmadr-4",
+   "baseId": "bogmadr",
+   "name": "Elite Bogmaðr",
+   "nameZh": "精锐弓手",
+   "age": 4,
+   "icon": "images/unit_macedonian/bogmadr-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "archery-range",
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "cataphract-4",
+   "baseId": "cataphract",
+   "name": "Elite Cataphract",
+   "nameZh": "精锐甲胄骑兵",
+   "age": 4,
+   "icon": "images/unit_byzantines/cataphract-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "palatine-school"
+   ]
+  },
+  {
+   "id": "crossbowman-4",
+   "baseId": "crossbowman",
+   "name": "Elite Crossbowman",
+   "nameZh": "精锐弩手",
+   "age": 4,
+   "icon": "images/unit_infantry/crossbowman-3.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range",
+    "golden-horn-tower"
+   ]
+  },
+  {
+   "id": "horseman-4",
+   "baseId": "horseman",
+   "name": "Elite Horseman",
+   "nameZh": "精锐骑手",
+   "age": 4,
+   "icon": "images/unit_cavalry/horseman-1.webp",
+   "tags": [],
+   "producedBy": [
+    "imperial-hippodrome",
+    "stable"
+   ]
+  },
+  {
+   "id": "riddari-4",
+   "baseId": "riddari",
+   "name": "Elite Riddari",
+   "nameZh": "精锐瑞塔利",
+   "age": 4,
+   "icon": "images/unit_macedonian/riddari-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "imperial-hippodrome",
+    "stable",
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "varangian-guard-4",
+   "baseId": "varangian-guard",
+   "name": "Elite Varangian Guard",
+   "nameZh": "精锐瓦兰吉卫队",
+   "age": 4,
+   "icon": "images/unit_byzantines/varangian-guard-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-stronghold",
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "handcannoneer-4",
+   "baseId": "handcannoneer",
+   "name": "Handcannoneer",
+   "nameZh": "火枪兵",
+   "age": 4,
+   "icon": "images/unit_infantry/handcannoneer-4.webp",
+   "tags": [],
+   "producedBy": [
+    "archery-range"
+   ]
+  },
+  {
+   "id": "huihui-pao-4",
+   "baseId": "huihui-pao",
+   "name": "Huihui Pao",
+   "nameZh": "回回炮",
+   "age": 4,
+   "icon": "images/unit_mongols/huihui-pao-1.webp",
+   "tags": [],
+   "producedBy": [
+    "foreign-engineering-company"
+   ]
+  },
+  {
+   "id": "warship-4",
+   "baseId": "warship",
+   "name": "Warship",
+   "nameZh": "战舰",
+   "age": 4,
+   "icon": "images/aoe4world/warship-4.png",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "capital-town-center-1",
+   "baseId": "capital-town-center",
+   "name": "Capital Town Center",
+   "nameZh": "首都城镇中心",
+   "age": 1,
+   "icon": "images/aoe4world/capital-town-center.png",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "dock-1",
+   "baseId": "dock",
+   "name": "Dock",
+   "nameZh": "码头",
+   "age": 1,
+   "icon": "images/building_military/dock.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "farm-1",
+   "baseId": "farm",
+   "name": "Farm",
+   "nameZh": "农田",
+   "age": 1,
+   "icon": "images/building_economy/farm.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "grand-winery-1",
+   "baseId": "grand-winery",
+   "name": "Grand Winery",
+   "nameZh": "大酒庄",
+   "age": 1,
+   "icon": "images/landmark_byzantines/grand-winery-1.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "house-1",
+   "baseId": "house",
+   "name": "House",
+   "nameZh": "房屋",
+   "age": 1,
+   "icon": "images/building_economy/house.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "imperial-hippodrome-1",
+   "baseId": "imperial-hippodrome",
+   "name": "Imperial Hippodrome",
+   "nameZh": "帝国竞技场",
+   "age": 1,
+   "icon": "images/landmark_byzantines/imperial-hippodrome-1.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "lumber-camp-1",
+   "baseId": "lumber-camp",
+   "name": "Lumber Camp",
+   "nameZh": "伐木场",
+   "age": 1,
+   "icon": "images/building_economy/lumber-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mill-1",
+   "baseId": "mill",
+   "name": "Mill",
+   "nameZh": "磨坊",
+   "age": 1,
+   "icon": "images/building_economy/mill.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "mining-camp-1",
+   "baseId": "mining-camp",
+   "name": "Mining Camp",
+   "nameZh": "采矿场",
+   "age": 1,
+   "icon": "images/building_economy/mining-camp.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "outpost-1",
+   "baseId": "outpost",
+   "name": "Outpost",
+   "nameZh": "哨站",
+   "age": 1,
+   "icon": "images/building_defensive/outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-1",
+   "baseId": "palisade",
+   "name": "Palisade",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palisade-gate-1",
+   "baseId": "palisade-gate",
+   "name": "Palisade Gate",
+   "nameZh": "木城门",
+   "age": 1,
+   "icon": "images/building_defensive/palisade-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "runestones-1",
+   "baseId": "runestones",
+   "name": "Runestones",
+   "nameZh": "符文石",
+   "age": 1,
+   "icon": "images/building_macedonian/runestones.webp",
+   "tags": [],
+   "producedBy": [
+    "atgeirmadr",
+    "bogmadr",
+    "hippodrome-riddari",
+    "riddari"
+   ]
+  },
+  {
+   "id": "town-center-1",
+   "baseId": "town-center",
+   "name": "Town Center",
+   "nameZh": "城镇中心",
+   "age": 1,
+   "icon": "images/building_economy/town-center.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "varangian-stronghold-1",
+   "baseId": "varangian-stronghold",
+   "name": "Varangian Stronghold",
+   "nameZh": "瓦兰吉堡垒",
+   "age": 1,
+   "icon": "images/building_macedonian/varangian_stronghold.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "varangian-warcamp-1",
+   "baseId": "varangian-warcamp",
+   "name": "Varangian Warcamp",
+   "nameZh": "瓦兰吉军营",
+   "age": 1,
+   "icon": "images/building_macedonian/varangian_warcamp.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "archery-range-2",
+   "baseId": "archery-range",
+   "name": "Archery Range",
+   "nameZh": "靶场",
+   "age": 2,
+   "icon": "images/building_military/archery-range.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "cistern-of-the-first-hill-2",
+   "baseId": "cistern-of-the-first-hill",
+   "name": "Cistern of the First Hill",
+   "nameZh": "地下水宫",
+   "age": 2,
+   "icon": "images/landmark_byzantines/cistern-of-the-first-hill-2.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "golden-horn-tower-2",
+   "baseId": "golden-horn-tower",
+   "name": "Golden Horn Tower",
+   "nameZh": "金角湾塔",
+   "age": 2,
+   "icon": "images/landmark_byzantines/golden-horn-tower-2.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "market-2",
+   "baseId": "market",
+   "name": "Market",
+   "nameZh": "市场",
+   "age": 2,
+   "icon": "images/building_economy/market.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stable-2",
+   "baseId": "stable",
+   "name": "Stable",
+   "nameZh": "马厩",
+   "age": 2,
+   "icon": "images/building_military/stable.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-2",
+   "baseId": "stone-wall",
+   "name": "Stone Wall",
+   "nameZh": "石墙",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-gate-2",
+   "baseId": "stone-wall-gate",
+   "name": "Stone Wall Gate",
+   "nameZh": "石墙城门",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-gate.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "stone-wall-tower-2",
+   "baseId": "stone-wall-tower",
+   "name": "Stone Wall Tower",
+   "nameZh": "石墙塔",
+   "age": 2,
+   "icon": "images/building_defensive/stone-wall-tower.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "varangian-arsenal-2",
+   "baseId": "varangian-arsenal",
+   "name": "Varangian Arsenal",
+   "nameZh": "瓦兰吉兵工厂",
+   "age": 2,
+   "icon": "images/building_macedonian/varangian_arsenal.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "foreign-engineering-company-3",
+   "baseId": "foreign-engineering-company",
+   "name": "Foreign Engineering Company",
+   "nameZh": "外国工程公司",
+   "age": 3,
+   "icon": "images/landmark_byzantines/foreign-engineering-company-3.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "keep-3",
+   "baseId": "keep",
+   "name": "Keep",
+   "nameZh": "城堡",
+   "age": 3,
+   "icon": "images/building_defensive/keep.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "monastery-3",
+   "baseId": "monastery",
+   "name": "Monastery",
+   "nameZh": "修道院",
+   "age": 3,
+   "icon": "images/building_religious/monastery.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "palatine-school-3",
+   "baseId": "palatine-school",
+   "name": "Palatine School",
+   "nameZh": "贵族学校",
+   "age": 3,
+   "icon": "images/landmark_byzantines/palatine-school-3.webp",
+   "tags": [
+    "unique",
+    "landmark"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "siege-workshop-3",
+   "baseId": "siege-workshop",
+   "name": "Siege Workshop",
+   "nameZh": "攻城武器厂",
+   "age": 3,
+   "icon": "images/building_military/siege-workshop.webp",
+   "tags": [],
+   "producedBy": [
+    "villager"
+   ]
+  },
+  {
+   "id": "cathedral-of-divine-wisdom-4",
+   "baseId": "cathedral-of-divine-wisdom",
+   "name": "Cathedral of Divine Wisdom",
+   "nameZh": "圣慧大教堂",
+   "age": 4,
+   "icon": "images/landmark_byzantines/cathedral-of-divine-wisdom-4.webp",
+   "tags": [
+    "unique",
+    "wonder"
+   ],
+   "producedBy": [
+    "villager"
+   ]
+  }
+ ],
+ "techs": [
+  {
+   "id": "forestry-1",
+   "baseId": "forestry",
+   "name": "Forestry",
+   "nameZh": "林业",
+   "age": 1,
+   "icon": "images/technology_economy/forestry.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "survival-techniques-1",
+   "baseId": "survival-techniques",
+   "name": "Survival Techniques",
+   "nameZh": "生存技术",
+   "age": 1,
+   "icon": "images/technology_economy/survival-techniques.webp",
+   "tags": [],
+   "producedBy": [
+    "grand-winery"
+   ]
+  },
+  {
+   "id": "wheelbarrow-1",
+   "baseId": "wheelbarrow",
+   "name": "Wheelbarrow",
+   "nameZh": "独轮推车",
+   "age": 1,
+   "icon": "images/technology_economy/wheelbarrow.webp",
+   "tags": [],
+   "producedBy": [
+    "grand-winery"
+   ]
+  },
+  {
+   "id": "arrowslits-2",
+   "baseId": "arrowslits",
+   "name": "Arrowslits",
+   "nameZh": "射箭槽",
+   "age": 2,
+   "icon": "images/technology_defensive/arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "blade-inlaying-tier1-2",
+   "baseId": "blade-inlaying-tier1",
+   "name": "Blade Inlaying (1/6)",
+   "nameZh": "刀片嵌饰（1/6）",
+   "age": 2,
+   "icon": "images/aoe4world/blade-inlaying-tier1-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "blade-inlaying-tier2-2",
+   "baseId": "blade-inlaying-tier2",
+   "name": "Blade Inlaying (2/6)",
+   "nameZh": "刀片嵌饰（2/6）",
+   "age": 2,
+   "icon": "images/aoe4world/blade-inlaying-tier2-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "border-settlements-2",
+   "baseId": "border-settlements",
+   "name": "Border Settlements",
+   "nameZh": "边境聚落",
+   "age": 2,
+   "icon": "images/technology_byzantines/border-settlements-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "house"
+   ]
+  },
+  {
+   "id": "butted-chainmail-tier1-2",
+   "baseId": "butted-chainmail-tier1",
+   "name": "Butted Chainmail (1/6)",
+   "nameZh": "对接锁子甲（1/6）",
+   "age": 2,
+   "icon": "images/aoe4world/butted-chainmail-tier1-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "butted-chainmail-tier2-2",
+   "baseId": "butted-chainmail-tier2",
+   "name": "Butted Chainmail (2/6)",
+   "nameZh": "对接锁子甲（2/6）",
+   "age": 2,
+   "icon": "images/aoe4world/butted-chainmail-tier2-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "double-broadax-2",
+   "baseId": "double-broadax",
+   "name": "Double Broadax",
+   "nameZh": "双阔斧",
+   "age": 2,
+   "icon": "images/technology_economy/double-broadaxe.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "extended-lines-2",
+   "baseId": "extended-lines",
+   "name": "Extended Lines",
+   "nameZh": "延绳钓",
+   "age": 2,
+   "icon": "images/technology_economy/extended-lines.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fortifications-tier1-2",
+   "baseId": "fortifications-tier1",
+   "name": "Fortifications (1/6)",
+   "nameZh": "防御工事（1/6）",
+   "age": 2,
+   "icon": "images/aoe4world/fortifications-tier1-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "fortifications-tier2-2",
+   "baseId": "fortifications-tier2",
+   "name": "Fortifications (2/6)",
+   "nameZh": "防御工事（2/6）",
+   "age": 2,
+   "icon": "images/aoe4world/fortifications-tier2-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "fortify-outpost-2",
+   "baseId": "fortify-outpost",
+   "name": "Fortify Outpost",
+   "nameZh": "强化哨站",
+   "age": 2,
+   "icon": "images/technology_defensive/fortify-outpost.webp",
+   "tags": [],
+   "producedBy": [
+    "outpost"
+   ]
+  },
+  {
+   "id": "horticulture-2",
+   "baseId": "horticulture",
+   "name": "Horticulture",
+   "nameZh": "园艺学",
+   "age": 2,
+   "icon": "images/technology_economy/horticulture.webp",
+   "tags": [],
+   "producedBy": [
+    "grand-winery"
+   ]
+  },
+  {
+   "id": "iron-fittings-tier1-2",
+   "baseId": "iron-fittings-tier1",
+   "name": "Iron Fittings (1/6)",
+   "nameZh": "铁制配件（1/6）",
+   "age": 2,
+   "icon": "images/aoe4world/iron-fittings-tier1-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "iron-fittings-tier2-2",
+   "baseId": "iron-fittings-tier2",
+   "name": "Iron Fittings (2/6)",
+   "nameZh": "铁制配件（2/6）",
+   "age": 2,
+   "icon": "images/aoe4world/iron-fittings-tier2-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "lamellar-armor-tier1-2",
+   "baseId": "lamellar-armor-tier1",
+   "name": "Lamellar Armor (1/6)",
+   "nameZh": "札甲（1/6）",
+   "age": 2,
+   "icon": "images/aoe4world/lamellar-armor-tier1-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "lamellar-armor-tier2-2",
+   "baseId": "lamellar-armor-tier2",
+   "name": "Lamellar Armor (2/6)",
+   "nameZh": "札甲（2/6）",
+   "age": 2,
+   "icon": "images/aoe4world/lamellar-armor-tier2-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "naval-arrowslits-2",
+   "baseId": "naval-arrowslits",
+   "name": "Naval Arrowslits",
+   "nameZh": "海军射箭槽",
+   "age": 2,
+   "icon": "images/technology_naval/naval-arrow-slits.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "pattern-welding-tier1-2",
+   "baseId": "pattern-welding-tier1",
+   "name": "Pattern Welding (1/6)",
+   "nameZh": "图案焊接（1/6）",
+   "age": 2,
+   "icon": "images/aoe4world/pattern-welding-tier1-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "pattern-welding-tier2-2",
+   "baseId": "pattern-welding-tier2",
+   "name": "Pattern Welding (2/6)",
+   "nameZh": "图案焊接（2/6）",
+   "age": 2,
+   "icon": "images/aoe4world/pattern-welding-tier2-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "professional-scouts-2",
+   "baseId": "professional-scouts",
+   "name": "Professional Scouts",
+   "nameZh": "专业侦察兵",
+   "age": 2,
+   "icon": "images/technology_economy/professional-scouts.webp",
+   "tags": [],
+   "producedBy": [
+    "grand-winery"
+   ]
+  },
+  {
+   "id": "ruinous-blinding-2",
+   "baseId": "ruinous-blinding",
+   "name": "Ruinous Blinding",
+   "nameZh": "毁灭致盲",
+   "age": 2,
+   "icon": "images/technology_macedonian/ruinous-blinding-2.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "scale-barding-tier1-2",
+   "baseId": "scale-barding-tier1",
+   "name": "Scale Barding (1/6)",
+   "nameZh": "鳞纹马铠（1/6）",
+   "age": 2,
+   "icon": "images/aoe4world/scale-barding-tier1-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "scale-barding-tier2-2",
+   "baseId": "scale-barding-tier2",
+   "name": "Scale Barding (2/6)",
+   "nameZh": "鳞纹马铠（2/6）",
+   "age": 2,
+   "icon": "images/aoe4world/scale-barding-tier2-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "sharpening-stones-tier1-2",
+   "baseId": "sharpening-stones-tier1",
+   "name": "Sharpening Stones (1/6)",
+   "nameZh": "磨刀石（1/6）",
+   "age": 2,
+   "icon": "images/aoe4world/sharpening-stones-tier1-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "sharpening-stones-tier2-2",
+   "baseId": "sharpening-stones-tier2",
+   "name": "Sharpening Stones (2/6)",
+   "nameZh": "磨刀石（2/6）",
+   "age": 2,
+   "icon": "images/aoe4world/sharpening-stones-tier2-2.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "siege-engineering-2",
+   "baseId": "siege-engineering",
+   "name": "Siege Engineering",
+   "nameZh": "攻城工程学",
+   "age": 2,
+   "icon": "images/technology_military/siege-engineering.webp",
+   "tags": [],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "specialized-pick-2",
+   "baseId": "specialized-pick",
+   "name": "Specialized Pick",
+   "nameZh": "特制矿锄",
+   "age": 2,
+   "icon": "images/technology_economy/specialized-pick.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "stronghold-defensive-arrowslits-2",
+   "baseId": "stronghold-defensive-arrowslits",
+   "name": "Stronghold Defensive Arrowslits",
+   "nameZh": "堡垒防御射箭槽",
+   "age": 2,
+   "icon": "images/technology_macedonian/stronghold-defensive-arrowslits.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-stronghold"
+   ]
+  },
+  {
+   "id": "textiles-2",
+   "baseId": "textiles",
+   "name": "Textiles",
+   "nameZh": "纺织品",
+   "age": 2,
+   "icon": "images/technology_economy/textiles.webp",
+   "tags": [],
+   "producedBy": [
+    "capital-town-center",
+    "town-center"
+   ]
+  },
+  {
+   "id": "armored-hull-3",
+   "baseId": "armored-hull",
+   "name": "Armored Hull",
+   "nameZh": "装甲船身",
+   "age": 3,
+   "icon": "images/technology_naval/armored-hull.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "blade-inlaying-tier3-3",
+   "baseId": "blade-inlaying-tier3",
+   "name": "Blade Inlaying (3/6)",
+   "nameZh": "刀片嵌饰（3/6）",
+   "age": 3,
+   "icon": "images/aoe4world/blade-inlaying-tier3-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "blade-inlaying-tier4-3",
+   "baseId": "blade-inlaying-tier4",
+   "name": "Blade Inlaying (4/6)",
+   "nameZh": "刀片嵌饰（4/6）",
+   "age": 3,
+   "icon": "images/aoe4world/blade-inlaying-tier4-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "boiling-oil-3",
+   "baseId": "boiling-oil",
+   "name": "Boiling Oil",
+   "nameZh": "沸油",
+   "age": 3,
+   "icon": "images/technology_defensive/boiling-oil.webp",
+   "tags": [],
+   "producedBy": [
+    "keep"
+   ]
+  },
+  {
+   "id": "butted-chainmail-tier3-3",
+   "baseId": "butted-chainmail-tier3",
+   "name": "Butted Chainmail (3/6)",
+   "nameZh": "对接锁子甲（3/6）",
+   "age": 3,
+   "icon": "images/aoe4world/butted-chainmail-tier3-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "butted-chainmail-tier4-3",
+   "baseId": "butted-chainmail-tier4",
+   "name": "Butted Chainmail (4/6)",
+   "nameZh": "对接锁子甲（4/6）",
+   "age": 3,
+   "icon": "images/aoe4world/butted-chainmail-tier4-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "drift-nets-3",
+   "baseId": "drift-nets",
+   "name": "Drift Nets",
+   "nameZh": "流刺网",
+   "age": 3,
+   "icon": "images/technology_economy/drift-nets.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "extra-hammocks-3",
+   "baseId": "extra-hammocks",
+   "name": "Extra Hammocks",
+   "nameZh": "额外吊床",
+   "age": 3,
+   "icon": "images/technology_chinese/extra-hammocks.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fertilization-3",
+   "baseId": "fertilization",
+   "name": "Fertilization",
+   "nameZh": "施肥",
+   "age": 3,
+   "icon": "images/technology_economy/fertilization.webp",
+   "tags": [],
+   "producedBy": [
+    "grand-winery"
+   ]
+  },
+  {
+   "id": "fortifications-tier3-3",
+   "baseId": "fortifications-tier3",
+   "name": "Fortifications (3/6)",
+   "nameZh": "防御工事（3/6）",
+   "age": 3,
+   "icon": "images/aoe4world/fortifications-tier3-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "fortifications-tier4-3",
+   "baseId": "fortifications-tier4",
+   "name": "Fortifications (4/6)",
+   "nameZh": "防御工事（4/6）",
+   "age": 3,
+   "icon": "images/aoe4world/fortifications-tier4-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "greased-axles-3",
+   "baseId": "greased-axles",
+   "name": "Greased Axles",
+   "nameZh": "润滑轮轴",
+   "age": 3,
+   "icon": "images/technology_military/greased-axles.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "heavy-dromon-3",
+   "baseId": "heavy-dromon",
+   "name": "Heavy Dromon",
+   "nameZh": "重型德罗蒙战舰",
+   "age": 3,
+   "icon": "images/technology_byzantines/heavy-dromon-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "herbal-medicine-3",
+   "baseId": "herbal-medicine",
+   "name": "Herbal Medicine",
+   "nameZh": "草药",
+   "age": 3,
+   "icon": "images/technology_religious/herbal-medicine.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery"
+   ]
+  },
+  {
+   "id": "iron-fittings-tier3-3",
+   "baseId": "iron-fittings-tier3",
+   "name": "Iron Fittings (3/6)",
+   "nameZh": "铁制配件（3/6）",
+   "age": 3,
+   "icon": "images/aoe4world/iron-fittings-tier3-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "iron-fittings-tier4-3",
+   "baseId": "iron-fittings-tier4",
+   "name": "Iron Fittings (4/6)",
+   "nameZh": "铁制配件（4/6）",
+   "age": 3,
+   "icon": "images/aoe4world/iron-fittings-tier4-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "lamellar-armor-tier3-3",
+   "baseId": "lamellar-armor-tier3",
+   "name": "Lamellar Armor (3/6)",
+   "nameZh": "札甲（3/6）",
+   "age": 3,
+   "icon": "images/aoe4world/lamellar-armor-tier3-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "lamellar-armor-tier4-3",
+   "baseId": "lamellar-armor-tier4",
+   "name": "Lamellar Armor (4/6)",
+   "nameZh": "札甲（4/6）",
+   "age": 3,
+   "icon": "images/aoe4world/lamellar-armor-tier4-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "liquid-explosives-3",
+   "baseId": "liquid-explosives",
+   "name": "Liquid Explosives",
+   "nameZh": "液体炸药",
+   "age": 3,
+   "icon": "images/technology_byzantines/liquid-explosives-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "lumber-preservation-3",
+   "baseId": "lumber-preservation",
+   "name": "Lumber Preservation",
+   "nameZh": "木材保存",
+   "age": 3,
+   "icon": "images/technology_economy/lumber-preservation.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "mangonel-emplacement-3",
+   "baseId": "mangonel-emplacement",
+   "name": "Mangonel Emplacement",
+   "nameZh": "轻型投石车炮台",
+   "age": 3,
+   "icon": "images/technology_byzantines/mangonel-emplacement.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "keep"
+   ]
+  },
+  {
+   "id": "military-academy-3",
+   "baseId": "military-academy",
+   "name": "Military Academy",
+   "nameZh": "军事学院",
+   "age": 3,
+   "icon": "images/technology_military/military-academy.webp",
+   "tags": [],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "pattern-welding-tier3-3",
+   "baseId": "pattern-welding-tier3",
+   "name": "Pattern Welding (3/6)",
+   "nameZh": "图案焊接（3/6）",
+   "age": 3,
+   "icon": "images/aoe4world/pattern-welding-tier3-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "pattern-welding-tier4-3",
+   "baseId": "pattern-welding-tier4",
+   "name": "Pattern Welding (4/6)",
+   "nameZh": "图案焊接（4/6）",
+   "age": 3,
+   "icon": "images/aoe4world/pattern-welding-tier4-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "polutasvarf-3",
+   "baseId": "polutasvarf",
+   "name": "Polutasvarf",
+   "nameZh": "宫殿掠夺",
+   "age": 3,
+   "icon": "images/technology_macedonian/polutasvarf.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-warcamp"
+   ]
+  },
+  {
+   "id": "rhomphaia-3",
+   "baseId": "rhomphaia",
+   "name": "Rhomphaia",
+   "nameZh": "长柄逆刃刀",
+   "age": 3,
+   "icon": "images/technology_macedonian/rhomphaia-3.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "scale-barding-tier3-3",
+   "baseId": "scale-barding-tier3",
+   "name": "Scale Barding (3/6)",
+   "nameZh": "鳞纹马铠（3/6）",
+   "age": 3,
+   "icon": "images/aoe4world/scale-barding-tier3-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "scale-barding-tier4-3",
+   "baseId": "scale-barding-tier4",
+   "name": "Scale Barding (4/6)",
+   "nameZh": "鳞纹马铠（4/6）",
+   "age": 3,
+   "icon": "images/aoe4world/scale-barding-tier4-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "shaft-mining-3",
+   "baseId": "shaft-mining",
+   "name": "Shaft Mining",
+   "nameZh": "竖井开采",
+   "age": 3,
+   "icon": "images/technology_economy/shaft-mining.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "sharpening-stones-tier3-3",
+   "baseId": "sharpening-stones-tier3",
+   "name": "Sharpening Stones (3/6)",
+   "nameZh": "磨刀石（3/6）",
+   "age": 3,
+   "icon": "images/aoe4world/sharpening-stones-tier3-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "sharpening-stones-tier4-3",
+   "baseId": "sharpening-stones-tier4",
+   "name": "Sharpening Stones (4/6)",
+   "nameZh": "磨刀石（4/6）",
+   "age": 3,
+   "icon": "images/aoe4world/sharpening-stones-tier4-3.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "adjustable-crossbars-4",
+   "baseId": "adjustable-crossbars",
+   "name": "Adjustable Crossbars",
+   "nameZh": "可调式横杆",
+   "age": 4,
+   "icon": "images/technology_units/adjustable-crossbars.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "blade-inlaying-tier5-4",
+   "baseId": "blade-inlaying-tier5",
+   "name": "Blade Inlaying (5/6)",
+   "nameZh": "刀片嵌饰（5/6）",
+   "age": 4,
+   "icon": "images/aoe4world/blade-inlaying-tier5-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "blade-inlaying-tier6-4",
+   "baseId": "blade-inlaying-tier6",
+   "name": "Blade Inlaying (6/6)",
+   "nameZh": "刀片嵌饰（6/6）",
+   "age": 4,
+   "icon": "images/aoe4world/blade-inlaying-tier6-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "butted-chainmail-tier5-4",
+   "baseId": "butted-chainmail-tier5",
+   "name": "Butted Chainmail (5/6)",
+   "nameZh": "对接锁子甲（5/6）",
+   "age": 4,
+   "icon": "images/aoe4world/butted-chainmail-tier5-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "butted-chainmail-tier6-4",
+   "baseId": "butted-chainmail-tier6",
+   "name": "Butted Chainmail (6/6)",
+   "nameZh": "对接锁子甲（6/6）",
+   "age": 4,
+   "icon": "images/aoe4world/butted-chainmail-tier6-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "cannon-emplacement-4",
+   "baseId": "cannon-emplacement",
+   "name": "Cannon Emplacement",
+   "nameZh": "加农炮炮台",
+   "age": 4,
+   "icon": "images/technology_defensive/cannon-emplacement.webp",
+   "tags": [],
+   "producedBy": [
+    "keep"
+   ]
+  },
+  {
+   "id": "crosscut-saw-4",
+   "baseId": "crosscut-saw",
+   "name": "Crosscut Saw",
+   "nameZh": "横切锯",
+   "age": 4,
+   "icon": "images/technology_economy/crosscut-saw.webp",
+   "tags": [],
+   "producedBy": [
+    "lumber-camp"
+   ]
+  },
+  {
+   "id": "cupellation-4",
+   "baseId": "cupellation",
+   "name": "Cupellation",
+   "nameZh": "灰吹法",
+   "age": 4,
+   "icon": "images/technology_economy/cupellation.webp",
+   "tags": [],
+   "producedBy": [
+    "mining-camp"
+   ]
+  },
+  {
+   "id": "explosives-4",
+   "baseId": "explosives",
+   "name": "Explosives",
+   "nameZh": "炸药",
+   "age": 4,
+   "icon": "images/technology_japanese/explosives-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "fortifications-tier5-4",
+   "baseId": "fortifications-tier5",
+   "name": "Fortifications (5/6)",
+   "nameZh": "防御工事（5/6）",
+   "age": 4,
+   "icon": "images/aoe4world/fortifications-tier5-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "fortifications-tier6-4",
+   "baseId": "fortifications-tier6",
+   "name": "Fortifications (6/6)",
+   "nameZh": "防御工事（6/6）",
+   "age": 4,
+   "icon": "images/aoe4world/fortifications-tier6-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "greek-fire-projectiles-4",
+   "baseId": "greek-fire-projectiles",
+   "name": "Greek Fire Projectiles",
+   "nameZh": "希腊之火炮弹",
+   "age": 4,
+   "icon": "images/technology_byzantines/greek-fire-projectiles-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "heated-shot-4",
+   "baseId": "heated-shot",
+   "name": "Heated Shot",
+   "nameZh": "加热射击",
+   "age": 4,
+   "icon": "images/technology_japanese/heated-shot-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "iron-fittings-tier5-4",
+   "baseId": "iron-fittings-tier5",
+   "name": "Iron Fittings (5/6)",
+   "nameZh": "铁制配件（5/6）",
+   "age": 4,
+   "icon": "images/aoe4world/iron-fittings-tier5-4.png",
+   "tags": [],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "iron-fittings-tier6-4",
+   "baseId": "iron-fittings-tier6",
+   "name": "Iron Fittings (6/6)",
+   "nameZh": "铁制配件（6/6）",
+   "age": 4,
+   "icon": "images/aoe4world/iron-fittings-tier6-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "lamellar-armor-tier5-4",
+   "baseId": "lamellar-armor-tier5",
+   "name": "Lamellar Armor (5/6)",
+   "nameZh": "札甲（5/6）",
+   "age": 4,
+   "icon": "images/aoe4world/lamellar-armor-tier5-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "lamellar-armor-tier6-4",
+   "baseId": "lamellar-armor-tier6",
+   "name": "Lamellar Armor (6/6)",
+   "nameZh": "札甲（6/6）",
+   "age": 4,
+   "icon": "images/aoe4world/lamellar-armor-tier6-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "lightweight-beams-4",
+   "baseId": "lightweight-beams",
+   "name": "Lightweight Beams",
+   "nameZh": "轻质横梁",
+   "age": 4,
+   "icon": "images/technology_units/lightweight-beams-4.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "pattern-welding-tier5-4",
+   "baseId": "pattern-welding-tier5",
+   "name": "Pattern Welding (5/6)",
+   "nameZh": "图案焊接（5/6）",
+   "age": 4,
+   "icon": "images/aoe4world/pattern-welding-tier5-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "pattern-welding-tier6-4",
+   "baseId": "pattern-welding-tier6",
+   "name": "Pattern Welding (6/6)",
+   "nameZh": "图案焊接（6/6）",
+   "age": 4,
+   "icon": "images/aoe4world/pattern-welding-tier6-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "piety-4",
+   "baseId": "piety",
+   "name": "Piety",
+   "nameZh": "虔诚",
+   "age": 4,
+   "icon": "images/technology_religious/piety.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery"
+   ]
+  },
+  {
+   "id": "precision-cross-breeding-4",
+   "baseId": "precision-cross-breeding",
+   "name": "Precision Cross-Breeding",
+   "nameZh": "精准杂交育种",
+   "age": 4,
+   "icon": "images/technology_economy/precision-cross-breeding.webp",
+   "tags": [],
+   "producedBy": [
+    "grand-winery"
+   ]
+  },
+  {
+   "id": "prolonged-siege-4",
+   "baseId": "prolonged-siege",
+   "name": "Prolonged Siege",
+   "nameZh": "长期围攻",
+   "age": 4,
+   "icon": "images/technology_macedonian/prolonged-siege-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "roller-shutter-triggers-4",
+   "baseId": "roller-shutter-triggers",
+   "name": "Roller Shutter Triggers",
+   "nameZh": "卷帘式触发器",
+   "age": 4,
+   "icon": "images/technology_units/roller-shutter-triggers.webp",
+   "tags": [],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "roman-fire-4",
+   "baseId": "roman-fire",
+   "name": "Roman Fire",
+   "nameZh": "罗马火",
+   "age": 4,
+   "icon": "images/technology_macedonian/roman-fire-4.webp",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "siege-workshop"
+   ]
+  },
+  {
+   "id": "scale-barding-tier5-4",
+   "baseId": "scale-barding-tier5",
+   "name": "Scale Barding (5/6)",
+   "nameZh": "鳞纹马铠（5/6）",
+   "age": 4,
+   "icon": "images/aoe4world/scale-barding-tier5-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "scale-barding-tier6-4",
+   "baseId": "scale-barding-tier6",
+   "name": "Scale Barding (6/6)",
+   "nameZh": "鳞纹马铠（6/6）",
+   "age": 4,
+   "icon": "images/aoe4world/scale-barding-tier6-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "sharpening-stones-tier5-4",
+   "baseId": "sharpening-stones-tier5",
+   "name": "Sharpening Stones (5/6)",
+   "nameZh": "磨刀石（5/6）",
+   "age": 4,
+   "icon": "images/aoe4world/sharpening-stones-tier5-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "sharpening-stones-tier6-4",
+   "baseId": "sharpening-stones-tier6",
+   "name": "Sharpening Stones (6/6)",
+   "nameZh": "磨刀石（6/6）",
+   "age": 4,
+   "icon": "images/aoe4world/sharpening-stones-tier6-4.png",
+   "tags": [
+    "unique"
+   ],
+   "producedBy": [
+    "varangian-arsenal"
+   ]
+  },
+  {
+   "id": "shipwrights-4",
+   "baseId": "shipwrights",
+   "name": "Shipwrights",
+   "nameZh": "造船工",
+   "age": 4,
+   "icon": "images/technology_naval/shipwrights-4.webp",
+   "tags": [],
+   "producedBy": [
+    "dock"
+   ]
+  },
+  {
+   "id": "spyglass-4",
+   "baseId": "spyglass",
+   "name": "Spyglass",
+   "nameZh": "小型望远镜",
+   "age": 4,
+   "icon": "images/technology_units/spyglass-4.webp",
+   "tags": [],
+   "producedBy": [
+    "imperial-hippodrome",
+    "stable"
+   ]
+  },
+  {
+   "id": "tithe-barns-4",
+   "baseId": "tithe-barns",
+   "name": "Tithe Barns",
+   "nameZh": "什一税仓库",
+   "age": 4,
+   "icon": "images/technology_religious/tithe-barns.webp",
+   "tags": [],
+   "producedBy": [
+    "monastery"
+   ]
+  }
+ ]
+}

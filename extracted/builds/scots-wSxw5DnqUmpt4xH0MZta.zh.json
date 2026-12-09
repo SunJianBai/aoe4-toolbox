@@ -1,0 +1,312 @@
+{
+  "id": "preset-scots-wSxw5DnqUmpt4xH0MZta",
+  "name": "Beasty 建序",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "daltor",
+  "source": "https://aoe4guides.com/builds/wSxw5DnqUmpt4xH0MZta",
+  "description": "rump 式套路",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s1-n1",
+          "text": "{{images/unit_scots/highland-cattle.webp}}去{{resources/berries.webp}}，2个{{images/unit_worker/villager.webp}}去{{resources/wood.webp}}，然后1个{{images/unit_worker/villager.webp}}去{{general/build.webp}}{{images/building_scots/tower-house.webp}}，建在浆果丛远端（防黑暗时代压制）\n集结点设到{{resources/food.webp}}\n把羊挪到林线一侧，方便之后造{{images/building_scots/fishpond.webp}}\n如果被黑暗时代压制，就在塔里出 ghillie，而且可以把集结点设进塔里"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s2-n1",
+          "text": "采够50{{resources/wood.webp}}后，把采{{resources/wood.webp}}的村民调去{{resources/gold.webp}}并{{general/build.webp}}{{images/building_economy/mining-camp.webp}}\n村民建完塔后，也派他去{{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s3-n1",
+          "text": "需要3个村民采黄金来买牛，因为1头牛=每分钟30食物（约等于0.75个村民）\n塔一建好就立刻排队买牛，最多6头{{images/unit_scots/highland-cattle.webp}}（看你浆果丛的数量，有时更少）"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s4-n1",
+          "text": "此时应该有3头牛"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s5",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s5-n1",
+          "text": "此时应该有5头牛"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s6",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s6-n1",
+          "text": "4个{{images/unit_worker/villager.webp}}去{{general/build.webp}}{{images/landmark_scots/stone-of-destiny.webp}}，把它{{general/build.webp}}在空地上，因为要在它周围{{general/build.webp}}才能拿到黄金返还\n所有采{{resources/food.webp}}的{{images/unit_worker/villager.webp}}转到{{resources/wood.webp}}，牛产的食物已经够造村民了\n集结点仍设在{{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s7",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s7-n1",
+          "text": "可以派一个村民去另一处浆果丛造{{images/building_scots/tower-house.webp}}，我们需要人口，也能提供视野。继续买牛直到9头"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s8",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s8-n1",
+          "text": "升时代完成后，立刻排队一个{{images/unit_scots/kirkman.webp}}，并调一个采木材的{{images/unit_worker/villager.webp}}去{{general/build.webp}}{{images/building_military/stable.webp}}，要建在命运之石升时代建筑的范围内"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s9",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s9-n1",
+          "text": "在马厩旁{{general/build.webp}}{{images/building_military/archery-range.webp}}\n{{general/build.webp}}{{images/building_scots/fishpond.webp}}，用{{images/unit_scots/kirkman.webp}}去建，位置在羊群和林线之间，留出农田的空地\n从马厩排队{{images/unit_cavalry/horseman-1.webp}}\n再排队一个{{images/unit_scots/kirkman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s10",
+      "age": 1,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s10-n1",
+          "text": "食物上有10个村民（+9头牛）后，集结点转到{{resources/wood.webp}}\n应该能一直不断产轻骑兵和弓箭手\n{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s11",
+      "age": 1,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 11,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s11-n1",
+          "text": "在浆果丛{{general/build.webp}}{{images/building_economy/mill.webp}}\n{{general/build.webp}}{{images/building_economy/house.webp}}，造在{{images/landmark_scots/stone-of-destiny.webp}}旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s12",
+      "age": 1,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 13,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s12-n1",
+          "text": "{{images/technology_economy/horticulture.webp}}\n{{general/build.webp}}第二个{{images/building_military/stable.webp}}和{{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s13",
+      "age": 1,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 14,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s13-n1",
+          "text": "{{images/building_scots/fishpond.webp}}建在{{resources/gold.webp}}旁吃加成，配第二个{{images/unit_scots/kirkman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s14",
+      "age": 1,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 14,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s14-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/forestry.webp}}\n此时应该有5个轻骑兵、7个弓箭手"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s15",
+      "age": 1,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 17,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-scots-wSxw5DnqUmpt4xH0MZta-s15-n1",
+          "text": "{{images/building_technology/blacksmith.webp}}，此时应该有9个轻骑兵、12个弓箭手，可以开始压制了\n{{images/building_scots/mustering-hall.webp}}建在马厩/靶场旁边\n{{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    }
+  ]
+}

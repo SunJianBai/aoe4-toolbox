@@ -1,0 +1,313 @@
+{
+  "id": "preset-jin-wNVkqNbu609TXvEhS2Eb",
+  "name": "金朝：9 分钟 2TC+城堡！！",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "SkweezyLemon",
+  "source": "https://aoe4guides.com/builds/wNVkqNbu609TXvEhS2Eb",
+  "description": "只是给我自己照着这个 走",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s1-n1",
+          "text": "杀驯鹿 {{resources/deer.webp}}，派 2 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/gold.webp}} 并建造 {{images/building_economy/mining-camp.webp}}，然后 {{general/rally.webp}} {{images/unit_jin/mounted-villager.webp}} 到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 144,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s2-n1",
+          "text": "当有 4 个 {{images/unit_jin/mounted-villager.webp}} 采 {{resources/food.webp}} 时，{{general/rally.webp}} 新 {{images/unit_jin/mounted-villager.webp}} 到 {{resources/gold.webp}}，之后再回 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}}，用 1 个采 {{resources/food.webp}} 的 {{images/unit_jin/mounted-villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s4-n1",
+          "text": "派 1 个采 {{resources/food.webp}} 的 {{images/unit_jin/mounted-villager.webp}} 用 {{images/landmark_jin/flower-pagoda.webp}} 花塔升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 1,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 191,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s5-n1",
+          "text": "派 2 个采 {{resources/gold.webp}} 的 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/wood.webp}}（建造 {{images/building_economy/lumber-camp.webp}}），派 1 个采 {{resources/food.webp}} 的 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/wood.webp}}，派 2 个采 {{resources/food.webp}} 的 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/stone.webp}}，并 {{general/rally.webp}} 到 {{resources/stone.webp}}，再多 1 个 {{images/unit_jin/mounted-villager.webp}} 后开始出 {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 1,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 234,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s6-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-china.webp}} 到 {{resources/food.webp}}，然后切回 {{images/unit_jin/mounted-villager.webp}} 并 {{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s7",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 5,
+        "gold": 1,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s7-n1",
+          "text": "把升时代用的 {{images/unit_jin/mounted-villager.webp}} 派去 {{resources/wood.webp}}，并对木线使用 {{images/landmark_jin/flower-pagoda.webp}} 的技能"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s8",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s8-n1",
+          "text": "{{resources/stone.webp}} 到 320 后，把所有采 {{resources/stone.webp}} 的 {{images/unit_jin/mounted-villager.webp}} 转到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s9",
+      "age": 2,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s9-n1",
+          "text": "用所有采 {{resources/wood.webp}} 的 {{images/unit_jin/mounted-villager.webp}} 建造新的 {{images/building_economy/town-center.webp}}，选资源密集处（例如旁边有金矿的木线），再派 1 个 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s10",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s10-n1",
+          "text": "{{general/rally.webp}} {{images/unit_jin/mounted-villager.webp}} / {{images/unit_worker/villager-china.webp}} 到 {{resources/food.webp}}（没有黄金时就出普通村民），派 2 个采 {{resources/food.webp}} 的 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/gold.webp}}，并 {{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s11",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 382,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s11-n1",
+          "text": "{{images/building_military/barracks.webp}} 由 2 个采 {{resources/wood.webp}} 的 {{images/unit_jin/mounted-villager.webp}} 建造，然后开始出 5 个 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s12",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s12-n1",
+          "text": "把所有采 {{resources/wood.webp}} 的 {{images/unit_jin/mounted-villager.webp}} 分散成新的村民分组，{{general/rally.webp}} 到 {{resources/food.webp}}；必要时造 {{images/building_economy/house.webp}}，用采 {{resources/gold.webp}} 的 {{images/unit_jin/mounted-villager.webp}}；{{resources/gold.webp}} 达到 600 时重新分配，{{resources/gold.webp}} 上至少留 5 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s13",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 498,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s13-n1",
+          "text": "用 8 个采 {{resources/food.webp}} 的开始升时代，向 {{images/landmark_jin/dragon-pavilion.webp}} 龙亭的战略位置推进；{{resources/food.webp}} 达到 1200 时派 5 个 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s14",
+      "age": 3,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s14-n1",
+          "text": "把升时代的村民集结点设到 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s15",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s15-n1",
+          "text": "重新分配；开始收第一个 {{images/unit_jin/emissary.webp}} 使者的朝贡、开始点经济科技升级、拿圣物、{{general/build.webp}} 军队"
+        }
+      ]
+    }
+  ]
+}

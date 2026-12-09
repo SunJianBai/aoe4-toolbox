@@ -1,0 +1,222 @@
+{
+  "id": "preset-french-hguppsj4uVohrU9NaWRm",
+  "name": "法国封建骑士爆兵",
+  "civilization": "french",
+  "matchup": "",
+  "author": "Gissa777",
+  "source": "https://aoe4guides.com/builds/hguppsj4uVohrU9NaWRm",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s1",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s1-n1",
+          "text": "6 {{resources/food.webp}} {{images/building_economy/house.webp}} {{images/building_economy/mining-camp.webp}} {{general/rally.webp}} 3 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s2",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s2-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s3",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s3-n1",
+          "text": "{{images/landmark_french/school-of-cavalry.webp}} {{images/building_defensive/palisade-wall.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s4",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s4-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s5",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} #15 {{resources/deer.webp}} {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s6",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s6-n1",
+          "text": "{{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s7",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s7-n1",
+          "text": "{{images/technology_french/chivalry.webp}} {{images/technology_military/iron-undermesh.webp}} {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s8",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 9,
+        "stone": 0,
+        "builder": 7
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s8-n1",
+          "text": "{{images/technology_military/bloomery.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s9",
+      "age": 3,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 13,
+        "gold": 10,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s9-n1",
+          "text": "{{images/technology_economy/shaft-mining.webp}} {{images/technology_military/military-academy.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s10",
+      "age": 3,
+      "villagerCount": 46,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 7,
+        "gold": 18,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s10-n1",
+          "text": "{{images/building_defensive/keep.webp}} {{images/technology_economy/horticulture.webp}} {{images/building_military/stable.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-hguppsj4uVohrU9NaWRm-s11",
+      "age": 3,
+      "villagerCount": 56,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 27,
+        "wood": 11,
+        "gold": 18,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-hguppsj4uVohrU9NaWRm-s11-n1",
+          "text": "{{images/technology_military/wedge-rivets.webp}} {{images/technology_economy/fertilization.webp}}"
+        }
+      ]
+    }
+  ]
+}

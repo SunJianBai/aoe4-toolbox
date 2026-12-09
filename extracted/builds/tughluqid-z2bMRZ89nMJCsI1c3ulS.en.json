@@ -1,0 +1,112 @@
+{
+  "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS",
+  "name": "Tughlaq Healer elephant attack Age 2",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "Siro",
+  "source": "https://aoe4guides.com/builds/z2bMRZ89nMJCsI1c3ulS",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s1",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s1-n1",
+          "text": "6 {{images/unit_worker/villager-delhi.webp}} -> {{resources/berries.webp}}\ntrain 2 {{images/unit_tughluq/worker_elephant.webp}} 1 for {{resources/gold.webp}} / 1 to explore around to get {{resources/sheep.webp}}\n{{general/rally.webp}} until 2 {{images/unit_worker/villager-delhi.webp}} on {{resources/gold.webp}} then {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 137,
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s2-n1",
+          "text": "{{general/build.webp}} {{images/landmark_delhi/dome-of-the-faith.webp}} with 2 {{images/unit_worker/villager-delhi.webp}} from {{resources/berries.webp}} and 2 {{images/unit_worker/villager-delhi.webp}} from {{resources/sheep.webp}}\n2 {{images/unit_worker/villager-delhi.webp}} from {{resources/sheep.webp}} -> {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/wood.webp}} until 2 {{images/unit_worker/villager-delhi.webp}} (scout {{images/unit_tughluq/worker_elephant.webp}} -> {{resources/wood.webp}} )\n{{images/unit_worker/villager-delhi.webp}} {{resources/sheep.webp}} -> {{images/building_economy/house.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s3",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s3-n1",
+          "text": "Instant -> {{images/unit_tughluq/healer_elephant.webp}} -> Elephant Economics 1 -> {{images/unit_tughluq/healer_elephant.webp}} -> {{images/unit_tughluq/healer_elephant.webp}} -> {{images/unit_tughluq/healer_elephant.webp}} -> {{images/unit_tughluq/healer_elephant.webp}}\n4 {{images/unit_worker/villager-delhi.webp}} age 2 builders -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s4",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 2,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 276,
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s4-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} -> {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} ( {{images/building_military/stable.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s5",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-z2bMRZ89nMJCsI1c3ulS-s5-n1",
+          "text": "Do {{images/unit_tughluq/healer_elephant.webp}} non stop !"
+        }
+      ]
+    }
+  ]
+}

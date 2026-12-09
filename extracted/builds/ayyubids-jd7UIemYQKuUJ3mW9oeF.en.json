@@ -1,0 +1,185 @@
+{
+  "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF",
+  "name": "Desert Raider Feudal Pressure",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Samsteroni",
+  "source": "https://aoe4guides.com/builds/jd7UIemYQKuUJ3mW9oeF",
+  "description": "Beasty TG Desert Raider Feudal Pressure (See @ 20 min mark)",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s1-n1",
+          "text": "First 7 {{images/unit_worker/villager-abbasid.webp}} -> {{images/landmark_abbasid/house-of-wisdom.webp}} {{images/building_economy/mill.webp}} {{images/building_economy/house.webp}} {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s2-n1",
+          "text": "{{general/rally.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}} until 3 {{images/unit_worker/villager-abbasid.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s3-n1",
+          "text": "{{general/rally.webp}} to {{resources/sheep.webp}} until {{ages/age_2.webp}} (Economic Wing - Logistics)"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s4-n1",
+          "text": "Move 3 {{images/unit_worker/villager-abbasid.webp}} from {{resources/sheep.webp}} to {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s5",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s5-n1",
+          "text": "{{general/rally.webp}} to {{resources/tree.webp}} and {{general/build.webp}} {{images/building_economy/lumber-camp.webp}} {{images/building_economy/house.webp}} {{images/building_military/stable.webp}} and upgrade {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s6",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 10,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s6-n1",
+          "text": "{{general/rally.webp}} to {{resources/gold.webp}} and {{general/build.webp}} second {{images/building_military/stable.webp}} and 2 {{images/building_economy/house.webp}} to get Goldenagetier1"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s7",
+      "age": 1,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 10,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s7-n1",
+          "text": "{{general/rally.webp}} to {{resources/sheep.webp}} or {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s8",
+      "age": 1,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 10,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s8-n1",
+          "text": "{{general/rally.webp}} to {{resources/gold.webp}} and add {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s9",
+      "age": 1,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 10,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-jd7UIemYQKuUJ3mW9oeF-s9-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-02T01:11:03.703Z",
+  "source": "AoE4 Hub 0.1.34 embedded civilization flags",
+  "civs": {
+    "abbasid": {
+      "image": "civs/abbasid.png",
+      "fallback": "flags/abbasid.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "ayyubids": {
+      "image": "civs/ayyubids.png",
+      "fallback": "flags/ayyubids.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "byzantines": {
+      "image": "civs/byzantines.png",
+      "fallback": "flags/byzantines.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "chinese": {
+      "image": "civs/chinese.png",
+      "fallback": "flags/chinese.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "delhi": {
+      "image": "civs/delhi.png",
+      "fallback": "flags/delhi.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "english": {
+      "image": "civs/english.png",
+      "fallback": "flags/english.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "french": {
+      "image": "civs/french.png",
+      "fallback": "flags/french.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "golden-horde": {
+      "image": "civs/golden-horde.png",
+      "fallback": "flags/golden-horde.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "hre": {
+      "image": "civs/hre.png",
+      "fallback": "flags/hre.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "japanese": {
+      "image": "civs/japanese.png",
+      "fallback": "flags/japanese.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "jeanne-darc": {
+      "image": "civs/jeanne-darc.png",
+      "fallback": "flags/jeanne-darc.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "jin": {
+      "image": "civs/jin.png",
+      "fallback": "flags/jin.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "house-of-lancaster": {
+      "image": "civs/house-of-lancaster.png",
+      "fallback": "flags/house-of-lancaster.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "macedonian": {
+      "image": "civs/macedonian.png",
+      "fallback": "flags/macedonian.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "malians": {
+      "image": "civs/malians.png",
+      "fallback": "flags/malians.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "mongols": {
+      "image": "civs/mongols.png",
+      "fallback": "flags/mongols.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "order-of-the-dragon": {
+      "image": "civs/order-of-the-dragon.png",
+      "fallback": "flags/order-of-the-dragon.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "ottomans": {
+      "image": "civs/ottomans.png",
+      "fallback": "flags/ottomans.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "rus": {
+      "image": "civs/rus.png",
+      "fallback": "flags/rus.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "scots": {
+      "image": "civs/scots.png",
+      "fallback": "flags/scots.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "sengoku-daimyo": {
+      "image": "civs/sengoku-daimyo.png",
+      "fallback": "flags/sengoku-daimyo.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "knights-templar": {
+      "image": "civs/knights-templar.png",
+      "fallback": "flags/knights-templar.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "tughluqid": {
+      "image": "civs/tughluqid.png",
+      "fallback": "flags/tughluqid.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "vikings": {
+      "image": "civs/vikings.png",
+      "fallback": "flags/vikings.webp",
+      "source": "AoE4 Hub 0.1.34"
+    },
+    "zhu-xi": {
+      "image": "civs/zhu-xi.png",
+      "fallback": "flags/zhu-xi.webp",
+      "source": "AoE4 Hub 0.1.34"
+    }
+  }
+}

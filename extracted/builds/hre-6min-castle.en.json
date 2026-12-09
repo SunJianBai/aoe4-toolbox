@@ -1,0 +1,167 @@
+{
+  "id": "preset-hre-6min-castle",
+  "name": "HRE 6-minute Castle Age",
+  "civilization": "hre",
+  "author": "kendinehas",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/gXhVu8HJviXC4TjvYuwQ",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "75a2c60f-2526-4231-8e0e-d5044841ddf3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 1,
+      "notes": [
+        {
+          "id": "716ef0de-2151-40c8-a5f6-c64d095056f1",
+          "text": "3 {{images/unit_worker/villager.webp}} to {{resources/food.webp}} 3 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}\n{{general/rally.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "d7268090-32ab-4432-9d43-02681fa8b672",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 31,
+      "notes": [
+        {
+          "id": "35e53ef7-11fd-4ec7-b1da-fff8ba8f5890",
+          "text": "7th {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_economy/house.webp}} and back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "d41fea08-d2d2-4a61-824b-08044648ca2f",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "6049cf6e-92f9-4785-b15d-0cb8ec0294f3",
+          "text": "{{ages/age_2.webp}} with 4 {{images/unit_worker/villager.webp}} age up {{general/build.webp}} {{images/landmark_hre/aachen-chapel.webp}} and back to {{resources/food.webp}} when its done."
+        }
+      ]
+    },
+    {
+      "id": "24972101-75e0-452a-932f-881d47b45bee",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "c7bf0610-0a08-4cca-abe3-3f6335ffbc90",
+          "text": "{{general/rally.webp}} to {{resources/gold.webp}} till 5 {{images/unit_worker/villager.webp}} on it.\nthen {{general/rally.webp}} back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "931c2022-92e8-4e87-a926-b0bc5ae9bcf6",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "c3479413-1287-4395-8070-50b137fc62f2",
+          "text": "{{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "b665cb8a-96c0-43af-a754-6cc4b416d760",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 7,
+        "stone": 0,
+        "builder": 9
+      },
+      "notes": [
+        {
+          "id": "01ca39d5-9ce5-4ff6-90ae-274e928bb842",
+          "text": "{{ages/age_3.webp}} with 9 {{general/build.webp}} {{images/landmark_hre/regnitz-cathedral.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "c7397f37-d62e-4085-934b-f449dd2b1d9e",
+      "age": 3,
+      "villagerCount": 35,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 7,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "81457475-f78d-4bbf-a5b1-903ad96fabd2",
+          "text": "{{general/build.webp}} {{images/building_military/barracks.webp}} {{images/building_technology/blacksmith.webp}} , get {{resources/relics.webp}} and eco & military upgrades."
+        }
+      ]
+    },
+    {
+      "id": "d9acd3d8-04c7-4c37-8e5b-c1856920217e",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "7defea5d-52c3-4ed0-a648-6ff995c0c7e0",
+          "text": "go harras, and add second TC"
+        }
+      ]
+    }
+  ]
+}

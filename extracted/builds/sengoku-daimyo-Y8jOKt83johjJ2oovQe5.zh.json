@@ -1,0 +1,213 @@
+{
+  "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5",
+  "name": "Ryo FC（出自 Swaggy）——为理解这一系列而抄录的版本",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/Y8jOKt83johjJ2oovQe5",
+  "description": "出自 Swaggy Professor 的视频，为方便我理解而转录。\n（之后可能用 beasty 的建序研究时间点，再把这套改得更好）",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s1-n1",
+          "text": "4 个采 {{resources/gold.webp}}、2 个采 {{resources/wood.webp}}，{{general/rally.webp}} 集结点设到 {{resources/food.webp}}（直到 14）\n1 个 {{general/build.webp}} {{images/building_sengoku/matsuri.webp}} 在 {{resources/gold.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s2-n1",
+          "text": "买 100 {{resources/wood.webp}} 造第 1 个 {{images/unit_sengoku/yatai.webp}}\n{{general/build.webp}} {{images/building_japanese/farmhouse-1.webp}} 在 {{resources/berries.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 85,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s3-n1",
+          "text": "再买 100 {{resources/wood.webp}} 造第 2 个 {{images/unit_sengoku/yatai.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s4-n1",
+          "text": "研究 {{images/technology_japanese/towara-1.webp}}，然后把采 {{resources/sheep.webp}} 的村民全部转到 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s5-n1",
+          "text": "开始升 {{ages/age_2.webp}} 时代的 {{images/landmark_sengoku/ryokan.webp}}，从 {{resources/food.webp}} 抽 2 个，之后回 {{resources/food.webp}}\n在黄金上造 {{images/building_defensive/outpost.webp}}，用 1 个采 {{resources/wood.webp}} 的村民，然后回 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s6",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s6-n1",
+          "text": "现在把 {{general/rally.webp}} 集结点设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 4,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 355,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s7-n1",
+          "text": "{{ages/age_2.webp}} 在 5:55 完成，卖 100 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s8-n1",
+          "text": "开始升 {{ages/age_3.webp}} 时代的 {{images/landmark_sengoku/sake_brewery.webp}}，从 {{resources/food.webp}} 抽 10 个，5 个回 {{resources/food.webp}}，5 个去采酒厂材料"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s9",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} 马厩（也可以买木材造第 2 个 {{images/building_military/stable.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s10",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 5,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-Y8jOKt83johjJ2oovQe5-s10-n1",
+          "text": "{{ages/age_3.webp}} 在 7:20 完成\n拿 {{images/technology_sengoku/takeda_daimyo_1.webp}}\n出 {{images/unit_japanese/mounted-samurai-3.webp}} + {{images/unit_sengoku/daimyo.webp}}\n研究 {{images/technology_economy/double-broadaxe.webp}}、{{images/technology_japanese/takezaiku-2.webp}}、{{images/technology_economy/specialized-pick.webp}}\n造 {{images/building_japanese/buddhist-temple-3.webp}}"
+        }
+      ]
+    }
+  ]
+}

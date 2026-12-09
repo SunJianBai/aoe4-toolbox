@@ -1,0 +1,233 @@
+{
+  "id": "preset-english-WrAeUNS4P2VXPOoB1W8p",
+  "name": "Stable King Opener Into Feudal Aggression (with farm transition)",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/WrAeUNS4P2VXPOoB1W8p",
+  "description": "Full video below.\nThis is good for dealing with Delhi & French in particular--matchups where you need mobility. Any matchup where you will be playing long feudal and farms can pay off. Good for narrow eco vs aggro feudal civs.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s1-n1",
+          "text": "{{images/building_economy/house.webp}} with 1 {{images/unit_worker/villager.webp}} then {{resources/food.webp}} .\nRally 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s2-n1",
+          "text": "{{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s3-n1",
+          "text": "{{general/rally.webp}} back to {{resources/food.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s4-n1",
+          "text": "{{images/landmark_english/abbey-of-kings.webp}} with 4 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s5-n1",
+          "text": "{{general/rally.webp}} new vills to {{images/building_economy/lumber-camp.webp}} on Woodline until 11"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s6-n1",
+          "text": "{{images/building_military/stable.webp}} & produce 4-5 {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s7-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s8-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s9-n1",
+          "text": "{{images/building_economy/mill.webp}} for {{images/technology_economy/wheelbarrow.webp}} (when 150g)"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s10",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s10-n1",
+          "text": "{{images/building_military/barracks.webp}} then {{images/building_military/archery-range.webp}} and full produce {{images/unit_english/longbowman-2.webp}} {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s11-n1",
+          "text": "Macro pretty evenly between {{resources/wood.webp}} and {{resources/food.webp}} . Add {{images/building_economy/farm.webp}} by rallying {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} and balancing extra {{resources/wood.webp}} by constructing {{images/building_economy/farm.webp}} . This will give you your {{images/building_economy/farm.webp}} transition. Should you run out of {{resources/sheep.webp}} , go on {{resources/berries.webp}} close to {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    }
+  ]
+}

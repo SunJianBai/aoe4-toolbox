@@ -1,0 +1,54 @@
+{
+ "generatedAt": "2026-11-30T00:00:00.000Z",
+ "source": "社区实测整理（aoe4world / aoe4club 资料），不是官方常数；页面内可手动修改",
+ "verified": false,
+ "note": "perMinute = 一个村民每分钟带回的资源量，已含往返存放的大致损耗。牛（马里）按 0.81 资源/秒（fandom Cattle 页，7.0 版本）折算。牲畜围栏（金帐汗国）按采羊尸的绵羊速率 45/分 估算。",
+ "base": {
+  "food": 40,
+  "wood": 40,
+  "gold": 33,
+  "stone": 26
+ },
+ "foodSources": [
+  {
+   "id": "berries",
+   "name": "浆果",
+   "perMinute": 40
+  },
+  {
+   "id": "sheep",
+   "name": "羊",
+   "perMinute": 45
+  },
+  {
+   "id": "stockyard",
+   "name": "牲畜围栏",
+   "perMinute": 45
+  },
+  {
+   "id": "farm",
+   "name": "农田",
+   "perMinute": 36
+  },
+  {
+   "id": "deer",
+   "name": "鹿",
+   "perMinute": 50
+  },
+  {
+   "id": "cattle",
+   "name": "牛（马里）",
+   "perMinute": 48.6
+  },
+  {
+   "id": "boar",
+   "name": "野猪",
+   "perMinute": 45
+  },
+  {
+   "id": "fish",
+   "name": "鱼",
+   "perMinute": 38
+  }
+ ]
+}

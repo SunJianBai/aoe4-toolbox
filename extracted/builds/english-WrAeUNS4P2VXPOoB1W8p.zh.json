@@ -1,0 +1,233 @@
+{
+  "id": "preset-english-WrAeUNS4P2VXPOoB1W8p",
+  "name": "马厩国王开局转封建压制（带农田转型）",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/WrAeUNS4P2VXPOoB1W8p",
+  "description": "完整视频见下方。\n这套 特别适合打德里和法国——这类对局你需要机动性。任何要打长封建、农田能回本的对局都适用。适合经济面偏窄时对抗封建强势文明。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s1-n1",
+          "text": "建 {{images/building_economy/house.webp}} 用 1 {{images/unit_worker/villager.webp}}，然后采 {{resources/food.webp}}。\n集结点拉 2 {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s2-n1",
+          "text": "{{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s3-n1",
+          "text": "{{general/rally.webp}} 拉回 {{resources/food.webp}}，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s4-n1",
+          "text": "{{images/landmark_english/abbey-of-kings.webp}} 起手，配 4 个 {{resources/food.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s5-n1",
+          "text": "新村民 {{general/rally.webp}} 到林线 {{images/building_economy/lumber-camp.webp}}，直到 11 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s6",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s6-n1",
+          "text": "{{images/building_military/stable.webp}} 并生产 4-5 个 {{images/unit_cavalry/horseman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s7",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s7-n1",
+          "text": "{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s8",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s8-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s9",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s9-n1",
+          "text": "{{images/building_economy/mill.webp}} 用来出 {{images/technology_economy/wheelbarrow.webp}}（150g 时）"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s10",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s10-n1",
+          "text": "先 {{images/building_military/barracks.webp}} 再 {{images/building_military/archery-range.webp}}，全力生产 {{images/unit_english/longbowman-2.webp}} {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-english-WrAeUNS4P2VXPOoB1W8p-s11-n1",
+          "text": "{{resources/wood.webp}} 和 {{resources/food.webp}} 之间大致均衡调配。{{images/building_economy/farm.webp}} 靠把 {{images/unit_worker/villager.webp}} 的集结点设到 {{resources/wood.webp}} 来补，多出的 {{resources/wood.webp}} 通过建 {{images/building_economy/farm.webp}} 消化。这样就完成了你的 {{images/building_economy/farm.webp}} 转型。如果 {{resources/sheep.webp}} 采完，就采 {{resources/berries.webp}}（在 {{images/building_economy/town-center.webp}} 附近）"
+        }
+      ]
+    }
+  ]
+}

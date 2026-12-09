@@ -1,0 +1,168 @@
+{
+  "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf",
+  "name": "建序基于《观察 AOE4 第一金朝玩家》",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "Mxswat",
+  "source": "https://aoe4guides.com/builds/BVWPo4vb45Ap4Xqn9xZf",
+  "description": "我照着视频试着做了一版 建序，如果别人能做得更好我很乐意！",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s1-n1",
+          "text": "1 个 {{images/unit_jin/mounted-villager.webp}} 去赶 {{resources/deer.webp}}\n2 个 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s2",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 37,
+      "notes": [
+        {
+          "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s2-n1",
+          "text": "1 个 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s3",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 1,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 39,
+      "notes": [
+        {
+          "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s3-n1",
+          "text": "把赶驯鹿的 {{images/unit_jin/mounted-villager.webp}} 移到 {{resources/deer.webp}} 群并建 {{images/building_economy/mill.webp}} （如果很早就找到，对长矛快攻不适用）"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s4",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s4-n1",
+          "text": "1 个 {{images/unit_jin/mounted-villager.webp}} 去 {{resources/gold.webp}} （用来解锁 {{images/technology_jin/mohe-ancestry.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s5",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s5-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/deer.webp}} 群"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s6",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s6-n1",
+          "text": "{{images/building_economy/house.webp}} 用 {{resources/wood.webp}} 建"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s7-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}} 让 {{images/unit_jin/mounted-villager.webp}} 跑得飞起！"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s8",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 2,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jin-BVWPo4vb45Ap4Xqn9xZf-s8-n1",
+          "text": "2 个去 {{general/build.webp}} {{images/landmark_jin/flower-pagoda.webp}} 或 {{images/landmark_jin/great-pasture.webp}}"
+        }
+      ]
+    }
+  ]
+}

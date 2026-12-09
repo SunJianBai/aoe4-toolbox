@@ -1,0 +1,830 @@
+[
+ {
+  "name": "African Waters",
+  "file": "african_waters.webp",
+  "type": "hybrid",
+  "nameZh": "非洲海域"
+ },
+ {
+  "name": "Alopecia",
+  "file": "alopecia.webp",
+  "type": "land",
+  "nameZh": "秃地"
+ },
+ {
+  "name": "Altai",
+  "file": "altai.webp",
+  "type": "land",
+  "nameZh": "阿尔泰"
+ },
+ {
+  "name": "Anatolian Hills",
+  "file": "anatolian_hills.webp",
+  "type": "land",
+  "nameZh": "安纳托利亚山丘"
+ },
+ {
+  "name": "Ancient Spires",
+  "file": "ancient_spires.webp",
+  "type": "hybrid",
+  "nameZh": "古代尖山"
+ },
+ {
+  "name": "Archipelago",
+  "file": "archipelago.webp",
+  "type": "water",
+  "nameZh": "群岛"
+ },
+ {
+  "name": "Ascension",
+  "file": "ascension.webp",
+  "type": "hybrid",
+  "nameZh": "晋升"
+ },
+ {
+  "name": "Atacama",
+  "file": "atacama.webp",
+  "type": "land",
+  "nameZh": "阿塔卡马"
+ },
+ {
+  "name": "Atoll",
+  "file": "atoll.webp",
+  "type": "hybrid",
+  "nameZh": "环礁"
+ },
+ {
+  "name": "Baldland",
+  "file": "baldland.webp",
+  "type": "land",
+  "nameZh": "荒芜之地"
+ },
+ {
+  "name": "Baltic",
+  "file": "baltic.webp",
+  "type": "hybrid",
+  "nameZh": "波罗的海"
+ },
+ {
+  "name": "Bazaar",
+  "file": "bazaar.webp",
+  "type": "land",
+  "nameZh": "集市"
+ },
+ {
+  "name": "Black Forest",
+  "file": "black_forest.webp",
+  "type": "hybrid",
+  "nameZh": "黑森林"
+ },
+ {
+  "name": "Bohemia",
+  "file": "bohemia.webp",
+  "type": "land",
+  "nameZh": "波希米亚"
+ },
+ {
+  "name": "Boulder Bay",
+  "file": "boulder_bay.webp",
+  "type": "hybrid",
+  "nameZh": "巨石湾"
+ },
+ {
+  "name": "Bridges",
+  "file": "bridges.webp",
+  "type": "hybrid",
+  "nameZh": "桥梁"
+ },
+ {
+  "name": "CC - Frisian Marshes",
+  "file": "cc_frisian_marshes.webp",
+  "type": "hybrid",
+  "nameZh": "弗里西亚沼泽"
+ },
+ {
+  "name": "Canal",
+  "file": "canal.webp",
+  "type": "hybrid",
+  "nameZh": "运河"
+ },
+ {
+  "name": "Canyon",
+  "file": "canyon.webp",
+  "type": "hybrid",
+  "nameZh": "大峡谷"
+ },
+ {
+  "name": "Carmel",
+  "file": "carmel.webp",
+  "type": "land",
+  "nameZh": "卡梅尔"
+ },
+ {
+  "name": "Cliffsanity",
+  "file": "cliffsanity.webp",
+  "type": "land",
+  "nameZh": "悬崖疯狂"
+ },
+ {
+  "name": "Cliffside",
+  "file": "cliffside.webp",
+  "type": "land",
+  "nameZh": "悬崖边"
+ },
+ {
+  "name": "Coastal",
+  "file": "coastal.webp",
+  "type": "water",
+  "nameZh": "沿海"
+ },
+ {
+  "name": "Coastal Cliffs",
+  "file": "coastal_cliffs.webp",
+  "type": "land",
+  "nameZh": "沿海悬崖"
+ },
+ {
+  "name": "Confluence",
+  "file": "confluence.webp",
+  "type": "hybrid",
+  "nameZh": "汇流处"
+ },
+ {
+  "name": "Continental",
+  "file": "continental.webp",
+  "type": "hybrid",
+  "nameZh": "大陆"
+ },
+ {
+  "name": "Craters",
+  "file": "craters.webp",
+  "type": "hybrid",
+  "nameZh": "陨石坑"
+ },
+ {
+  "name": "Danube Divide",
+  "file": "danube_divide.webp",
+  "type": "hybrid",
+  "nameZh": "多瑙河分界"
+ },
+ {
+  "name": "Danube River",
+  "file": "danube_river.webp",
+  "type": "hybrid",
+  "nameZh": "多瑙河"
+ },
+ {
+  "name": "Dry Arabia",
+  "file": "dry_arabia.webp",
+  "type": "land",
+  "nameZh": "干燥阿拉伯"
+ },
+ {
+  "name": "Dungeon",
+  "file": "dungeon.webp",
+  "type": "land",
+  "nameZh": "地牢"
+ },
+ {
+  "name": "EGC - Altai",
+  "file": "egc_altai.webp",
+  "type": "land",
+  "nameZh": "阿尔泰"
+ },
+ {
+  "name": "EGC - Archipelago",
+  "file": "egc_archipelago.webp",
+  "type": "water",
+  "nameZh": "群岛"
+ },
+ {
+  "name": "EGC - Basin",
+  "file": "egc_basin.webp",
+  "type": "land",
+  "nameZh": "盆地"
+ },
+ {
+  "name": "EGC - Canal",
+  "file": "egc_canal.webp",
+  "type": "hybrid",
+  "nameZh": "运河"
+ },
+ {
+  "name": "EGC - Cauldron",
+  "file": "egc_cauldron.webp",
+  "type": "land",
+  "nameZh": "熔炉"
+ },
+ {
+  "name": "EGC - Dry Arabia",
+  "file": "egc_dry_arabia.webp",
+  "type": "land",
+  "nameZh": "干燥阿拉伯"
+ },
+ {
+  "name": "EGC - Dry River",
+  "file": "egc_dry_river.webp",
+  "type": "hybrid",
+  "nameZh": "干河"
+ },
+ {
+  "name": "EGC - Dry River (old)",
+  "file": "egc_dry_river_old.webp",
+  "type": "hybrid",
+  "nameZh": "干河（旧版）"
+ },
+ {
+  "name": "EGC - Frisian Marshes",
+  "file": "egc_frisian_marshes.webp",
+  "type": "hybrid",
+  "nameZh": "弗里西亚沼泽"
+ },
+ {
+  "name": "EGC - Frisian Marshes (old)",
+  "file": "egc_frisian_marshes_old.webp",
+  "type": "hybrid",
+  "nameZh": "弗里西亚沼泽（旧版）"
+ },
+ {
+  "name": "EGC - Golden Heights",
+  "file": "egc_golden_heights.webp",
+  "type": "hybrid",
+  "nameZh": "黄金高地"
+ },
+ {
+  "name": "EGC - Golden Stream",
+  "file": "egc_golden_stream.webp",
+  "type": "land",
+  "nameZh": "黄金溪流"
+ },
+ {
+  "name": "EGC - Gorge",
+  "file": "egc_gorge.webp",
+  "type": "land",
+  "nameZh": "峡谷"
+ },
+ {
+  "name": "EGC - Hill and Dale",
+  "file": "egc_hill_and_dale.webp",
+  "type": "land",
+  "nameZh": "高山深谷"
+ },
+ {
+  "name": "EGC - Himeyama",
+  "file": "egc_himeyama.webp",
+  "type": "land",
+  "nameZh": "姫山"
+ },
+ {
+  "name": "EGC - Holy Island",
+  "file": "egc_holy_island.webp",
+  "type": "water",
+  "nameZh": "圣岛"
+ },
+ {
+  "name": "EGC - Kawasan",
+  "file": "egc_kawasan.webp",
+  "type": "hybrid",
+  "nameZh": "卡瓦桑"
+ },
+ {
+  "name": "EGC - Kerlaugar",
+  "file": "egc_kerlaugar.webp",
+  "type": "hybrid",
+  "nameZh": "克尔劳加"
+ },
+ {
+  "name": "EGC - King of the Hill",
+  "file": "egc_king_of_the_hill.webp",
+  "type": "land",
+  "nameZh": "占山为王"
+ },
+ {
+  "name": "EGC - Lake Side",
+  "file": "egc_lake_side.webp",
+  "type": "hybrid",
+  "nameZh": "湖畔"
+ },
+ {
+  "name": "EGC - Lipany",
+  "file": "egc_lipany.webp",
+  "type": "land",
+  "nameZh": "利帕尼"
+ },
+ {
+  "name": "EGC - Relic River",
+  "file": "egc_relic_river.webp",
+  "type": "hybrid",
+  "nameZh": "遗迹河"
+ },
+ {
+  "name": "EGC - Rocky Canyon",
+  "file": "egc_rocky_canyon.webp",
+  "type": "land",
+  "nameZh": "岩石峡谷"
+ },
+ {
+  "name": "EGC - Scandinavia",
+  "file": "egc_scandinavia.webp",
+  "type": "hybrid",
+  "nameZh": "斯堪的纳维亚"
+ },
+ {
+  "name": "EGC - Wood Wall",
+  "file": "egc_wood_wall.webp",
+  "type": "land",
+  "nameZh": "木墙"
+ },
+ {
+  "name": "EGCMS - Frisian Marshes",
+  "file": "egcms_frisian_marshes.webp",
+  "type": "hybrid",
+  "nameZh": "弗里西亚沼泽"
+ },
+ {
+  "name": "Enlightened Horizon",
+  "file": "enlightened_horizon.webp",
+  "type": "land",
+  "nameZh": "启蒙眼界"
+ },
+ {
+  "name": "Excavation",
+  "file": "excavation.webp",
+  "type": "land",
+  "nameZh": "发掘场"
+ },
+ {
+  "name": "Fangs",
+  "file": "fangs.webp",
+  "type": "land",
+  "nameZh": "尖牙"
+ },
+ {
+  "name": "Flankwoods",
+  "file": "flankwoods.webp",
+  "type": "land",
+  "nameZh": "弗兰克伍兹森林"
+ },
+ {
+  "name": "Floodplain",
+  "file": "floodplain.webp",
+  "type": "water",
+  "nameZh": "洪泛平原"
+ },
+ {
+  "name": "Forest Ponds",
+  "file": "forest_ponds.webp",
+  "type": "hybrid",
+  "nameZh": "森林与池塘"
+ },
+ {
+  "name": "Forts",
+  "file": "forts.webp",
+  "type": "land",
+  "nameZh": "堡垒"
+ },
+ {
+  "name": "Four Lakes",
+  "file": "four_lakes.webp",
+  "type": "hybrid",
+  "nameZh": "四个湖"
+ },
+ {
+  "name": "French Pass",
+  "file": "french_pass.webp",
+  "type": "land",
+  "nameZh": "法兰西隘口"
+ },
+ {
+  "name": "Glade",
+  "file": "glade.webp",
+  "type": "land",
+  "nameZh": "林间空地"
+ },
+ {
+  "name": "Golden Heights",
+  "file": "golden_heights.webp",
+  "type": "hybrid",
+  "nameZh": "黄金高地"
+ },
+ {
+  "name": "Golden Pit",
+  "file": "golden_pit.webp",
+  "type": "land",
+  "nameZh": "黄金之坑"
+ },
+ {
+  "name": "Gorge",
+  "file": "gorge.webp",
+  "type": "land",
+  "nameZh": "峡谷"
+ },
+ {
+  "name": "Haywire",
+  "file": "haywire.webp",
+  "type": "land",
+  "nameZh": "失控"
+ },
+ {
+  "name": "Hedgemaze",
+  "file": "hedgemaze.webp",
+  "type": "land",
+  "nameZh": "树篱迷宫"
+ },
+ {
+  "name": "Hidden Valley",
+  "file": "hidden_valley.webp",
+  "type": "land",
+  "nameZh": "隐秘山谷"
+ },
+ {
+  "name": "Hideout",
+  "file": "hideout.webp",
+  "type": "land",
+  "nameZh": "藏身处"
+ },
+ {
+  "name": "High View",
+  "file": "high_view.webp",
+  "type": "land",
+  "nameZh": "高视野区"
+ },
+ {
+  "name": "Highwoods",
+  "file": "highwoods.webp",
+  "type": "land",
+  "nameZh": "茂密树林"
+ },
+ {
+  "name": "Hill and Dale",
+  "file": "hill_and_dale.webp",
+  "type": "land",
+  "nameZh": "高山深谷"
+ },
+ {
+  "name": "Himeyama",
+  "file": "himeyama.webp",
+  "type": "land",
+  "nameZh": "姫山"
+ },
+ {
+  "name": "King of the Hill",
+  "file": "king_of_the_hill.webp",
+  "type": "land",
+  "nameZh": "占山为王"
+ },
+ {
+  "name": "KotN - Scandinavia",
+  "file": "kotn_scandinavia.webp",
+  "type": "hybrid",
+  "nameZh": "斯堪的纳维亚"
+ },
+ {
+  "name": "KotR - Front Range",
+  "file": "kotr_front_range.webp",
+  "type": "land",
+  "nameZh": "前山"
+ },
+ {
+  "name": "KotR - Rockies",
+  "file": "kotr_rockies.webp",
+  "type": "land",
+  "nameZh": "落基山"
+ },
+ {
+  "name": "Lake Side",
+  "file": "lake_side.webp",
+  "type": "hybrid",
+  "nameZh": "湖畔"
+ },
+ {
+  "name": "Lakeside",
+  "file": "lakeside.webp",
+  "type": "hybrid",
+  "nameZh": "湖畔"
+ },
+ {
+  "name": "Land MegaRandom",
+  "file": "land_megarandom.webp",
+  "type": "land",
+  "nameZh": "陆地超级随机"
+ },
+ {
+  "name": "Lipany",
+  "file": "lipany.webp",
+  "type": "land",
+  "nameZh": "利帕尼"
+ },
+ {
+  "name": "Marshland",
+  "file": "marshland.webp",
+  "type": "land",
+  "nameZh": "沼泽地"
+ },
+ {
+  "name": "MegaRandom",
+  "file": "megarandom.webp",
+  "type": "hybrid",
+  "nameZh": "超级随机"
+ },
+ {
+  "name": "Michi",
+  "file": "michi.webp",
+  "type": "land",
+  "nameZh": "开道"
+ },
+ {
+  "name": "Migration",
+  "file": "migration.webp",
+  "type": "water",
+  "nameZh": "迁移"
+ },
+ {
+  "name": "Mongolian Heights",
+  "file": "mongolian_heights.webp",
+  "type": "hybrid",
+  "nameZh": "蒙古高原"
+ },
+ {
+  "name": "Mountain Clearing",
+  "file": "mountain_clearing.webp",
+  "type": "land",
+  "nameZh": "山中空地"
+ },
+ {
+  "name": "Mountain Lakes",
+  "file": "mountain_lakes.webp",
+  "type": "hybrid",
+  "nameZh": "山间湖泊"
+ },
+ {
+  "name": "Mountain Pass",
+  "file": "mountain_pass.webp",
+  "type": "land",
+  "nameZh": "隘口"
+ },
+ {
+  "name": "Moving Out",
+  "file": "moving_out.webp",
+  "type": "water",
+  "nameZh": "出走"
+ },
+ {
+  "name": "Nagari",
+  "file": "nagari.webp",
+  "type": "hybrid",
+  "nameZh": "那格利"
+ },
+ {
+  "name": "Nomadic Ridges",
+  "file": "nomadic_ridges.webp",
+  "type": "hybrid",
+  "nameZh": "游牧山脊"
+ },
+ {
+  "name": "Nomadic Tarns",
+  "file": "nomadic_tarns.webp",
+  "type": "hybrid",
+  "nameZh": "游牧湖群"
+ },
+ {
+  "name": "Oases",
+  "file": "oases.webp",
+  "type": "hybrid",
+  "nameZh": "绿洲"
+ },
+ {
+  "name": "Oasis",
+  "file": "oasis.webp",
+  "type": "hybrid",
+  "nameZh": "绿洲"
+ },
+ {
+  "name": "Ocean Gateway",
+  "file": "ocean_gateway.webp",
+  "type": "hybrid",
+  "nameZh": "海之门户"
+ },
+ {
+  "name": "Pigeon Woods",
+  "file": "pigeon_woods.webp",
+  "type": "land",
+  "nameZh": "鸽林"
+ },
+ {
+  "name": "Pigeon's Valley",
+  "file": "pigeons_valley.webp",
+  "type": "hybrid",
+  "nameZh": "鸽谷"
+ },
+ {
+  "name": "Pigeon's View",
+  "file": "pigeons_view.webp",
+  "type": "land",
+  "nameZh": "鸽岭"
+ },
+ {
+  "name": "Prairie",
+  "file": "prairie.webp",
+  "type": "land",
+  "nameZh": "草原"
+ },
+ {
+  "name": "RBW - Four Lakes",
+  "file": "rbw_four_lakes.webp",
+  "type": "hybrid",
+  "nameZh": "四个湖"
+ },
+ {
+  "name": "RBW - Gorge",
+  "file": "rbw_gorge.webp",
+  "type": "land",
+  "nameZh": "峡谷"
+ },
+ {
+  "name": "RBW - Socotra",
+  "file": "rbw_socotra.webp",
+  "type": "hybrid",
+  "nameZh": "索科特拉岛"
+ },
+ {
+  "name": "RBW:ER - Regions",
+  "file": "rbw_er_regions.webp",
+  "type": "land",
+  "nameZh": "区域"
+ },
+ {
+  "name": "Receding",
+  "file": "receding.webp",
+  "type": "land",
+  "nameZh": "退潮"
+ },
+ {
+  "name": "Regions",
+  "file": "regions.webp",
+  "type": "land",
+  "nameZh": "区域"
+ },
+ {
+  "name": "Relic River",
+  "file": "relic_river.webp",
+  "type": "hybrid",
+  "nameZh": "遗迹河"
+ },
+ {
+  "name": "Rocky River",
+  "file": "rocky_river.webp",
+  "type": "hybrid",
+  "nameZh": "岩石河"
+ },
+ {
+  "name": "Rugged",
+  "file": "rugged.webp",
+  "type": "land",
+  "nameZh": "崎岖之地"
+ },
+ {
+  "name": "Sacred Grove",
+  "file": "sacred_grove.webp",
+  "type": "land",
+  "nameZh": "神圣树林"
+ },
+ {
+  "name": "Shadow Lake",
+  "file": "shadow_lake.webp",
+  "type": "hybrid",
+  "nameZh": "影子湖"
+ },
+ {
+  "name": "Sixfold Crossing",
+  "file": "sixfold_crossing.webp",
+  "type": "hybrid",
+  "nameZh": "六重渡口"
+ },
+ {
+  "name": "Skärgård",
+  "file": "sk_rg_rd.webp",
+  "type": "hybrid",
+  "nameZh": "群岛"
+ },
+ {
+  "name": "Snake River",
+  "file": "snake_river.webp",
+  "type": "hybrid",
+  "nameZh": "蛇河"
+ },
+ {
+  "name": "Socotra",
+  "file": "socotra.webp",
+  "type": "hybrid",
+  "nameZh": "索科特拉岛"
+ },
+ {
+  "name": "Sunkenlands",
+  "file": "sunkenlands.webp",
+  "type": "land",
+  "nameZh": "沉没之地"
+ },
+ {
+  "name": "The Pit",
+  "file": "the_pit.webp",
+  "type": "land",
+  "nameZh": "深坑"
+ },
+ {
+  "name": "Thickets",
+  "file": "thickets.webp",
+  "type": "hybrid",
+  "nameZh": "灌木丛"
+ },
+ {
+  "name": "Transhumance",
+  "file": "transhumance.webp",
+  "type": "hybrid",
+  "nameZh": "游牧"
+ },
+ {
+  "name": "Tundra",
+  "file": "tundra.webp",
+  "type": "land",
+  "nameZh": "苔原"
+ },
+ {
+  "name": "Turtle Ridge",
+  "file": "turtle_ridge.webp",
+  "type": "land",
+  "nameZh": "海龟山脊"
+ },
+ {
+  "name": "Volcanic Island",
+  "file": "volcanic_island.webp",
+  "type": "hybrid",
+  "nameZh": "火山岛"
+ },
+ {
+  "name": "WTC - Golden Swamp",
+  "file": "wtc_golden_swamp.webp",
+  "type": "hybrid",
+  "nameZh": "黄金沼泽"
+ },
+ {
+  "name": "WTC - Jousting Fields",
+  "file": "wtc_jousting_fields.webp",
+  "type": "land",
+  "nameZh": "比武场"
+ },
+ {
+  "name": "WTC - Scandinavia",
+  "file": "wtc_scandinavia.webp",
+  "type": "hybrid",
+  "nameZh": "斯堪的纳维亚"
+ },
+ {
+  "name": "Warring Islands",
+  "file": "warring_islands.webp",
+  "type": "water",
+  "nameZh": "敌对岛屿"
+ },
+ {
+  "name": "Wasteland",
+  "file": "wasteland.webp",
+  "type": "land",
+  "nameZh": "荒地"
+ },
+ {
+  "name": "Water Drake",
+  "file": "water_drake.webp",
+  "type": "water",
+  "nameZh": "水龙"
+ },
+ {
+  "name": "Waterholes",
+  "file": "waterholes.webp",
+  "type": "hybrid",
+  "nameZh": "水洼"
+ },
+ {
+  "name": "Waterlanes",
+  "file": "waterlanes.webp",
+  "type": "hybrid",
+  "nameZh": "水道"
+ },
+ {
+  "name": "West Lake",
+  "file": "west_lake.webp",
+  "type": "hybrid",
+  "nameZh": "西湖"
+ },
+ {
+  "name": "Wetlands",
+  "file": "wetlands.webp",
+  "type": "hybrid",
+  "nameZh": "湿地"
+ },
+ {
+  "name": "Wildernis",
+  "file": "wildernis.webp",
+  "type": "hybrid",
+  "nameZh": "荒野"
+ }
+]

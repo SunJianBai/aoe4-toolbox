@@ -1,0 +1,211 @@
+{
+  "id": "preset-vikings-o2p2pU3NdBy8bxvtx209",
+  "name": "2TC 快速升城堡 - 维京 - Swaggy Professor",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "Krayt",
+  "source": "https://aoe4guides.com/builds/o2p2pU3NdBy8bxvtx209",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s1-n1",
+          "text": "1 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_vikings/longhouse.webp}}，然后去 {{resources/sheep.webp}}\n5 {{images/unit_worker/villager.webp}} 砍完一整棵 {{resources/tree.webp}}，然后去 {{resources/sheep.webp}}\n{{general/rally.webp}} 到 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 50,
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s2-n1",
+          "text": "@200 {{resources/wood.webp}} 给 {{images/building_vikings/longhouse.webp}} 上 {{images/technology_vikings/bee-skeps.webp}}\n@50 {{resources/wood.webp}} {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}，继续 {{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 8,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s3-n1",
+          "text": "@400 {{resources/food.webp}}，把 6 个 {{resources/food.webp}} {{images/unit_worker/villager.webp}} 派去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 0,
+        "stone": 6,
+        "builder": 8
+      },
+      "timeSeconds": 225,
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s4-n1",
+          "text": "用 {{images/landmark_vikings/baugr-fort.webp}} 升时代，配 8 {{resources/wood.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s5-n1",
+          "text": "@300 {{resources/stone.webp}}，把 6 {{images/unit_worker/villager.webp}} 派去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s6-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/town-center.webp}}，用全部采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}}，另外 2 个 {{images/unit_worker/villager.webp}} 来自 {{ages/age_2.webp}} | 其余的去 {{resources/wood.webp}}\n{{general/build.webp}} {{images/building_vikings/longhouse.webp}}，用采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}}，并把 {{general/rally.webp}} 设在 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s7-n1",
+          "text": "第 2 个 {{images/building_economy/town-center.webp}} 完成后，留 7 个 {{images/unit_worker/villager.webp}} 采 {{resources/gold.webp}}，5 个采 {{resources/wood.webp}}，其余去 {{resources/food.webp}}\n开始研究 {{images/technology_vikings/pasture-and-loom.webp}} 和 {{images/technology_vikings/smithy.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s8",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 12
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s8-n1",
+          "text": "用 12 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 升时代\n{{images/landmark_vikings/valdemar-castle.webp}} 是更常见的选择，便于防守，还能出更强的 {{images/unit_vikings/jylland-knight.webp}} 去骚扰\n但如果你想打圣地，{{images/landmark_vikings/gullinn-temple.webp}} 也不错"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s9-n1",
+          "text": "根据你想出的兵种重新调配经济\n仍然需要 {{images/unit_worker/villager.webp}} 采 {{resources/wood.webp}}，用来 {{general/build.webp}} 军事建筑、{{images/building_religious/monastery.webp}} 和 {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s10",
+      "age": 3,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 13,
+        "gold": 19,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-vikings-o2p2pU3NdBy8bxvtx209-s10-n1",
+          "text": "这里 {{general/build.webp}} 2 个 {{images/building_military/stable.webp}}，开始出 {{images/unit_vikings/jylland-knight.webp}} 去骚扰\n研究经济科技，比如 {{images/technology_economy/double-broadaxe.webp}}\n{{general/build.webp}} {{images/building_military/barracks.webp}} 或 {{images/building_military/archery-range.webp}}，与 2 个 {{images/building_military/stable.webp}} 并排\n要么出 {{images/unit_religious/monk-3.webp}} 去拿 {{resources/relics.webp}}，要么出 {{images/unit_vikings/volur.webp}} 来 {{general/build.webp}} {{images/building_vikings/sacred-grove.webp}}"
+        }
+      ]
+    }
+  ]
+}

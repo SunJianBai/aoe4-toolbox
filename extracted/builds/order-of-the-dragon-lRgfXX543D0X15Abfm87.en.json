@@ -1,0 +1,189 @@
+{
+  "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87",
+  "name": "Order of dragons castle",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Colme",
+  "source": "https://aoe4guides.com/builds/lRgfXX543D0X15Abfm87",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s1-n1",
+          "text": "5 {{resources/deer.webp}} {{images/building_economy/mill.webp}} - {{general/rally.webp}} {{resources/gold.webp}} 3"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s2-n1",
+          "text": "{{images/building_economy/house.webp}} {{images/building_economy/mining-camp.webp}} - {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}} 3 - {{general/rally.webp}} {{resources/wood.webp}} 3"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s4-n1",
+          "text": "With 3 from {{resources/sheep.webp}} {{general/build.webp}} {{images/landmark_hre/aachen-chapel.webp}} - When 3 {{resources/wood.webp}} {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s5",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s5-n1",
+          "text": "The 3 builders -> 1 {{resources/sheep.webp}} / 1 {{images/building_defensive/outpost.webp}} {{resources/gold.webp}} / 1 {{resources/gold.webp}} - Scout the rival, if {{general/build.webp}} any military building 5 {{resources/deer.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s6-n1",
+          "text": "With 8 from {{resources/food.webp}} {{general/build.webp}} {{images/landmark_hre/burgrave-palace.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s7",
+      "age": 3,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s7-n1",
+          "text": "The 8 builders -> 3 {{resources/gold.webp}} / 5 {{resources/sheep.webp}} - {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s8",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s8-n1",
+          "text": "{{images/building_religious/monastery.webp}} - 2 {{images/unit_dragon/gilded-spearman-1.webp}} upgrade to veteran - 2 {{images/unit_hre/prelate.webp}} and go get {{resources/relics.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s9",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-lRgfXX543D0X15Abfm87-s9-n1",
+          "text": "Eco tech upgrades - {{images/building_military/archery-range.webp}} and play infantry and {{images/unit_dragon/gilded-crossbowman-3.webp}} - When you can"
+        }
+      ]
+    }
+  ]
+}

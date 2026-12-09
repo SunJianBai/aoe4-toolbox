@@ -1,0 +1,203 @@
+{
+  "id": "preset-hre-j74nqeOybtFLJTbkRHfq",
+  "name": "新手向 HRE",
+  "civilization": "hre",
+  "matchup": "",
+  "author": "Nawakrel",
+  "source": "https://aoe4guides.com/builds/j74nqeOybtFLJTbkRHfq",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s1-n1",
+          "text": "3 个 {{images/unit_worker/villager.webp}} 采 {{resources/sheep.webp}}\n3 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} + {{general/build.webp}} {{images/building_economy/mining-camp.webp}} + 采 {{resources/gold.webp}}\n{{images/unit_cavalry/scout.webp}} 不停把 {{resources/sheep.webp}} 带回来\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s2-n1",
+          "text": "4 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_hre/aachen-chapel.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s3-n1",
+          "text": "{{general/rally.webp}} 最多 3 个 {{images/unit_worker/villager.webp}} 到 {{resources/tree.webp}}，然后 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s4-n1",
+          "text": "{{general/rally.webp}} 最多 5 个 {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}\n{{general/build.webp}} {{images/building_defensive/outpost.webp}} 保护 {{resources/gold.webp}} 上的 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s5",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s5-n1",
+          "text": "把 {{images/unit_worker/villager.webp}} 从 {{images/landmark_hre/aachen-chapel.webp}} 调到 {{resources/sheep.webp}}\n把 {{images/unit_hre/prelate.webp}} 派到 {{images/landmark_hre/aachen-chapel.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s6-n1",
+          "text": "羊采完后，把 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 调到 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s7",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s7-n1",
+          "text": "8 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_hre/regnitz-cathedral.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 5,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s9",
+      "age": 3,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 14,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s9-n1",
+          "text": "把 {{general/build.webp}} 的 {{images/unit_worker/villager.webp}} 派去 {{resources/wood.webp}}\n浆果采完后，把 {{images/unit_worker/villager.webp}} 从 {{images/building_economy/farm.webp}} 转到 {{images/landmark_hre/aachen-chapel.webp}} 周围\n生产 {{images/unit_cavalry/knight-2.webp}}\n生产 {{images/unit_hre/prelate.webp}}\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s10",
+      "age": 3,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 14,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-hre-j74nqeOybtFLJTbkRHfq-s10-n1",
+          "text": "{{general/rally.webp}} 1 个 {{images/unit_hre/prelate.webp}} + 1 个 {{images/unit_cavalry/knight-2.webp}} 为一组去抢 {{resources/relics.webp}}"
+        }
+      ]
+    }
+  ]
+}

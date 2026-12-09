@@ -1,0 +1,113 @@
+{
+  "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX",
+  "name": "Simple Sengoku Daimyo - Beasty",
+  "civilization": "sengoku-daimyo",
+  "matchup": "",
+  "author": "Niki45nk",
+  "source": "https://aoe4guides.com/builds/LZZELb7WlZ84y36QqMSX",
+  "description": "Simple Sengoku Daimyo Order by Beasty",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s1-n1",
+          "text": "5 {{images/unit_worker/villager-japanese.webp}} go to {{resources/wood.webp}}\n1 {{images/unit_worker/villager-japanese.webp}} builds {{images/building_sengoku/matsuri.webp}} 2 tiles from {{images/building_economy/town-center.webp}} on {{resources/wood.webp}} , then goes to {{resources/deer.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} to {{images/building_japanese/farmhouse-1.webp}} {{resources/deer.webp}} until 8 {{resources/food.webp}} {{images/unit_worker/villager-japanese.webp}}\nMake 2 {{images/unit_sengoku/yatai.webp}} from {{images/building_sengoku/matsuri.webp}} and send to {{resources/boar.webp}} (or other {{resources/food.webp}} sources)\nGet {{images/technology_japanese/towara-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 145,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s2-n1",
+          "text": "When you have 2 {{images/unit_sengoku/yatai.webp}} and 100 {{resources/wood.webp}} , all {{resources/wood.webp}} {{images/unit_worker/villager-japanese.webp}} go to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\n1 {{resources/deer.webp}} {{images/unit_worker/villager-japanese.webp}} builds {{images/building_defensive/outpost.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/gold.webp}} until 6 {{resources/gold.webp}} {{images/unit_worker/villager-japanese.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s3-n1",
+          "text": "4 {{resources/deer.webp}} {{images/unit_worker/villager-japanese.webp}} {{general/build.webp}} {{images/landmark_sengoku/ryokan.webp}} (or {{images/landmark_japanese/koka-township-1.webp}} if preferred)\nSend all but 2 of the {{resources/gold.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}}\nKeep {{general/rally.webp}} {{images/unit_worker/villager-japanese.webp}} to {{resources/wood.webp}}\n1 {{resources/deer.webp}} {{images/unit_worker/villager-japanese.webp}} builds {{images/building_military/barracks.webp}} near {{images/landmark_sengoku/ryokan.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s4",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s4-n1",
+          "text": "If against Knight Civ, make {{images/building_military/stable.webp}} + {{images/building_military/barracks.webp}} into {{images/unit_infantry/spearman-1.webp}} + {{images/unit_sengoku/yari-2.webp}}\nOtherwise get {{images/building_military/stable.webp}} + {{images/building_military/archery-range.webp}} into {{images/unit_japanese/yumi-ashigaru-2.webp}} + {{images/unit_sengoku/yari-2.webp}}\nWhen 10 {{resources/wood.webp}} {{images/unit_worker/villager-japanese.webp}} , Rally 3 {{images/unit_worker/villager-japanese.webp}} to {{images/building_economy/mining-camp.webp}} {{resources/stone.webp}} , then to {{resources/food.webp}}\nGet {{images/technology_economy/double-broadaxe.webp}} -> {{images/technology_japanese/takezaiku-2.webp}}\nWhen 150 {{resources/stone.webp}} , 1 {{resources/deer.webp}} {{images/unit_worker/villager-japanese.webp}} builds Hojo Daimyo Estate near {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} / {{images/building_military/stable.webp}}\n3 {{resources/stone.webp}} {{images/unit_worker/villager-japanese.webp}} go to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s5",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 10,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-sengoku-daimyo-LZZELb7WlZ84y36QqMSX-s5-n1",
+          "text": "Get {{images/unit_sengoku/daimyo.webp}} at Hojo Clan Estate\nGet {{images/technology_japanese/tatara-1.webp}}\nWhen {{resources/deer.webp}} are depleted, send {{resources/deer.webp}} {{images/unit_worker/villager-japanese.webp}} to {{images/building_defensive/outpost.webp}} + {{images/building_japanese/farmhouse-1.webp}} on {{resources/deer.webp}} / {{resources/berries.webp}} / {{resources/boar.webp}}\nNow you can either Feudal Rush the opponent or Age-up"
+        }
+      ]
+    }
+  ]
+}

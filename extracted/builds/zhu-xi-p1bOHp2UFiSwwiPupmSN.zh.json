@@ -1,0 +1,286 @@
+{
+  "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN",
+  "name": "2TC 爆兵与发育",
+  "civilization": "zhu-xi",
+  "matchup": "",
+  "author": "wrekcz",
+  "source": "https://aoe4guides.com/builds/p1bOHp2UFiSwwiPupmSN",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 1,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s1-n1",
+          "text": "5 个 {{images/unit_worker/villager-china.webp}} 砍最近的树，直到每个 {{images/unit_worker/villager-china.webp}} 各有 7 {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s2",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 10,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s2-n1",
+          "text": "5 个 {{images/unit_worker/villager-china.webp}} 在浆果旁 {{general/build.webp}} {{images/building_economy/mill.webp}}，把开局的羊往正在建的磨坊送。建磨坊时用 {{images/unit_chinese/imperial-official.webp}} 监督，能拿到额外木材。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s3-n1",
+          "text": "5 个 {{images/unit_worker/villager-china.webp}} 去 {{images/building_economy/mill.webp}} 下的羊，由 {{images/unit_chinese/imperial-official.webp}} 监督。1 个 {{images/unit_worker/villager-china.webp}} 在浆果旁造 {{images/building_chinese/village.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s4-n1",
+          "text": "7 个 {{images/unit_worker/villager-china.webp}} 采羊。开始把集结点设到 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s5-n1",
+          "text": "集结点设黄金，直到有 3 个 {{images/unit_worker/villager-china.webp}} 在 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s6-n1",
+          "text": "{{images/unit_worker/villager-china.webp}} 集结点设 {{resources/food.webp}}，直到够资源出 {{images/landmark_zhuxi/meditation-gardens-1.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s7-n1",
+          "text": "攒到 40 时用 {{images/unit_chinese/imperial-official.webp}} 从 {{images/building_economy/mill.webp}} 收税，然后继续监督 {{images/building_economy/mill.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s8",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s8-n1",
+          "text": "{{images/landmark_zhuxi/meditation-gardens-1.webp}} 用 2 个 {{images/unit_worker/villager-china.webp}} 来造。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s9-n1",
+          "text": "继续把集结点设 {{resources/food.webp}}，直到够出 {{images/landmark_zhuxi/jiangnan-tower-2.webp}}。把 {{resources/gold.webp}} 上的 {{images/unit_worker/villager-china.webp}} 在黄金正好 170 {{resources/gold.webp}} 时调走。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s10",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 6,
+        "builder": 2
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s10-n1",
+          "text": "把 {{resources/gold.webp}} 的 {{images/unit_worker/villager-china.webp}} 派去主城镇中心附近的散树；再把 6 个 {{images/unit_worker/villager-china.webp}} 从 {{resources/food.webp}} 调去 {{resources/stone.webp}} 上造采矿场。用 {{images/unit_chinese/imperial-official.webp}} 监督 {{resources/stone.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s11",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 4,
+        "gold": 0,
+        "stone": 6,
+        "builder": 2
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s11-n1",
+          "text": "那 2 个 {{images/unit_worker/villager-china.webp}} 造 {{images/landmark_zhuxi/meditation-gardens-1.webp}}，之后去造 {{images/landmark_zhuxi/jiangnan-tower-2.webp}}；{{images/landmark_zhuxi/meditation-gardens-1.webp}} 一完成就转过去。新出的 {{images/unit_worker/villager-china.webp}} 集结点设木材。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s12",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s12-n1",
+          "text": "石料到 350 {{resources/stone.webp}} 后，把 6 个 {{images/unit_worker/villager-china.webp}} 撤下来去 {{resources/wood.webp}}，直到够出第二个 {{images/building_economy/town-center.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s13",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s13-n1",
+          "text": "第二个 {{images/building_economy/town-center.webp}} 用 6 个 {{images/unit_worker/villager-china.webp}} 来造。"
+        }
+      ]
+    },
+    {
+      "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s14",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-zhu-xi-p1bOHp2UFiSwwiPupmSN-s14-n1",
+          "text": "让大部分 {{images/unit_worker/villager-china.webp}} 待在 {{resources/wood.webp}}：狂造生产建筑等于白送单位，把生产建筑的成本摊到极低。木材还能让你早点出 {{images/building_chinese/granary.webp}} 和 {{images/building_economy/farm.webp}}，因此完全不用离开基地。"
+        }
+      ]
+    }
+  ]
+}

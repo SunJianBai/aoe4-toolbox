@@ -1,0 +1,433 @@
+{
+  "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM",
+  "name": "Valdy 的 2TC + Valdemar 城堡 - 复制版，方便我理解这一系列",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/Gvwy3XlSQlpzLgXtDUjM",
+  "description": "Valdemar 的 Valdemar 城堡理想 :) - 时间点按 Valdemar 说法计算（不是视频里的精确时间）",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s1-n1",
+          "text": "6 个去 {{resources/food.webp}}，其中 1 个 {{general/build.webp}} {{images/building_vikings/longhouse.webp}} 在 {{resources/berries.webp}} 处\n{{general/rally.webp}} 2 个去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s2-n1",
+          "text": "造 2 个 {{images/unit_vikings/bondi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 66,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s3-n1",
+          "text": "现在 {{general/rally.webp}} 去 {{resources/gold.webp}}，直到 4 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 88,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s4-n1",
+          "text": "凑够 50 {{resources/wood.webp}} 后，也把他们派去 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 110,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s5-n1",
+          "text": "现在 {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 5,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "timeSeconds": 138,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s6-n1",
+          "text": "到 200 {{resources/gold.webp}} 时（矿里还剩 3900），这 4 个转去 {{resources/stone.webp}}\n5 个 {{resources/food.webp}} 转去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s7",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 153,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s7-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_vikings/konungr-hall.webp}} 用 {{resources/food.webp}} 的 2 个来起，建完回 {{resources/food.webp}}\n把这（2 个）{{resources/food.webp}} 全派去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s8",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 1,
+        "builder": 2
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s8-n1",
+          "text": "凑够 400 {{resources/wood.webp}} 后，把这 9 个村民调到 {{resources/deer.webp}}，准备建 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s9",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 285,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s9-n1",
+          "text": "（4 个）{{resources/stone.webp}} 全转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s10",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 298,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s10-n1",
+          "text": "{{images/landmark_vikings/konungr-hall.webp}} 在 4:58 完成\n用 9 个 {{general/build.webp}} 第二座 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s11-n1",
+          "text": "用 5 个 {{general/build.webp}} 第二座 {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s12-n1",
+          "text": "第二座 {{images/building_economy/town-center.webp}} 完成，其中一个 {{general/rally.webp}} 挂 {{resources/deer.webp}}，另一个 {{general/rally.webp}} 挂 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s13",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s13-n1",
+          "text": "3 个 {{resources/wood.webp}} 转 {{resources/gold.webp}}，顺便 {{general/build.webp}} {{images/building_military/barracks.webp}}，出一些 {{images/unit_vikings/bondi.webp}} 并给他们升科技"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s14-n1",
+          "text": "3 个 {{resources/wood.webp}} 转 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s15",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s15-n1",
+          "text": "{{general/build.webp}} 第三座 {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s16",
+      "age": 2,
+      "villagerCount": 29,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s16-n1",
+          "text": "造 {{images/unit_vikings/shield-maiden.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s17",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 7,
+        "gold": 11,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 460,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s17-n1",
+          "text": "研究 {{images/technology_vikings/pasture-and-loom.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s18",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 20,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s18-n1",
+          "text": "4 个 {{resources/wood.webp}} 转 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s19",
+      "age": 2,
+      "villagerCount": 39,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 24,
+        "wood": 3,
+        "gold": 12,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s19-n1",
+          "text": "{{general/build.webp}} 第四座 {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s20",
+      "age": 2,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 12,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 560,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s20-n1",
+          "text": "{{ages/age_3.webp}} {{images/landmark_vikings/valdemar-castle.webp}} 用 {{resources/food.webp}} 的 8 个来起，建完回去\n7 个 {{resources/food.webp}} 转 {{resources/wood.webp}}，有空就研究 {{images/technology_economy/double-broadaxe.webp}}\n可以造 {{images/building_military/archery-range.webp}} 出 {{images/unit_infantry/crossbowman-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s21",
+      "age": 3,
+      "villagerCount": 47,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 26,
+        "gold": 13,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 630,
+      "notes": [
+        {
+          "id": "preset-vikings-Gvwy3XlSQlpzLgXtDUjM-s21-n1",
+          "text": "{{images/landmark_vikings/valdemar-castle.webp}} 在 10:30 完成，\n村民分配大概照这样分，因为这时候建序已经乱了，谁去哪都说不清 xd"
+        }
+      ]
+    }
+  ]
+}

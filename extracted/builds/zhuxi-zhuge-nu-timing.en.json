@@ -1,0 +1,253 @@
+{
+  "id": "preset-zhuxi-zhuge-nu-timing",
+  "name": "Zhu Xi Zhuge Nu Timing",
+  "civilization": "zhu-xi",
+  "author": "Yufka1954",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/r6hqDCES2nryqKqyml5z",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "e0639b48-b690-4529-a0c8-97e43591cd41",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "b91a9037-a003-4d29-9a02-71b073a219cb",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}} with all 5 {{images/unit_worker/villager-china.webp}} and rally all {{resources/sheep.webp}} onto it, supervise building {{images/building_economy/mill.webp}} with {{images/unit_chinese/imperial-official.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "f7244726-1200-43b1-92fd-a17e8a75f14c",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 45,
+      "notes": [
+        {
+          "id": "9ea8dd1e-dea4-496f-8bdd-edabb7ee6577",
+          "text": "7 {{images/unit_worker/villager-china.webp}} on {{resources/sheep.webp}} , 7th {{images/unit_worker/villager-china.webp}} builds {{images/building_chinese/village.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "03827e25-5a33-4777-9696-c408335272c2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "1d909744-7c42-4b2b-abfb-54670e5e0608",
+          "text": "3 {{images/unit_worker/villager-china.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "dfd8d597-8c22-4d58-bdee-e66926b59959",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "b951b50b-9a8d-48fa-93d1-d8d7b950e5b8",
+          "text": "1 {{images/unit_worker/villager-china.webp}} on {{resources/sheep.webp}} rest {{images/unit_worker/villager-china.webp}} on {{resources/wood.webp}} , collect taxes from {{images/building_economy/mill.webp}} at about 130 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "776980b6-3079-4e3e-b5ac-e64807f055af",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "5836cf3a-5c08-40ea-a1e8-cfc814d51de6",
+          "text": "age up with 1 {{resources/sheep.webp}} {{images/unit_worker/villager-china.webp}} with {{images/landmark_zhuxi/jiangnan-tower-2.webp}} ,rally 3 {{resources/sheep.webp}} {{images/unit_worker/villager-china.webp}} onto {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "e302ca95-37a9-43d6-99b6-22843f8142b2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 190,
+      "notes": [
+        {
+          "id": "e9bcba50-1273-4475-acb6-51954bfee849",
+          "text": "train a {{images/unit_chinese/imperial-official.webp}} and built {{images/building_economy/lumber-camp.webp}} , supervise on building {{images/building_economy/lumber-camp.webp}} with {{images/unit_chinese/imperial-official.webp}} and rally {{images/unit_worker/villager-china.webp}} onto {{resources/wood.webp}} until 9"
+        }
+      ]
+    },
+    {
+      "id": "67239332-3834-405c-8eec-ba44706315a8",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 215,
+      "notes": [
+        {
+          "id": "97eaa080-8f85-4bc5-8084-f3f6783d3fce",
+          "text": "research {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "c07bec50-d5ab-498f-a2d2-335b3223d653",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "01852a9a-4570-4a6d-b3b2-2f392cb5731c",
+          "text": "start building 3 {{images/building_military/archery-range.webp}} and further {{images/building_military/barracks.webp}} when needed at {{images/landmark_zhuxi/jiangnan-tower-2.webp}} , set {{images/landmark_zhuxi/jiangnan-tower-2.webp}} to City Guard"
+        }
+      ]
+    },
+    {
+      "id": "70ce1fe4-10d9-4e1b-9d0a-50c74004c8ef",
+      "age": 2,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 275,
+      "notes": [
+        {
+          "id": "6bd68cfe-7e53-42e3-8b95-20706deb4adf",
+          "text": "collect taxes so you can afford {{images/technology_economy/double-broadaxe.webp}} , rally until 8 {{images/unit_worker/villager-china.webp}} on {{resources/sheep.webp}} and get {{images/technology_economy/horticulture.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "01b21d1c-4e94-4228-8510-7c950f747fd6",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 335,
+      "notes": [
+        {
+          "id": "da13b072-6074-4d30-a79b-0e8115ccf92b",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}} and start training {{images/unit_chinese/zhuge-nu-2.webp}} , rally {{images/unit_worker/villager-china.webp}} onto wood until 13"
+        }
+      ]
+    },
+    {
+      "id": "38b3e0ba-0922-4729-8a00-afeba73f8917",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 405,
+      "notes": [
+        {
+          "id": "4b530f18-8f74-4c49-913a-9f45aac8dc49",
+          "text": "get 1 {{images/unit_chinese/imperial-official.webp}} and rally {{images/unit_worker/villager-china.webp}} onto {{resources/gold.webp}} until 6, at 7-10 {{images/unit_chinese/zhuge-nu-2.webp}} go out to harass enemy {{resources/gold.webp}} and stop production for {{images/technology_military/steeled-arrow.webp}} and {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "3ada4d4d-f23d-430d-804a-0fab0f0f8274",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 13,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 515,
+      "notes": [
+        {
+          "id": "d50ed682-9117-4ff8-8f4b-0b1f7fa8ba56",
+          "text": "rally {{images/unit_worker/villager-china.webp}} onto {{resources/food.webp}} now, {{general/build.webp}} {{images/building_chinese/village.webp}} at 46 supply, start {{images/unit_chinese/zhuge-nu-2.webp}} and {{images/technology_military/siege-engineering.webp}} , built new {{images/building_economy/lumber-camp.webp}} forward for max income"
+        }
+      ]
+    }
+  ]
+}

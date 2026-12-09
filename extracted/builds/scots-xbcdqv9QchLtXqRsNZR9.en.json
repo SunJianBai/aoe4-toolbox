@@ -1,0 +1,251 @@
+{
+  "id": "preset-scots-xbcdqv9QchLtXqRsNZR9",
+  "name": "baesty build (for me)",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "mrpinstripesuit",
+  "source": "https://aoe4guides.com/builds/xbcdqv9QchLtXqRsNZR9",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s1-n1",
+          "text": "{{images/unit_scots/highland-cattle.webp}} to {{resources/berries.webp}} , 2 {{images/unit_worker/villager.webp}} to {{resources/wood.webp}} , then 1 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_scots/tower-house.webp}} on {{resources/berries.webp}}\nRally {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s2-n1",
+          "text": "after gathering 50 {{resources/wood.webp}} , send {{resources/wood.webp}} villagers to {{resources/gold.webp}} and {{general/build.webp}} {{images/building_economy/mining-camp.webp}}\n{{images/building_scots/tower-house.webp}} {{images/unit_worker/villager.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s3-n1",
+          "text": "{{general/rally.webp}} to {{resources/food.webp}}\nmake {{images/unit_scots/highland-cattle.webp}} up to 6"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s4",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s4-n1",
+          "text": "4 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/landmark_scots/stone-of-destiny.webp}} , {{general/build.webp}} in open area\nall {{resources/food.webp}} {{images/unit_worker/villager.webp}} to {{resources/wood.webp}}\n{{general/rally.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s5",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s5-n1",
+          "text": "send 1 {{images/unit_worker/villager.webp}} to other {{resources/berries.webp}} to make {{images/building_scots/tower-house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s6",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s6-n1",
+          "text": "{{images/landmark_scots/stone-of-destiny.webp}} done 4 {{images/unit_worker/villager.webp}} -> {{resources/food.webp}}\n{{general/build.webp}} 1 {{images/unit_scots/kirkman.webp}}\n1 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} -> {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s7",
+      "age": 1,
+      "villagerCount": 30,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 8,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s7-n1",
+          "text": "{{images/building_military/stable.webp}} done, {{images/unit_worker/villager.webp}} builds {{images/building_military/archery-range.webp}} next to stable\n{{general/build.webp}} {{images/building_scots/fishpond.webp}} with {{images/unit_scots/kirkman.webp}} inbetween sheep and woodline with room for farm\n1 {{images/unit_cavalry/horseman-1.webp}}\n1 {{images/unit_scots/kirkman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s8",
+      "age": 1,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s8-n1",
+          "text": "at 10 {{resources/food.webp}} , {{general/rally.webp}} to {{resources/wood.webp}}\n{{images/unit_cavalry/horseman-1.webp}} {{images/unit_scots/highland-archer.webp}} non stop\n{{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s9",
+      "age": 1,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 11,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/mill.webp}} on berries\n{{general/build.webp}} {{images/building_economy/house.webp}} next to {{images/landmark_scots/stone-of-destiny.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s10",
+      "age": 1,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 13,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s10-n1",
+          "text": "{{images/technology_economy/horticulture.webp}}\n{{general/build.webp}} a 2nd {{images/building_military/stable.webp}} and {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s11",
+      "age": 1,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 14,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s11-n1",
+          "text": "{{images/building_scots/fishpond.webp}} next to {{resources/gold.webp}} for buff with 2nd {{images/unit_scots/kirkman.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s12",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-scots-xbcdqv9QchLtXqRsNZR9-s12-n1",
+          "text": "{{images/unit_cavalry/horseman-1.webp}} {{images/unit_scots/highland-archer.webp}} nonstop, essaie de tuer {{images/unit_worker/villager.webp}}\n{{images/building_technology/blacksmith.webp}} -> {{images/technology_military/steeled-arrow.webp}} et {{images/technology_military/iron-undermesh.webp}}\n{{images/technology_economy/wheelbarrow.webp}}\nsi trop de {{resources/wood.webp}} -> fais {{images/building_military/archery-range.webp}} et {{images/building_military/stable.webp}}\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} selon besoin\nquand 1200 {{resources/food.webp}} et 600 {{resources/gold.webp}} -> {{ages/age_3.webp}}"
+        }
+      ]
+    }
+  ]
+}

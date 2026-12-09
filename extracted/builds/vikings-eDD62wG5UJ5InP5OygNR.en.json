@@ -1,0 +1,272 @@
+{
+  "id": "preset-vikings-eDD62wG5UJ5InP5OygNR",
+  "name": "Swaggy's 2TC Viking Starter - Copy for me to understand series",
+  "civilization": "vikings",
+  "matchup": "",
+  "author": "murtuk",
+  "source": "https://aoe4guides.com/builds/eDD62wG5UJ5InP5OygNR",
+  "description": "The first Viking from Swaggy Professor with 2 TC",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s1-n1",
+          "text": "6 to {{resources/food.webp}} , {{general/rally.webp}} 3 to {{resources/gold.webp}}\n{{general/build.webp}} {{images/building_vikings/longhouse.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 88,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s2-n1",
+          "text": "Now {{general/rally.webp}} {{resources/wood.webp}} (no {{images/building_economy/lumber-camp.webp}} , only {{resources/tree.webp}} )"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 113,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s3-n1",
+          "text": "At 200 {{resources/gold.webp}} (3900 left on deposit), those 3 go to {{resources/wood.webp}}\nForce drop {{resources/food.webp}} (will have 400) on TC ALL to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 115,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s4-n1",
+          "text": "Start {{ages/age_2.webp}} {{images/landmark_vikings/konungr-hall.webp}} with 2 from {{resources/food.webp}} and back to"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 1,
+        "builder": 2
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s5-n1",
+          "text": "Now {{general/rally.webp}} {{resources/stone.webp}} until 5"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 142,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s6-n1",
+          "text": "3 {{resources/wood.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 0,
+        "stone": 5,
+        "builder": 2
+      },
+      "timeSeconds": 176,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s7-n1",
+          "text": "Now {{general/rally.webp}} {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 0,
+        "stone": 5,
+        "builder": 4
+      },
+      "timeSeconds": 236,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s8-n1",
+          "text": "2 more from {{resources/wood.webp}} to {{images/landmark_vikings/konungr-hall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 9,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 257,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s9-n1",
+          "text": "{{images/landmark_vikings/konungr-hall.webp}} finishes at 4:17\nAt 300 {{resources/stone.webp}} (900 left on deposit), {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} with 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s10",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 16
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s10-n1",
+          "text": "When the wood villagers on return trip, they go to {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s11-n1",
+          "text": "2nd {{images/building_economy/town-center.webp}} finishes. 9 {{general/build.webp}} {{images/building_vikings/longhouse.webp}} , others go to {{resources/wood.webp}}\nmake 2x {{images/technology_vikings/bee-skeps.webp}} to get {{resources/gold.webp}} when have enough {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s12",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 26,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 375,
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s12-n1",
+          "text": "{{general/build.webp}} 3rd {{images/building_vikings/longhouse.webp}} and make {{images/technology_vikings/smithy.webp}} on it"
+        }
+      ]
+    },
+    {
+      "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-vikings-eDD62wG5UJ5InP5OygNR-s13-n1",
+          "text": "ENJOY!"
+        }
+      ]
+    }
+  ]
+}

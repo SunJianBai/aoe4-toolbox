@@ -1,0 +1,677 @@
+{
+ "generatedAt": "2026-12-01T06:16:04.846Z",
+ "source": "Attrib.sga upgrade ui_info + help_text_formatter（由 scripts/build-gather-data.mjs 派生）；石料采集科技仅战役存在，已剔除",
+ "chains": [
+  {
+   "resource": "food",
+   "label": "食物",
+   "tiers": [
+    {
+     "level": 1,
+     "age": 2,
+     "techId": "upgrade_econ_resource_food_harvest_rate_2",
+     "name": "园艺学",
+     "icon": "images/game_technology_graduated/food_gather_1.webp",
+     "bonus": 10
+    },
+    {
+     "level": 2,
+     "age": 3,
+     "techId": "upgrade_econ_resource_food_harvest_rate_3",
+     "name": "施肥",
+     "icon": "images/game_technology_common/food2_fertilization.webp",
+     "bonus": 10
+    },
+    {
+     "level": 3,
+     "age": 4,
+     "techId": "upgrade_econ_resource_food_harvest_rate_4",
+     "name": "精准杂交育种",
+     "icon": "images/game_technology_graduated/food_gather_3.webp",
+     "bonus": 10
+    }
+   ]
+  },
+  {
+   "resource": "wood",
+   "label": "木材",
+   "tiers": [
+    {
+     "level": 1,
+     "age": 2,
+     "techId": "upgrade_econ_resource_wood_harvest_rate_2",
+     "name": "双阔斧",
+     "icon": "images/game_technology_graduated/wood_gather_1.webp",
+     "bonus": 15
+    },
+    {
+     "level": 2,
+     "age": 3,
+     "techId": "upgrade_econ_resource_wood_harvest_rate_3",
+     "name": "木材保存",
+     "icon": "images/game_technology_graduated/wood_gather_2.webp",
+     "bonus": 15
+    },
+    {
+     "level": 3,
+     "age": 4,
+     "techId": "upgrade_econ_resource_wood_harvest_rate_4",
+     "name": "横切锯",
+     "icon": "images/game_technology_graduated/wood_gather_3.webp",
+     "bonus": 15
+    }
+   ]
+  },
+  {
+   "resource": "gold",
+   "label": "黄金",
+   "tiers": [
+    {
+     "level": 1,
+     "age": 2,
+     "techId": "upgrade_econ_resource_gold_harvest_rate_2",
+     "name": "特制矿锄",
+     "icon": "images/game_technology_graduated/gold_gather_1.webp",
+     "bonus": 15
+    },
+    {
+     "level": 2,
+     "age": 3,
+     "techId": "upgrade_econ_resource_gold_harvest_rate_3",
+     "name": "竖井开采",
+     "icon": "images/game_technology_graduated/gold_gather_2.webp",
+     "bonus": 15
+    },
+    {
+     "level": 3,
+     "age": 4,
+     "techId": "upgrade_econ_resource_gold_harvest_rate_4",
+     "name": "灰吹法",
+     "icon": "images/game_technology_common/mining3_cupellation.webp",
+     "bonus": 15
+    }
+   ]
+  }
+ ],
+ "specials": [
+  {
+   "id": "abbasid-algebra",
+   "civ": "abbasid",
+   "name": "代数",
+   "resource": "food",
+   "bonus": null,
+   "effect": "none",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/algebra-3.png",
+   "category": "特色经济科技",
+   "level": null,
+   "note": "智慧宫每完成一项军事科技 +3 食物/+3 木材/+2 黄金每分钟；多项资源暂无统一输入，先只展示说明"
+  },
+  {
+   "id": "abbasid-agriculture",
+   "civ": "abbasid",
+   "name": "农业",
+   "resource": "food",
+   "bonus": 15,
+   "effect": "percent",
+   "ageBonuses": null,
+   "sources": [
+    "farm"
+   ],
+   "icon": "images/game_technology_graduated/food_gather_1.webp",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "仅农田采集 +15%（参考版：假设经济偏殿已建）",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "replaces": null
+  },
+  {
+   "id": "abbasid-improved-processing",
+   "civ": "abbasid",
+   "name": "强化加工",
+   "resource": null,
+   "bonus": 8,
+   "effect": "percentAll",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/improved-processing-4.png",
+   "category": "特色经济科技",
+   "level": null,
+   "note": "Villagers drop off +8% more resources."
+  },
+  {
+   "id": "ayyubid-berries",
+   "civ": "ayyubids",
+   "name": "浆果培育",
+   "resource": "food",
+   "bonus": 30,
+   "effect": "percent",
+   "ageBonuses": null,
+   "sources": [
+    "berries"
+   ],
+   "icon": "images/game_technology_graduated/food_gather_1.webp",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "仅浆果来源 +30%（游戏数据）",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "replaces": null
+  },
+  {
+   "id": "upgrade_food_reserves_ayy",
+   "civ": "ayyubids",
+   "name": "食物储备",
+   "resource": "food",
+   "bonus": 7,
+   "effect": "percent",
+   "ageBonuses": null,
+   "sources": null,
+   "icon": "images/game_technology_common/fertilization.webp",
+   "category": "经济科技",
+   "level": null,
+   "note": null
+  },
+  {
+   "id": "chinese-ancient-techniques",
+   "civ": "chinese",
+   "name": "古代技术",
+   "resource": null,
+   "bonus": 5,
+   "effect": "percentAll",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/ancient-techniques-4.png",
+   "category": "特色经济科技",
+   "level": null,
+   "note": "Increase the gathering rate of Villagers by +5% for each dynasty achieved."
+  },
+  {
+   "id": "upgrade_econ_villager_hunting_gear_1",
+   "civ": "common",
+   "name": "生存技术",
+   "resource": "food",
+   "bonus": 15,
+   "effect": "percent",
+   "ageBonuses": null,
+   "sources": [
+    "deer",
+    "boar"
+   ],
+   "icon": "images/game_technology_graduated/hunting_villager.webp",
+   "category": "狩猎科技",
+   "level": null,
+   "note": "游戏数据：只提高狩猎（鹿/野猪）采集速度 +15%"
+  },
+  {
+   "id": "english-campfire",
+   "civ": "english",
+   "name": "篝火狩猎",
+   "resource": "food",
+   "bonus": 10,
+   "effect": "percent",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": null,
+   "sources": [
+    "deer",
+    "boar"
+   ],
+   "replaces": null,
+   "icon": "images/aoe4world/ability-setup-camp-2.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "只对狩猎来源（鹿/野猪）生效；+10%"
+  },
+  {
+   "id": "english-mill-influence",
+   "civ": "english",
+   "name": "磨坊范围农田",
+   "resource": "food",
+   "bonus": null,
+   "effect": "percentByAge",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": [
+    20,
+    25,
+    30,
+    30
+   ],
+   "sources": [
+    "farm"
+   ],
+   "replaces": null,
+   "icon": "images/aoe4world/mill-1.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "只对「农田」来源生效；按时代 +20% / +25% / +30% / +30%"
+  },
+  {
+   "id": "english-enclosures",
+   "civ": "english",
+   "name": "圈地",
+   "resource": "gold",
+   "bonus": 10,
+   "effect": "flatGoldPerFarmVillager",
+   "ageBonuses": null,
+   "sources": null,
+   "icon": "images/game_technology_graduated/improved_enclosures.webp",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "每个在农田工作的农民每分钟 +10 黄金；没有农民种田则不产金（食物来源必须是农田）",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "replaces": null
+  },
+  {
+   "id": "gol-over-grazing",
+   "civ": "golden-horde",
+   "name": "过度放牧",
+   "resource": "food",
+   "bonus": 10,
+   "effect": "percent",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": null,
+   "sources": [
+    "stockyard"
+   ],
+   "replaces": null,
+   "icon": "images/technology_golden_horde/over_grazing.webp",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：牲畜围栏食物采集 +10%（不影响散羊）"
+  },
+  {
+   "id": "gol-rotation-grazing",
+   "civ": "golden-horde",
+   "name": "轮牧",
+   "resource": "food",
+   "bonus": 10,
+   "effect": "percent",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": null,
+   "sources": [
+    "stockyard"
+   ],
+   "replaces": null,
+   "icon": "images/technology_golden_horde/rotation_grazing.webp",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：牲畜围栏食物采集 +10%（不影响散羊）"
+  },
+  {
+   "id": "hre-devoutness",
+   "civ": "hre",
+   "name": "虔诚",
+   "resource": null,
+   "bonus": 5,
+   "effect": "percentAll",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/devoutness-3.png",
+   "category": "特色经济科技",
+   "level": null,
+   "note": "Inspired Villagers gather resources +5% faster and construct buildings and defenses +25% quicker."
+  },
+  {
+   "id": "japanese-tawara",
+   "civ": "japanese",
+   "name": "编织袋",
+   "resource": "food",
+   "bonus": 25,
+   "effect": "percent",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/tawara-1.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：浆果采集 +25%；携带 +3、移速 +7% 的额外收益不计入；三项按本页加算叠加",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "sources": [
+    "berries"
+   ],
+   "replaces": null
+  },
+  {
+   "id": "japanese-takezaiku",
+   "civ": "japanese",
+   "name": "竹细工",
+   "resource": "food",
+   "bonus": 25,
+   "effect": "percent",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/takezaiku-2.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：浆果采集 +25%；携带 +3、移速 +7% 的额外收益不计入；三项按本页加算叠加",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "sources": [
+    "berries"
+   ],
+   "replaces": null
+  },
+  {
+   "id": "japanese-fudasashi",
+   "civ": "japanese",
+   "name": "札差",
+   "resource": "food",
+   "bonus": 25,
+   "effect": "percent",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/fudasashi-3.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：浆果采集 +25%；携带 +3、移速 +7% 的额外收益不计入；三项按本页加算叠加",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "sources": [
+    "berries"
+   ],
+   "replaces": null
+  },
+  {
+   "id": "jin-mohe-ancestry",
+   "civ": "jin",
+   "name": "靺鞨世系",
+   "resource": "food",
+   "bonus": 20,
+   "effect": "percent",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": null,
+   "sources": [
+    "deer",
+    "boar"
+   ],
+   "replaces": null,
+   "icon": "images/aoe4world/mohe-ancestry-1.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：村民狩猎（鹿 / 野猪）+20%；与「狩猎传统」同选按参考版只计一份 20%（叠加未核实）",
+   "exclusiveGroup": "jin-hunt"
+  },
+  {
+   "id": "jin-hunting-tradition",
+   "civ": "jin",
+   "name": "狩猎传统",
+   "resource": "food",
+   "bonus": 20,
+   "effect": "percent",
+   "ageBonuses": null,
+   "sources": [
+    "deer",
+    "boar"
+   ],
+   "icon": "images/aoe4world/hunting-tradition-2.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：村民狩猎（鹿 / 野猪）+20%；与「靺鞨世系」同选按参考版只计一份 20%（叠加未核实）",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "replaces": null,
+   "exclusiveGroup": "jin-hunt"
+  },
+  {
+   "id": "jin-draft-horses",
+   "civ": "jin",
+   "name": "重型马",
+   "resource": "wood",
+   "bonus": 15,
+   "effect": "percent",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": null,
+   "sources": null,
+   "replaces": null,
+   "icon": "images/aoe4world/draft-horses-3.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：村民伐木 +15%；携带量 +10 的额外往返收益不计入（同参考版）"
+  },
+  {
+   "id": "mongol-survival-improved",
+   "civ": "mongols",
+   "name": "强化生存技术",
+   "resource": "food",
+   "bonus": 25,
+   "effect": "replacePercent",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": null,
+   "sources": [
+    "deer",
+    "boar"
+   ],
+   "replaces": "upgrade_econ_villager_hunting_gear_1",
+   "icon": "images/aoe4world/survival-techniques-improved-1.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：狩猎（鹿/野猪）最终 +25%；若已研究生存技术，强化版只再 +10%（总数仍是 25%）"
+  },
+  {
+   "id": "mongol-broadax-improved",
+   "civ": "mongols",
+   "name": "强化双阔斧",
+   "resource": "wood",
+   "bonus": 35,
+   "effect": "replacePercent",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": null,
+   "sources": null,
+   "replaces": null,
+   "icon": "images/aoe4world/double-broadax-improved-2.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：木材最终 +35%；若已研究双阔斧，强化版只再 +20%（总数仍是 35%）"
+  },
+  {
+   "id": "mongol-pick-improved",
+   "civ": "mongols",
+   "name": "强化特制矿锄",
+   "resource": "gold",
+   "bonus": 35,
+   "effect": "replacePercent",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": null,
+   "sources": null,
+   "replaces": null,
+   "icon": "images/aoe4world/specialized-pick-improved-2.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：黄金最终 +35%；若已研究特制矿锄，强化版只再 +20%（总数仍是 35%）；石料同理，暂只折算黄金"
+  },
+  {
+   "id": "mongol-horticulture-improved",
+   "civ": "mongols",
+   "name": "强化园艺学",
+   "resource": "food",
+   "bonus": 30,
+   "effect": "replacePercent",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "ageBonuses": null,
+   "sources": [
+    "berries",
+    "sheep",
+    "farm",
+    "cattle",
+    "fish",
+    "stockyard"
+   ],
+   "replaces": null,
+   "icon": "images/aoe4world/horticulture-improved-2.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：非狩猎食物最终 +30%；若已研究园艺学，强化版只再 +20%（总数仍是 30%）"
+  },
+  {
+   "id": "sengoku-daimyo-tawara",
+   "civ": "sengoku-daimyo",
+   "name": "编织袋",
+   "resource": "food",
+   "bonus": 25,
+   "effect": "percent",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/tawara-1.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：村民浆果采集 +25%；携带 +3、移速 +7% 的额外收益不计入",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "sources": [
+    "berries"
+   ],
+   "replaces": null
+  },
+  {
+   "id": "sengoku-daimyo-takezaiku",
+   "civ": "sengoku-daimyo",
+   "name": "竹细工",
+   "resource": "food",
+   "bonus": 25,
+   "effect": "percent",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/takezaiku-2.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：村民浆果采集 +25%；携带 +3、移速 +7% 的额外收益不计入",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "sources": [
+    "berries"
+   ],
+   "replaces": null
+  },
+  {
+   "id": "sengoku-daimyo-fudasashi",
+   "civ": "sengoku-daimyo",
+   "name": "札差",
+   "resource": "food",
+   "bonus": 25,
+   "effect": "percent",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/fudasashi-3.png",
+   "category": "文明被动/技能",
+   "level": null,
+   "note": "游戏数据：村民浆果采集 +25%；携带 +3、移速 +7% 的额外收益不计入",
+   "food": null,
+   "wood": null,
+   "stone": null,
+   "gold": null,
+   "sources": [
+    "berries"
+   ],
+   "replaces": null
+  },
+  {
+   "id": "upgrade_bondi_wood_gather_vik",
+   "civ": "vikings",
+   "name": "邦地护林员",
+   "resource": "wood",
+   "bonus": 10,
+   "effect": "percent",
+   "ageBonuses": null,
+   "sources": null,
+   "icon": "images/game_technology_graduated/wood_gather_1.webp",
+   "category": "长矛兵科技",
+   "level": null,
+   "note": null
+  },
+  {
+   "id": "upgrade_economy_farmathr_vik",
+   "civ": "vikings",
+   "name": "法马瑟尔",
+   "resource": "food",
+   "bonus": 25,
+   "effect": "percent",
+   "ageBonuses": null,
+   "sources": null,
+   "icon": "images/technology_vikings/farmathr.webp",
+   "category": "经济科技",
+   "level": null,
+   "note": null
+  },
+  {
+   "id": "vikings-bee-skeps",
+   "civ": "vikings",
+   "name": "蜂箱",
+   "resource": "gold",
+   "bonus": null,
+   "effect": "none",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/bee-skeps-1.png",
+   "category": "特色经济科技",
+   "level": null,
+   "note": "Generates 50 Gold per minute. Increases Longhouse health by 500. Limited to 6 Bee Skep upgraded Longhouses."
+  },
+  {
+   "id": "upgrade_longhouse_farmstead_vik",
+   "civ": "vikings",
+   "name": "农庄",
+   "resource": "food",
+   "bonus": 50,
+   "effect": "percent",
+   "ageBonuses": null,
+   "sources": null,
+   "icon": "images/game_technology_graduated/food_gather_1.webp",
+   "category": "长屋升级",
+   "level": null,
+   "note": null
+  },
+  {
+   "id": "vikings-sunstones",
+   "civ": "vikings",
+   "name": "太阳石",
+   "resource": null,
+   "bonus": null,
+   "effect": "none",
+   "ageBonuses": null,
+   "icon": "images/aoe4world/sunstones-2.png",
+   "category": "特色经济科技",
+   "level": null,
+   "note": "Increases ship vision range by +50% and movement speed by +15%."
+  }
+ ]
+}

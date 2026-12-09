@@ -1,0 +1,190 @@
+{
+  "id": "preset-french-PPAwgpFY7tvzkmhHS1N5",
+  "name": "FRE | 1TC | 封建压制 | 骑兵学校",
+  "civilization": "french",
+  "matchup": "",
+  "author": "exe",
+  "source": "https://aoe4guides.com/builds/PPAwgpFY7tvzkmhHS1N5",
+  "description": "基于 Beasty 的攻略。\n在封建时代打。\n生产建筑之间留出空位，方便后期再加主楼。\n对 DEL 用 1 TC\n对 FRE、HRE、CHI、OTT 用 1 或 2 TC\n说明：\n村民数按描述完成所有步骤后的目标值。\n时间点是每步的触发时机，也可作为参考基准。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s1",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s1-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/sheep.webp}}（直到 7）\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}（直到 4）"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s2-n1",
+          "text": "可选：\n所有采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{resources/deer.webp}}（对 {{flags/english.webp}} {{flags/mongols.webp}} {{flags/ottomans.webp}} 除外）\n研究 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s3",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 4,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s3-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/sheep.webp}}（直到 10）\n{{general/rally.webp}} {{images/unit_worker/villager.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s4",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s4-n1",
+          "text": "{{ages/age_2.webp}} 用 {{images/landmark_french/school-of-cavalry.webp}}，配 4 个 {{images/unit_worker/villager.webp}}（从 {{resources/wood.webp}} 抽）\n研究 {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/forestry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s5",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s5-n1",
+          "text": "升到 {{ages/age_2.webp}} 后，{{general/build.webp}} {{images/unit_french/royal-knight-2.webp}}\n研究 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s6",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s6-n1",
+          "text": "立刻把 {{images/unit_french/royal-knight-2.webp}} 派过全图\n查看对手的 {{resources/gold.webp}} 和 {{resources/stone.webp}}，那里更适合 Attack Move\n{{general/build.webp}} {{images/building_military/archery-range.webp}} 来针对长矛兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s7",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s7-n1",
+          "text": "{{general/build.webp}} {{images/unit_french/royal-knight-2.webp}} {{images/unit_infantry/archer-2.webp}} 并施压，逼出对手的闲置时间\n{{general/build.webp}} {{images/building_technology/blacksmith.webp}} {{images/building_military/stable.webp}}\n研究 {{images/technology_military/bloomery.webp}} {{images/technology_military/steeled-arrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s8",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 18,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s8-n1",
+          "text": "研究 {{images/technology_french/chivalry.webp}} {{images/technology_economy/specialized-pick.webp}}\n把 {{images/unit_worker/villager.webp}} 安全地留在图上，继续扩大领先\n每 5 个 {{images/unit_worker/villager.webp}} 一组，{{general/build.webp}} {{images/building_defensive/outpost.webp}} 建在 {{resources/food.webp}} {{resources/berries.webp}} {{resources/deer.webp}} 旁"
+        }
+      ]
+    },
+    {
+      "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s9",
+      "age": 2,
+      "villagerCount": 45,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 18,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 720,
+      "notes": [
+        {
+          "id": "preset-french-PPAwgpFY7tvzkmhHS1N5-s9-n1",
+          "text": "研究 {{images/technology_military/iron-undermesh.webp}} {{images/technology_economy/horticulture.webp}}\n准备 Attack Move，{{images/unit_infantry/archer-2.webp}} 用线列阵型"
+        }
+      ]
+    }
+  ]
+}

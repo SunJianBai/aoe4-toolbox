@@ -1,0 +1,355 @@
+{
+  "id": "preset-mongols-XM27UghrLid0EfSpfeJl",
+  "name": "New Player Guide to Mongols - Trigger/Action Version",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "Elforde",
+  "source": "https://aoe4guides.com/builds/XM27UghrLid0EfSpfeJl",
+  "description": "As basic as possible Mongol order for new players. Video below!\nThe goal is to be aggressive right from the Dark Age with a tower rush into mass Keshik and Archer. Alternatively, you can start with a fast pasture rather than tower rushing - check out the below video for more detail on the variations.\nOn the whole the Mongols have less of a refined order as the game is a bit more chaotic with the impact of different spawns + dark age aggression. Think of this as more of a guideline for what you're trying to achieve than a strict ! Again, see the video for details.\nGood luck!",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s1-n1",
+          "text": "Start\n----------------------------------------------------------------------------------------------------------------------------------\nPlace {{images/building_economy/town-center.webp}} by {{resources/wood.webp}}\n5 {{images/unit_worker/villager-mongols.webp}} nearest {{resources/tree.webp}} with the {{images/building_mongols/ger.webp}} --> 3 {{images/unit_worker/villager-mongols.webp}} main {{resources/tree.webp}} , 1 {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} , 1 {{images/unit_worker/villager-mongols.webp}} @ {{images/building_mongols/ovoo.webp}}\n1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}} --> {{resources/sheep.webp}}\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s2-n1",
+          "text": "150 {{resources/wood.webp}}\n----------------------------------------------------------------------------------------------------------------------------------\n{{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_military/barracks.webp}} @ {{images/building_mongols/ovoo.webp}} --> @ ennemy {{resources/gold.webp}} for {{images/building_defensive/outpost.webp}}\n{{images/building_military/barracks.webp}} {{general/rally.webp}} @ ennemy {{resources/gold.webp}}\n{{images/building_mongols/ger.webp}} @ {{resources/gold.webp}} ou {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s3-n1",
+          "text": "{{images/building_military/barracks.webp}} ready\n---------------------------------------------------------------------------------------------------------------------------------\n{{images/unit_infantry/spearman-1.webp}} X2"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s4-n1",
+          "text": "60 {{resources/food.webp}} 20 {{resources/wood.webp}}\n----------------------------------------------------------------------------------------------------------------------------------\n{{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s5-n1",
+          "text": "60 {{resources/food.webp}} 20 {{resources/wood.webp}} 80 {{resources/stone.webp}}\n----------------------------------------------------------------------------------------------------------------------------------\n{{images/unit_infantry/spearman-1.webp}} X2"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s6",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s6-n1",
+          "text": "150 {{resources/wood.webp}}\n----------------------------------------------------------------------------------------------------------------------------------\n3 {{images/unit_worker/villager-mongols.webp}} {{resources/tree.webp}} @ {{resources/gold.webp}}\n1 {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} @ {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s7-n1",
+          "text": "{{images/unit_worker/villager-mongols.webp}} @ennemy {{resources/gold.webp}}\n----------------------------------------------------------------------------------------------------------------------------------\n{{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_defensive/outpost.webp}} @ennemy {{resources/gold.webp}} --> @ {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s8-n1",
+          "text": "12 {{images/unit_worker/villager-mongols.webp}} {{resources/food.webp}}\n----------------------------------------------------------------------------------------------------------------------------------\nNe pas queue le {{images/unit_worker/villager-mongols.webp}} suivant\n{{general/rally.webp}} {{resources/tree.webp}}\nPréparer 6 {{images/unit_worker/villager-mongols.webp}} dans groupe de controle pour Age Up"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s9-n1",
+          "text": "400 {{resources/food.webp}} 200 {{resources/gold.webp}}\n----------------------------------------------------------------------------------------------------------------------------------\n6 {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} {{general/build.webp}} {{images/landmark_mongols/deer-stones.webp}} --> 5 {{images/unit_worker/villager-mongols.webp}} @ {{resources/sheep.webp}} , 1 {{images/unit_worker/villager-mongols.webp}} @ {{resources/gold.webp}}\n1 {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} @ {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s10",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s10-n1",
+          "text": "25 {{resources/wood.webp}} 75 {{resources/gold.webp}}\n----------------------------------------------------------------------------------------------------------------------------------\n{{images/technology_mongols/superior-mobility.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s11-n1",
+          "text": "{{ages/age_2.webp}}\n---------------------------------------------------------------------------------------------------------------------------------\n{{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} {{general/build.webp}} {{images/building_military/stable.webp}}\n{{images/technology_defensive/arrow-slits.webp}} on {{images/building_defensive/outpost.webp}}\n{{images/building_military/barracks.webp}} upgrade {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s12",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s12-n1",
+          "text": "7 {{images/unit_worker/villager-mongols.webp}} {{resources/wood.webp}}\n---------------------------------------------------------------------------------------------------------------------------------\n{{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s13",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s13-n1",
+          "text": "50 {{resources/wood.webp}} 150 {{resources/gold.webp}}\n---------------------------------------------------------------------------------------------------------------------------------\n{{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s14",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s14-n1",
+          "text": "{{images/building_military/stable.webp}} ready\n---------------------------------------------------------------------------------------------------------------------------------\n{{images/unit_mongols/keshik-2.webp}} X2"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s15",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s15-n1",
+          "text": "12 {{images/unit_worker/villager-mongols.webp}} {{resources/food.webp}}\n---------------------------------------------------------------------------------------------------------------------------------\n{{general/rally.webp}} {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s16",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s16-n1",
+          "text": "200 {{resources/wood.webp}}\n---------------------------------------------------------------------------------------------------------------------------------\n5 {{images/unit_worker/villager-mongols.webp}} {{resources/sheep.webp}} {{general/build.webp}} {{images/building_defensive/outpost.webp}} @ {{resources/deer.webp}} --> {{general/build.webp}} {{images/building_mongols/ger.webp}}\n{{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s17",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s17-n1",
+          "text": "150 {{resources/wood.webp}}\n---------------------------------------------------------------------------------------------------------------------------------\n{{general/build.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s18",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-XM27UghrLid0EfSpfeJl-s18-n1",
+          "text": "Add {{images/building_technology/blacksmith.webp}} when able and research {{images/technology_military/steeled-arrow.webp}} + {{images/technology_military/iron-undermesh.webp}} . Slowly add {{images/building_mongols/pasture.webp}} while being aggressive."
+        }
+      ]
+    }
+  ]
+}

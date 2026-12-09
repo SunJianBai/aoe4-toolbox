@@ -1,0 +1,173 @@
+{
+  "id": "preset-scots-UKoPjtsbOrfRwydUySsG",
+  "name": "黑暗时代牛群发育 - 双城镇中心",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "Mango",
+  "source": "https://aoe4guides.com/builds/UKoPjtsbOrfRwydUySsG",
+  "description": "用牛把安全的浆果丛吃满，5:48 补出第二个城镇中心，贪出经济领先。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s1-n1",
+          "text": "立刻 {{general/build.webp}} {{images/building_scots/tower-house.webp}} 塔屋到 {{resources/berries.webp}} 浆果上，然后回 {{resources/sheep.webp}} 羊\n{{images/unit_scots/highland-cattle.webp}} 高地牛放去 {{resources/berries.webp}} 浆果"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s2-n1",
+          "text": "调 2 个 {{images/unit_worker/villager.webp}} 村民去 {{resources/tree.webp}} 树林砍 25 木材，然后回 {{resources/sheep.webp}} 羊"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s3-n1",
+          "text": "调 3 个 {{images/unit_worker/villager.webp}} 村民去 {{resources/gold.webp}} 采黄金，并造 {{images/building_economy/mining-camp.webp}} 采矿场"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 73,
+      "notes": [
+        {
+          "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s4-n1",
+          "text": "排 5 头 {{images/unit_scots/highland-cattle.webp}} 高地牛到 {{resources/berries.webp}} 浆果"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 100,
+      "notes": [
+        {
+          "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s5-n1",
+          "text": "调 3 个 {{images/unit_worker/villager.webp}} 村民去 {{resources/tree.webp}} 树林，然后 {{resources/wood.webp}} 木材造 {{images/building_economy/lumber-camp.webp}} 伐木场"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s6",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 6,
+        "gold": 0,
+        "stone": 7,
+        "builder": 4
+      },
+      "timeSeconds": 214,
+      "notes": [
+        {
+          "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s6-n1",
+          "text": "{{ages/age_2.webp}} {{images/landmark_scots/stone-of-destiny.webp}} 命运之石：用 4 个 {{resources/food.webp}} 食物 {{images/unit_worker/villager.webp}} 村民升时代\n另 4 个 {{resources/food.webp}} 食物 {{images/unit_worker/villager.webp}} 村民去 {{resources/stone.webp}} 石料并造 {{images/building_economy/mining-camp.webp}} 采矿场\n3 个 {{resources/gold.webp}} 采金 {{images/unit_worker/villager.webp}} 村民转去 {{resources/stone.webp}} 石料"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 326,
+      "notes": [
+        {
+          "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s7-n1",
+          "text": "{{ages/age_2.webp}} 升好时代\n立刻开 {{images/building_economy/town-center.webp}} 城镇中心"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 348,
+      "notes": [
+        {
+          "id": "preset-scots-UKoPjtsbOrfRwydUySsG-s8-n1",
+          "text": "{{images/building_economy/town-center.webp}} 城镇中心完成，{{images/unit_worker/villager.webp}} 村民全程参与建造"
+        }
+      ]
+    }
+  ]
+}

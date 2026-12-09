@@ -1,0 +1,168 @@
+{
+  "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP",
+  "name": "Beasty 新 2TC KT",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "lxwrncx",
+  "source": "https://aoe4guides.com/builds/57Ka8nOoGXLimRBp61zP",
+  "description": "AOE4 全新最佳 2TC 圣殿骑士团 骑士团流程攻略",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s1-n1",
+          "text": "6 个去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s2-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/gold.webp}} 直到 2 个，前两个造 {{images/building_economy/house.webp}} 和 {{images/building_economy/mining-camp.webp}}，然后 {{general/rally.webp}} 到 {{resources/wood.webp}}（如果是散树，平均分配）"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s3-n1",
+          "text": "黄金到 200 {{resources/gold.webp}} 时（通常是第 4 个伐木村民的节点），把采金村民调去 {{resources/wood.webp}}，然后 {{general/rally.webp}} 到 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 7,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s4-n1",
+          "text": "升时代时（15 村民），把所有采食物的村民调去采石"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s5",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s5-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/sheep.webp}}，强制交资源，把所有采 {{resources/stone.webp}} 的村民调去 {{general/build.webp}} 第二个 TC，通常建在鹿群处"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s6-n1",
+          "text": "造第二个 TC 期间把所有伐木村民调去 {{resources/food.webp}}。食物够出兵后，再调回 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s7-n1",
+          "text": "一个 TC {{general/rally.webp}} 放 {{resources/food.webp}}，另一个 TC {{general/rally.webp}} 放 {{resources/wood.webp}}，用侦察兵看对手出克制兵种"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-57Ka8nOoGXLimRBp61zP-s8-n1",
+          "text": "军队成型稳住后，目标升时代，之后整局保持 8-12 人采石，造堡垒守住薄弱区域和裸露资源"
+        }
+      ]
+    }
+  ]
+}

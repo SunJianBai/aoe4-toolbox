@@ -1,0 +1,230 @@
+{
+  "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf",
+  "name": "蒙古黑暗时代压制",
+  "civilization": "mongols",
+  "matchup": "",
+  "author": "barbarossa",
+  "source": "https://aoe4guides.com/builds/CjlwJ9e8ONPIoTO5f2Mf",
+  "description": "Valdemar 黑暗时代压制",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s1-n1",
+          "text": "{{images/building_mongols/ger.webp}} 放在 {{resources/tree.webp}} 旁，配 5 {{images/unit_worker/villager-mongols.webp}} ，1 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}} ，{{images/building_economy/town-center.webp}} 放林线上，{{images/unit_mongols/khan-1.webp}} 开移速去侦察对手。看黄金在前还是在后，也看一下木材。"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s2-n1",
+          "text": "{{images/building_mongols/ovoo.webp}} 的村民闲着时先去采食物，{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s3-n1",
+          "text": "{{resources/tree.webp}} 砍完后，3 个村民去 {{resources/wood.webp}} 、2 个去 {{resources/sheep.webp}} ，用采食物的空闲村民 {{general/build.webp}} {{images/building_military/barracks.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s4",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s4-n1",
+          "text": "出 3 个 {{images/unit_infantry/spearman-1.webp}} 需要木材。从 1 棵 {{resources/tree.webp}} 采木，10 木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s5",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 105,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s5-n1",
+          "text": "80 石料时在 {{images/unit_infantry/spearman-1.webp}} 上点双倍产能"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 123,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s6-n1",
+          "text": "带着 2 {{images/unit_infantry/spearman-1.webp}} ，拉上采 {{resources/food.webp}} 的 {{images/unit_worker/villager-mongols.webp}} 去 {{general/build.webp}} 塔。先单出 1 {{images/unit_infantry/spearman-1.webp}} ，之后再双倍出 {{images/unit_infantry/spearman-1.webp}} 。打采矿场，小心 {{images/building_economy/town-center.webp}} 的火力。尽量烧掉采矿场抢资源。建完塔后再派 {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 196,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s7-n1",
+          "text": "{{general/build.webp}} 塔，位置要好。{{images/unit_worker/villager-mongols.webp}} 重新分配，在采够 160 {{resources/wood.webp}} 之后。{{images/building_economy/town-center.webp}} {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s8",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 250,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s8-n1",
+          "text": "5 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/landmark_mongols/the-silver-tree.webp}} 。也可以建 {{images/landmark_mongols/deer-stones.webp}} ，但长期来看 {{images/landmark_mongols/the-silver-tree.webp}} 更适合长局。重新分配 {{images/unit_worker/villager-mongols.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s9",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 336,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s9-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} 。建议不要双倍出 {{images/unit_mongols/keshik-2.webp}} ，而是双倍出 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s10",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 393,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s10-n1",
+          "text": "把 {{images/landmark_mongols/the-silver-tree.webp}} 放在好位置"
+        }
+      ]
+    },
+    {
+      "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s11",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-mongols-CjlwJ9e8ONPIoTO5f2Mf-s11-n1",
+          "text": "{{general/build.webp}} {{images/building_military/archery-range.webp}} 和 {{images/building_technology/blacksmith.webp}} 。铁匠铺可以晚点，用全部石料双倍出 {{images/unit_infantry/archer-2.webp}} 。目标是 {{images/unit_infantry/spearman-1.webp}} {{images/unit_mongols/keshik-2.webp}} {{images/unit_infantry/archer-2.webp}} 三兵种组合，试着打勾引战术。骗对手长矛兵压上来，再用弓箭手点杀。"
+        }
+      ]
+    }
+  ]
+}

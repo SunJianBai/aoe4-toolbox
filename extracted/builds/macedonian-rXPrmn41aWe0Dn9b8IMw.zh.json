@@ -1,0 +1,208 @@
+{
+  "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw",
+  "name": "压制马其顿，鹿开局",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Piepet",
+  "source": "https://aoe4guides.com/builds/rXPrmn41aWe0Dn9b8IMw",
+  "description": "思路是黑暗时代吃鹿，打出早期封建压制，再顺利过渡到三本转刷 riddari。\n如果对蒙古/日本，太早出门不是好主意。\n如果对面是很被动的文明（比如马里），可以长矛一波。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s1-n1",
+          "text": "所有 {{images/unit_worker/villager.webp}} 吃 {{resources/sheep.webp}} ，然后派 1 个 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_macedonian/varangian_warcamp.webp}} 。\n把 {{general/rally.webp}} 设在 {{resources/gold.webp}} 给接下来 3 个 {{images/unit_worker/villager.webp}} （不去吃 {{resources/deer.webp}} 就只设 2 个）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s2-n1",
+          "text": "看到 {{resources/deer.webp}} 群时，派 5 个 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/mill.webp}} 并拿 {{images/technology_economy/survival-techniques.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s3-n1",
+          "text": "把 {{general/rally.webp}} 设在 {{resources/sheep.webp}} 直到 {{ages/age_2.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 165,
+      "notes": [
+        {
+          "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s4-n1",
+          "text": "{{general/build.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}} ，用 4 个 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} ，把剩下的 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} 派去 {{resources/wood.webp}} ，然后 {{general/rally.webp}} 设在 {{resources/wood.webp}} 直到 8 个 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s5",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s5-n1",
+          "text": "当有 8 个 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} 时，{{general/rally.webp}} 切回 {{resources/sheep.webp}} 。\n然后运营出 {{images/unit_cavalry/horseman-1.webp}} + 克制对手的单位。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 300,
+      "notes": [
+        {
+          "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s6-n1",
+          "text": "尽早拿 {{images/technology_economy/wheelbarrow.webp}} 和 {{images/technology_economy/double-broadaxe.webp}} 。\n有机会时 {{general/build.webp}} {{images/building_macedonian/varangian_stronghold.webp}} ，用 1 个 {{resources/deer.webp}} {{images/unit_worker/villager.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}} ，用 1 个 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} 来拿被动白银。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s8",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 26,
+        "wood": 0,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s8-n1",
+          "text": "把 {{resources/wood.webp}} 上的 {{images/unit_worker/villager.webp}} 全部撤下，按 2:1 分到 {{resources/food.webp}} : {{resources/gold.webp}} 攒资源升 {{ages/age_3.webp}} （ {{resources/food.webp}} {{images/unit_worker/villager.webp}} 持续产 {{images/unit_worker/villager.webp}} 的不算在这 2:1 里）。"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s9",
+      "age": 2,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 0,
+        "gold": 11,
+        "stone": 0,
+        "builder": 12
+      },
+      "timeSeconds": 645,
+      "notes": []
+    },
+    {
+      "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s10",
+      "age": 3,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 7,
+        "gold": 15,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 685,
+      "notes": [
+        {
+          "id": "preset-macedonian-rXPrmn41aWe0Dn9b8IMw-s10-n1",
+          "text": "计划是回去补木材，出 {{images/building_religious/monastery.webp}} 和第二个 {{images/building_macedonian/varangian_stronghold.webp}} ，然后刷 {{images/unit_macedonian/riddari-3.webp}} 。"
+        }
+      ]
+    }
+  ]
+}

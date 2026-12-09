@@ -1,0 +1,222 @@
+{
+  "id": "preset-jin-FS0qQ2WQunDZfTyzutkC",
+  "name": "Knight rush in less than 4 minutes from \"These Are The Most BROKEN BUILDS For Team Games in AoE4 (ft. ‪@VortiX93‬ !)\"",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "Mxswat",
+  "source": "https://aoe4guides.com/builds/FS0qQ2WQunDZfTyzutkC",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s1-n1",
+          "text": "2 {{images/unit_jin/mounted-villager.webp}} on the TC REINDEERS and 1 {{images/unit_jin/mounted-villager.webp}} on {{resources/gold.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s2-n1",
+          "text": "{{general/rally.webp}} on the TC REINDEERS!"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} with {{resources/gold.webp}} {{images/unit_jin/mounted-villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s4",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s4-n1",
+          "text": "{{images/landmark_jin/great-pasture.webp}} with 2 {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s5-n1",
+          "text": "1 {{images/unit_worker/villager-china.webp}} on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s6-n1",
+          "text": "{{general/rally.webp}} on the TC REINDEERS! Untill 11"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s7-n1",
+          "text": "2 {{images/unit_jin/mounted-villager.webp}} on the {{images/landmark_jin/great-pasture.webp}} go to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s8-n1",
+          "text": "make 1 {{images/unit_jin/iron-pagoda.webp}} fast! Go harass!"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s9-n1",
+          "text": "{{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s10",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s10-n1",
+          "text": "Make some {{images/unit_jin/mohe-tribesman.webp}} to counter the eventual spears and good luck"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s11",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-FS0qQ2WQunDZfTyzutkC-s11-n1",
+          "text": "Eventually you want a {{images/building_technology/blacksmith.webp}} to get {{images/technology_military/iron-undermesh.webp}} to dive"
+        }
+      ]
+    }
+  ]
+}

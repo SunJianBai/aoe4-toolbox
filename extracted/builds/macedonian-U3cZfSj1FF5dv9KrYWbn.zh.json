@@ -1,0 +1,209 @@
+{
+  "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn",
+  "name": "马其顿王朝封建一波流",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Edz",
+  "source": "https://aoe4guides.com/builds/U3cZfSj1FF5dv9KrYWbn",
+  "description": "封建时代压制对手，约 10 分钟赢下比赛",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s1-n1",
+          "text": "前 6 个去 {{resources/sheep.webp}} 吃羊，1 个 {{general/build.webp}} 瓦兰吉战营 {{images/building_macedonian/varangian_warcamp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s2",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s2-n1",
+          "text": "接下来 3 个去 {{resources/gold.webp}} 采黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s3-n1",
+          "text": "再 3 个回去采 {{resources/sheep.webp}} 食物，约 2:15 时抽 3 个去 {{general/build.webp}} 大竞技场 {{images/landmark_byzantines/imperial-hippodrome-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 3
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s4-n1",
+          "text": "再调 1 个村民去采黄金，之后把新村民的集结点设到木材"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s5",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 5,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s5-n1",
+          "text": "继续把村民分配到木材和黄金。在浆果旁 {{general/build.webp}} 磨坊 {{images/building_economy/mill.webp}} 并研究职业侦察兵 {{images/technology_economy/professional-scouts.webp}} ，大竞技场 {{images/landmark_byzantines/imperial-hippodrome-1.webp}} 一完成就开始出侦察兵。{{general/build.webp}} 到 5 个侦察兵（含大竞技场白给的 1 个）"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s6-n1",
+          "text": "按需 {{general/build.webp}} 房屋，职业侦察兵 {{images/technology_economy/professional-scouts.webp}} 完成后开始采 {{resources/deer.webp}} 鹿"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s7",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s7-n1",
+          "text": "按这个顺序研究经济科技：{{images/technology_economy/survival-techniques.webp}} {{images/technology_economy/double-broadaxe.webp}} {{images/technology_economy/wheelbarrow.webp}} {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s8",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 7,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 385,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s8-n1",
+          "text": "木材到 100 时 {{general/build.webp}} 瓦兰吉军械库 {{images/building_macedonian/varangian_arsenal.webp}} ，再攒 200 木材 {{general/build.webp}} 瓦兰吉要塞 {{images/building_macedonian/varangian_stronghold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s9",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 495,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s9-n1",
+          "text": "有 200 木材就继续造瓦兰吉要塞 {{images/building_macedonian/varangian_stronghold.webp}} ，并持续 {{general/build.webp}} 瓦兰吉卫队 {{images/unit_macedonian/varangian-2.webp}} 和 {{images/unit_cavalry/horseman-1.webp}} 骑手"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s10",
+      "age": 2,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 5,
+        "gold": 9,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 585,
+      "notes": [
+        {
+          "id": "preset-macedonian-U3cZfSj1FF5dv9KrYWbn-s10-n1",
+          "text": "研究 {{images/technology_macedonian/butted-chainmail-2.webp}} {{images/technology_macedonian/pattern-welding-2.webp}} ，约 10 分钟时用 {{images/unit_macedonian/varangian-2.webp}} 瓦兰吉卫队和 {{images/unit_cavalry/horseman-1.webp}} 骑手进攻对手"
+        }
+      ]
+    }
+  ]
+}

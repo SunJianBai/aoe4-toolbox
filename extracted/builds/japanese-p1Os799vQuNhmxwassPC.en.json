@@ -1,0 +1,303 @@
+{
+  "id": "preset-japanese-p1Os799vQuNhmxwassPC",
+  "name": "DeMu's 2TC Japan Build",
+  "civilization": "japanese",
+  "matchup": "",
+  "author": "MonoChrome",
+  "source": "https://aoe4guides.com/builds/p1Os799vQuNhmxwassPC",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s1-n1",
+          "text": "Queue villager, rally to Sheep till 4"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s2",
+      "age": 1,
+      "villagerCount": 2,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s2-n1",
+          "text": "2 to Sheep"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 4,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s3-n1",
+          "text": "4 to House + Forge, then to Stone"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s4",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s4-n1",
+          "text": "TC rally 1 villager to stone"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s5-n1",
+          "text": "Rally to Sheep till 11 villagers"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s6-n1",
+          "text": "5 from Stone to Wood (Straggler Tree), reached 200 Gold farming Stone"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s7-n1",
+          "text": "5 from Sheep to {{general/build.webp}} Kura Storehouse"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s8-n1",
+          "text": "2 from Sheep to Wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s9",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s9-n1",
+          "text": "TC rally to Wood till 11"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s10",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s10-n1",
+          "text": "1 Sheep to {{general/build.webp}} House, then back to Wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s11",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 12
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s11-n1",
+          "text": "12 villagers to {{general/build.webp}} second TC near Gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s12-n1",
+          "text": "TC rally to sheep, 4 from wood to {{general/build.webp}} Lumber Camp"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s13",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s13-n1",
+          "text": "8 to gold, 4 to wood from second TC"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s14",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s14-n1",
+          "text": "Both TC rally to wood"
+        }
+      ]
+    },
+    {
+      "id": "preset-japanese-p1Os799vQuNhmxwassPC-s15",
+      "age": 2,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 8,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-japanese-p1Os799vQuNhmxwassPC-s15-n1",
+          "text": "{{general/build.webp}} 2 Barracks with 8 villagers from Wood then house then to Berries"
+        }
+      ]
+    }
+  ]
+}

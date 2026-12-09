@@ -1,0 +1,153 @@
+{
+  "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc",
+  "name": "Beasty's 1TC AdminWing",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "Kaylx3",
+  "source": "https://aoe4guides.com/builds/c4cXnDbTexZMjCBqhIcc",
+  "description": "I started to play aoe4 since spring and I'm trying to main abbassid (in platinum currently)\nIn my level I struggle a lot against more aggressive faction since most of the are done for 2 TC. And if I improvise 1 TC (ex: against ZhuXhi) I end up defending but still behind.\nSo in order to learn more I'm typing this one here so I can memorize it and improvise on top of it.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s1-n1",
+          "text": "5 on {{resources/berries.webp}}\n1 vil shift click {{general/build.webp}} {{images/building_economy/house.webp}} then {{images/landmark_abbasid/house-of-wisdom.webp}} then to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s2-n1",
+          "text": "{{general/rally.webp}} to {{resources/berries.webp}} to 7 {{images/unit_worker/villager-abbasid.webp}}\n{{general/rally.webp}} 2 {{images/unit_worker/villager-abbasid.webp}} on {{resources/gold.webp}} then back to food till Age Up"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s3-n1",
+          "text": "Age Up {{images/landmark_abbasid/trade-wing.webp}} (admin wing)\nGet 5 {{images/unit_worker/villager-abbasid.webp}} from {{resources/berries.webp}} to {{resources/wood.webp}}\nbalance {{general/rally.webp}} between {{resources/food.webp}} and"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s4",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s4-n1",
+          "text": "age up done -> {{images/technology_abbasid/fresh-foodstuffs.webp}} {{images/technology_economy/double-broadaxe.webp}}\n{{images/building_military/stable.webp}} when able"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s5",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 8,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s5-n1",
+          "text": "{{images/technology_economy/horticulture.webp}} stay at 8 {{images/unit_worker/villager-abbasid.webp}} on {{resources/wood.webp}} for now ( {{general/rally.webp}} on {{resources/food.webp}} )\nStart {{images/unit_cavalry/horseman-1.webp}} prod"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s6",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 370,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s6-n1",
+          "text": "Get 2 more military building (either more {{images/building_military/stable.webp}} or {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}} )\nGoldenagetier1 {{images/technology_economy/wheelbarrow.webp}} from now never get more than 10 - 12 {{images/unit_worker/villager-abbasid.webp}} on {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s7",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 12,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "preset-abbasid-c4cXnDbTexZMjCBqhIcc-s7-n1",
+          "text": "{{images/building_technology/blacksmith.webp}} and upgrade what you need and fight like hell (have always a few Archer camel rider also)\nWhen you need to age up go 15 {{images/unit_worker/villager-abbasid.webp}} on {{resources/gold.webp}} (from wood)\nEnd game comp example {{images/unit_abbasid/ghulam-3.webp}} {{images/unit_cavalry/lancer-3.webp}} {{images/unit_infantry/archer-2.webp}} (always have one/2 camel unit in)"
+        }
+      ]
+    }
+  ]
+}

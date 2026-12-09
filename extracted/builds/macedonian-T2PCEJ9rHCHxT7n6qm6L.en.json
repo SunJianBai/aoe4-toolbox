@@ -1,0 +1,204 @@
+{
+  "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L",
+  "name": "Macedonian fast imperial cataphract spam",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "JampiX",
+  "source": "https://aoe4guides.com/builds/T2PCEJ9rHCHxT7n6qm6L",
+  "description": "Naked fast Imperial through Hippodrome, Golden Horn Tower and Palatine School, then endless Cataphract batches off silver. Once in Imperial you mine only gold and stone and buy any food or wood you need from the market. Delay the opponent with the free Hippodrome units and crossbows; against an aggressive Feudal civ like French delay the gold and add a barracks (Varangian Arsenal) first.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}} ; if {{images/unit_cavalry/scout.webp}} finds closest {{resources/deer.webp}} -> {{images/technology_economy/survival-techniques.webp}} ; else stay on {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s2-n1",
+          "text": "7th {{general/build.webp}} {{images/building_economy/house.webp}} -> {{resources/sheep.webp}} ; next 4 -> {{resources/gold.webp}} , then {{general/rally.webp}} {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s3",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s3-n1",
+          "text": "4 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_byzantines/imperial-hippodrome-1.webp}} ; next 3 -> {{resources/tree.webp}} ; then {{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s4",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s4-n1",
+          "text": "2 -> {{resources/gold.webp}} (6 total), 2 -> {{resources/sheep.webp}} ; {{resources/wood.webp}} into {{images/building_macedonian/varangian_warcamp.webp}} + {{images/technology_economy/specialized-pick.webp}}\nAgainst {{flags/french.webp}} or similar {{general/build.webp}} {{images/building_macedonian/varangian_arsenal.webp}} for {{images/unit_macedonian/atgeir-1.webp}} ; Force idle time with free {{images/unit_macedonian/hippodrome_scout.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s5",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s5-n1",
+          "text": "8 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_byzantines/golden-horn-tower-2.webp}} near {{resources/stone.webp}} or {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s6",
+      "age": 3,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s6-n1",
+          "text": "8 {{images/landmark_byzantines/golden-horn-tower-2.webp}} {{images/unit_worker/villager.webp}} -> {{resources/gold.webp}} (14 total); {{general/build.webp}} {{images/building_economy/market.webp}}\n{{images/technology_economy/shaft-mining.webp}} + {{images/technology_macedonian/scale-barding-2.webp}} ; buy {{resources/food.webp}} with floating {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s7",
+      "age": 3,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 14,
+        "stone": 0,
+        "builder": 8
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s7-n1",
+          "text": "{{general/build.webp}} {{images/landmark_byzantines/palatine-school-3.webp}} with 8 {{resources/food.webp}} {{images/unit_worker/villager.webp}} ; protect base with free {{images/unit_infantry/crossbowman-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s8",
+      "age": 4,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 16,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s8-n1",
+          "text": "Queue {{images/unit_macedonian/palatine_cataphracts.webp}} with silver; {{general/rally.webp}} {{resources/gold.webp}} + {{resources/stone.webp}} , keep 3 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s9",
+      "age": 4,
+      "villagerCount": 37,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 18,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s9-n1",
+          "text": "Spam {{images/unit_macedonian/palatine_cataphracts.webp}} ; take {{resources/relics.webp}} + {{resources/sacred_sites.webp}} and heal with {{images/unit_religious/monk-3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s10",
+      "age": 4,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 20,
+        "stone": 12,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-T2PCEJ9rHCHxT7n6qm6L-s10-n1",
+          "text": "Elite {{images/unit_infantry/crossbowman-3.webp}} , {{general/build.webp}} {{images/building_defensive/keep.webp}} around the map, then {{images/building_military/siege-workshop.webp}} to end"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy",
+  "name": "奥斯曼 1-3-1-1 (Beasty) Comandra 方案",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Comandra",
+  "source": "https://aoe4guides.com/builds/Fd0Y2MERgNSCzWNWKFLy",
+  "description": "https://www.youtube.com/watch?v=T-VYM1UBz4A\n我从这个视频整理的信息，按我希望看到的方式排了版。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s1-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s2-n1",
+          "text": "{{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} -> 第1个 {{images/building_economy/house.webp}}，Shift 回去继续 {{resources/sheep.webp}}（贴着城镇中心，中间0格）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s3",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s3-n1",
+          "text": "{{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} -> {{images/building_ottomans/military-school-1.webp}}，Shift 回去继续 {{resources/sheep.webp}}（与城镇中心对齐）+（贴着城镇中心，中间0格）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s4-n1",
+          "text": "{{resources/sheep.webp}} {{images/unit_worker/villager-ottomans.webp}} -> 第2个 {{images/building_economy/house.webp}}，Shift 回去继续 {{resources/sheep.webp}}（贴着城镇中心，中间0格）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s5",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 1,
+        "stone": 1,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s5-n1",
+          "text": "{{resources/sheep.webp}} 4个 {{images/unit_worker/villager-ottomans.webp}} -> {{images/landmark_ottomans/twin-minaret-medrese-1.webp}}，把4个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-ottomans.webp}} 转去 {{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}}，{{general/rally.webp}} {{resources/wood.webp}} 直到10个"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s6",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 1,
+        "stone": 1,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s6-n1",
+          "text": "{{resources/wood.webp}} {{images/unit_worker/villager-ottomans.webp}} -> 第3个 {{images/building_economy/house.webp}}，Shift 回去继续 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s7",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 10,
+        "gold": 1,
+        "stone": 2,
+        "builder": 4
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s7-n1",
+          "text": "采 {{resources/stone.webp}} 的 {{images/unit_worker/villager-ottomans.webp}} 再多采 100 {{resources/stone.webp}} 后转去 {{resources/gold.webp}}；10个 {{images/unit_worker/villager-ottomans.webp}} 采 {{resources/wood.webp}} 已到位，现在 {{general/rally.webp}} {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s8",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s8-n1",
+          "text": "升时代完成，放5个 {{images/unit_worker/villager-ottomans.webp}} 到 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} 采 {{resources/berries.webp}}，立刻 {{general/build.webp}} 第2个 {{images/building_ottomans/military-school-1.webp}}，用采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager-ottomans.webp}}（与城镇中心对齐）+（在第1个军事学校对面）+（贴着城镇中心，中间0格）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s9",
+      "age": 1,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 2,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s9-n1",
+          "text": "{{images/building_technology/blacksmith.webp}}（与城镇中心对齐）放在2个 {{images/building_ottomans/military-school-1.webp}} 中间"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s10",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s10-n1",
+          "text": "{{images/building_military/archery-range.webp}} {{images/building_military/stable.webp}} {{images/technology_economy/double-broadaxe.webp}}；如果对骑兵文明，就出 {{images/building_military/barracks.webp}} 而不是 {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s11",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s11-n1",
+          "text": "出了3个 {{images/unit_infantry/spearman-1.webp}} 后出1个 {{images/unit_ottomans/mehter-2.webp}}，来自 {{images/building_ottomans/military-school-1.webp}}，之后转产 {{images/unit_ottomans/sipahi-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s12",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s12-n1",
+          "text": "{{images/technology_economy/horticulture.webp}} 完成后，把1个 {{images/unit_worker/villager-ottomans.webp}} 从 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} 撤走"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s13",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-Fd0Y2MERgNSCzWNWKFLy-s13-n1",
+          "text": "你给对手的压力已经够大，他们不得不出兵。\n现在决定：是再补一个 {{images/building_military/stable.webp}} {{images/building_military/archery-range.webp}} 直接全押打到底，\n还是慢慢转 {{images/landmark_ottomans/mehmed-imperial-armory-2.webp}}"
+        }
+      ]
+    }
+  ]
+}

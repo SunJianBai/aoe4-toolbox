@@ -1,0 +1,173 @@
+{
+  "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C",
+  "name": "Beasty Ottoman Fast Castle",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "TyrusLunarspear",
+  "source": "https://aoe4guides.com/builds/4Z4DOnRJ0MYGaUbodb7C",
+  "description": "Do it whenever the opponent isn't going for 2 TC (and who the fuck goes for 2 TC nowadays)",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s1-n1",
+          "text": "Send 5 {{images/unit_worker/villager-ottomans.webp}} to {{resources/stone.webp}} , 1 to {{resources/sheep.webp}}\n{{general/rally.webp}} to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 35,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s2-n1",
+          "text": "When the 5 {{resources/stone.webp}} {{images/unit_worker/villager-ottomans.webp}} are done, you will send them to gather from a {{resources/tree.webp}} once, and go to sheep\nNext {{images/unit_worker/villager-ottomans.webp}} that comes out of TC will {{general/build.webp}} {{images/building_ottomans/military-school-1.webp}} then go to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s3-n1",
+          "text": "1 {{images/unit_worker/villager-ottomans.webp}} builds a {{images/building_economy/house.webp}}\n2 {{images/unit_worker/villager-ottomans.webp}} go to {{resources/gold.webp}} and {{general/build.webp}} a {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s4-n1",
+          "text": "Age up with 4 {{resources/food.webp}} {{images/unit_worker/villager-ottomans.webp}} on {{images/landmark_ottomans/twin-minaret-medrese-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 185,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s5-n1",
+          "text": "Remacro and {{general/rally.webp}} to {{resources/wood.webp}} until 12 (you will need to go on {{resources/tree.webp}} for a bit)\n{{general/build.webp}} a {{images/building_economy/house.webp}} when you can"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s6",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s6-n1",
+          "text": "5 {{images/unit_worker/villager-ottomans.webp}} go to {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} and gather {{resources/food.webp}} , 3 stay on {{resources/sheep.webp}}\n{{general/build.webp}} a {{images/building_military/barracks.webp}} placed smartly near {{images/building_ottomans/military-school-1.webp}} (you will need to add a {{images/building_technology/blacksmith.webp}} later)\nQueue 1 {{images/unit_ottomans/mehter-2.webp}} from {{images/building_ottomans/military-school-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s7",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 11,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 305,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s7-n1",
+          "text": "Queue {{images/technology_economy/wheelbarrow.webp}} at {{images/landmark_ottomans/twin-minaret-medrese-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 12,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-ottomans-4Z4DOnRJ0MYGaUbodb7C-s8-n1",
+          "text": "Add a {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    }
+  ]
+}

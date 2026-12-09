@@ -1,0 +1,480 @@
+{
+  "id": "preset-english-8fA9dUMzbweN2q8HOOOl",
+  "name": "英格兰 | 2 城镇中心 | 团队战",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Jockxtar",
+  "source": "https://aoe4guides.com/builds/8fA9dUMzbweN2q8HOOOl",
+  "description": "团队战（3v3 和 4v4）指南。\n速开 2 城镇中心，然后一边防守一边铺农田，尽早进城堡时代。\n我的其他英格兰 流程：\n- 长弓压制：https://aoe4guides.com/builds/vC5Syppv9hKEMxO9EIeQ\n- 快速帝王：https://aoe4guides.com/edit/IZRppjnrT0v7yJ2OEEjq",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} -> {{resources/sheep.webp}}\n{{general/rally.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s2-n1",
+          "text": "挑 1 个 {{resources/sheep.webp}} 上的 {{images/unit_worker/villager.webp}}\n等它交完 {{resources/food.webp}} ，派它去 {{general/build.webp}} {{images/building_economy/house.webp}} ，然后采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 25,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s3-n1",
+          "text": "第 1 个 {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}\n{{general/rally.webp}} -> {{resources/sheep.webp}} （10）"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 125,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s4-n1",
+          "text": "{{general/rally.webp}} -> {{resources/wood.webp}} （9）"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s5-n1",
+          "text": "队列里只有 1 个 {{images/unit_worker/villager.webp}} 时，强制交 {{resources/food.webp}} 来更早升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s6-n1",
+          "text": "2 个 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} -> {{images/landmark_english/council-hall.webp}} / {{images/landmark_english/abbey-of-kings.webp}} -> {{resources/gold.webp}}\n把 4 个 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} 转到 {{resources/stone.webp}}\n把 2 个 {{resources/sheep.webp}} {{images/unit_worker/villager.webp}} 转到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s7",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 3,
+        "builder": 3
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} ，用 1 个 {{resources/stone.webp}} {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s8",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s8-n1",
+          "text": "{{general/rally.webp}} -> {{resources/sheep.webp}} （8）"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s9",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s9-n1",
+          "text": "采够 300 {{resources/stone.webp}} 后，把 4 个 {{resources/stone.webp}} {{images/unit_worker/villager.webp}} 移到第二个 {{images/building_economy/town-center.webp}} 的位置"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s10-n1",
+          "text": "4 个 {{resources/stone.webp}} {{images/unit_worker/villager.webp}} + 4 个 {{resources/wood.webp}} {{images/unit_worker/villager.webp}} -> {{general/build.webp}} {{images/building_economy/town-center.webp}} -> {{resources/wood.webp}}\n如果鹿在安全位置就吃鹿，不然就 {{general/build.webp}} 围着它，保护 {{resources/gold.webp}} 和/或 {{resources/wood.webp}}\n用 {{images/unit_english/king-2.webp}} 保护 {{images/unit_worker/villager.webp}} ，防 {{flags/french.webp}} 和 {{flags/jeanne-darc.webp}} 前期的 {{images/unit_cavalry/knight-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s11",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 13,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 345,
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s11-n1",
+          "text": "一个 {{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/wood.webp}}\n另一个 {{images/building_economy/town-center.webp}} {{general/rally.webp}} -> {{resources/gold.webp}} （8）"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s12",
+      "age": 2,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 12
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s12-n1",
+          "text": "{{images/landmark_english/the-white-tower.webp}} 守 {{images/building_economy/farm.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s13",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s13-n1",
+          "text": "要保持良好的单位产量，你至少需要 4 片 {{images/building_economy/farm.webp}} ，所以 {{resources/wood.webp}} 尽量多拿。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s14",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s14-n1",
+          "text": "研究完经济科技升级后，记得研究 {{images/technology_english/armor-clad.webp}} ，然后转型出 {{images/unit_infantry/man-at-arms-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s15-n1",
+          "text": "开打前记得 {{general/build.webp}} {{images/building_defensive/outpost.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s16",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s16-n1",
+          "text": "记得最终研究 {{images/technology_english/network-of-citadels.webp}} ，在 {{images/landmark_english/the-white-tower.webp}} 。不用急，先拉一支大军更重要。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s17",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s17-n1",
+          "text": "你可以从 {{images/landmark_english/the-white-tower.webp}} 出骑兵和攻城武器来支援部队。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s18",
+      "age": 3,
+      "villagerCount": 50,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 32,
+        "wood": 12,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s18-n1",
+          "text": "<- 经济应该长这样"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s19",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s19-n1",
+          "text": "生产建筑：\n5 {{images/building_military/barracks.webp}} ；5 {{images/building_military/archery-range.webp}} ；2 {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s20",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s20-n1",
+          "text": "{{images/landmark_english/wynguard-palace.webp}} ：如果队伍有不错的地图控制。\n{{images/landmark_english/berkshire-palace.webp}} ：用来守住地图中央的资源，或防守狭窄的隘口。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s21",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s21-n1",
+          "text": "你应该有 7 片 {{images/building_economy/farm.webp}} 来维持单位不停产。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s22",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s22-n1",
+          "text": "尽快研发 {{images/technology_english/enclosures.webp}}\n然后升级 {{images/unit_infantry/man-at-arms-1.webp}} 和 {{images/unit_english/longbowman-2.webp}}\n{{images/building_technology/madrasa.webp}}：{{images/technology_military/incendiary-arrows.webp}} -> {{images/technology_military/elite-army-tactics.webp}} -> {{images/technology_military/silk-bowstrings.webp}} -> {{images/technology_military/biology.webp}} -> {{images/technology_military/siege-works.webp}}\n如果出 {{images/unit_english/longbowman-2.webp}} / {{images/unit_english/wynguard-ranger-4.webp}}，研发 {{images/technology_english/arrow-volley.webp}}（{{images/building_military/archery-range.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s23",
+      "age": 4,
+      "villagerCount": 106,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 56,
+        "wood": 30,
+        "gold": 10,
+        "stone": 10,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s23-n1",
+          "text": "<- 经济应该长这样"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s24",
+      "age": 4,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-8fA9dUMzbweN2q8HOOOl-s24-n1",
+          "text": "生产建筑：\n10 {{images/building_military/barracks.webp}}；5 {{images/building_military/archery-range.webp}}；10 {{images/building_military/stable.webp}}"
+        }
+      ]
+    }
+  ]
+}

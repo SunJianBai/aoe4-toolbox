@@ -1,0 +1,250 @@
+{
+  "id": "preset-french-338-feudal-allin",
+  "name": "French 3:38 Feudal All-in",
+  "civilization": "french",
+  "author": "Valdemar1902",
+  "description": "",
+  "source": "https://aoe4guides.com/builds/nU6qkr2Nm5AVL0yIZUsH",
+  "matchup": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "4d7a83f0-d615-4422-83a7-8036216f4f12",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "188ec672-745a-4bc5-84fc-6b134426e982",
+          "text": "All {{images/unit_worker/villager.webp}} to {{resources/sheep.webp}} (pull {{resources/sheep.webp}} close to TC & try to get 1 {{resources/sheep.webp}} back home to have 4 in total)"
+        }
+      ]
+    },
+    {
+      "id": "71e0f13b-1cb3-4e5f-9be8-6153bd742849",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 18,
+      "notes": [
+        {
+          "id": "e89fd23d-7833-4237-87cb-7344663f9c4c",
+          "text": "First {{images/unit_worker/villager.webp}} to {{general/build.webp}} a {{images/building_economy/house.webp}} and then to {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "8283be95-642a-45f0-b46a-2437929d845e",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 36,
+      "notes": [
+        {
+          "id": "42a358ab-a412-4f98-932c-abd3784bed6e",
+          "text": "3 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "bf7e7e3e-3982-4ae1-b16d-15156457d994",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 92,
+      "notes": [
+        {
+          "id": "9b3f1a3f-e582-44be-8e93-d9aea3cb4783",
+          "text": "Rally {{resources/sheep.webp}} until {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "8c0ba63b-4274-43c2-8eaa-aae96f577078",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "51184e7c-2646-4afe-a99a-5c2a6cfc8f9f",
+          "text": "Drop off all {{resources/food.webp}} and take 5 {{images/unit_worker/villager.webp}} to {{general/build.webp}} {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "cf4a50c8-2cda-4261-b3d9-b945687d33c6",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "a77548b2-a599-4539-ad8d-93aae1ff9c81",
+          "text": "Shift click the 5 {{images/unit_worker/villager.webp}} onto {{resources/wood.webp}} where they will {{general/build.webp}} {{images/building_economy/house.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "6d3c93da-3464-4299-bd18-acd347122188",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "01eaeb76-de46-4a76-bf45-01c33285bca7",
+          "text": "Keep rallying {{resources/food.webp}} until 11 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "325616fc-fe2b-4e69-a3bd-2428aa0ebf67",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "b76fe902-a215-4703-87a7-204154ff64f1",
+          "text": "Queue {{images/unit_french/royal-knight-2.webp}} non-stop and {{general/build.webp}} an {{images/building_military/archery-range.webp}} when 150 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "f980595e-89be-46c4-9940-41089a7119a2",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 245,
+      "notes": [
+        {
+          "id": "6d8aabc4-8d67-4eea-9747-74eed873484b",
+          "text": "{{general/rally.webp}} 3 new {{images/unit_worker/villager.webp}} to {{resources/gold.webp}} then {{general/rally.webp}} to {{resources/food.webp}} after"
+        }
+      ]
+    },
+    {
+      "id": "a2bf0163-566f-4f68-b17a-c0b5c3324aba",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 480,
+      "notes": [
+        {
+          "id": "cec34f45-9441-41f1-875b-7152721a18c6",
+          "text": "Add {{images/building_technology/blacksmith.webp}} for +1 {{images/technology_military/iron-undermesh.webp}} to dive villagers. Add {{images/technology_military/siege-engineering.webp}} to take out 2nd TC with 2 {{images/unit_siege/battering-ram.webp}} (usually enough)"
+        }
+      ]
+    },
+    {
+      "id": "02383c08-1d54-4509-b9bd-d23f13e1c69c",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "c803dd85-3962-4210-8265-c18f5c6e4201",
+          "text": "Go castle age if opponent is going feudal aggro and you take a good fight or double down and all-in.\nGo rams if your opponent goes 2nd {{images/building_economy/town-center.webp}}\nGo Units into Castle timing if opponent goes fast {{ages/age_3.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "dfa58f04-4f1f-4037-be03-eb80de8c963b",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "efc03c75-a719-4ea0-a305-aa22502c440e",
+          "text": "This strat works against most civs but vs {{flags/rus.webp}} And {{flags/chinese.webp}} it is a lot more difficult and 2tc is more ideal."
+        }
+      ]
+    }
+  ]
+}

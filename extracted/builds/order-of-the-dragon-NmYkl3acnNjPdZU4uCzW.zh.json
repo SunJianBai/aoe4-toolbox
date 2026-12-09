@@ -1,0 +1,89 @@
+{
+  "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW",
+  "name": "OOTD - 2TC 发育",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Moght",
+  "source": "https://aoe4guides.com/builds/NmYkl3acnNjPdZU4uCzW",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s1",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s1-n1",
+          "text": "{{general/rally.webp}} 黄金 {{resources/gold.webp}}，再食物 {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s2",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s2-n1",
+          "text": "到 200 -> {{resources/gold.webp}} 转 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 4,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s3-n1",
+          "text": "从食物 {{resources/food.webp}} 调\n2 个升 {{ages/age_2.webp}} {{images/landmark_hre/aachen-chapel.webp}} 亚琛礼拜堂\n4 个去采石料 {{resources/stone.webp}}\n{{general/rally.webp}} 木材 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s4",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 4,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-NmYkl3acnNjPdZU4uCzW-s4-n1",
+          "text": "地标建到一半时，把 1 个升时代的村民调去伐木 {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

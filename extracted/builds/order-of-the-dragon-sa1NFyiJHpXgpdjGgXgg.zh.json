@@ -1,0 +1,229 @@
+{
+  "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg",
+  "name": "黑暗时代压制转全封建",
+  "civilization": "order-of-the-dragon",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/sa1NFyiJHpXgpdjGgXgg",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s1-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}} && 2 个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}} && 1 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_military/barracks.webp}}（之后回食物）"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s2-n1",
+          "text": "{{general/rally.webp}}：新 {{images/unit_worker/villager.webp}} 拉到 {{resources/food.webp}} 直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s3",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 30,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s3-n1",
+          "text": "排队出 {{images/unit_dragon/gilded-spearman-1.webp}}，进攻 {{resources/gold.webp}} / {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 49,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s4-n1",
+          "text": "{{images/building_economy/house.webp}} 用 1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 来建"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s5",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s5-n1",
+          "text": "当 60/150 {{resources/wood.webp}} 在 {{resources/tree.webp}} 上，或手里有 50 {{resources/wood.webp}} 时 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}，用那 2 个采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 167,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s6-n1",
+          "text": "用 2 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} && 1 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s7",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s7-n1",
+          "text": "分散村民去采 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s8",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s8-n1",
+          "text": "{{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s9",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s9-n1",
+          "text": "上 5 个到 {{resources/wood.webp}}，供常规 {{images/building_military/barracks.webp}} + {{images/building_military/stable.webp}} 生产。要出 {{images/unit_dragon/gilded-archer-2.webp}} 就上到 7-8 个左右。"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s10",
+      "age": 2,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 265,
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s10-n1",
+          "text": "{{general/build.webp}} 第 2 个生产建筑。{{images/building_military/stable.webp}} 或 {{images/building_military/archery-range.webp}}。\n如果对手走 {{images/building_military/barracks.webp}} / {{images/building_military/archery-range.webp}}，你可以打 {{images/unit_dragon/gilded-man-at-arms-2.webp}} + {{images/unit_dragon/gilded-archer-2.webp}}。需要机动性就打三兵种 / 1-1-1 搭配"
+        }
+      ]
+    },
+    {
+      "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-order-of-the-dragon-sa1NFyiJHpXgpdjGgXgg-s11-n1",
+          "text": "从这里开始，运营全为进攻服务，除非万不得已不要开 2 城镇中心或跳城堡。试着用弓箭手成团，配重装步兵和骑手。如果对手在你弓箭手之后转骑手，就补长矛兵。\n这只是开局。封建时代怎么打由你决定，但通常单城镇中心一波最好 :)\n运营检查：https://www.aoe4-production-calculator.com/\n看视频了解应对对手封建进攻或跳城堡的更多技巧。"
+        }
+      ]
+    }
+  ]
+}

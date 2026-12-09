@@ -1,0 +1,253 @@
+{
+  "id": "preset-abbasid-WgnahnufROymQEPyTOA9",
+  "name": "Eco Wing 3TC (2026) - PopEye",
+  "civilization": "abbasid",
+  "matchup": "",
+  "author": "BravoPopeye",
+  "source": "https://aoe4guides.com/builds/WgnahnufROymQEPyTOA9",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s1-n1",
+          "text": "6 {{images/unit_worker/villager-abbasid.webp}} to {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s2-n1",
+          "text": "1st vill {{images/unit_worker/villager-abbasid.webp}} builds {{images/building_economy/house.webp}} and {{images/landmark_abbasid/house-of-wisdom.webp}} then goes to {{images/building_economy/mining-camp.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s3-n1",
+          "text": "{{general/rally.webp}} to {{resources/gold.webp}} until 3 (they will stay until 150 banked after age up)"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s4-n1",
+          "text": "{{general/rally.webp}} to {{resources/sheep.webp}} until {{images/landmark_abbasid/economic-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 130,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s5-n1",
+          "text": "{{images/landmark_abbasid/economic-wing.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 135,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s6-n1",
+          "text": "Take all vills from {{resources/sheep.webp}} and 2 from {{resources/berries.webp}} to {{resources/tree.webp}} , {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 3,
+        "stone": 1,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s7-n1",
+          "text": "{{resources/stone.webp}} {{images/unit_worker/villager-abbasid.webp}} builds {{images/building_economy/mining-camp.webp}} . {{general/rally.webp}} to {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s8",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s8-n1",
+          "text": "All vills from {{resources/gold.webp}} to {{resources/stone.webp}} , 1 vill builds {{images/building_economy/house.webp}} , {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s9",
+      "age": 2,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 6,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s9-n1",
+          "text": "Queue {{images/technology_abbasid/fertile-crescent-2.webp}} & {{images/technology_abbasid/fresh-foodstuffs.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 6,
+        "builder": 10
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s10-n1",
+          "text": "Use {{resources/wood.webp}} vills to {{general/build.webp}} 2nd {{images/building_economy/town-center.webp}} on {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s11",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s11-n1",
+          "text": "Pull {{resources/stone.webp}} vills to {{resources/wood.webp}} , {{general/rally.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s12",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 18,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-abbasid-WgnahnufROymQEPyTOA9-s12-n1",
+          "text": "{{general/build.webp}} 3rd {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl",
+  "name": "Vortix's Feudal Aggro with Sofas into Cow Boom",
+  "civilization": "malians",
+  "matchup": "",
+  "author": "Eldritch",
+  "source": "https://aoe4guides.com/builds/NMRXBRDXxdlq5lRtI1Nl",
+  "description": "Transcribed version of Vortix's order that consists of harassing with a few Warriors Scouts and Sofas, while producing Archers to defend, and a Cow Boom behind it. That way you delay the opponent while having your Castle composition ready to be upgraded.",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s1-n1",
+          "text": "Send 5 {{images/unit_worker/villager-malians.webp}} to collect 1 full {{resources/tree.webp}} and then send back to {{resources/sheep.webp}} until age-up\nSend 1 {{images/unit_worker/villager-malians.webp}} to {{general/build.webp}} {{images/building_malians/pit-mine-1.webp}} and then 6 {{images/building_economy/house.webp}} around it, then back to {{resources/sheep.webp}} until age-up\n{{general/rally.webp}} to {{resources/sheep.webp}} until age-up"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s2",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s2-n1",
+          "text": "{{general/build.webp}} {{images/landmark_malians/mansa-quarry-2.webp}} with 4 {{images/unit_worker/villager-malians.webp}} in front of your base\nKeep 4 {{images/unit_worker/villager-malians.webp}} on {{resources/sheep.webp}}\nSend 5 on {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s3",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 6,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/lumber-camp.webp}} with the next {{images/unit_worker/villager-malians.webp}} from {{images/building_economy/town-center.webp}} and {{general/rally.webp}} to {{resources/wood.webp}} until 8"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s4",
+      "age": 1,
+      "villagerCount": 17,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 220,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s4-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager-malians.webp}} to {{resources/gold.webp}} and {{general/build.webp}} {{images/building_economy/house.webp}} and {{images/building_economy/mining-camp.webp}} and leave them to mine"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s5",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 6
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s5-n1",
+          "text": "{{general/rally.webp}} 1 {{images/unit_worker/villager-malians.webp}} to {{resources/berries.webp}} and {{general/build.webp}} {{images/building_economy/mill.webp}} and leave them to gather\nThen {{general/rally.webp}} to {{resources/wood.webp}} until 10"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s6",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s6-n1",
+          "text": "Send 3 {{images/unit_worker/villager-malians.webp}} from {{images/landmark_malians/mansa-quarry-2.webp}} to {{resources/sheep.webp}} and 1 to {{resources/wood.webp}} to have 8 on {{resources/food.webp}} in total with the {{resources/berries.webp}} {{images/unit_worker/villager-malians.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s7-n1",
+          "text": "{{general/build.webp}} {{images/building_military/stable.webp}} with 2 {{resources/wood.webp}} {{images/unit_worker/villager-malians.webp}} then back to {{resources/wood.webp}}\n{{general/rally.webp}} to {{resources/gold.webp}} once you have 10 on {{resources/wood.webp}} including the 2 building the {{images/building_military/stable.webp}}\nOnce {{images/building_economy/mill.webp}} is built, produce 3 {{resources/cattle.webp}} and send them where you'll {{general/build.webp}} your first {{images/building_malians/cattle-ranch-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s8-n1",
+          "text": "{{general/build.webp}} {{images/building_malians/cattle-ranch-2.webp}} with 1 {{resources/wood.webp}} {{images/unit_worker/villager-malians.webp}}\nWhen {{images/building_military/stable.webp}} is built, research {{images/unit_malians/warrior-scout-2.webp}} Veteran upgrade and then queue 1 {{images/unit_malians/warrior-scout-2.webp}} and start harassing the opponent"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s9",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s9-n1",
+          "text": "If safe to do so, {{general/build.webp}} a second {{images/building_malians/pit-mine-1.webp}} and {{images/building_economy/house.webp}}\nIf unsafe, {{general/build.webp}} {{images/building_military/archery-range.webp}} and make {{images/unit_infantry/archer-2.webp}} first to secure the location if possible\nResearch {{images/technology_economy/wheelbarrow.webp}} and {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 9,
+        "gold": 5,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-malians-NMRXBRDXxdlq5lRtI1Nl-s10-n1",
+          "text": "{{general/build.webp}} a second {{images/building_economy/mill.webp}} to produce {{resources/cattle.webp}} while {{images/technology_economy/wheelbarrow.webp}} researches in the other one\nProduce {{images/unit_malians/sofa-2.webp}} as soon as possible to continue harassing the opponent, and keep producing them\n{{general/build.webp}} {{images/building_military/archery-range.webp}} whenever possible to defend and start making {{images/unit_infantry/archer-2.webp}}\n{{general/rally.webp}} to {{resources/gold.webp}} until 8 and research {{images/technology_economy/specialized-pick.webp}} , then {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    }
+  ]
+}

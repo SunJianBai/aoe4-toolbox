@@ -1,0 +1,89 @@
+{
+  "id": "preset-jeanne-darc-TU45W4WiVbh5OkMqyeuO",
+  "name": "封建压制/经济 - Beasty（为悬浮窗优化）",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "Jargo",
+  "source": "https://aoe4guides.com/builds/TU45W4WiVbh5OkMqyeuO",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-TU45W4WiVbh5OkMqyeuO-s1",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-TU45W4WiVbh5OkMqyeuO-s1-n1",
+          "text": "所有 {{images/unit_worker/villager.webp}} 去采 {{resources/sheep.webp}}\n{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 建造 {{images/building_economy/house.webp}} ---> 然后去采 {{resources/sheep.webp}}\n第 7 个 {{images/unit_worker/villager.webp}} 去采 {{resources/food.webp}}\n接下来 4 个 {{images/unit_worker/villager.webp}} 去 {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}\n{{general/rally.webp}} {{resources/food.webp}}（直到 9 个采 {{resources/food.webp}}）\n让 {{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 准备升 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-TU45W4WiVbh5OkMqyeuO-s2",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-TU45W4WiVbh5OkMqyeuO-s2-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 建造 {{images/landmark_french/school-of-cavalry.webp}} 升 {{ages/age_2.webp}}\n重新调配（8 个采 {{resources/food.webp}} / 其余采 {{resources/wood.webp}}）\n{{general/rally.webp}} {{resources/tree.webp}}（直到 8 个采 {{resources/wood.webp}}）\n{{general/build.webp}} {{images/building_economy/mill.webp}} 在 {{resources/berries.webp}} / {{resources/deer.webp}} 处\n研究 {{images/technology_economy/wheelbarrow.webp}}\n（升 {{ages/age_2.webp}} 进度 60-70% 时）加 1 个 {{images/unit_worker/villager.webp}}\nShift 点击，把升 {{ages/age_2.webp}} 的 {{images/unit_worker/villager.webp}} 派去采 {{resources/gold.webp}}\n{{general/build.webp}} {{images/building_economy/house.webp}}，用 {{resources/wood.webp}} 那边的 {{images/unit_worker/villager.webp}}\n{{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-TU45W4WiVbh5OkMqyeuO-s3",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-TU45W4WiVbh5OkMqyeuO-s3-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} 去采 {{resources/food.webp}} 以解锁 {{images/ability_jeanne/ability-path-of-the-warrior-1.webp}}\n排队 1 个 {{images/unit_french/royal-knight-2.webp}}\n研究 {{images/technology_economy/double-broadaxe.webp}} + {{images/technology_economy/specialized-pick.webp}}\n{{images/ability_jeanne/ability-path-of-the-warrior-1.webp}} 猎杀 {{resources/boar.webp}} {{resources/boar.webp}}\n（8 个采 {{resources/wood.webp}}）{{general/rally.webp}} {{resources/food.webp}}\n{{general/build.webp}} {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-TU45W4WiVbh5OkMqyeuO-s4",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-TU45W4WiVbh5OkMqyeuO-s4-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}\n研究 {{images/technology_military/iron-undermesh.webp}} {{images/technology_military/steeled-arrow.webp}} {{images/technology_military/bloomery.webp}} {{images/technology_military/fitted-leatherwork.webp}} {{images/technology_military/siege-engineering.webp}}\n{{images/ability_jeanne/ability-consecrate-1.webp}} = {{images/building_economy/town-center.webp}} > {{images/landmark_french/school-of-cavalry.webp}} > {{images/building_military/archery-range.webp}}\n研究 {{images/technology_economy/survival-techniques.webp}}（转去采 {{resources/deer.webp}}）"
+        }
+      ]
+    }
+  ]
+}

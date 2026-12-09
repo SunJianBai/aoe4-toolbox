@@ -1,0 +1,368 @@
+{
+  "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs",
+  "name": "但愿够脏的要塞乱造打法",
+  "civilization": "tughluqid",
+  "matchup": "",
+  "author": "bobburnsyou",
+  "source": "https://aoe4guides.com/builds/xLDVncE5VDvrmh4HR6Gs",
+  "description": "施工中",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s1-n1",
+          "text": "派 5 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/tree.webp}}，1 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/sheep.webp}} ；派初始 {{images/unit_tughluq/worker_elephant.webp}} 去黄金附近探路，然后回到黄金。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 35,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s2-n1",
+          "text": "存到 50 {{resources/wood.webp}} 后，派 1 {{images/unit_worker/villager-delhi.webp}} 去 {{general/build.webp}} {{images/building_military/barracks.webp}}，1 {{images/unit_worker/villager-delhi.webp}} 去 {{general/build.webp}} {{images/building_economy/house.webp}} ，两个都回 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s3-n1",
+          "text": "{{images/building_military/barracks.webp}} 一好就出 2 {{images/unit_infantry/spearman-1.webp}}，直接派去对手那边"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 90,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s4-n1",
+          "text": "3 个 {{resources/wood.webp}} {{images/unit_worker/villager-delhi.webp}} 派去 {{resources/gold.webp}} 。工人象这时应该已经回来了。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s5-n1",
+          "text": "有 200 {{resources/gold.webp}} 后，把 3 个 {{images/unit_worker/villager-delhi.webp}} 和 {{images/unit_tughluq/worker_elephant.webp}} 派去 {{resources/stone.webp}} 。集结点保持在食物。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s6",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 9,
+        "builder": 3
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s6-n1",
+          "text": "放 {{images/landmark_delhi/dome-of-the-faith.webp}}，用 3 个 {{resources/food.webp}} {{images/unit_worker/villager-delhi.webp}}，再把除 4 个 {{images/unit_worker/villager-delhi.webp}} 以外的人从 {{resources/food.webp}} 派走。{{general/build.webp}} {{images/building_economy/house.webp}}，用 1 个 {{resources/food.webp}} {{images/unit_worker/villager-delhi.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s7",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 260,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s7-n1",
+          "text": "{{resources/stone.webp}} 低于 800/1200 时，把 {{resources/stone.webp}} 交回，然后把所有 {{resources/stone.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 和 {{images/unit_tughluq/worker_elephant.webp}} 全部派去对手家"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s8",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 1,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s8-n1",
+          "text": "城镇中心集结点放 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s9",
+      "age": 1,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 320,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s9-n1",
+          "text": "3 个 {{images/unit_worker/villager-delhi.webp}} 放完 {{images/landmark_delhi/dome-of-the-faith.webp}} 就立刻派去 {{resources/gold.webp}}，再派 1 个 {{images/unit_worker/villager-delhi.webp}} 凑够 4 个。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s10",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 4,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s10-n1",
+          "text": "把 {{images/building_tughluq/tughluqabad_fort.webp}} 放在敌方 {{images/building_economy/town-center.webp}} 射程外，再抽 4 个 {{images/unit_worker/villager-delhi.webp}} 从 {{resources/wood.webp}} 去 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s11",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s11-n1",
+          "text": "放下 {{images/unit_tughluq/amir_warrior.webp}} 后，把它们的集结点指向敌方 {{resources/sheep.webp}} 和重要建筑。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s12",
+      "age": 1,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s12-n1",
+          "text": "尽早建 2 {{images/building_military/archery-range.webp}} ，{{resources/wood.webp}} 一够就尽量不停出 {{images/unit_infantry/archer-2.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s13",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s13-n1",
+          "text": "把 {{images/unit_infantry/spearman-1.webp}} 撤回家里，用兵营防守。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s14",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s14-n1",
+          "text": "房屋摆成 4x4，为在 {{resources/food.webp}} 处建要塞做准备。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s15",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s15-n1",
+          "text": "第一只 {{images/unit_tughluq/healer_elephant.webp}} 到要塞后，带上它和几个 {{images/unit_infantry/archer-2.webp}} 去抓资源点上落单的敌方 {{images/unit_worker/villager-delhi.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s16",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s16-n1",
+          "text": "第二只 {{images/unit_tughluq/healer_elephant.webp}} 到了，就可以开始冲敌方 {{images/building_economy/town-center.webp}} 了"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s17",
+      "age": 1,
+      "villagerCount": 41,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 22,
+        "gold": 0,
+        "stone": 15,
+        "builder": 0
+      },
+      "timeSeconds": 750,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s17-n1",
+          "text": "有 4 只 {{images/unit_tughluq/healer_elephant.webp}} 后，拉一批 {{images/unit_worker/villager-delhi.webp}} 去 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s18",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 23,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 790,
+      "notes": [
+        {
+          "id": "preset-tughluqid-xLDVncE5VDvrmh4HR6Gs-s18-n1",
+          "text": "派 {{resources/stone.webp}} 的 {{images/unit_worker/villager-delhi.webp}} 去 {{general/build.webp}} {{images/building_tughluq/tughluqabad_fort.webp}}，占 4x4 的 {{resources/food.webp}} 阵。"
+        }
+      ]
+    }
+  ]
+}

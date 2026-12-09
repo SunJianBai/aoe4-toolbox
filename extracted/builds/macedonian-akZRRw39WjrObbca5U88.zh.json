@@ -1,0 +1,211 @@
+{
+  "id": "preset-macedonian-akZRRw39WjrObbca5U88",
+  "name": "Vortix 马其顿快速帝王",
+  "civilization": "macedonian",
+  "matchup": "",
+  "author": "Skorpio",
+  "source": "https://aoe4guides.com/builds/akZRRw39WjrObbca5U88",
+  "description": "快速升到帝王时代，11 分钟左右成型具装骑兵、弩手和火铳的军队",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s1-n1",
+          "text": "6 个 {{images/unit_worker/villager.webp}} 去 {{resources/food.webp}}，再补 2 个 {{images/unit_worker/villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s2",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s2-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} 去 {{images/building_macedonian/varangian_warcamp.webp}} 和 {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s3-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s4-n1",
+          "text": "{{images/landmark_byzantines/imperial-hippodrome-1.webp}} 竞技场，用 4 个采 {{resources/food.webp}} 的村民 + {{general/rally.webp}} 到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s5",
+      "age": 2,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 9,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 255,
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s5-n1",
+          "text": "{{general/rally.webp}} {{resources/sheep.webp}}\n竞技场完工 => 4 个 {{images/unit_worker/villager.webp}} 从 {{images/landmark_byzantines/imperial-hippodrome-1.webp}} 转去 {{resources/gold.webp}}（2 个 {{images/unit_cavalry/horseman-1.webp}} ）\n+ 5 个 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 转去 {{resources/deer.webp}} 并研究 {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s6",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 315,
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s6-n1",
+          "text": "2 个采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{images/building_macedonian/varangian_stronghold.webp}}，然后继续用冠军 + 骑兵施压"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s7",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s7-n1",
+          "text": "{{images/building_macedonian/varangian_stronghold.webp}} {{images/technology_macedonian/scale-barding-2.webp}} 鳞甲马铠 + {{images/technology_economy/specialized-pick.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s8",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 3,
+        "gold": 6,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 450,
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s8-n1",
+          "text": "10 个 {{images/unit_worker/villager.webp}} 从 {{resources/sheep.webp}} 转去 {{images/landmark_byzantines/golden-horn-tower-2.webp}}，优先：鹿和黄金"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s9",
+      "age": 3,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s9-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} 从 {{resources/wood.webp}} 去 {{images/building_religious/monastery.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-macedonian-akZRRw39WjrObbca5U88-s10",
+      "age": 3,
+      "villagerCount": 38,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 3,
+        "gold": 10,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 690,
+      "notes": [
+        {
+          "id": "preset-macedonian-akZRRw39WjrObbca5U88-s10-n1",
+          "text": "{{images/landmark_byzantines/palatine-school-3.webp}} 帕拉丁学派，用采 {{resources/sheep.webp}} 的那批村民"
+        }
+      ]
+    }
+  ]
+}

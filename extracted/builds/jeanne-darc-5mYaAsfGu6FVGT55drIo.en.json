@@ -1,0 +1,236 @@
+{
+  "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo",
+  "name": "JD Non Pro Scouting - copy",
+  "civilization": "jeanne-darc",
+  "matchup": "",
+  "author": "BenJir0",
+  "source": "https://aoe4guides.com/builds/5mYaAsfGu6FVGT55drIo",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s1-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} - {{images/building_economy/house.webp}} - {{images/building_economy/mining-camp.webp}} - {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s2-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} - {{images/landmark_french/school-of-cavalry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s3",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 3,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s3-n1",
+          "text": "3x {{images/unit_worker/villager.webp}} - {{images/building_economy/lumber-camp.webp}} - {{resources/wood.webp}} - 6x"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s4",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s4-n1",
+          "text": "{{images/unit_worker/villager.webp}} - {{images/building_economy/mill.webp}} - {{images/building_economy/house.webp}} - {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s5",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s6-n1",
+          "text": "{{images/unit_jeanne/jeanne-darc-peasant-1.webp}} - {{images/building_military/stable.webp}} - {{images/unit_french/royal-knight-2.webp}} and UP {{images/unit_jeanne/jeanne-darc-woman-at-arms-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s7",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 6,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s7-n1",
+          "text": "8x {{images/unit_worker/villager.webp}} - {{resources/gold.webp}} - {{images/technology_economy/specialized-pick.webp}} - {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s8",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 6,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s8-n1",
+          "text": "5x {{images/unit_worker/villager.webp}} - {{resources/deer.webp}} {{images/building_economy/mill.webp}} - {{images/building_defensive/outpost.webp}} - {{images/technology_economy/survival-techniques.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s9",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 14,
+        "wood": 6,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s9-n1",
+          "text": "{{images/technology_french/chivalry.webp}} - {{images/technology_economy/horticulture.webp}} 7x {{images/unit_french/royal-knight-2.webp}} ! -- {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s10",
+      "age": 2,
+      "villagerCount": 32,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 15,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s10-n1",
+          "text": "Swap {{images/unit_infantry/archer-2.webp}} !!!! {{images/technology_economy/double-broadaxe.webp}} - {{images/technology_economy/forestry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s11",
+      "age": 2,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 15,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s11-n1",
+          "text": "{{images/technology_military/iron-undermesh.webp}} - {{images/technology_military/steeled-arrow.webp}} - 3 {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s12",
+      "age": 2,
+      "villagerCount": 40,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 15,
+        "gold": 10,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jeanne-darc-5mYaAsfGu6FVGT55drIo-s12-n1",
+          "text": "{{images/unit_french/royal-knight-2.webp}} - {{images/unit_infantry/archer-2.webp}} {{images/technology_military/fitted-leatherwork.webp}} - {{images/technology_military/bloomery.webp}} or T3"
+        }
+      ]
+    }
+  ]
+}

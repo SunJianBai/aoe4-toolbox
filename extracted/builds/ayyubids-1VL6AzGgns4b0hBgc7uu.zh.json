@@ -1,0 +1,262 @@
+{
+  "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu",
+  "name": "阿尤布最强版本答案 Conqueror VortiX",
+  "civilization": "ayyubids",
+  "matchup": "",
+  "author": "Axl",
+  "source": "https://aoe4guides.com/builds/1VL6AzGgns4b0hBgc7uu",
+  "description": "阿尤布新版本答案（千万别走村民翼）",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s1-n1",
+          "text": "4 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/berries.webp}}，2 个 {{general/build.webp}} 一个 {{images/building_economy/mill.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s2-n1",
+          "text": "第 1 个 {{images/unit_worker/villager-abbasid.webp}} 造 {{images/building_economy/house.webp}}，位置在 {{images/building_economy/mill.webp}} 旁边，然后去 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s3-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/gold.webp}} 直到 3 个（第 1 个 {{images/unit_worker/villager-abbasid.webp}} 造 {{images/building_economy/mining-camp.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s4-n1",
+          "text": "接下来 2 个 {{images/unit_worker/villager-abbasid.webp}} {{general/build.webp}} {{images/landmark_abbasid/house-of-wisdom.webp}}，然后去 {{resources/tree.webp}}，树砍完再去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s5",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s5-n1",
+          "text": "{{ages/age_2.webp}} 选 {{images/technology_ayyubids/culture-wing-logistics-1.webp}}（再 1 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/wood.webp}}，然后去 {{resources/gold.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s6",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 3,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s6-n1",
+          "text": "凑够 100 {{resources/wood.webp}} 后，这 3 个 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/sheep.webp}}（其中一个造 {{images/building_economy/house.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s7-n1",
+          "text": "{{resources/gold.webp}} 上到 5 个后 {{general/rally.webp}} 到 {{resources/sheep.webp}}（苦行僧治疗 {{resources/gold.webp}} 上的单位）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s8",
+      "age": 2,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 18,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s8-n1",
+          "text": "{{ages/age_3.webp}} 大多数情况选 {{images/technology_ayyubids/economic-wing-industry-1.webp}}，除非对面打骑兵就选 {{images/technology_ayyubids/military-wing-reinforcement-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s9",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 10,
+        "gold": 6,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s9-n1",
+          "text": "升 {{ages/age_3.webp}} 后新出的 {{images/unit_worker/villager-abbasid.webp}} 去 {{resources/gold.webp}} 补到 6 个，然后调到 8 个 {{resources/food.webp}}、10 个 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s10-n1",
+          "text": "{{general/rally.webp}} 到 {{resources/wood.webp}}；如果敌人把你赶出 {{resources/gold.webp}}，就直接去 {{resources/wood.webp}}，{{general/build.webp}} {{images/building_economy/market.webp}}，凑够 100 {{resources/wood.webp}} 就卖 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s11",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s11-n1",
+          "text": "兵种搭配看对手，通常疯狂 {{general/build.webp}} {{images/building_military/stable.webp}} 和 {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s12",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s12-n1",
+          "text": "如果还留在黄金上，就补第二个 {{images/building_economy/town-center.webp}}，没压力就别卖资源"
+        }
+      ]
+    },
+    {
+      "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s13",
+      "age": 3,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 13,
+        "wood": 13,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 510,
+      "notes": [
+        {
+          "id": "preset-ayyubids-1VL6AzGgns4b0hBgc7uu-s13-n1",
+          "text": "被压制时也可以卖 {{resources/wood.webp}}，应该 {{general/build.webp}} 出一波好兵再重新发育。GLHF！"
+        }
+      ]
+    }
+  ]
+}

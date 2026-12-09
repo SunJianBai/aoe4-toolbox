@@ -1,0 +1,173 @@
+{
+  "id": "preset-scots-ccVjKpIlNutx5DqzpGPM",
+  "name": "拿下征服者只需要这套苏格兰建序",
+  "civilization": "scots",
+  "matchup": "",
+  "author": "Pavani",
+  "source": "https://aoe4guides.com/builds/ccVjKpIlNutx5DqzpGPM",
+  "description": "Swaggy Professor 的 顺序视频，按我自己的习惯调整过",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s1",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s1-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}。\n3 个 {{images/unit_worker/villager.webp}} 去 {{resources/wood.webp}}\n{{images/unit_scots/highland-cattle.webp}} 去 {{resources/berries.webp}}。\n1 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_scots/tower-house.webp}} 在 {{resources/berries.webp}} 和 {{resources/gold.webp}} 之间（如果可能）。\n把接下来出的 {{images/unit_worker/villager.webp}} 送去 {{images/building_scots/tower-house.webp}}。\n把附近的 {{resources/sheep.webp}} 赶到 {{images/building_economy/town-center.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 28,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s2-n1",
+          "text": "拿到 30 {{resources/wood.webp}} 后，把这 3 个 {{images/unit_worker/villager.webp}} 送去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 3
+      },
+      "timeSeconds": 42,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s3-n1",
+          "text": "把接下来出的 {{images/unit_worker/villager.webp}} 派去 {{general/build.webp}} {{images/building_economy/mining-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 65,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s4-n1",
+          "text": "把刚才这 3 个施工的 {{images/unit_worker/villager.webp}} 派去 {{resources/gold.webp}}。{{general/build.webp}} 6 个 {{images/unit_scots/highland-cattle.webp}}（总共）。\n集结点放 {{resources/sheep.webp}}，一直到升时代。"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s5",
+      "age": 1,
+      "villagerCount": 23,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 208,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s5-n1",
+          "text": "5 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/landmark_scots/stone-of-destiny.webp}}。\n把所有采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 调进 {{resources/wood.webp}}。集结点放进木材。\n攒到 200 {{resources/wood.webp}} 时，{{general/build.webp}} {{images/building_military/barracks.webp}} 或 {{images/building_military/archery-range.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s6",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 294,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s6-n1",
+          "text": "把这 5 个 {{images/unit_worker/villager.webp}} 集结到 {{resources/sheep.webp}}。\n出 {{images/unit_scots/kirkman.webp}} 和 {{images/building_scots/fishpond.webp}}，放在 {{resources/wood.webp}} 附近。\n{{general/build.webp}} {{images/building_military/barracks.webp}} 或 {{images/building_military/archery-range.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s7-n1",
+          "text": "别忘了 {{general/build.webp}} {{images/building_economy/house.webp}}。出一些单位，比如 {{images/unit_scots/pikeman.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 325,
+      "notes": [
+        {
+          "id": "preset-scots-ccVjKpIlNutx5DqzpGPM-s8-n1",
+          "text": "再产一个 {{images/unit_scots/kirkman.webp}}，{{images/building_scots/fishpond.webp}} 就建在 {{resources/deer.webp}} 那边。把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 派去 {{general/build.webp}} {{images/building_scots/tower-house.webp}}，放在 {{resources/deer.webp}} 上。"
+        }
+      ]
+    }
+  ]
+}

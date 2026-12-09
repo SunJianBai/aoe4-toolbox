@@ -1,0 +1,171 @@
+{
+  "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr",
+  "name": "(2026) 1TC Fast 2x Pilgrim Into Aggro",
+  "civilization": "knights-templar",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/lZ5EiqDVzQmIQDLkrfSr",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s1-n1",
+          "text": "6 {{images/unit_worker/villager.webp}} to {{resources/food.webp}} and {{general/build.webp}} 1 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s2-n1",
+          "text": "{{general/rally.webp}} 2 {{images/unit_worker/villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 60,
+      "notes": [
+        {
+          "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s3-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}} until 2:20 and age up"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s4-n1",
+          "text": "Click up to feudal. I like to default to {{images/civilization_flag/hos.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 140,
+      "notes": [
+        {
+          "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s5-n1",
+          "text": "Remacro 3 to {{resources/food.webp}} and 10 to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s6",
+      "age": 2,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 200,
+      "notes": [
+        {
+          "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s6-n1",
+          "text": "Queue {{images/technology_templar/safepassage.webp}} -> 2 {{images/unit_worker/villager.webp}} -> {{images/technology_templar/sanctuary.webp}} and then start making units. See guide for more."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s7",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s7-n1",
+          "text": "I like to go {{images/building_military/barracks.webp}} & {{images/building_military/archery-range.webp}} into {{images/building_technology/blacksmith.webp}} and add {{images/building_military/stable.webp}} if necessary. Take map resources like {{resources/deer.webp}} & {{resources/boar.webp}} and tower up."
+        }
+      ]
+    },
+    {
+      "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s8",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-knights-templar-lZ5EiqDVzQmIQDLkrfSr-s8-n1",
+          "text": "Eventually hit castle around 12-14 mins and make {{images/unit_templar/templar_brother_age_3.webp}} and archer spam. Put 5 On stone for {{images/landmark_templar/fortress.webp}}"
+        }
+      ]
+    }
+  ]
+}

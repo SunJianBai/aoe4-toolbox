@@ -1,0 +1,270 @@
+{
+  "id": "preset-english-iFd1hqJWGrIN6e2xDOcg",
+  "name": "英格兰黑暗时代快攻转重封建",
+  "civilization": "english",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/iFd1hqJWGrIN6e2xDOcg",
+  "description": "这套 把英格兰的节奏拉满，一上来就给压力。1 个重装步兵过渡到封建的长矛兵+长弓兵，配上科技。\n目标 10 分钟约 35 个军事单位。如果连 30 个都到不了，就再练这套 。运营极重要，这套 唯一能成的办法就是别早加农田把自己拖慢，用军事优势去推比赛。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s1-n1",
+          "text": "2 个 {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_military/barracks.webp}}；1 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/house.webp}}，然后回 {{resources/food.webp}}。\n另一个 {{images/unit_worker/villager.webp}} 去 {{resources/tree.webp}}。\n{{images/building_military/barracks.webp}} 建好立刻排 1 个 {{images/unit_infantry/man-at-arms-1.webp}}。\n{{general/rally.webp}} {{resources/sheep.webp}} 直到 7 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s2-n1",
+          "text": "{{general/rally.webp}} {{resources/wood.webp}} 直到有 2 个在 {{resources/tree.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s3",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 80,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s3-n1",
+          "text": "{{general/rally.webp}} 1 个 {{images/unit_worker/villager.webp}} 去 {{resources/gold.webp}}。{{resources/wood.webp}} 到 50 时，把 2 个采 {{resources/tree.webp}} 的 {{images/unit_worker/villager.webp}} 也调去 {{resources/gold.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s4-n1",
+          "text": "{{general/rally.webp}} {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s5",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 1,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s5-n1",
+          "text": "当有 10 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 时，{{general/rally.webp}} {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s6-n1",
+          "text": "抽 4 个采 {{resources/food.webp}} 的 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/landmark_english/council-hall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s7",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s7-n1",
+          "text": "分配 6 个 {{resources/food.webp}} / 3 个 {{resources/gold.webp}} / 其余去 {{resources/tree.webp}} -> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 230,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s8-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s9",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 8,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s9-n1",
+          "text": "把采 {{resources/gold.webp}} 的 {{images/unit_worker/villager.webp}} 调到 {{resources/wood.webp}}，再派 1 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/mill.webp}}，建在 {{resources/berries.webp}} 上"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s10",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s10-n1",
+          "text": "立刻排 {{images/unit_infantry/spearman-1.webp}} {{images/unit_english/longbowman-2.webp}}，然后持续刷。"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s11",
+      "age": 2,
+      "villagerCount": 20,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 10,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 295,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s11-n1",
+          "text": "{{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s12",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 11,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 330,
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s12-n1",
+          "text": "{{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s13",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-iFd1hqJWGrIN6e2xDOcg-s13-n1",
+          "text": "开局后 {{general/build.webp}} 流程：\n目标 10 分钟约 35 个军事单位。如果连 30 个都到不了，就再练这套 {{general/build.webp}}。运营极重要。\n大约 8-10 分钟时再放 3 个去采黄金，用来换更多科技。\n看捡了多少羊，可以多调一些 {{images/unit_worker/villager.webp}} 去 {{resources/berries.webp}}。尽量在 8-9 分钟前别加农田，这样才能靠 {{general/build.webp}} 拿到军事领先/节奏/压力\n运营上主要把集结点放木材，用伐木村民不断加农田，直到凑满 3 套农田。有 3 套时就能升城堡（如果封建能结束比赛就不用升）\n升城堡时永远选 {{images/landmark_english/kings-palace.webp}}。选白塔的话你基本已经输了。记住城堡时代要重运营 {{resources/gold.webp}} 换科技。你升城堡是为了一个 timing :)\n这套 {{general/build.webp}} 对下面这些文明不管用，得换别的打法：{{flags/rus.webp}} {{flags/malians.webp}} {{flags/english.webp}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "preset-rus-m6LxwSwyqYLrm6l18UUR",
+  "name": "Rus Beginners Beastyq",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "João",
+  "source": "https://aoe4guides.com/builds/m6LxwSwyqYLrm6l18UUR",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s1-n1",
+          "text": "4 na {{resources/sheep.webp}} e 2 {{images/building_rus/hunting-cabin.webp}} > 1 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s2-n1",
+          "text": "{{general/rally.webp}} na {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s3-n1",
+          "text": "{{images/building_rus/hunting-cabin.webp}} faz 2x {{images/unit_cavalry/scout.webp}} colocar 1 para cada lado do mapa explorando em direção ao inimigo"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s4-n1",
+          "text": "{{general/rally.webp}} na {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s5-n1",
+          "text": "5 fazem {{images/landmark_rus/kremlin.webp}} protegendo os recursos > {{images/building_economy/lumber-camp.webp}} e {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s6-n1",
+          "text": "pegar 150 {{resources/wood.webp}} e construir 1x {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 8,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s7-n1",
+          "text": "pegar 350 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s8",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s8-n1",
+          "text": "pesquisar {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s9",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s9-n1",
+          "text": "mover da {{resources/stone.webp}} para a {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s10",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s10-n1",
+          "text": "6 construir {{images/building_economy/town-center.webp}} e {{general/rally.webp}} na {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s11",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s11-n1",
+          "text": "1 construir 2x {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s12",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s12-n1",
+          "text": "1 construir 2x {{images/building_military/archery-range.webp}} e depois {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    }
+  ]
+}

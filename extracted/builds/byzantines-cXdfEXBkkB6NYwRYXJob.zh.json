@@ -1,0 +1,191 @@
+{
+  "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob",
+  "name": "2 城镇中心雇佣兵建序指南",
+  "civilization": "byzantines",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/cXdfEXBkkB6NYwRYXJob",
+  "description": "2 城镇中心拜占庭打法，配大酒庄",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s1-n1",
+          "text": "派 5 个 {{images/unit_worker/villager.webp}} 去 {{resources/sheep.webp}}，1 个 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_byzantines/cistern-1.webp}} {{images/building_economy/mining-camp.webp}} -> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s2-n1",
+          "text": "1 个新 {{images/unit_worker/villager.webp}} 去 {{general/build.webp}} {{images/building_economy/house.webp}}（黄金的反侧）-> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s3-n1",
+          "text": "集结点设在 {{resources/sheep.webp}} 上，直到 {{ages/age_2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s4",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 3,
+        "gold": 0,
+        "stone": 2,
+        "builder": 4
+      },
+      "timeSeconds": 132,
+      "notes": [
+        {
+          "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s4-n1",
+          "text": "交资源：2 个 {{resources/food.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/landmark_byzantines/grand-winery-1.webp}} 在 {{resources/berries.webp}} 上\n2 个 {{resources/gold.webp}} {{images/unit_worker/villager.webp}} {{general/build.webp}} {{images/building_economy/mining-camp.webp}} 在 {{resources/stone.webp}} 上 + 1 个 {{resources/food.webp}} {{images/unit_worker/villager.webp}}\n其余去 {{resources/wood.webp}}，{{general/rally.webp}} 放 {{resources/wood.webp}}（{{resources/tree.webp}}）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s5",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s5-n1",
+          "text": "<- 第 2 个 {{images/building_economy/town-center.webp}} 的运营"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s6",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s6-n1",
+          "text": "{{ages/age_2.webp}}：{{general/build.webp}} {{images/building_economy/town-center.webp}} 在 {{resources/gold.webp}} 上，并控住 {{resources/berries.webp}}。拿 {{images/technology_byzantines/border-settlements-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s7",
+      "age": 2,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 11,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 360,
+      "notes": [
+        {
+          "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s7-n1",
+          "text": "<- 雇佣兵运营：（{{images/building_byzantines/mercenary-house-2.webp}}：东方契约：“怯薛”）"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s8",
+      "age": 2,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 11,
+        "gold": 3,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s8-n1",
+          "text": "3 个 {{images/unit_worker/villager.webp}} 去 {{resources/stone.webp}}，用来造 {{images/building_byzantines/cistern-1.webp}} 和塔升级。\n如果被压，就先赶紧出兵：{{images/building_byzantines/mercenary-house-2.webp}} + {{images/building_military/archery-range.webp}}（需要时加 {{images/building_military/stable.webp}}），并靠造建筑来拿 {{resources/stone.webp}} 造 {{images/building_byzantines/cistern-1.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-byzantines-cXdfEXBkkB6NYwRYXJob-s9-n1",
+          "text": "看到 {{general/build.webp}} 顺序的指引：\n雇佣兵建议：对骆驼文明选“长弓契约”，用 {{images/unit_byzantines/limitanei-1.webp}} + 长弓打防守。对其他文明选“怯薛契约”，玩“怯薛”+ {{images/unit_cavalry/horseman-1.webp}} + {{images/building_military/archery-range.webp}} + {{images/unit_byzantines/limitanei-1.webp}}。思路是“怯薛”当你的反装甲单位，所以如果对手上 {{ages/age_3.webp}}，你就用“怯薛”打重装步兵、用 {{images/unit_byzantines/limitanei-1.webp}} 打骑兵。\n关于压制：一直应对。你有 2 个 {{images/building_economy/town-center.webp}}，只要活下来、别死太多 {{images/unit_worker/villager.webp}}，最后靠经济也能赢。\n激进拉墙：是控更多图的关键。如果压力很大，就往对手的反方向拉墙，去拿更多资源。\n用 {{images/building_byzantines/cistern-1.webp}} 的“阿克里泰防御”给村民配上防御和长矛，防骚扰。在资源点 {{general/build.webp}} 塔。\n建筑布局：把 {{images/building_technology/blacksmith.webp}} + {{images/building_technology/university.webp}} 建在 1 个 {{images/building_byzantines/cistern-1.webp}} 周围，用“辩证法家”提升研究速度。军事生产放在另一个 {{images/building_byzantines/cistern-1.webp}} 周围，用“征兵”提升生产速度。"
+        }
+      ]
+    }
+  ]
+}

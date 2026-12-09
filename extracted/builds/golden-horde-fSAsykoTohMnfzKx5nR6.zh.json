@@ -1,0 +1,222 @@
+{
+  "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6",
+  "name": "金帐汗国新手攻略",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "Shaada",
+  "source": "https://aoe4guides.com/builds/fSAsykoTohMnfzKx5nR6",
+  "description": "尽量基础（看着吓人，其实不难！）金帐汗国新手 流程。视频在下方！\n目标是在封建时代用图尔扈特、弓箭手和长矛兵/哈剌赤打进攻，同时慢慢升城堡时代。这套在任何陆地图、对任何*文明都能用，让你任何一局都能先站稳脚跟，再自由变化。组队局也能用！\n上了城堡，可以靠莫斯科贡赋给图尔扈特、重装步兵 +2 远程护甲，加上罗斯贡赋提前结束比赛；也可以攒石料，后面走兵营增援，那是一波巨大的强度爆发，金帐汗国这时才真正变成“部落”。\n*对法国这种封建骑士文明，要改这套 ，封建时代出长矛兵 + 图尔扈特而不是爆弓箭手，对面爆弓箭手时还可以加怯薛。更多信息看下方视频 Pt2。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s1",
+      "age": 1,
+      "villagerCount": 4,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s1-n1",
+          "text": "1 {{images/unit_worker/villager-mongols.webp}} 造 {{images/building_mongols/ovoo.webp}} > {{images/landmark_golden_horde/golden_tent.webp}} > {{images/building_mongols/ger.webp}} {{resources/gold.webp}} 。集结点设 {{resources/sheep.webp}} 到 8 人，然后 2 人去 {{resources/gold.webp}} ，共 3 人。"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s2",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s2-n1",
+          "text": "集结点转回 {{resources/food.webp}} ，能升就用金帐可汗升 2 本"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 4,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s3-n1",
+          "text": "集结点设 {{resources/wood.webp}} 到 10 人，再回 {{resources/food.webp}} 到 12 人。能点就点 {{images/technology_economy/wheelbarrow.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s4",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s4-n1",
+          "text": "马上起第 2 个 {{images/building_mongols/ovoo.webp}} ，并排上 {{images/unit_golden_horde/khan.webp}} + {{images/unit_golden_horde/torguud.webp}} （封建时代要不停出 {{images/unit_golden_horde/torguud.webp}} ）"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s5",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s5-n1",
+          "text": "{{general/build.webp}} {{images/building_golden_horde/fortified_outpost.webp}} 放在 {{resources/gold.webp}} 旁，能点就排 {{images/technology_economy/double-broadaxe.webp}} ，再 {{general/build.webp}} {{images/building_military/archery-range.webp}} 靠 {{images/building_golden_horde/fortified_outpost.webp}} ，不停出 {{images/unit_infantry/archer-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s6",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s6-n1",
+          "text": "拉 5 个 {{images/unit_worker/villager-mongols.webp}} 去 {{resources/deer.webp}} ，带上 {{images/building_golden_horde/fortified_outpost.webp}} + {{images/building_mongols/ger.webp}} 。点 {{images/technology_economy/survival-techniques.webp}} 。"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s7",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s7-n1",
+          "text": "{{resources/wood.webp}} 开始溢出时，{{general/build.webp}} {{images/building_military/barracks.webp}} 靠 {{images/building_golden_horde/fortified_outpost.webp}} ，按需出 {{images/unit_infantry/spearman-1.webp}} ，至少 2 个 {{images/unit_golden_horde/kharash.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s8",
+      "age": 2,
+      "villagerCount": 25,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 10,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s8-n1",
+          "text": "{{resources/wood.webp}} 溢得更多时，可以慢慢补 {{images/building_golden_horde/stockyard.webp}} ，和/或起 {{images/building_technology/blacksmith.webp}} + {{images/technology_military/steeled-arrow.webp}} / {{images/technology_military/iron-undermesh.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s9",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s9-n1",
+          "text": "觉得安全能升时代了，就把 {{images/unit_worker/villager-mongols.webp}} 调去 {{resources/food.webp}} / {{resources/gold.webp}} （凭感觉），用 {{images/technology_golden_horde/golden_tent_lumber_shields_age3.webp}} 升时代"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s10",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s10-n1",
+          "text": "等升时代的时间，起 {{images/building_technology/blacksmith.webp}} （如果还没起）、点 {{images/technology_golden_horde/rotation_grazing.webp}} ，再补更多 {{images/building_military/barracks.webp}} + {{images/building_military/archery-range.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s11",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-fSAsykoTohMnfzKx5nR6-s11-n1",
+          "text": "马上起第 3 个 {{images/building_mongols/ovoo.webp}} ，升级 {{images/unit_infantry/archer-2.webp}} ，出 {{images/unit_infantry/man-at-arms-1.webp}} + {{images/unit_infantry/archer-2.webp}} / {{images/unit_infantry/crossbowman-3.webp}} + {{images/unit_golden_horde/torguud.webp}} （需要时加 {{images/unit_golden_horde/kharash.webp}} ），点 {{images/technology_military/balanced-projectiles.webp}} / {{images/technology_military/wedge-rivets.webp}} ，然后压上去！"
+        }
+      ]
+    }
+  ]
+}

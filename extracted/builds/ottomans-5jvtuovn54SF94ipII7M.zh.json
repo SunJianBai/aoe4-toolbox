@@ -1,0 +1,351 @@
+{
+  "id": "preset-ottomans-5jvtuovn54SF94ipII7M",
+  "name": "完整「标准奥斯曼」攻略，含对局要点与后期指导",
+  "civilization": "ottomans",
+  "matchup": "",
+  "author": "Valdemar1902",
+  "source": "https://aoe4guides.com/builds/5jvtuovn54SF94ipII7M",
+  "description": "这是一种以大军规模著称的奥斯曼打法，既能在封建时代推进结束比赛，也能靠科技优势取胜。\n参考见视频。这是高难度打法。\n基地布局在视频中讲解。\n更多信息见下方建序（BO）。",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 1
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s1-n1",
+          "text": "派 5 个 {{images/unit_worker/villager-ottomans.webp}} 去采 50 {{resources/stone.webp}}，然后去采 50 {{resources/wood.webp}}，之后去 {{resources/sheep.webp}}\n1 个 {{images/unit_worker/villager-ottomans.webp}} 建 {{images/building_economy/house.webp}}（别挡路，按 {{images/building_technology/blacksmith.webp}} 的布局和 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} 的位置来放，最好靠木线那侧的角落），然后去 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 0,
+        "stone": 5,
+        "builder": 0
+      },
+      "timeSeconds": 20,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s2-n1",
+          "text": "新出的 {{images/unit_worker/villager-ottomans.webp}} 都去 {{resources/sheep.webp}}，直到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s3",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 40,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s3-n1",
+          "text": "按布局 {{general/build.webp}} {{images/building_ottomans/military-school-1.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s4",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 72,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s4-n1",
+          "text": "8 个 {{images/unit_worker/villager-ottomans.webp}} 在 {{resources/sheep.webp}} 上时，接下来 3 个 {{images/unit_worker/villager-ottomans.webp}} 派去 {{images/building_economy/mining-camp.webp}} 采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s5",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s5-n1",
+          "text": "新 {{images/unit_worker/villager-ottomans.webp}} 去 {{resources/sheep.webp}}，直到 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s6-n1",
+          "text": "{{resources/gold.webp}} 矿脉剩 3900/4000 时，把所有采 {{resources/gold.webp}} 的 {{images/unit_worker/villager-ottomans.webp}} 拉去 {{resources/tree.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s7",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 173,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s7-n1",
+          "text": "该 {{general/build.webp}} {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} 了，用 4 个 {{images/unit_worker/villager-ottomans.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s8",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 4
+      },
+      "timeSeconds": 180,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s8-n1",
+          "text": "按运营（macro）页分配。先采 {{resources/tree.webp}}，之后再去木线 {{general/build.webp}} {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s9",
+      "age": 1,
+      "villagerCount": 16,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s9-n1",
+          "text": "1 个 {{images/unit_worker/villager-ottomans.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} -> {{images/building_economy/lumber-camp.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s10",
+      "age": 1,
+      "villagerCount": 14,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 7,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 240,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s10-n1",
+          "text": "派 3 个 {{images/unit_worker/villager-ottomans.webp}} 从 {{resources/tree.webp}} 去 {{images/building_economy/mining-camp.webp}} 采 {{resources/stone.webp}}，采够 200 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s11",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 8,
+        "gold": 0,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 270,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s11-n1",
+          "text": "{{ages/age_2.webp}} 保持 {{general/rally.webp}}，新 {{images/unit_worker/villager-ottomans.webp}} 去 {{resources/wood.webp}}。4 个升时代用的 {{images/unit_worker/villager-ottomans.webp}} 去 {{images/landmark_ottomans/twin-minaret-medrese-1.webp}} 旁的 {{resources/berries.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s12",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s12-n1",
+          "text": "把 {{images/building_ottomans/military-school-1.webp}} 切换为 {{images/unit_ottomans/sipahi-2.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s13",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 8,
+        "gold": 0,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s13-n1",
+          "text": "{{general/build.webp}} {{images/building_technology/blacksmith.webp}}，然后 {{images/building_military/stable.webp}}，然后第 2 个 {{images/building_ottomans/military-school-1.webp}}，然后 {{images/building_military/archery-range.webp}}（之后的新建筑看局势而定）"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s14",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 340,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s14-n1",
+          "text": "开始排 {{images/unit_ottomans/sipahi-2.webp}}，从 {{images/building_military/stable.webp}} 出兵，开始爆兵"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s15",
+      "age": 2,
+      "villagerCount": 22,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s15-n1",
+          "text": "把采 {{resources/stone.webp}} 的 {{images/unit_worker/villager-ottomans.webp}} 拉去 {{resources/wood.webp}}。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s16",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 11,
+        "gold": 1,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 390,
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s16-n1",
+          "text": "{{general/rally.webp}} 3 个新 {{images/unit_worker/villager-ottomans.webp}} 去 {{resources/gold.webp}} 采金升科技。"
+        }
+      ]
+    },
+    {
+      "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s17",
+      "age": 2,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-ottomans-5jvtuovn54SF94ipII7M-s17-n1",
+          "text": "维齐尔加点顺序：第 1 个：{{images/technology_ottomans/anatolian-hills-1.webp}} -> 第 2 个：{{images/technology_ottomans/military-campus-1.webp}} -> 第 3/4 个：打后期选快速训练 / 面对骑兵为主阵容、要终结比赛选 {{images/technology_ottomans/janissary-company-1.webp}}。第 4/5 个：{{images/technology_ottomans/advanced-academy-1.webp}}，用于后期苏丹亲兵产能。走骑士线也可以。\n到这里 {{general/build.webp}} 建序结束。之后某个时间点，你可以选择全力封建一波，或者卡城堡时代 timing，用 3-4 个 {{images/building_military/barracks.webp}} 一路 {{general/build.webp}} {{images/unit_infantry/man-at-arms-1.webp}}。\n{{ages/age_3.webp}}：阵容仍是带升级的 {{images/unit_ottomans/sipahi-2.webp}} {{images/unit_infantry/archer-2.webp}}，但现在要出 {{images/unit_infantry/man-at-arms-1.webp}} / {{images/unit_cavalry/lancer-3.webp}} 和 {{images/building_military/siege-workshop.webp}}。\n{{ages/age_4.webp}}：阵容应该是 {{images/unit_ottomans/sipahi-2.webp}}、{{images/unit_infantry/man-at-arms-1.webp}}、{{images/unit_ottomans/janissary-3.webp}}、{{images/building_military/siege-workshop.webp}}。\n这套 {{general/build.webp}} 对除 {{flags/rus.webp}} 和 {{flags/english.webp}} 以外的所有文明都适用；对上它们时改为直接升封建，用「6 采食物/2 采黄金 -> 其余采食物」的开局快速升时代。\n对 {{flags/malians.webp}}：黑暗时代就开 {{images/building_military/barracks.webp}}，先烧矿坑再烧房屋（按这个顺序）\n对 {{flags/mongols.webp}}：{{images/building_ottomans/military-school-1.webp}} -> {{images/building_military/barracks.webp}} 开局，出 {{images/unit_infantry/spearman-1.webp}} 配 {{images/technology_ottomans/field-work-1.webp}}，能烧就烧掉「敖包」"
+        }
+      ]
+    }
+  ]
+}

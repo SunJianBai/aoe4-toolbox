@@ -1,0 +1,249 @@
+{
+  "id": "preset-jin-awup04fPlQjf2I6iJCt1",
+  "name": "Fast Imperial",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "OutziderIIX",
+  "source": "https://aoe4guides.com/builds/awup04fPlQjf2I6iJCt1",
+  "description": "https://www.youtube.com/@SwaggyProfessor",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s1",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s1-n1",
+          "text": "1x {{images/unit_jin/mounted-villager.webp}} {{resources/deer.webp}}\n2x {{images/unit_jin/mounted-villager.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s2",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s2-n1",
+          "text": "If {{images/unit_cavalry/scout.webp}} found {{resources/deer.webp}} kill 2-3 | send 3 {{images/unit_jin/mounted-villager.webp}} {{resources/food.webp}} there with {{images/building_economy/mill.webp}}\n{{images/technology_jin/mohe-ancestry.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s3",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 112,
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s3-n1",
+          "text": "Next {{images/unit_jin/mounted-villager.webp}} {{resources/wood.webp}} and 1 {{images/unit_worker/villager-china.webp}} to {{resources/wood.webp}}\n{{images/unit_jin/mounted-villager.webp}} gather 30 {{resources/wood.webp}} then go to {{resources/gold.webp}}\n2x {{images/unit_jin/mounted-villager.webp}} {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s4-n1",
+          "text": "50 {{resources/wood.webp}} {{general/build.webp}} {{images/building_economy/house.webp}} with {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s5",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 210,
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s5-n1",
+          "text": "Regular {{images/unit_worker/villager-china.webp}} {{general/build.webp}} {{images/landmark_jin/flower-pagoda.webp}} {{general/rally.webp}} {{resources/deer.webp}} (Check if RUSH)\n10 {{images/unit_jin/mounted-villager.webp}} > Start Regular {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s6",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s6-n1",
+          "text": "1225 {{resources/gold.webp}} (600 Bank) > send {{images/unit_jin/mounted-villager.webp}} {{resources/deer.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s7",
+      "age": 1,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s7-n1",
+          "text": "{{images/unit_cavalry/scout.webp}} a Spot with {{resources/food.webp}} and {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s8",
+      "age": 1,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 342,
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s8-n1",
+          "text": "1200 {{resources/food.webp}} and 600 {{resources/gold.webp}} @ banK move {{images/unit_jin/mounted-villager.webp}} to Spot"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s9",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 10
+      },
+      "timeSeconds": 380,
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s9-n1",
+          "text": "{{images/landmark_jin/dragon-pavilion.webp}} > {{images/unit_jin/emissary.webp}} {{images/building_economy/market.webp}}\nAll {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}}\nFlower Pagoda on Gold"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s10",
+      "age": 1,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 17,
+        "wood": 5,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s10-n1",
+          "text": "1200 {{resources/gold.webp}} 8 {{images/unit_jin/mounted-villager.webp}} {{resources/boar.webp}} only 2 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s11",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 14,
+        "gold": 0,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 610,
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s11-n1",
+          "text": "{{images/landmark_jin/great-wall-bastion.webp}} all {{images/unit_worker/villager-china.webp}} to {{resources/wood.webp}} (Flower on Wood)\n4 {{images/building_military/barracks.webp}} back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-awup04fPlQjf2I6iJCt1-s12",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 19,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 680,
+      "notes": [
+        {
+          "id": "preset-jin-awup04fPlQjf2I6iJCt1-s12-n1",
+          "text": "{{images/unit_jin/zhanma-swordsman.webp}}"
+        }
+      ]
+    }
+  ]
+}

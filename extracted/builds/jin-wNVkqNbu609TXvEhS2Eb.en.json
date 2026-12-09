@@ -1,0 +1,313 @@
+{
+  "id": "preset-jin-wNVkqNbu609TXvEhS2Eb",
+  "name": "Jin Dynasty: 2TC+Castle in 9 min!!",
+  "civilization": "jin",
+  "matchup": "",
+  "author": "SkweezyLemon",
+  "source": "https://aoe4guides.com/builds/wNVkqNbu609TXvEhS2Eb",
+  "description": "Just for me to follow this",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s1",
+      "age": 1,
+      "villagerCount": 3,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 0,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s1-n1",
+          "text": "Kill reindeer {{resources/deer.webp}} move 2 {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}} and construct {{images/building_economy/mining-camp.webp}} , than {{general/rally.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 144,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s2-n1",
+          "text": "When 4 {{images/unit_jin/mounted-villager.webp}} on {{resources/food.webp}} , {{general/rally.webp}} new {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}} then back to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s3",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s3-n1",
+          "text": "{{general/build.webp}} {{images/building_economy/house.webp}} with 1 {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s4",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 3,
+        "wood": 0,
+        "gold": 3,
+        "stone": 0,
+        "builder": 1
+      },
+      "timeSeconds": 160,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s4-n1",
+          "text": "Take 1 {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}} to age up with {{images/landmark_jin/flower-pagoda.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s5",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 1,
+        "wood": 3,
+        "gold": 1,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 191,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s5-n1",
+          "text": "Take 2 {{resources/gold.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/wood.webp}} (construct {{images/building_economy/lumber-camp.webp}} ), take 1 {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/wood.webp}} , take 2 {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/stone.webp}} , and {{general/rally.webp}} to {{resources/stone.webp}} for one. more {{images/unit_jin/mounted-villager.webp}} than start producing {{images/unit_worker/villager-china.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s6",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 3,
+        "gold": 1,
+        "stone": 3,
+        "builder": 1
+      },
+      "timeSeconds": 234,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s6-n1",
+          "text": "{{general/rally.webp}} {{images/unit_worker/villager-china.webp}} to {{resources/food.webp}} , then switch back to {{images/unit_jin/mounted-villager.webp}} and {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s7",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 5,
+        "gold": 1,
+        "stone": 3,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s7-n1",
+          "text": "Take age up {{images/unit_jin/mounted-villager.webp}} to {{resources/wood.webp}} , and use ability of {{images/landmark_jin/flower-pagoda.webp}} on the woodline"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s8",
+      "age": 2,
+      "villagerCount": 11,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 8,
+        "gold": 1,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 290,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s8-n1",
+          "text": "When reaching 320 {{resources/stone.webp}} move all {{resources/stone.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s9",
+      "age": 2,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 8
+      },
+      "timeSeconds": 310,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s9-n1",
+          "text": "Use all {{resources/wood.webp}} {{images/unit_jin/mounted-villager.webp}} to construct new {{images/building_economy/town-center.webp}} closest to dens resources (eg woodline with nearby gold), move 1 {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s10",
+      "age": 2,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 5,
+        "gold": 4,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 350,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s10-n1",
+          "text": "{{general/rally.webp}} {{images/unit_jin/mounted-villager.webp}} / {{images/unit_worker/villager-china.webp}} to {{resources/food.webp}} (make normal when you don't have the gold), take 2 {{resources/food.webp}} {{images/unit_jin/mounted-villager.webp}} to {{resources/gold.webp}} , and {{general/rally.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s11",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 6,
+        "gold": 4,
+        "stone": 0,
+        "builder": 2
+      },
+      "timeSeconds": 382,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s11-n1",
+          "text": "Construct {{images/building_military/barracks.webp}} with 2 {{resources/wood.webp}} {{images/unit_jin/mounted-villager.webp}} , and start producing 5 {{images/unit_infantry/spearman-1.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s12",
+      "age": 2,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 0,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 430,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s12-n1",
+          "text": "Take all {{resources/wood.webp}} {{images/unit_jin/mounted-villager.webp}} and spread to get new division of villagers {{general/rally.webp}} to {{resources/food.webp}} , construct {{images/building_economy/house.webp}} with {{resources/gold.webp}} {{images/unit_jin/mounted-villager.webp}} if necessary, remacro when hitting 600 {{resources/gold.webp}} , keep min 5 on {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s13",
+      "age": 2,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 0,
+        "gold": 5,
+        "stone": 0,
+        "builder": 9
+      },
+      "timeSeconds": 498,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s13-n1",
+          "text": "Start age up with 8 {{resources/food.webp}} , move towards strategic position for {{images/landmark_jin/dragon-pavilion.webp}} , when hitting 1200 {{resources/food.webp}} take 5 {{images/unit_jin/mounted-villager.webp}} to {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s14",
+      "age": 3,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 5,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s14-n1",
+          "text": "Rally age up vils to {{resources/food.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s15",
+      "age": 3,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 8,
+        "gold": 5,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 570,
+      "notes": [
+        {
+          "id": "preset-jin-wNVkqNbu609TXvEhS2Eb-s15-n1",
+          "text": "remacro start getting the first {{images/unit_jin/emissary.webp}} tributary, start getting eco upgrades, get relics, {{general/build.webp}} army"
+        }
+      ]
+    }
+  ]
+}

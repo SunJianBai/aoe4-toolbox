@@ -1,0 +1,304 @@
+{
+  "id": "preset-english-yze88FLyOyj0AbPQoOvc",
+  "name": "英格兰快速城堡",
+  "civilization": "english",
+  "matchup": "",
+  "author": "SerJustin",
+  "source": "https://aoe4guides.com/builds/yze88FLyOyj0AbPQoOvc",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s1-n1",
+          "text": "排 {{images/unit_worker/villager.webp}}\n2 个 {{images/unit_worker/villager.webp}} 采羊，2 个 {{images/unit_worker/villager.webp}} 采黄金，2 个 {{images/unit_worker/villager.webp}} 采木材（造 {{images/building_economy/lumber-camp.webp}} ）\n{{images/building_economy/house.webp}} 用 1 个采羊 {{images/unit_worker/villager.webp}} 建造\n{{general/rally.webp}} --> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 2,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s2-n1",
+          "text": "{{images/building_economy/mill.webp}} 用第 7 个 {{images/unit_worker/villager.webp}} 建造"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s3",
+      "age": 1,
+      "villagerCount": 9,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 2,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 70,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s3-n1",
+          "text": "研究 {{images/technology_economy/wheelbarrow.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s4",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 120,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s4-n1",
+          "text": "{{general/rally.webp}} 第 12 个 {{images/unit_worker/villager.webp}} 到 {{resources/gold.webp}}\n{{general/rally.webp}} 回 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s5",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 180,
+      "notes": []
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s6",
+      "age": 1,
+      "villagerCount": 12,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 205,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s6-n1",
+          "text": "{{images/landmark_english/abbey-of-kings.webp}} 用 4 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 建造（Shift 点回 {{resources/sheep.webp}} ）\n开始造 {{images/building_economy/farm.webp}} ：用采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}}\n{{general/rally.webp}} 保持 --> {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s7",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 2,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s7-n1",
+          "text": "{{general/rally.webp}} --> {{resources/gold.webp}} 到 8 个"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s8",
+      "age": 1,
+      "villagerCount": 26,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 2,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s8-n1",
+          "text": "{{general/rally.webp}} --> {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s9",
+      "age": 2,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s9-n1",
+          "text": "{{images/building_economy/farm.webp}} 用采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 慢慢造"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s10",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s10-n1",
+          "text": "{{images/landmark_english/kings-palace.webp}} 用 4 个采 {{resources/sheep.webp}} 的 {{images/unit_worker/villager.webp}} 建造"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s11",
+      "age": 2,
+      "villagerCount": 24,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 4,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 440,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s11-n1",
+          "text": "{{general/rally.webp}} 保持 --> {{resources/wood.webp}}\n开始造 {{images/building_defensive/palisade-wall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s12",
+      "age": 3,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 12,
+        "wood": 14,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 540,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s12-n1",
+          "text": "{{general/build.webp}} {{images/building_religious/monastery.webp}} 抢圣物\n造 {{images/building_military/barracks.webp}} 、 {{images/building_military/archery-range.webp}} ，和/或 {{images/building_military/stable.webp}}\n继续造 {{images/building_defensive/palisade-wall.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s13",
+      "age": 3,
+      "villagerCount": 36,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 620,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s13-n1",
+          "text": "{{general/rally.webp}} 开始 --> {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s14",
+      "age": 3,
+      "villagerCount": 42,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 21,
+        "wood": 7,
+        "gold": 14,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 740,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s14-n1",
+          "text": "{{general/rally.webp}} 在 {{resources/gold.webp}} 与 {{resources/wood.webp}} 之间调度\n{{images/building_economy/farm.webp}} 继续用采 {{resources/wood.webp}} 的 {{images/unit_worker/villager.webp}} 造"
+        }
+      ]
+    },
+    {
+      "id": "preset-english-yze88FLyOyj0AbPQoOvc-s15",
+      "age": 3,
+      "villagerCount": 0,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 0,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 780,
+      "notes": [
+        {
+          "id": "preset-english-yze88FLyOyj0AbPQoOvc-s15-n1",
+          "text": "开始规划下一个 {{resources/gold.webp}} 点\n采 {{resources/stone.webp}} 用于 {{resources/gold.webp}} 上的主楼/塔"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS",
+  "name": "金帐汗国 - 建筑车",
+  "civilization": "golden-horde",
+  "matchup": "",
+  "author": "SeaBas",
+  "source": "https://aoe4guides.com/builds/ig8dZMNfOL1nIcjVzBBS",
+  "description": "基于 Bexderr 的开局流程",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s1",
+      "age": 1,
+      "villagerCount": 5,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 1
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s1-n1",
+          "text": "1 个 {{images/unit_worker/villager-mongols.webp}} {{general/build.webp}} {{images/building_mongols/ovoo.webp}} 和 {{images/landmark_golden_horde/golden_tent.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s2",
+      "age": 1,
+      "villagerCount": 7,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s2-n1",
+          "text": "1 个 {{general/build.webp}} {{images/building_mongols/ger.webp}} 放在 {{resources/gold.webp}} 上，2 个采 {{resources/gold.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s3",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 0,
+        "gold": 2,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 170,
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s3-n1",
+          "text": "用 {{images/technology_golden_horde/golden_tent_building_carts_age2.webp}} 升时代 - 先采够 100 食物再让 {{images/unit_worker/villager-mongols.webp}} 去"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s4",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 7,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s5",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 11,
+        "wood": 5,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 280,
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s5-n1",
+          "text": "升时代完成：造 {{images/building_military/stable.webp}} 和 {{images/building_military/archery-range.webp}}，或对骑士文明造 {{images/building_military/stable.webp}} 和 {{images/building_military/barracks.webp}}，出 {{images/unit_golden_horde/khan.webp}}，派 5 个 {{images/unit_worker/villager-mongols.webp}} 去造 {{images/building_golden_horde/fortified_outpost.webp}} 和 {{images/building_mongols/ger.webp}}\n造 {{images/unit_mongols/keshik-2.webp}} {{images/unit_golden_horde/torguud.webp}} {{images/unit_infantry/archer-2.webp}} 并骚扰"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s6",
+      "age": 1,
+      "villagerCount": 27,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 9,
+        "gold": 3,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 420,
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s6-n1",
+          "text": "造 {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s7",
+      "age": 1,
+      "villagerCount": 33,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 11,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": []
+    },
+    {
+      "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s8",
+      "age": 1,
+      "villagerCount": 34,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 22,
+        "wood": 5,
+        "gold": 7,
+        "stone": 0,
+        "builder": 0
+      },
+      "timeSeconds": 600,
+      "notes": [
+        {
+          "id": "preset-golden-horde-ig8dZMNfOL1nIcjVzBBS-s8-n1",
+          "text": "用 {{images/technology_golden_horde/golden_tent_relic_ovoos_age3.webp}} 升时代，然后用第 3 辆建筑车造 {{images/building_mongols/prayer-tent.webp}}"
+        }
+      ]
+    }
+  ]
+}

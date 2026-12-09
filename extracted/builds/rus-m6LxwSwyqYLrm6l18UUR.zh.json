@@ -1,0 +1,242 @@
+{
+  "id": "preset-rus-m6LxwSwyqYLrm6l18UUR",
+  "name": "罗斯新手 Beastyq",
+  "civilization": "rus",
+  "matchup": "",
+  "author": "João",
+  "source": "https://aoe4guides.com/builds/m6LxwSwyqYLrm6l18UUR",
+  "description": "",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "steps": [
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s1",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 4,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 2
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s1-n1",
+          "text": "4 个采 {{resources/sheep.webp}}，2 个 {{images/building_rus/hunting-cabin.webp}} > 1 个 {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s2",
+      "age": 1,
+      "villagerCount": 6,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 6,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s2-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s3",
+      "age": 1,
+      "villagerCount": 8,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 8,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s3-n1",
+          "text": "{{images/building_rus/hunting-cabin.webp}} 出 2x {{images/unit_cavalry/scout.webp}}，各派 1 个去地图两侧，朝敌方方向探路"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s4",
+      "age": 1,
+      "villagerCount": 10,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 10,
+        "wood": 0,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s4-n1",
+          "text": "{{general/rally.webp}} 设到 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s5",
+      "age": 1,
+      "villagerCount": 13,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 3,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "timeSeconds": 150,
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s5-n1",
+          "text": "5 个建 {{images/landmark_rus/kremlin.webp}}，护住资源 > {{images/building_economy/lumber-camp.webp}} 和 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s6",
+      "age": 1,
+      "villagerCount": 15,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 5,
+        "gold": 0,
+        "stone": 0,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s6-n1",
+          "text": "攒 150 {{resources/wood.webp}} 并建 1x {{images/building_economy/house.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s7",
+      "age": 1,
+      "villagerCount": 18,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 0,
+        "gold": 0,
+        "stone": 8,
+        "builder": 5
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s7-n1",
+          "text": "攒 350 {{resources/stone.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s8",
+      "age": 1,
+      "villagerCount": 19,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 6,
+        "gold": 0,
+        "stone": 8,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s8-n1",
+          "text": "研究 {{images/technology_economy/double-broadaxe.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s9",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 16,
+        "gold": 0,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s9-n1",
+          "text": "从 {{resources/stone.webp}} 调去 {{resources/wood.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s10",
+      "age": 1,
+      "villagerCount": 21,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 5,
+        "wood": 7,
+        "gold": 3,
+        "stone": 0,
+        "builder": 6
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s10-n1",
+          "text": "6 个建 {{images/building_economy/town-center.webp}}，{{general/rally.webp}} 设到 {{resources/sheep.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s11",
+      "age": 1,
+      "villagerCount": 28,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 15,
+        "wood": 5,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s11-n1",
+          "text": "1 个建 2x {{images/building_military/stable.webp}}"
+        }
+      ]
+    },
+    {
+      "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s12",
+      "age": 1,
+      "villagerCount": 31,
+      "villagerCountManual": false,
+      "resources": {
+        "food": 16,
+        "wood": 7,
+        "gold": 8,
+        "stone": 0,
+        "builder": 0
+      },
+      "notes": [
+        {
+          "id": "preset-rus-m6LxwSwyqYLrm6l18UUR-s12-n1",
+          "text": "1 个建 2x {{images/building_military/archery-range.webp}}，然后 {{images/building_technology/blacksmith.webp}}"
+        }
+      ]
+    }
+  ]
+}
